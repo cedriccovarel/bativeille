@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:00:38.878Z",
+  "generatedAt": "2026-11-28T22:04:52.218Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2162,7 +2162,7 @@
   "articles": [
     {
       "id": "reporterre-rss-0-1795855568000",
-      "title": "« La sécheresse les a empêchés de pousser » : les sapins de Noël français, menacés par le chaos climatique",
+      "title": "« C'est pas récupérable » : le sapin de Noël français va-t-il disparaître ?",
       "source": "Reporterre",
       "sourceId": "reporterre",
       "sourceType": "Presse professionnelle",
@@ -2417,7 +2417,33 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1795850400000",
+      "id": "lenergeek-rss-0-1795877940000",
+      "title": "Gaz, heures creuses et Tempo : ce qui change en décembre 2026",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/11/28/energie-decembre-gaz-heures-creuses-tempo/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/11/energies-decembre.jpg",
+      "date": "2026-11-28",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation",
+        "RE2020"
+      ],
+      "summary": "Le 1er décembre 2026 bouleverse le paysage énergétique français : le prix repère du gaz bondit de 5,8% à 206,26€/MWh, 9,3 millions de clients Enedis basculent vers de nouvelles heures creuses, et le système Tempo exclut exceptionnellement les 24 et 31 décembre des jours rouges. D…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1795850400000",
       "title": "Boule de papier aluminium dans le lave-linge, est-ce vraiment efficace ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2442,7 +2468,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1795848629000",
+      "id": "lenergeek-rss-2-1795848629000",
       "title": "En 1943, les États-Unis ont construit une usine pour fabriquer le plutonium de la bombe atomique : 83 ans après, un robot de 15 cm doit contrôler ses tuyaux contaminés",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2467,7 +2493,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1795846856000",
+      "id": "lenergeek-rss-3-1795846856000",
       "title": "Le patio carrelé, style des années 90, revient en 2027 avec une allure plus élégante et naturelle",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2491,7 +2517,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1795874427000",
+      "id": "le-commerce-du-bois-sitemap-0-1795903479000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2517,7 +2543,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1795874427000",
+      "id": "le-commerce-du-bois-sitemap-1-1795903479000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2543,7 +2569,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1795874427000",
+      "id": "le-commerce-du-bois-sitemap-2-1795903479000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2567,6 +2593,307 @@
       "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-0-1795885082000",
+      "title": "La Foncière logement abordable de Paris et Saint-Ouen transforme l’essai",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/la-fonciere-logement-abordable-de-paris-et-saint-ouen-transforme-lessai/",
+      "image": null,
+      "date": "2026-11-28",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Réglementation",
+        "Économie du bâtiment"
+      ],
+      "summary": "Le maire de Paris Emmanuel Grégoire s'est rendu vendredi 27 novembre au 12, rue de Rambouillet (12e arr.), dans un immeuble de 20 logements que la Foncière logement abordable vient d'acquérir auprès de l'assureur Allianz et de confier à 3F. Promis à la vente à la découpe, il cons…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-1-1795879837000",
+      "title": "Présidentielle 2027, le logement à l’épreuve du grand oral de l’immobilier solidaire",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/presidentielle-2027-le-logement-a-lepreuve-du-grand-oral-de-limmobilier-solidaire/",
+      "image": null,
+      "date": "2026-11-28",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Bâtiment"
+      ],
+      "summary": "Les représentants de Fabien Roussel, Raphaël Glucksmann, Gabriel Attal, Jean-Luc Mélenchon et Marine Tondelier ont détaillé, jeudi 26 novembre à Césure, à Paris, leurs propositions devant la Kermesse de l'immobilier social et solidaire (Kiss). Si les quatre représentants de la ga…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "sdes-donnees-et-etudes-statistiques-rss-0-1795770001000",
+      "title": "Avis de parution",
+      "source": "SDES — Données et études statistiques",
+      "sourceId": "sdes-donnees-et-etudes-statistiques",
+      "sourceType": "Statistiques publiques",
+      "region": "National",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/node/1980966",
+      "image": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2018-01/theme-logement.png",
+      "date": "2026-11-27",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 98,
+      "tags": [
+        "Données",
+        "Construction",
+        "Logement",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Avis de parution Logement Construction de logements : résultats à fin octobre 2026 (France entière) Statinfo En octobre 2026, les autorisations de logements sont en très légère hausse par rapport à septembre (+ 0,7 % en données corrigées des variations saisonnières et des jours o…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "sdes-donnees-et-etudes-statistiques-rss-1-1795770000000",
+      "title": "Avis de parution",
+      "source": "SDES — Données et études statistiques",
+      "sourceId": "sdes-donnees-et-etudes-statistiques",
+      "sourceType": "Statistiques publiques",
+      "region": "National",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/node/1980989",
+      "image": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2018-01/theme-logement.png",
+      "date": "2026-11-27",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 98,
+      "tags": [
+        "Données",
+        "Construction",
+        "Logement",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Avis de parution Logement Construction de logements : résultats à fin octobre 2026 (France entière) Statinfo En octobre 2026, les autorisations de logements sont en très légère hausse par rapport à septembre (+ 0,7 % en données corrigées des variations saisonnières et des jours o…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "sdes-donnees-et-etudes-statistiques-rss-2-1795770000000",
+      "title": "Avis de parution",
+      "source": "SDES — Données et études statistiques",
+      "sourceId": "sdes-donnees-et-etudes-statistiques",
+      "sourceType": "Statistiques publiques",
+      "region": "National",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/node/1980986",
+      "image": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2018-01/theme-logement.png",
+      "date": "2026-11-27",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 98,
+      "tags": [
+        "Données",
+        "Construction",
+        "Logement",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Avis de parution Logement Construction de logements : résultats à fin octobre 2026 (France entière) Statinfo En octobre 2026, les autorisations de logements sont en très légère hausse par rapport à septembre (+ 0,7 % en données corrigées des variations saisonnières et des jours o…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "sdes-donnees-et-etudes-statistiques-rss-3-1795770000000",
+      "title": "Avis de parution",
+      "source": "SDES — Données et études statistiques",
+      "sourceId": "sdes-donnees-et-etudes-statistiques",
+      "sourceType": "Statistiques publiques",
+      "region": "National",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/node/1980985",
+      "image": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2018-01/theme-logement.png",
+      "date": "2026-11-27",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 98,
+      "tags": [
+        "Données",
+        "Construction",
+        "Logement",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Avis de parution Logement Construction de logements : résultats à fin octobre 2026 (France entière) Statinfo En octobre 2026, les autorisations de logements sont en très légère hausse par rapport à septembre (+ 0,7 % en données corrigées des variations saisonnières et des jours o…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "sdes-donnees-et-etudes-statistiques-rss-4-1795770000000",
+      "title": "Avis de parution",
+      "source": "SDES — Données et études statistiques",
+      "sourceId": "sdes-donnees-et-etudes-statistiques",
+      "sourceType": "Statistiques publiques",
+      "region": "National",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/node/1980982",
+      "image": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2018-01/theme-logement.png",
+      "date": "2026-11-27",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 98,
+      "tags": [
+        "Données",
+        "Construction",
+        "Logement",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Avis de parution Logement Construction de logements : résultats à fin octobre 2026 (France entière) Statinfo En octobre 2026, les autorisations de logements sont en très légère hausse par rapport à septembre (+ 0,7 % en données corrigées des variations saisonnières et des jours o…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "sdes-donnees-et-etudes-statistiques-rss-5-1795770000000",
+      "title": "Avis de parution",
+      "source": "SDES — Données et études statistiques",
+      "sourceId": "sdes-donnees-et-etudes-statistiques",
+      "sourceType": "Statistiques publiques",
+      "region": "National",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/node/1980981",
+      "image": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2018-01/theme-logement.png",
+      "date": "2026-11-27",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 98,
+      "tags": [
+        "Données",
+        "Construction",
+        "Logement",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Avis de parution Logement Construction de logements : résultats à fin octobre 2026 (France entière) Statinfo En octobre 2026, les autorisations de logements sont en très légère hausse par rapport à septembre (+ 0,7 % en données corrigées des variations saisonnières et des jours o…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "sdes-donnees-et-etudes-statistiques-rss-6-1795770000000",
+      "title": "Avis de parution",
+      "source": "SDES — Données et études statistiques",
+      "sourceId": "sdes-donnees-et-etudes-statistiques",
+      "sourceType": "Statistiques publiques",
+      "region": "National",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/node/1980980",
+      "image": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2018-01/theme-logement.png",
+      "date": "2026-11-27",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 98,
+      "tags": [
+        "Données",
+        "Construction",
+        "Logement",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Avis de parution Logement Construction de logements : résultats à fin octobre 2026 (France entière) Statinfo En octobre 2026, les autorisations de logements sont en très légère hausse par rapport à septembre (+ 0,7 % en données corrigées des variations saisonnières et des jours o…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "sdes-donnees-et-etudes-statistiques-rss-7-1795770000000",
+      "title": "Avis de parution",
+      "source": "SDES — Données et études statistiques",
+      "sourceId": "sdes-donnees-et-etudes-statistiques",
+      "sourceType": "Statistiques publiques",
+      "region": "National",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/node/1980978",
+      "image": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2018-01/theme-logement.png",
+      "date": "2026-11-27",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 98,
+      "tags": [
+        "Données",
+        "Construction",
+        "Logement",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Avis de parution Logement Construction de logements : résultats à fin octobre 2026 (France entière) Statinfo En octobre 2026, les autorisations de logements sont en très légère hausse par rapport à septembre (+ 0,7 % en données corrigées des variations saisonnières et des jours o…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "sdes-donnees-et-etudes-statistiques-rss-8-1795770000000",
+      "title": "Avis de parution",
+      "source": "SDES — Données et études statistiques",
+      "sourceId": "sdes-donnees-et-etudes-statistiques",
+      "sourceType": "Statistiques publiques",
+      "region": "National",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/node/1980977",
+      "image": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2018-01/theme-logement.png",
+      "date": "2026-11-27",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 98,
+      "tags": [
+        "Données",
+        "Construction",
+        "Logement",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Avis de parution Logement Construction de logements : résultats à fin octobre 2026 (France entière) Statinfo En octobre 2026, les autorisations de logements sont en très légère hausse par rapport à septembre (+ 0,7 % en données corrigées des variations saisonnières et des jours o…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "sdes-donnees-et-etudes-statistiques-rss-9-1795770000000",
+      "title": "Avis de parution",
+      "source": "SDES — Données et études statistiques",
+      "sourceId": "sdes-donnees-et-etudes-statistiques",
+      "sourceType": "Statistiques publiques",
+      "region": "National",
+      "url": "https://www.statistiques.developpement-durable.gouv.fr/node/1980976",
+      "image": "https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2018-01/theme-logement.png",
+      "date": "2026-11-27",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 98,
+      "tags": [
+        "Données",
+        "Construction",
+        "Logement",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Avis de parution Logement Construction de logements : résultats à fin octobre 2026 (France entière) Statinfo En octobre 2026, les autorisations de logements sont en très légère hausse par rapport à septembre (+ 0,7 % en données corrigées des variations saisonnières et des jours o…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "meteo-france-rss-0-1795773445000",
@@ -3706,6 +4033,134 @@
       "collectMethod": "rss"
     },
     {
+      "id": "greenunivers-rss-0-1795797605000",
+      "title": "Hydrogène : les débouchés manquent encore, y compris pour les projets avancés",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/11/hydrogene-les-debouches-manquent-encore-y-compris-pour-les-projets-avances-440013/",
+      "image": null,
+      "date": "2026-11-27",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Économie du bâtiment"
+      ],
+      "summary": "« La clé, c’est la maturité du marché qu’on vise », indique Cyril Dufau-Sansot, directeur général Hy2gen, lors des 5e rencontres « H2 entreprises » organisées à Bercy ce vendredi. La bulle de l’hydrogène est L’article Hydrogène : les débouchés manquent encore, y compris pour les …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-1-1795797513000",
+      "title": "Bay Wa r.e. prépare sa première centrale solaire flottante en France",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/11/bay-wa-r-e-prepare-sa-premiere-centrale-solaire-flottante-en-france-440015/",
+      "image": null,
+      "date": "2026-11-27",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Économie du bâtiment",
+        "Énergie"
+      ],
+      "summary": "Difficultés financières de la maison-mère allemande et en France, réduction d’effectifs, des coûts, réorganisation… Ces vicissitudes n’ont pas empêché Bay Wa r.e. d’être présent cette semaine et comme chaque année au Salon des maires, avec un stand et une équipe. La filiale franç…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-2-1795795756000",
+      "title": "L’agenda de la transition énergétique",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/11/lagenda-de-la-transition-energetique-285-440027/",
+      "image": null,
+      "date": "2026-11-27",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Rénovation",
+        "Énergie"
+      ],
+      "summary": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovation ou encore de la mobilité électrique. N…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-3-1795776760000",
+      "title": "Pourquoi 2027 sera une année déterminante pour Lhyfe",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/11/pourquoi-2027-sera-une-annee-determinante-pour-lhyfe-439887/",
+      "image": null,
+      "date": "2026-11-27",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie"
+      ],
+      "summary": "La messe n’est pas encore dite pour l’hydrogène, mais l’année 2027 sera « charnière » pour le producteur français Lhyfe, confie son PDG Matthieu Guesné. L’entreprise nantaise compte sur une L’article Pourquoi 2027 sera une année déterminante pour Lhyfe est apparu en premier sur G…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-4-1795772700000",
+      "title": "Les documents de la semaine",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/11/les-documents-de-la-semaine-381215/",
+      "image": null,
+      "date": "2026-11-27",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou en consultation, documents de régulation…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "pv-magazine-france-rss-0-1795792500000",
       "title": "La première ligne tandem pérovskite 4T d’Europe entre en production à l’IPVF",
       "source": "PV Magazine France",
@@ -4139,7 +4594,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1795795200000",
+      "id": "lenergeek-rss-4-1795795200000",
       "title": "Climat : les émissions mondiales montent, la France et l’Europe reculent",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4163,7 +4618,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1795787913000",
+      "id": "lenergeek-rss-5-1795787913000",
       "title": "SpaceX : quel coût énergétique pour un million de satellites dédiés à l’IA ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4188,7 +4643,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1795786487000",
+      "id": "lenergeek-rss-6-1795786487000",
       "title": "Électricité : pourquoi le versement nucléaire universel pourrait rester à zéro en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4212,7 +4667,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1795786438000",
+      "id": "lenergeek-rss-7-1795786438000",
       "title": "Cette kei car japonaise cache une batterie révolutionnaire",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4238,7 +4693,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1795776378000",
+      "id": "lenergeek-rss-8-1795776378000",
       "title": "Plasturgie : Polyvia récompense l’efficacité énergétique via ses Trophées RSE 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4264,7 +4719,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1795773000000",
+      "id": "lenergeek-rss-9-1795773000000",
       "title": "Inflation : les prix de l’énergie ralentissent, mais restent en hausse de 19,2 %",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4288,7 +4743,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1795768860000",
+      "id": "lenergeek-rss-10-1795768860000",
       "title": "En France on avait du pétrole, mais on n’a plus d’idées !",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4313,7 +4768,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1795768533000",
+      "id": "lenergeek-rss-11-1795768533000",
       "title": "Présidentielle 2027 : changer le DPE ne bâtit pas de logements",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4338,7 +4793,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1795768500000",
+      "id": "lenergeek-rss-12-1795768500000",
       "title": "Prix des carburants : pourquoi l’Europe pourrait faire grimper le litre de diesel de près de 20 centimes",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4364,7 +4819,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1795766460000",
+      "id": "lenergeek-rss-13-1795766460000",
       "title": "205 000 panneaux solaires pour 210 GWh par an : GreenIT voit grand en Sicile",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4390,7 +4845,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1795765080000",
+      "id": "lenergeek-rss-14-1795765080000",
       "title": "Gelées jusqu’à −6 °C : le froid de novembre à l’épreuve du système électrique",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4414,7 +4869,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1795764040000",
+      "id": "lenergeek-rss-15-1795764040000",
       "title": "La psychologie révèle que les clients qui discutent encore avec le caissier au lieu du libre-service sont plus heureux : une étude le confirme",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4438,7 +4893,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1795762440000",
+      "id": "lenergeek-rss-16-1795762440000",
       "title": "Prix de l’énergie : l’Europe maintient ses aides d’urgence jusqu’en juin 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4463,7 +4918,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1795762219000",
+      "id": "lenergeek-rss-17-1795762219000",
       "title": "Fini les lumières colorées sur votre balcon pour Noël, la nouvelle tendance 2026 plus élégante et sophistiquée",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4487,7 +4942,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1795760452000",
+      "id": "lenergeek-rss-18-1795760452000",
       "title": "Mélanger des épluchures de pommes de terre avec du bicarbonate de soude : quel est l’intérêt et pourquoi c’est conseillé",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4513,7 +4968,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-0-1795794941000",
+      "id": "le-journal-du-grand-paris-rss-2-1795794941000",
       "title": "Tribune / Ph. Pemezec : Anru 3 – dans le Grand Paris, la qualité urbaine se joue dans la méthode",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -4757,6 +5212,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-47-1795676934000",
+      "title": "webinaire national des observatoires lhabitat et du foncier ohf mardi 1er decembre 14h",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-national-des-observatoires-lhabitat-et-du-foncier-ohf-mardi-1er-decembre-14h",
+      "image": null,
+      "date": "2026-11-26",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "capeb-rss-0-1795698424000",
       "title": "Faites le point sur les compétences de votre équipe grâce à ARTICompétences !",
       "source": "CAPEB",
@@ -4896,172 +5375,6 @@
         "Bâtiment"
       ],
       "summary": "Liébot renforce sa stratégie d’innovation avec la création d’une direction Innovation et Développement produits, confiée à Julien Waechter depuis mai 2026. Fort de ses expériences chez Thalès, CLAAS et Manitou, il aura pour mission d’anticiper les mutations du bâtiment et de pilo…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-9-1795710628000",
-      "title": "L'utilité publique d'un centre pénitentiaire reconnue malgré son impact",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/prison-val-de-marne-utilite-publique-terres-agricoles-48857.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/breve/48857_large.jpg",
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 72,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "Par un jugement du 25 novembre 2026, le tribunal administratif de Melun a rejeté la requête de plusieurs associations et collectivités territoriales qui demandaient l'annulation de l'arrêté de la préfète du Val-de-Marne du 18 mai 2024 qualifiant d... Par un jugement du 25 novembr…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-10-1795708149000",
-      "title": "TVA à 5,5 % : de nouveaux critères pour favoriser le photovoltaïque européen",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/tva-photovoltaique-criteres-arrete-europeen-48856.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/breve/48856_large.jpg",
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie",
-        "Eau",
-        "Confort d’été"
-      ],
-      "summary": "À partir du 1er décembre, de nouveaux critères sont définis pour bénéficier de la TVA à 5,5 % sur le photovoltaïque. Ils ont été fixés par l'arrêté du 10 novembre 2026, abrogeant l'arrêté du 8 septembre 2025. Pour les installations d'une puissanc... À partir du 1er décembre, de n…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-11-1795706843000",
-      "title": "Photovoltaïque : le Gouvernement remet sur la table la révision des contrats historiques",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/photovoltaique-contrats-historiques-resiliation-plf2027-48855.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/news/48855_large.jpg",
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 72,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "En plus de la révision possible des contrats S21 inscrite dans le projet de loi de finances, le Gouvernement a déposé un amendement visant à mettre fin aux contrats plus anciens (S6/S10). Près de 225 000 contrats sont concernés selon la filière. En plus de la révision possible de…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-12-1795706579000",
-      "title": "Un nouveau programme de CEE aide les ménages à sortir du gaz",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/projet-arrete-cee-programme-maison-electrique-sortie-gaz-48854.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/breve/48854_large.jpg",
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie",
-        "Eau",
-        "Économie du bâtiment"
-      ],
-      "summary": "Un projet d'arrêté prévoit de créer le programme « Maison électrique » dans le cadre des certificats d'économies d'énergie (CEE). Le ministère de la Transition écologique met en consultation publique ce texte jusqu‘au 16 décembre 2026. Dans les 10... Un projet d'arrêté prévoit de…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-13-1795701840000",
-      "title": "Les 31 propositions des experts envers les candidats à la présidentielle",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/financement-grand-petit-cycle-eau-propositions-acteurs-eau-cercle-francais-eau-presidentielle-48851.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/news/48851_large.jpg",
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie",
-        "Eau"
-      ],
-      "summary": "Le Cercle français de l'eau a rassemblé des acteurs du cycle de l'eau pour réfléchir à amélioration du financement de la politique de l'eau. Il en est ressorti 31 propositions à destination des candidats à la présidentielle. Le Cercle français de l'eau a rassemblé des acteurs du …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-14-1795701807000",
-      "title": "Recyclage de black mass : l'usine mosellane de Veolia au coeur d'une boucle européenne battery-to-battery",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/veolia-inaugure-usine-de-recuperation-des-metaux-strategiques-dans-black-mass-48852.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/news/48852_large.jpg",
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 72,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "Veolia a inauguré une usine qui récupère les métaux stratégiques dans la black mass issue du broyage de batteries de véhicules électriques en fin de vie. Et contribue ainsi à édifier une filière européenne souveraine, capable d'opérer en boucle fe... Veolia a inauguré une usine q…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-15-1795685400000",
-      "title": "Affaire René Collet & Cie : pas d'assouplissement de la jurisprudence Alusuisse",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/rene-collet-icpe-prescription-trentenaire-alusuisse-48813.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/commentaire/48813_large.jpg",
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 72,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "La cour administrative d'appel de Lyon a validé des mesures de police visant un exploitant ICPE, malgré une activité cessée depuis plus de trente ans, et alors même que celui-ci invoquait la prescription trentenaire. Décryptage de cette décision. La cour administrative d'appel de…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6193,6 +6506,132 @@
       "collectMethod": "rss"
     },
     {
+      "id": "greenunivers-rss-5-1795711174000",
+      "title": "Raccordements, stockage, pompes à chaleur… : les coulisses du Salon des maires 2026",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/11/raccordements-stockage-pompes-a-chaleur-les-coulisses-du-salon-des-maires-2026-439517/",
+      "image": null,
+      "date": "2026-11-26",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Énergie"
+      ],
+      "summary": "Producteurs et constructeurs de centrales d’énergie renouvelables étaient nombreux à exposer et visiter le Salon des maires et des collectivités locales organisé cette semaine à Paris. L’occasion pour la rédaction de GreenUnivers d’échanger avec eux et de publier une sélection d’…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-6-1795707726000",
+      "title": "La résiliation des obligations d’achat bientôt clarifiée pour le biométhane [CSE]",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/11/la-resiliation-des-obligations-dachat-bientot-clarifiee-pour-le-biomethane-cse-439844/",
+      "image": null,
+      "date": "2026-11-26",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation"
+      ],
+      "summary": "Nouvel ajustement en vue pour la filière biométhane. Un projet d’arrêté prévoit de clarifier les conditions dans lesquels un producteur peut L’article La résiliation des obligations d’achat bientôt clarifiée pour le biométhane [CSE] est apparu en premier sur GreenUnivers. Nouvel …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-7-1795705189000",
+      "title": "Storengy veut créer de nouvelles cavités de stockage d’hydrogène",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/11/storengy-veut-creer-de-nouvelles-cavites-de-stockage-dhydrogene-439467/",
+      "image": null,
+      "date": "2026-11-26",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie"
+      ],
+      "summary": "Storengy prospecte dans l’Est de la France. La filiale d’Engie se donne deux ans pour y choisir un site où éventuellement créer un L’article Storengy veut créer de nouvelles cavités de stockage d’hydrogène est apparu en premier sur GreenUnivers. Storengy prospecte dans l&#8217;Es…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-8-1795704637000",
+      "title": "CMA CGM alerte sur la difficulté à décarboner le maritime",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/11/cma-cgm-alerte-sur-la-difficulte-a-decarboner-le-maritime-439712/",
+      "image": null,
+      "date": "2026-11-26",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Carbone"
+      ],
+      "summary": "« Nous devons être lucides, dans les circonstances actuelles, nous ne parviendrons pas à atteindre nos objectifs en 2050. » Lors des Assises économiques de la mer organisée à Montpellier les 24 et 25 novembre, Rodolphe Saadé, PDG de CMA CGM, a souligné les difficultés qu’aura le …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-9-1795704513000",
+      "title": "Le gouvernement ouvre la voie à la renégociation des tarifs dans l’éolien en mer",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/11/le-gouvernement-ouvre-la-voie-a-la-renegociation-des-tarifs-dans-leolien-en-mer-439854/",
+      "image": null,
+      "date": "2026-11-26",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Économie du bâtiment"
+      ],
+      "summary": "Le gouvernement vient de déposer un amendement au projet de loi de Finances pour 2027 autorisant la réindexation des contrats signés dans l’éolien en mer. L’objectif est de mieux prendre en compte la hausse des coûts des turbines, de l’exploitation et de la maintenance. « De tels…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "pv-magazine-france-rss-7-1795707000000",
       "title": "Triplement du volume prévu pour l’appel d’offres « super neutre », qui passe à 1,5 GW",
       "source": "PV Magazine France",
@@ -6372,7 +6811,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1795715438000",
+      "id": "lenergeek-rss-19-1795715438000",
       "title": "Coût des panneaux solaires : ce qui fait varier le budget",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6398,7 +6837,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1795710032000",
+      "id": "lenergeek-rss-20-1795710032000",
       "title": "Électricité : ce qu’un agent IA peut lire sur votre courbe de charge",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6422,7 +6861,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1795703784000",
+      "id": "lenergeek-rss-21-1795703784000",
       "title": "Flamanville 3 : l’ASNR donne une nouvelle autorisation à EDF, mais pas celle de redémarrer",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6447,7 +6886,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1795701995000",
+      "id": "lenergeek-rss-22-1795701995000",
       "title": "Gaz et électricité : une baisse, deux réalités",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6472,7 +6911,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1795700227000",
+      "id": "lenergeek-rss-23-1795700227000",
       "title": "Contrats solaires S6-S10 : le gouvernement veut aussi mettre fin aux contrats des particuliers",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6497,33 +6936,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-23-1795700145000",
-      "title": "Télérelève obligatoire en 2027 : plus qu’une échéance réglementaire, l’opportunité de réduire les consommations",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/11/26/telereleve-obligatoire-en-2027-plus-quune-echeance-reglementaire-lopportunite-de-reduire-les-consommations/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/11/bfe897d1-repartiteur-frais-chauffage-ista-telereleve-1600x1066-1.jpg",
-      "date": "2026-11-26",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Au 1er janvier 2027, la télérelève des compteurs de chauffage, de refroidissement et d’eau chaude sanitaire deviendra obligatoire dans les immeubles collectifs. Si les acteurs de l’immobilier ont déjà largement anticipé cette échéance, ce n’est pas seulement pour se conformer à l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-1-1795727513000",
+      "id": "le-journal-du-grand-paris-rss-3-1795727513000",
       "title": "L’essentiel de la semaine du 23 novembre 2026 en quelques clics",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6547,7 +6960,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-2-1795726536000",
+      "id": "le-journal-du-grand-paris-rss-4-1795726536000",
       "title": "Congrès des maires : l’appel d’Emmanuel Grégoire pour une République des territoires",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6571,7 +6984,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-3-1795684884000",
+      "id": "le-journal-du-grand-paris-rss-5-1795684884000",
       "title": "Grand-Orly Seine Bièvre : jusqu’à 7 millions d’euros pour rénover les logements de Valdevy",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6597,7 +7010,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-4-1795682767000",
+      "id": "le-journal-du-grand-paris-rss-6-1795682767000",
       "title": "La science et l’IA au cœur de la transformation de l’industrie immobilière",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6622,7 +7035,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-5-1795682114000",
+      "id": "le-journal-du-grand-paris-rss-7-1795682114000",
       "title": "Thermo-sur-Seine : les recommandations du comité scientifique mis en place par Vitry-sur-Seine",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6646,7 +7059,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-6-1795655159000",
+      "id": "le-journal-du-grand-paris-rss-8-1795655159000",
       "title": "David Lisnard réélu président de l’AMF avec 72 % des voix",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6672,7 +7085,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-7-1795653756000",
+      "id": "le-journal-du-grand-paris-rss-9-1795653756000",
       "title": "Avec Beau Chemin, l’hôpital Cash de Nanterre ouvre un nouveau chapitre de sa longue histoire",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6940,6 +7353,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "agence-qualite-construction-aqc-wp-22218-1795606068000",
+      "title": "22e Concours Photo de l&rsquo;AQC : participez à l&rsquo;édition 2027 !",
+      "source": "Agence Qualité Construction — AQC",
+      "sourceId": "agence-qualite-construction-aqc",
+      "sourceType": "Observatoire / organisme technique",
+      "region": "National",
+      "url": "https://qualiteconstruction.com/actualite/22e-concours-photo-aqc-2027/",
+      "image": "https://qualiteconstruction.com/wp-content/uploads/2026/11/concours-photo-2027-desordres-batiment-aqc.png",
+      "date": "2026-11-25",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Qualité construction",
+        "Sinistralité",
+        "Pathologies",
+        "Observatoire",
+        "Bâtiment"
+      ],
+      "summary": "Photographiez les désordres dans le bâtiment et contribuez à la prévention des pathologies de la construction. L&rsquo;Agence Qualité Construction (AQC) lance la 22e édition de son concours photo Éviter les désordres dans le bâtiment, apprendre par l&rsquo;image. Ouvert aux profe…",
+      "premiumSummary": "",
+      "collectMethod": "wordpress_api"
+    },
+    {
       "id": "capeb-rss-1-1795619236000",
       "title": "Movember - Santé des hommes : les bons réflexes à adopter à tout âge",
       "source": "CAPEB",
@@ -7198,6 +7636,32 @@
       "sourceType": "Agence urbanisme / observatoire",
       "region": "Pays de la Loire",
       "url": "https://www.auran.org/etude-sur-les-data-centers-de-la-metropole-nantaise/",
+      "image": null,
+      "date": "2026-11-25",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Les dernières années ont été marquées par une accélération sans précédent du déploiement de data centers, en France comme à l’international, portée à la fois par la croissance continue des usages numériques traditionnels (hébergement de données, services cloud, vidéo à la demande…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "auran-rss-2-1795600595000",
+      "title": "Étude sur les data centers de la métropole Nantaise",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/autre-publication/etude-sur-les-data-centers-de-la-metropole-nantaise/",
       "image": null,
       "date": "2026-11-25",
       "access": "open",
@@ -7845,58 +8309,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-8-1795649746000",
-      "title": "TotalEnergies abaisse de 200 euros par mètre cube le prix du fioul et du GNR jusqu’au 31 janvier",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/totalenergies-abaisse-de-200-euros-par-metre-cube-le-prix-du-fioul-et-du-gnr-jusquau-31-janvier/",
-      "image": null,
-      "date": "2026-11-25",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "Depuis le 2 novembre et pour trois mois, TotalEnergies applique une remise de 200 euros par mètre cube sur le fioul domestique et de 20 centimes par litre sur le gazole non routier, grâce à l'accès aux stocks stratégiques. En Île-de-France, où le BTP absorbe 66 % du GNR vendu par…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-9-1795633989000",
-      "title": "Electra et RATP Solutions Ville s’unissent pour le déploiement de la recharge ultra-rapide",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/electra-et-ratp-solutions-ville-sunissent-pour-le-deploiement-de-la-recharge-ultra-rapide/",
-      "image": null,
-      "date": "2026-11-25",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "À l'occasion du Salon des maires et des collectivités locales, Electra, spécialiste de la recharge ultra-rapide pour véhicules électriques, et RATP Solutions Ville ont annoncé le 25 novembre la création d'une joint-venture destinée à déployer un réseau de stations de recharge ult…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "acteurs-publics-sitemap-17-1795618740000",
       "title": "le taux de contribution de letat aux retraites des fonctionnaires atteint 822 en 2026 contre pres de 50 en 2006",
       "source": "Acteurs Publics",
@@ -8332,7 +8744,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-2-1795521995000",
+      "id": "auran-rss-3-1795521995000",
       "title": "Séminaire logement de la CCEG : la diversification de l’offre au coeur des échanges",
       "source": "AURAN",
       "sourceId": "auran",
@@ -10131,6 +10543,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-48-1795167990000",
+      "title": "publication des espaces urbanises issues locs ge",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/publication-des-espaces-urbanises-issues-locs-ge",
+      "image": null,
+      "date": "2026-11-20",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "capeb-rss-3-1795187224000",
       "title": "COP31 : les entreprises artisanales du bâtiment, actrices incontournables de la transition climatique",
       "source": "CAPEB",
@@ -11152,6 +11588,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "booster-du-reemploi-rss-0-1794996625000",
+      "title": "Logistique circulaire : comment organiser des flux réguliers entre les chantiers ?",
+      "source": "Booster du Réemploi",
+      "sourceId": "booster-du-reemploi",
+      "sourceType": "Observatoire / plateforme",
+      "region": "National",
+      "url": "https://boosterdureemploi.immo/logistique-circulaire-comment-organiser-des-flux-reguliers-entre-les-chantiers/",
+      "image": null,
+      "date": "2026-11-18",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Réemploi",
+        "Économie circulaire",
+        "Matériaux",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "De la dépose à la remise en œuvre, sécuriser les débouchés et clarifier les responsabilités des acteurs pour changer d’échelle. Pourquoi des matériaux encore utilisables sont-ils évacués des chantiers sous forme de déchets alors que des projets cherchent à s’approvisionner en mat…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "capeb-rss-4-1795021720000",
       "title": "PROJET DE LOI RELANCE LOGEMENT : PAS DE RELANCE POSSIBLE SANS LES ARTISANS DU BÂTIMENT",
       "source": "CAPEB",
@@ -11173,6 +11634,56 @@
         "Bâtiment"
       ],
       "summary": "La CAPEB appelle les parlementaires à donner aux artisans les moyens de construire et de rénover La CAPEB appelle les parlementaires à donner aux artisans les moyens de construire et de rénover PROJET DE LOI RELANCE LOGEMENT : PAS DE RELANCE POSSIBLE SANS LES ARTISANS DU BÂTIMENT",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "reseau-des-cerc-rss-0-1795016248000",
+      "title": "Dernières tendances de conjoncture nationale et interrégionales de la filière Construction",
+      "source": "Réseau des CERC",
+      "sourceId": "reseau-des-cerc",
+      "sourceType": "Observatoire économique",
+      "region": "National",
+      "url": "https://www.cerc-actu.com/dernieres-tendances-de-conjoncture-nationale-et-interregionales-de-la-filiere-construction-2/",
+      "image": null,
+      "date": "2026-11-18",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "CERC",
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Régional",
+        "Bâtiment"
+      ],
+      "summary": "The post Dernières tendances de conjoncture nationale et interrégionales de la filière Construction appeared first on CERC. The post Dernières tendances de conjoncture nationale et interrégionales de la filière Construction appeared first on CERC . Dernières tendances de conjonct…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "reseau-des-cerc-rss-1-1795016221000",
+      "title": "Bibliothèque d’analyses conjoncturelles de la filière Construction en France",
+      "source": "Réseau des CERC",
+      "sourceId": "reseau-des-cerc",
+      "sourceType": "Observatoire économique",
+      "region": "National",
+      "url": "https://www.cerc-actu.com/bibliotheque-danalyses-conjoncturelles-de-la-filiere-construction-en-france-2/",
+      "image": null,
+      "date": "2026-11-18",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "CERC",
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Régional",
+        "Bâtiment"
+      ],
+      "summary": "The post Bibliothèque d’analyses conjoncturelles de la filière Construction en France appeared first on CERC. The post Bibliothèque d’analyses conjoncturelles de la filière Construction en France appeared first on CERC . Bibliothèque d’analyses conjoncturelles de la filière Const…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -11393,56 +11904,6 @@
         "Rénovation"
       ],
       "summary": "En 2026, face à l’urgence climatique et à l’évolution des aides publiques pour la rénovation des logements privés, cette démarche d’accompagnement à l’Auto-Réhabilitation (ARA) par des professionnel·les apparait comme une […] L'article Nouveau replay ! Webinaire l’auto-réhabilita…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "cerc-auvergne-rhone-alpes-rss-0-1795016248000",
-      "title": "Dernières tendances de conjoncture nationale et interrégionales de la filière Construction",
-      "source": "CERC Auvergne-Rhône-Alpes",
-      "sourceId": "cerc-auvergne-rhone-alpes",
-      "sourceType": "Observatoire économique régional",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.cerc-actu.com/dernieres-tendances-de-conjoncture-nationale-et-interregionales-de-la-filiere-construction-2/",
-      "image": null,
-      "date": "2026-11-18",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "CERC",
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Régional",
-        "Bâtiment"
-      ],
-      "summary": "The post Dernières tendances de conjoncture nationale et interrégionales de la filière Construction appeared first on CERC. The post Dernières tendances de conjoncture nationale et interrégionales de la filière Construction appeared first on CERC . Dernières tendances de conjonct…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "cerc-auvergne-rhone-alpes-rss-1-1795016221000",
-      "title": "Bibliothèque d’analyses conjoncturelles de la filière Construction en France",
-      "source": "CERC Auvergne-Rhône-Alpes",
-      "sourceId": "cerc-auvergne-rhone-alpes",
-      "sourceType": "Observatoire économique régional",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.cerc-actu.com/bibliotheque-danalyses-conjoncturelles-de-la-filiere-construction-en-france-2/",
-      "image": null,
-      "date": "2026-11-18",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "CERC",
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Régional",
-        "Bâtiment"
-      ],
-      "summary": "The post Bibliothèque d’analyses conjoncturelles de la filière Construction en France appeared first on CERC. The post Bibliothèque d’analyses conjoncturelles de la filière Construction en France appeared first on CERC . Bibliothèque d’analyses conjoncturelles de la filière Const…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -12532,7 +12993,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-3-1794817949000",
+      "id": "auran-rss-4-1794817949000",
       "title": "Conférence inaugurale d’Alix Levain : l’habitabilité terrestre au prisme de l’expérience vécue et des inégalités sociales",
       "source": "AURAN",
       "sourceId": "auran",
@@ -13708,6 +14169,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-46-1794323711000",
+      "title": "replay du webinaire 09 novembre 2026 demarrer et structurer observatoire friches en 6",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-09-novembre-2026-demarrer-et-structurer-observatoire-friches-en-6",
+      "image": null,
+      "date": "2026-11-10",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "bellastock-rss-0-1794319851000",
       "title": "Sans titre",
       "source": "Bellastock",
@@ -14108,6 +14593,30 @@
         "Biosourcé"
       ],
       "summary": "Publication détectée dans le sitemap de Bois.com. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-45-1794215211000",
+      "title": "artificialisation des sols replay du webinaire decouvrez les premieres donnees du 3",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-replay-du-webinaire-decouvrez-les-premieres-donnees-du-3",
+      "image": null,
+      "date": "2026-11-09",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -14541,6 +15050,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-42-1793956794000",
+      "title": "webinaire 9 novembre 2026 10h 11h30 demarrer et structurer observatoire friches en 6",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-9-novembre-2026-10h-11h30-demarrer-et-structurer-observatoire-friches-en-6",
+      "image": null,
+      "date": "2026-11-06",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "capeb-rss-5-1793976765000",
       "title": "Carto Silice : l’OPPBTP publie la mise à jour du rapport de la campagne de mesures des poussières de silice cristalline alvéolaire lors d’opérations du BTP",
       "source": "CAPEB",
@@ -14913,6 +15446,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "auran-rss-5-1793871267000",
+      "title": "Observatoire de la tranquillité publique du CISPD de Nantes Métropole",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/autre-publication/observatoire-de-la-tranquillite-publique-du-cispd-de-nantes-metropole/",
+      "image": null,
+      "date": "2026-11-05",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "La tranquillité publique constitue un enjeu majeur des politiques publiques. Pour éclairer les dynamiques territoriales sur ce sujet sensible, l’Auran a été sollicitée afin d’organiser le déploiement de l’observatoire de la tranquillité publique de la métropole nantaise, adossé a…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "agam-marseille-rss-0-1793869611000",
       "title": "L’essentiel de l’AGAM – novembre 2026",
       "source": "AGAM Marseille",
@@ -15032,7 +15591,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-4-1793778790000",
+      "id": "auran-rss-6-1793778790000",
       "title": "Observatoire de la tranquillité publique du CISPD de Nantes Métropole",
       "source": "AURAN",
       "sourceId": "auran",
@@ -16084,7 +16643,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-5-1793269274000",
+      "id": "auran-rss-7-1793269274000",
       "title": "Les lignes régénératives : Quelles synergies territoriales ? Quelles vocations pour ces fonciers ?",
       "source": "AURAN",
       "sourceId": "auran",
@@ -17143,6 +17702,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "auran-rss-8-1792660232000",
+      "title": "Les lignes régénératives : Quelles synergies territoriales ? Quelles vocations pour ces fonciers ?",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/carnets_de_l_auran/les-lignes-regeneratives-quelles-synergies-territoriales-quelles-vocations-pour-ces-fonciers/",
+      "image": null,
+      "date": "2026-10-22",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Eau"
+      ],
+      "summary": "3 000 000 d’hectares. C’est la surface totale en France des emprises en proximité direct des lignes haute et très haute tension. Comment faire de ces fonciers une opportunité de projet pour les territoires ? Ce Carnet de l’Auran retrace le travail partenarial de l’Auran avec le g…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "audiar-rennes-rss-6-1792677368000",
       "title": "Intervention de l’Audiar à la 47e rencontre nationale des agences d’urbanisme",
       "source": "AUDIAR Rennes",
@@ -17340,7 +17924,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-6-1792472520000",
+      "id": "auran-rss-9-1792472520000",
       "title": "Cycle de webinaires sur le logement social : fondamentaux et leviers locaux de production",
       "source": "AURAN",
       "sourceId": "auran",
@@ -17460,32 +18044,6 @@
       "summary": "Publication détectée dans le sitemap de Atmo France. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "auran-rss-7-1792403544000",
-      "title": "Nouvelle étude – Loire-Atlantique : davantage de ménages d’ici 2050, un ralentissement après 2030",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/nouvelle-etude-loire-atlantique-davantage-de-menages-dici-2050-un-ralentissement-apres-2030/",
-      "image": null,
-      "date": "2026-10-19",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Bâtiment"
-      ],
-      "summary": "Combien de ménages comptera la Loire-Atlantique en 2025 ? Quelle serait la composition des ménages ? L’Insee, en partenariat avec Nantes Métropole et l’Auran, a publié cette semaine une étude sur les projections de ménages à l’échelle départementale et infra-départementale. Cette…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
     },
     {
       "id": "arec-occitanie-rss-1-1792395454000",
@@ -17637,6 +18195,30 @@
       "summary": "Dès octobre 2026, de nouvelles entreprises seront soumises aux règles s’appliquant à la gestion des consommations et de la performance énergétiques. Pour permettre aux acteurs de la filière de mieux […] L’article Audit énergétique & système de management de l’énergie (SMÉ) : comm…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-44-1792153092000",
+      "title": "replay du webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces",
+      "image": null,
+      "date": "2026-10-16",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "atmo-france-sitemap-40-1792149522000",
@@ -18003,31 +18585,6 @@
         "Certification"
       ],
       "summary": "The post Point de vue de Bertrand DELCAMBRE, Président de l’Association QUALITEL – Baromètre 2026 de l’Association QUALITEL appeared first on Association Qualitel. The post Point de vue de Bertrand DELCAMBRE, Président de l’Association QUALITEL – Baromètre 2026 de l’Association Q…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "auran-rss-8-1791969564000",
-      "title": "À Nozay, un diagnostic partagé pour préparer la prochaine Convention Territoriale Globale",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/a-nozay-un-diagnostic-partage-pour-preparer-la-prochaine-convention-territoriale-globale/",
-      "image": null,
-      "date": "2026-10-14",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation"
-      ],
-      "summary": "Le 9 septembre dernier, la Communauté de communes de Nozay a réuni élus communaux et communautaires, directeurs/directrices généraux des services (DGS), et partenaires du territoire à l’occasion d’un séminaire consacré à l’évaluation de sa Convention Territoriale Globale (CTG). C…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -19490,6 +20047,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-43-1790770265000",
+      "title": "artificialisation des sols decouvrez les premieres donnees du 3 millesime jeudi 5",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-decouvrez-les-premieres-donnees-du-3-millesime-jeudi-5",
+      "image": null,
+      "date": "2026-09-30",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "capeb-rss-15-1790726400000",
       "title": "LA CAPEB DÉVOILE SA NOUVELLE IDENTITÉ",
       "source": "CAPEB",
@@ -20815,6 +21396,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "reseau-des-cerc-rss-2-1789996095000",
+      "title": "CERC 2030 : Les bons repères économiques pour décider dans les territoires",
+      "source": "Réseau des CERC",
+      "sourceId": "reseau-des-cerc",
+      "sourceType": "Observatoire économique",
+      "region": "National",
+      "url": "https://www.cerc-actu.com/cerc-2030/",
+      "image": null,
+      "date": "2026-09-21",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "CERC",
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Régional",
+        "Réglementation"
+      ],
+      "summary": "The post CERC 2030 : Les bons repères économiques pour décider dans les territoires appeared first on CERC. The post CERC 2030 : Les bons repères économiques pour décider dans les territoires appeared first on CERC . CERC 2030 : Les bons repères économiques pour décider dans les …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "agam-marseille-rss-7-1789998594000",
       "title": "Les dossiers FNAU : Le vieillissement du et dans le pavillonnaire",
       "source": "AGAM Marseille",
@@ -20834,31 +21440,6 @@
         "Habitat"
       ],
       "summary": "L’article Les dossiers FNAU : Le vieillissement du et dans le pavillonnaire est apparu en premier sur AGAM. L’article Les dossiers FNAU : Le vieillissement du et dans le pavillonnaire est apparu en premier sur AGAM . Les dossiers FNAU : Le vieillissement du et dans le pavillonnai…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "cerc-auvergne-rhone-alpes-rss-2-1789996095000",
-      "title": "CERC 2030 : Les bons repères économiques pour décider dans les territoires",
-      "source": "CERC Auvergne-Rhône-Alpes",
-      "sourceId": "cerc-auvergne-rhone-alpes",
-      "sourceType": "Observatoire économique régional",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.cerc-actu.com/cerc-2030/",
-      "image": null,
-      "date": "2026-09-21",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "CERC",
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Régional",
-        "Réglementation"
-      ],
-      "summary": "The post CERC 2030 : Les bons repères économiques pour décider dans les territoires appeared first on CERC. The post CERC 2030 : Les bons repères économiques pour décider dans les territoires appeared first on CERC . CERC 2030 : Les bons repères économiques pour décider dans les …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -21153,6 +21734,31 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "reseau-des-cerc-rss-3-1789035914000",
+      "title": "L’activité du Bâtiment en France : bilan 2025",
+      "source": "Réseau des CERC",
+      "sourceId": "reseau-des-cerc",
+      "sourceType": "Observatoire économique",
+      "region": "National",
+      "url": "https://www.cerc-actu.com/activite-batiment-france-bilan-2025/",
+      "image": null,
+      "date": "2026-09-10",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "CERC",
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Régional",
+        "Bâtiment"
+      ],
+      "summary": "The post L’activité du Bâtiment en France : bilan 2025 appeared first on CERC. The post L&rsquo;activité du Bâtiment en France : bilan 2025 appeared first on CERC . L’activité du Bâtiment en France : bilan 2025",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "addrn-rss-2-1789048883000",
       "title": "À l’échelle ELLO, où en est-on de l’artificialisation des sols ?",
       "source": "ADDRN",
@@ -21225,31 +21831,6 @@
       "summary": "Publication détectée dans le sitemap de OREO Bretagne. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "cerc-auvergne-rhone-alpes-rss-3-1789035914000",
-      "title": "L’activité du Bâtiment en France : bilan 2025",
-      "source": "CERC Auvergne-Rhône-Alpes",
-      "sourceId": "cerc-auvergne-rhone-alpes",
-      "sourceType": "Observatoire économique régional",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.cerc-actu.com/activite-batiment-france-bilan-2025/",
-      "image": null,
-      "date": "2026-09-10",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "CERC",
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Régional",
-        "Bâtiment"
-      ],
-      "summary": "The post L’activité du Bâtiment en France : bilan 2025 appeared first on CERC. The post L&rsquo;activité du Bâtiment en France : bilan 2025 appeared first on CERC . L’activité du Bâtiment en France : bilan 2025",
-      "premiumSummary": "",
-      "collectMethod": "rss"
     },
     {
       "id": "observatoire-de-l-immobilier-durable-oid-rss-9-1788955993000",
@@ -21614,6 +22195,31 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "reseau-des-cerc-rss-4-1788483632000",
+      "title": "Les dépenses de Bâtiment et de Travaux Publics des collectivités territoriales en France – édition 2026",
+      "source": "Réseau des CERC",
+      "sourceId": "reseau-des-cerc",
+      "sourceType": "Observatoire économique",
+      "region": "National",
+      "url": "https://www.cerc-actu.com/analyse-nationale-interregionale-depenses-batiment-travaux-publics/",
+      "image": null,
+      "date": "2026-09-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "CERC",
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Régional",
+        "Bâtiment"
+      ],
+      "summary": "The post Les dépenses de Bâtiment et de Travaux Publics des collectivités territoriales en France – édition 2026 appeared first on CERC. The post Les dépenses de Bâtiment et de Travaux Publics des collectivités territoriales en France &#8211; édition 2026 appeared first on CERC .…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "atmo-france-sitemap-533-1788522507000",
       "title": "comprendre la qualite de lair en jouant avec atmo hauts de france",
       "source": "Atmo France",
@@ -21679,31 +22285,6 @@
         "REX"
       ],
       "summary": "Dans le cadre du projet LIFE ARTISAN, l’Office français de la biodiversité (OFB) organise le MOOC « S'adapter au changement climatique avec les Solutions fondées sur la Nature ». Ce MOOC 100% gratuit, vous permet de vous accompagner pour mieux comprendre, agir et transformer vos …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "cerc-auvergne-rhone-alpes-rss-4-1788483632000",
-      "title": "Les dépenses de Bâtiment et de Travaux Publics des collectivités territoriales en France – édition 2026",
-      "source": "CERC Auvergne-Rhône-Alpes",
-      "sourceId": "cerc-auvergne-rhone-alpes",
-      "sourceType": "Observatoire économique régional",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.cerc-actu.com/analyse-nationale-interregionale-depenses-batiment-travaux-publics/",
-      "image": null,
-      "date": "2026-09-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "CERC",
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Régional",
-        "Bâtiment"
-      ],
-      "summary": "The post Les dépenses de Bâtiment et de Travaux Publics des collectivités territoriales en France – édition 2026 appeared first on CERC. The post Les dépenses de Bâtiment et de Travaux Publics des collectivités territoriales en France &#8211; édition 2026 appeared first on CERC .…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -21854,6 +22435,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "reseau-des-cerc-rss-5-1788182718000",
+      "title": "L’activité entretien-rénovation du Bâtiment en France au 2ème trimestre 2026",
+      "source": "Réseau des CERC",
+      "sourceId": "reseau-des-cerc",
+      "sourceType": "Observatoire économique",
+      "region": "National",
+      "url": "https://www.cerc-actu.com/entretien-renovation-batiment-france-2t2026/",
+      "image": null,
+      "date": "2026-08-31",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "CERC",
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Régional",
+        "Rénovation",
+        "Bâtiment"
+      ],
+      "summary": "The post L’activité entretien-rénovation du Bâtiment en France au 2ème trimestre 2026 appeared first on CERC. The post L&rsquo;activité entretien-rénovation du Bâtiment en France au 2ème trimestre 2026 appeared first on CERC . L’activité entretien-rénovation du Bâtiment en France…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "atmo-france-sitemap-532-1788172499000",
       "title": "zfe linsee mesure leurs effets sur les emissions des voitures",
       "source": "Atmo France",
@@ -21920,32 +22527,6 @@
         "Réglementation"
       ],
       "summary": "Venez rencontrer le CRGV au salon Innov-Agri à Ondes (31) les 9 et 10 septembre Mercredi 9 Jeudi 10 septembre 2026 r.edart lun 31/08/2026 - 10:17 Gaz Verts Les 9 et 10 septembre, le Centre Régional Gaz Verts Occitanie (CRGV) sera présent à INNOV-AGRI à Ondes (31), au sein de l'es…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "cerc-auvergne-rhone-alpes-rss-5-1788182718000",
-      "title": "L’activité entretien-rénovation du Bâtiment en France au 2ème trimestre 2026",
-      "source": "CERC Auvergne-Rhône-Alpes",
-      "sourceId": "cerc-auvergne-rhone-alpes",
-      "sourceType": "Observatoire économique régional",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.cerc-actu.com/entretien-renovation-batiment-france-2t2026/",
-      "image": null,
-      "date": "2026-08-31",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "CERC",
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Régional",
-        "Rénovation",
-        "Bâtiment"
-      ],
-      "summary": "The post L’activité entretien-rénovation du Bâtiment en France au 2ème trimestre 2026 appeared first on CERC. The post L&rsquo;activité entretien-rénovation du Bâtiment en France au 2ème trimestre 2026 appeared first on CERC . L’activité entretien-rénovation du Bâtiment en France…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -22443,6 +23024,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "agence-qualite-construction-aqc-wp-21305-1786431600000",
+      "title": "Flop 10 Locaux d&rsquo;activité 2026 : les menuiseries extérieures toujours n°1",
+      "source": "Agence Qualité Construction — AQC",
+      "sourceId": "agence-qualite-construction-aqc",
+      "sourceType": "Observatoire / organisme technique",
+      "region": "National",
+      "url": "https://qualiteconstruction.com/actualite/desordres-decennaux-aqc-2026-flop-10-locaux-activite-menuiseries-exterieures-06-2026/",
+      "image": "https://qualiteconstruction.com/wp-content/uploads/2026/07/desordres-decennaux-aqc-2026-flop-10-locaux-activite-menuiseries-toitures-terrasses-actualite-aqc-06-2026.jpg",
+      "date": "2026-08-11",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Qualité construction",
+        "Sinistralité",
+        "Pathologies",
+        "Observatoire",
+        "Bâtiment"
+      ],
+      "summary": "Le Rapport de l&rsquo;Observatoire de la Qualité de la Construction confirme la persistance des problèmes de menuiseries extérieures dans les locaux d&rsquo;activité, avec une sinistralité des toitures-terrasses à protection lourde jugée de plus en plus inquiétante. Locaux d&rsqu…",
+      "premiumSummary": "",
+      "collectMethod": "wordpress_api"
+    },
+    {
       "id": "promotelec-sitemap-49-1786029552000",
       "title": "le rapport dactivite 2025 de promotelec est en ligne",
       "source": "Promotelec",
@@ -22537,6 +23143,31 @@
       "summary": "The post Le Fonds de dotation QUALITEL aux côtés de La Case Départ pour favoriser la réinsertion par le logement appeared first on Association Qualitel. The post Le Fonds de dotation QUALITEL aux côtés de La Case Départ pour favoriser la réinsertion par le logement appeared first…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "agence-qualite-construction-aqc-wp-21296-1785826800000",
+      "title": "Flop 10 Logements collectifs 2026 : les équipements sanitaires en tête du classement",
+      "source": "Agence Qualité Construction — AQC",
+      "sourceId": "agence-qualite-construction-aqc",
+      "sourceType": "Observatoire / organisme technique",
+      "region": "National",
+      "url": "https://qualiteconstruction.com/actualite/desordres-decennaux-aqc-2026-flop-10-logements-collectifs-equipements-sanitaires-06-2026/",
+      "image": "https://qualiteconstruction.com/wp-content/uploads/2026/07/desordres-decennaux-aqc-2025-flop-10-logements-collectifs-equipements-sanitaires-actualite-aqc-06-2026.jpg",
+      "date": "2026-08-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Qualité construction",
+        "Sinistralité",
+        "Pathologies",
+        "Observatoire",
+        "Bâtiment"
+      ],
+      "summary": "Le Rapport de l&rsquo;Observatoire de la Qualité de la Construction 2026 place pour la première fois les équipements sanitaires en tête du Flop 10 des logements collectifs, avec 10,7 % des désordres, devant les fenêtres et portes-fenêtres traditionnelles extérieures. Logements co…",
+      "premiumSummary": "",
+      "collectMethod": "wordpress_api"
     },
     {
       "id": "envirobat-grand-est-lqe-rss-13-1785853469000",
@@ -23072,6 +23703,55 @@
         "Régional"
       ],
       "summary": "Publication détectée dans le sitemap de Ekopolis. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "agence-qualite-construction-aqc-wp-21276-1785222000000",
+      "title": "Flop 10 Maisons individuelles 2026 : la couverture en petits éléments toujours en tête",
+      "source": "Agence Qualité Construction — AQC",
+      "sourceId": "agence-qualite-construction-aqc",
+      "sourceType": "Observatoire / organisme technique",
+      "region": "National",
+      "url": "https://qualiteconstruction.com/actualite/desordres-decennaux-aqc-2026-flop-10-maisons-individuelles-couverture-petits-elements-06-2026/",
+      "image": "https://qualiteconstruction.com/wp-content/uploads/2026/07/desordres-decennaux-aqc-2026-flop-10-maisons-individuelles-couvertures-petits-elements-actualite-aqc-06-2026.jpg",
+      "date": "2026-07-28",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Qualité construction",
+        "Sinistralité",
+        "Pathologies",
+        "Observatoire",
+        "Bâtiment"
+      ],
+      "summary": "Le Rapport de l&rsquo;Observatoire de la Qualité de la Construction confirme la première place de la couverture en petits éléments dans les maisons individuelles, tandis que la sinistralité des équipements sanitaires poursuit sa progression inquiétante. Maisons individuelles : qu…",
+      "premiumSummary": "",
+      "collectMethod": "wordpress_api"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-41-1785237848000",
+      "title": "webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces naturels",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces-naturels",
+      "image": null,
+      "date": "2026-07-28",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -23654,32 +24334,6 @@
       "summary": "Publication détectée dans le sitemap de Promotelec. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "auran-rss-9-1784538000000",
-      "title": "L’économie nantaise toujours au ralenti en 2025",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/leconomie-nantaise-toujours-au-ralenti-en-2025/",
-      "image": null,
-      "date": "2026-07-20",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Après un fort ralentissement en 2024, l’activité économique reste à la traîne en 2025. Sur le marché du travail, le retournement est net, avec plus de 50 000 emplois détruits au niveau national, un chômage en hausse dans la plupart des territoires et une forte détente sur les rec…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
     },
     {
       "id": "observatoire-de-la-qualite-de-l-air-interieur-oqai-rss-6-1784299963000",
@@ -24426,6 +25080,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "booster-du-reemploi-rss-1-1783321467000",
+      "title": "Territorialiser le réemploi : et si le vrai défi était d’organiser les flux ?",
+      "source": "Booster du Réemploi",
+      "sourceId": "booster-du-reemploi",
+      "sourceType": "Observatoire / plateforme",
+      "region": "National",
+      "url": "https://boosterdureemploi.immo/territorialiser-le-reemploi-et-si-le-vrai-defi-etait-dorganiser-les-flux/",
+      "image": null,
+      "date": "2026-07-06",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Réemploi",
+        "Économie circulaire",
+        "Matériaux",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Territorialiser le réemploi : le Booster publie ses premières fiches territoires Le réemploi dans le bâtiment n’a plus besoin de prouver son intérêt environnemental. Les démonstrateurs existent, les retours d’expérience se multiplient, et la valeur environnementale du réemploi es…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "capeb-rss-26-1783346687000",
       "title": "Rénovation énergétique : la CAPEB et Crédit Agricole Personal Finance & Mobility s’allient pour lever le frein du financement des travaux",
       "source": "CAPEB",
@@ -24612,6 +25291,30 @@
       "summary": "Identifiez les leviers pertinents pour réduire l’empreinte eau de vos projets ! En partenariat avec L’eau : un enjeu encore trop peu intégré dans les choix de conception ! Face aux tensions croissantes sur la ressource, la question de l’eau devient un sujet de plus en plus struct…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-40-1782884876000",
+      "title": "parution des donnees consommation despaces naturels agricoles et forestiers 2011 2025",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/parution-des-donnees-consommation-despaces-naturels-agricoles-et-forestiers-2011-2025",
+      "image": null,
+      "date": "2026-07-01",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ademe-rss-4-1782924567000",
