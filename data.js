@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-11-28T22:04:52.218Z",
+  "generatedAt": "2026-11-29T06:27:37.956Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,184 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "vert-rss-0-1795932000000",
+      "title": "«L’élevage ne résout pas les problèmes de surpêche, il les aggrave» : peut-on manger du poisson sans vider les océans ?",
+      "source": "Vert",
+      "sourceId": "vert",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://vert.eco/label-vert/lelevage-ne-resout-pas-les-problemes-de-surpeche-il-les-aggrave-peut-on-manger-du-poisson-sans-vider-les-oceans/",
+      "image": null,
+      "date": "2026-11-29",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Écologie",
+        "Climat",
+        "Politiques publiques"
+      ],
+      "summary": "Alors que 35% des poissons sont victimes de surpêche dans le monde, peut-on en manger sans détruire les écosystèmes marins ? Pour le savoir, Vert s’est entretenu avec Didier Gascuel, chercheur en écologie marine. Alors que 35% des poissons sont victimes de surpêche dans le monde,…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-0-1795932600000",
+      "title": "Les électrolytes en suspension de MnO₂ ouvrent la voie à des batteries à flux redox au manganèse hautes performances",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/les-electrolytes-en-suspension-de-mno%e2%82%82-ouvrent-la-voie-a-des-batteries-a-flux-redox-au-manganese-hautes-performances/200734-2026-11",
+      "image": null,
+      "date": "2026-11-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Réglementation"
+      ],
+      "summary": "Les batteries à flux redox sont des candidates prometteuses pour le stockage d’énergie à grande échelle en raison de leur sécurité, de leur longue durée de vie et de la possibilité d’ajuster indépendamment leur puissance et leur capacité énergétique. Parmi elles, les systèmes à b…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-1-1795929000000",
+      "title": "L’IA pourrait-elle aider à protéger les bâtiments contre les séismes ?",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/lia-pourrait-elle-aider-a-proteger-les-batiments-contre-les-seismes/201033-2026-11",
+      "image": null,
+      "date": "2026-11-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "Des chercheurs de l’Université de l’Est de Londres (UEL) ont développé un nouveau cadre d’évaluation des risques sismiques, utilisant une technologie assistée par l’IA pour examiner comment les conditions du sol, les secousses du sol et la résistance structurelle influencent la c…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-2-1795925400000",
+      "title": "Tenea Energies finance neuf projets de méthanisation agricole",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/tenea-energies-finance-neuf-projets-de-methanisation-agricole/201360-2026-11",
+      "image": null,
+      "date": "2026-11-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Confort d’été"
+      ],
+      "summary": "Tenea Energies annonce un financement en portefeuille de 72,5 millions d’euros pour neuf projets de méthanisation agricole dans quatre régions de l’ouest de la France. L’entreprise vise 120 GWh de biométhane par an à terme et 13 unités en injection d’ici fin 2027. La co-entrepris…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1795933642000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-11-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1795933642000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-11-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1795933642000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-11-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "reporterre-rss-0-1795855568000",
       "title": "« C'est pas récupérable » : le sapin de Noël français va-t-il disparaître ?",
       "source": "Reporterre",
@@ -2264,7 +2442,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-0-1795845600000",
+      "id": "vert-rss-1-1795845600000",
       "title": "La religieuse, le gland et l’oiseau : en Ardèche, l’abbaye qui plantait des arbres face au changement climatique",
       "source": "Vert",
       "sourceId": "vert",
@@ -2314,7 +2492,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1795862700000",
+      "id": "enerzine-rss-3-1795862700000",
       "title": "Quels indicateurs pour comparer la consommation des véhicules professionnels ?",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2340,7 +2518,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1795846200000",
+      "id": "enerzine-rss-4-1795846200000",
       "title": "À Marseille Fos, l’AIDAmar raccordé au réseau électrique en grande forme",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2366,7 +2544,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1795842600000",
+      "id": "enerzine-rss-5-1795842600000",
       "title": "Schneider Electric accroît ses capacités de refroidissement par liquide à Conselve en Italie",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2391,7 +2569,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1795839000000",
+      "id": "enerzine-rss-6-1795839000000",
       "title": "EcoBean sélectionnée pour 7 ME de financement EIC pour deux bioraffineries",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2515,84 +2693,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Fini les flaques et le carrelage qui chauffe la nuit : un matériau longtemps oublié revient en force dans les patios et change tout avant 2027. Voici pourquoi les pros s'y mettent. L’article Le patio carrelé, style des années 90, revient en 2027 avec une allure plus élégante et n…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1795903479000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-11-28",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1795903479000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-11-28",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1795903479000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-11-28",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "le-journal-du-grand-paris-rss-0-1795885082000",
@@ -3957,7 +4057,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-1-1795806703000",
+      "id": "vert-rss-2-1795806703000",
       "title": "Révélations Vert : dans l’Indre, la plus importante contamination de sols agricoles aux PFAS jamais mesurée en France",
       "source": "Vert",
       "sourceId": "vert",
@@ -3983,7 +4083,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-2-1795777459000",
+      "id": "vert-rss-3-1795777459000",
       "title": "«Plus efficace que la COP31» : à Paris, le sommet des peuples autochtones veut accélérer la protection de leurs terres et forêts",
       "source": "Vert",
       "sourceId": "vert",
@@ -4009,7 +4109,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-3-1795755600000",
+      "id": "vert-rss-4-1795755600000",
       "title": "Détournement de fonds, «prêts illégaux»… Tout comprendre aux cinq affaires judiciaires en cours qui menacent le RN",
       "source": "Vert",
       "sourceId": "vert",
@@ -4029,134 +4129,6 @@ window.BATIVEILLE_DATA = {
         "Politiques publiques"
       ],
       "summary": "En plus du procès retentissant qui a conduit à la condamnation de Marine Le Pen et de plusieurs membres du Rassemblement national pour détournement de fonds publics, plusieurs autres affaires concernant le parti à la flamme sont encore en cours. Vert fait le point. En plus du pro…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-0-1795797605000",
-      "title": "Hydrogène : les débouchés manquent encore, y compris pour les projets avancés",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/11/hydrogene-les-debouches-manquent-encore-y-compris-pour-les-projets-avances-440013/",
-      "image": null,
-      "date": "2026-11-27",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Économie du bâtiment"
-      ],
-      "summary": "« La clé, c’est la maturité du marché qu’on vise », indique Cyril Dufau-Sansot, directeur général Hy2gen, lors des 5e rencontres « H2 entreprises » organisées à Bercy ce vendredi. La bulle de l’hydrogène est L’article Hydrogène : les débouchés manquent encore, y compris pour les …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-1-1795797513000",
-      "title": "Bay Wa r.e. prépare sa première centrale solaire flottante en France",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/11/bay-wa-r-e-prepare-sa-premiere-centrale-solaire-flottante-en-france-440015/",
-      "image": null,
-      "date": "2026-11-27",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Économie du bâtiment",
-        "Énergie"
-      ],
-      "summary": "Difficultés financières de la maison-mère allemande et en France, réduction d’effectifs, des coûts, réorganisation… Ces vicissitudes n’ont pas empêché Bay Wa r.e. d’être présent cette semaine et comme chaque année au Salon des maires, avec un stand et une équipe. La filiale franç…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-2-1795795756000",
-      "title": "L’agenda de la transition énergétique",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/11/lagenda-de-la-transition-energetique-285-440027/",
-      "image": null,
-      "date": "2026-11-27",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Rénovation",
-        "Énergie"
-      ],
-      "summary": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovation ou encore de la mobilité électrique. N…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-3-1795776760000",
-      "title": "Pourquoi 2027 sera une année déterminante pour Lhyfe",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/11/pourquoi-2027-sera-une-annee-determinante-pour-lhyfe-439887/",
-      "image": null,
-      "date": "2026-11-27",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie"
-      ],
-      "summary": "La messe n’est pas encore dite pour l’hydrogène, mais l’année 2027 sera « charnière » pour le producteur français Lhyfe, confie son PDG Matthieu Guesné. L’entreprise nantaise compte sur une L’article Pourquoi 2027 sera une année déterminante pour Lhyfe est apparu en premier sur G…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-4-1795772700000",
-      "title": "Les documents de la semaine",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/11/les-documents-de-la-semaine-381215/",
-      "image": null,
-      "date": "2026-11-27",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou en consultation, documents de régulation…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4416,7 +4388,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1795801200000",
+      "id": "enerzine-rss-7-1795801200000",
       "title": "Renault Group inaugure son nouveau siège à Boulogne-Billancourt",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4442,7 +4414,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1795795800000",
+      "id": "enerzine-rss-8-1795795800000",
       "title": "Aquarium récifal : où part l’électricité, et comment la réduire",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4467,7 +4439,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1795792200000",
+      "id": "enerzine-rss-9-1795792200000",
       "title": "ABB Robotics : Flexley Mover P603V remporte un iF Design Award",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4488,82 +4460,6 @@ window.BATIVEILLE_DATA = {
         "Réglementation"
       ],
       "summary": "ABB Robotics annonce que son robot mobile Flexley Mover P603V a reçu un iF Design Award, une distinction qui met en avant son design et ses capacités de navigation intelligente. Le constructeur présente ce modèle comme une solution d’automatisation intralogistique autonome capabl…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-7-1795787400000",
-      "title": "Le moteur Stirling : une invention de 1816 qui inspire encore l’énergie de demain",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/le-moteur-stirling-une-invention-de-1816-qui-inspire-encore-lenergie-de-demain/201363-2026-11",
-      "image": null,
-      "date": "2026-11-27",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR"
-      ],
-      "summary": "Il fonctionne sans explosion, presque sans bruit, et peut tourner avec n’importe quelle source de chaleur : le soleil, une flamme, de la biomasse ou même une tasse de café chaud. Inventé il y a plus de deux siècles, le moteur Stirling reste un sujet d’étude pour les ingénieurs de…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-8-1795786800000",
-      "title": "Windcoop lauréate de 3,5 millions pour un deuxième navire à voiles",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/windcoop-laureate-de-35-millions-pour-un-deuxieme-navire-a-voiles/201342-2026-11",
-      "image": null,
-      "date": "2026-11-27",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Réglementation",
-        "Carbone"
-      ],
-      "summary": "Selon un communiqué daté du 27 novembre 2026, la coopérative maritime citoyenne Windcoop est lauréate d’un soutien de 3,5 millions d’euros, dans le cadre d’un appel à projets pour la décarbonation du transport maritime lancé par l’État et opéré par l’ADEME. Cette aide est destiné…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1795785300000",
-      "title": "Une centrale photovoltaïque de 3 000 kWc pour la STEP du Grand Reims",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/une-centrale-photovoltaique-de-3-000-kwc-pour-la-step-du-grand-reims/201339-2026-11",
-      "image": null,
-      "date": "2026-11-27",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Dans un communiqué daté du 27 novembre 2026, la communauté urbaine du Grand Reims détaille une centrale photovoltaïque de 3 000 kWc sur le site de sa station d’épuration, dont la conception, la réalisation et la maintenance pendant huit ans ont été confiées à NGE et INITIAL Exper…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6482,7 +6378,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-4-1795669200000",
+      "id": "vert-rss-5-1795669200000",
       "title": "Récits d’extrême droite, charniers d’animaux et accidents du travail : bienvenue au Puy du Fou España, inspiré du parc de Philippe de Villiers",
       "source": "Vert",
       "sourceId": "vert",
@@ -6502,132 +6398,6 @@ window.BATIVEILLE_DATA = {
         "Politiques publiques"
       ],
       "summary": "À la veille d’élections législatives espagnoles qui pourraient voir triompher une coalition entre la droite et l’extrême droite, Vert décortique le succès du premier et seul «Puy du fou» à l’étranger. Une interprétation monolithique et fantasmée de l’Histoire qui diffuse et renfo…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-5-1795711174000",
-      "title": "Raccordements, stockage, pompes à chaleur… : les coulisses du Salon des maires 2026",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/11/raccordements-stockage-pompes-a-chaleur-les-coulisses-du-salon-des-maires-2026-439517/",
-      "image": null,
-      "date": "2026-11-26",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Énergie"
-      ],
-      "summary": "Producteurs et constructeurs de centrales d’énergie renouvelables étaient nombreux à exposer et visiter le Salon des maires et des collectivités locales organisé cette semaine à Paris. L’occasion pour la rédaction de GreenUnivers d’échanger avec eux et de publier une sélection d’…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-6-1795707726000",
-      "title": "La résiliation des obligations d’achat bientôt clarifiée pour le biométhane [CSE]",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/11/la-resiliation-des-obligations-dachat-bientot-clarifiee-pour-le-biomethane-cse-439844/",
-      "image": null,
-      "date": "2026-11-26",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation"
-      ],
-      "summary": "Nouvel ajustement en vue pour la filière biométhane. Un projet d’arrêté prévoit de clarifier les conditions dans lesquels un producteur peut L’article La résiliation des obligations d’achat bientôt clarifiée pour le biométhane [CSE] est apparu en premier sur GreenUnivers. Nouvel …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-7-1795705189000",
-      "title": "Storengy veut créer de nouvelles cavités de stockage d’hydrogène",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/11/storengy-veut-creer-de-nouvelles-cavites-de-stockage-dhydrogene-439467/",
-      "image": null,
-      "date": "2026-11-26",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie"
-      ],
-      "summary": "Storengy prospecte dans l’Est de la France. La filiale d’Engie se donne deux ans pour y choisir un site où éventuellement créer un L’article Storengy veut créer de nouvelles cavités de stockage d’hydrogène est apparu en premier sur GreenUnivers. Storengy prospecte dans l&#8217;Es…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-8-1795704637000",
-      "title": "CMA CGM alerte sur la difficulté à décarboner le maritime",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/11/cma-cgm-alerte-sur-la-difficulte-a-decarboner-le-maritime-439712/",
-      "image": null,
-      "date": "2026-11-26",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Carbone"
-      ],
-      "summary": "« Nous devons être lucides, dans les circonstances actuelles, nous ne parviendrons pas à atteindre nos objectifs en 2050. » Lors des Assises économiques de la mer organisée à Montpellier les 24 et 25 novembre, Rodolphe Saadé, PDG de CMA CGM, a souligné les difficultés qu’aura le …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-9-1795704513000",
-      "title": "Le gouvernement ouvre la voie à la renégociation des tarifs dans l’éolien en mer",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/11/le-gouvernement-ouvre-la-voie-a-la-renegociation-des-tarifs-dans-leolien-en-mer-439854/",
-      "image": null,
-      "date": "2026-11-26",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Économie du bâtiment"
-      ],
-      "summary": "Le gouvernement vient de déposer un amendement au projet de loi de Finances pour 2027 autorisant la réindexation des contrats signés dans l’éolien en mer. L’objectif est de mieux prendre en compte la hausse des coûts des turbines, de l’exploitation et de la maintenance. « De tels…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7480,6 +7250,30 @@ window.BATIVEILLE_DATA = {
     },
     {
       "id": "batiweb-rss-15-1795611600000",
+      "title": "Recrutement : NGE signe un partenariat avec France Travail",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/emploi/nge-france-travail-partenariat-recrutement-btp-49673",
+      "image": "https://img.batiweb.com/repo-images/article/49673/nge_france_travail.jpg",
+      "date": "2026-11-25",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Eau"
+      ],
+      "summary": "Face à de forts besoins en recrutement, NGE signe un partenariat de trois ans avec France Travail. Au programme : formations, reconversions et ouverture des métiers du BTP à de nouveaux publics. Face à de forts besoins en recrutement, NGE signe un partenariat de trois ans avec Fr…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-16-1795611600000",
       "title": "Gestion de matériel : la donnée, un instrument de rentabilité selon Hiboo",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -7500,30 +7294,6 @@ window.BATIVEILLE_DATA = {
         "Bâtiment"
       ],
       "summary": "Internationalisation, digitalisation, rentabilité... Focus sur la feuille de route de Hiboo, plateforme française de gestion de flotte et de télématique utilisée pour superviser et piloter les engins de chantier. Internationalisation, digitalisation, rentabilité... Focus sur la f…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-16-1795611600000",
-      "title": "Recrutement : NGE signe un partenariat avec France Travail",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/emploi/nge-france-travail-partenariat-recrutement-btp-49673",
-      "image": "https://img.batiweb.com/repo-images/article/49673/nge_france_travail.jpg",
-      "date": "2026-11-25",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Eau"
-      ],
-      "summary": "Face à de forts besoins en recrutement, NGE signe un partenariat de trois ans avec France Travail. Au programme : formations, reconversions et ouverture des métiers du BTP à de nouveaux publics. Face à de forts besoins en recrutement, NGE signe un partenariat de trois ans avec Fr…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -8056,7 +7826,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-5-1795616696000",
+      "id": "vert-rss-6-1795616696000",
       "title": "OGM, gaz de schiste, puits de pétrole… David Lisnard propose une écologie à la sauce Trump",
       "source": "Vert",
       "sourceId": "vert",
@@ -8080,7 +7850,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-6-1795604528000",
+      "id": "vert-rss-7-1795604528000",
       "title": "«Avec Omnibus X, le futur sera encore pire !» : 300 ONG défilent à Strasbourg contre les autorisations massives de pesticides",
       "source": "Vert",
       "sourceId": "vert",
@@ -8105,7 +7875,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-7-1795593844000",
+      "id": "vert-rss-8-1795593844000",
       "title": "La pétition «pour l’abolition de la chasse à courre» atteint 100 000 signatures sur le site de l’Assemblée nationale",
       "source": "Vert",
       "sourceId": "vert",
@@ -9586,7 +9356,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-8-1795539881000",
+      "id": "vert-rss-9-1795539881000",
       "title": "Les «éco-régions» de Jean-Luc Mélenchon, fausse bonne idée ou vraie révolution verte ?",
       "source": "Vert",
       "sourceId": "vert",
@@ -9607,32 +9377,6 @@ window.BATIVEILLE_DATA = {
         "Réglementation"
       ],
       "summary": "Dans son programme, La France insoumise (LFI) défend la création d’éco-régions. Objectif : faire de l’écologie le socle des politiques publiques. Une proposition parfois critiquée quant à sa pertinence géographique et à son articulation avec les institutions existantes. On vous e…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "vert-rss-9-1795516640000",
-      "title": "Crédit agricole, BNP Paribas, Société générale… Quelles banques françaises financent le plus les énergies fossiles ?",
-      "source": "Vert",
-      "sourceId": "vert",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://vert.eco/energie/credit-agricole-bnp-paribas-societe-generale-quelles-banques-francaises-financent-le-plus-les-energies-fossiles/",
-      "image": null,
-      "date": "2026-11-24",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Écologie",
-        "Climat",
-        "Politiques publiques",
-        "Réglementation",
-        "Confort d’été"
-      ],
-      "summary": "Les 65 plus grandes banques du monde financent presque deux fois plus les énergies fossiles que les renouvelables, selon le rapport de huit ONG paru ce mardi. Les établissements français sont encore très loin de faire leur transition énergétique. Les 65 plus grandes banques du mo…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
