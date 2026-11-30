@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-11-29T18:37:03.491Z",
+  "generatedAt": "2026-11-30T01:52:54.438Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,8 +2161,86 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "le-commerce-du-bois-sitemap-0-1796003559000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-11-30",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1796003559000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-11-30",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1796003559000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-11-30",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "reporterre-rss-0-1795935600000",
-      "title": "Comment les habitants de Marseille ont repris le pouvoir face au mal-logement",
+      "title": "Comment la colère contre le mal-logement s'est transformée en force politique à Marseille",
       "source": "Reporterre",
       "sourceId": "reporterre",
       "sourceType": "Presse professionnelle",
@@ -2188,7 +2266,7 @@ window.BATIVEILLE_DATA = {
     },
     {
       "id": "reporterre-rss-1-1795935600000",
-      "title": "« Servir la science en s'appuyant sur des plongeurs amateurs » : sur la piste des discrets hippocampes",
+      "title": "Ces plongeurs amateurs aident la science en recensant les hippocampes",
       "source": "Reporterre",
       "sourceId": "reporterre",
       "sourceType": "Presse professionnelle",
@@ -2484,84 +2562,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Ce bouillonnement spectaculaire dans votre évier ne veut rien dire. La vraie solution contre les bouchons tenaces se cache ailleurs, et elle surprend par sa simplicité. L’article Elle a mis du bicarbonate et du vinaigre dans l’évier de sa cuisine : le lendemain, elle a réalisé qu…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1795977409000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-11-29",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1795977409000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-11-29",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1795977409000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-11-29",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "le-journal-du-grand-paris-rss-0-1795971320000",
@@ -3442,6 +3442,31 @@ window.BATIVEILLE_DATA = {
     },
     {
       "id": "batiweb-rss-6-1795737900000",
+      "title": "ISO 2000 : L’innovation au service de l’isolation",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/publi-redactionnels/iso-2000-innovation-isolation-49613",
+      "image": "https://img.batiweb.com/repo-images/publi/49613/iso2000-11-30-une.jpg",
+      "date": "2026-11-27",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Confort d’été",
+        "Économie du bâtiment"
+      ],
+      "summary": "La société ISO 2000 fabricant français d’isolants réflecteurs est un des leaders du marché. Elle innove sans cesse pour offrir à ses clients des produits dernière génération. La société ISO 2000 fabricant français d’isolants réflecteurs est un des leaders du marché. Elle innove s…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-7-1795737900000",
       "title": "Rairies Montrieux lance sa brique de terre crue, façonnée sans cuisson",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -3465,7 +3490,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-7-1795737900000",
+      "id": "batiweb-rss-8-1795737900000",
       "title": "Bâtiments étanches : comment garantir une bonne qualité de l’air intérieur ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -3486,31 +3511,6 @@ window.BATIVEILLE_DATA = {
         "Bâtiment"
       ],
       "summary": "Mieux isoler ne suffit pas : les bâtiments doivent aussi respirer. Les Invisivents assurent une amenée d’air naturelle, maîtrisée et confortable. Mieux isoler ne suffit pas : les bâtiments doivent aussi respirer. Les Invisivents assurent une amenée d’air naturelle, maîtrisée et c…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-8-1795737900000",
-      "title": "ISO 2000 : L’innovation au service de l’isolation",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/publi-redactionnels/iso-2000-innovation-isolation-49613",
-      "image": "https://img.batiweb.com/repo-images/publi/49613/iso2000-11-30-une.jpg",
-      "date": "2026-11-27",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Confort d’été",
-        "Économie du bâtiment"
-      ],
-      "summary": "La société ISO 2000 fabricant français d’isolants réflecteurs est un des leaders du marché. Elle innove sans cesse pour offrir à ses clients des produits dernière génération. La société ISO 2000 fabricant français d’isolants réflecteurs est un des leaders du marché. Elle innove s…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5267,29 +5267,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Faites le point sur les compétences de votre équipe grâce à ARTICompétences !",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "cstb-sitemap-66-1795704667000",
-      "title": "rapport activite 2025 cstb",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/centre-ressources/toutes-nos-ressources/rapport-activite-2025-cstb",
-      "image": null,
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "batiweb-rss-9-1795705500000",
@@ -8529,52 +8506,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Salon des maires 2026 : la CAPEB réaffirme son soutien aux collectivités et valorise sur le Salon l’engagement commun des artisans et des élus locaux au service des territoires",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "cstb-sitemap-52-1795535799000",
-      "title": "nouvelle direction sante ambiances mobilites",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/nouvelle-direction-sante-ambiances-mobilites",
-      "image": null,
-      "date": "2026-11-24",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "cstb-sitemap-60-1795535799000",
-      "title": "developper reparation durable batiment",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/developper-reparation-durable-batiment",
-      "image": null,
-      "date": "2026-11-24",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ordre-des-architectes-cnoa-rss-1-1795512864000",
@@ -22094,30 +22025,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Paris, le 2 septembre 2026 – La reprise de l’activité se fait toujours attendre dans l’artisanat du bâtiment. Au deuxième trimestre 2026, l’activité recule de 1,5 % sur un an, enregistrant ainsi un 13e trimestre consécutif de baisse. Paris, le 2 septembre 2026 – La reprise de l’a…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "cstb-sitemap-61-1788446713000",
-      "title": "renforcer securite eau potable",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/renforcer-securite-eau-potable",
-      "image": null,
-      "date": "2026-09-03",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction",
-        "Eau"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "oreo-bretagne-sitemap-59-1788341283000",
