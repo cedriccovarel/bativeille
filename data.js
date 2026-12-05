@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-04T18:51:46.227Z",
+  "generatedAt": "2026-12-05T02:21:20.531Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,84 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "le-commerce-du-bois-sitemap-0-1796437267000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-05",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1796437268000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-05",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1796437268000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-05",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "observatoire-de-l-immobilier-durable-oid-rss-0-1796392721000",
       "title": "5 bonnes raisons d’organiser une Fresque de l’Immobilier Durable dans votre entreprise",
       "source": "Observatoire de l’Immobilier Durable — OID",
@@ -2435,6 +2513,29 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-361-1796342400000",
+      "title": "alerte fraude sur le doeth attention aux faux courriers de lurssaf",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/alerte-fraude-sur-le-doeth-attention-aux-faux-courriers-de-lurssaf",
+      "image": null,
+      "date": "2026-12-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "capeb-rss-0-1796381435000",
       "title": "Échec de la CMP sur le projet de loi logement : des avancées à rapidement préserver mais une relance de la rénovation à réellement engager !",
       "source": "CAPEB",
@@ -2534,7 +2635,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-0-1796403369000",
+      "id": "actu-environnement-rss-0-1796412087000",
+      "title": "Canicules, feux : l'État et ses experts préparent les prochains étés",
+      "source": "Actu-Environnement",
+      "sourceId": "actu-environnement",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.actu-environnement.com/ae/news/canicule-feux-foret-adaptation-2026-48891.php4#xtor=RSS-6",
+      "image": "https://www.actu-environnement.com/images/illustrations/news/48891_large.jpg",
+      "date": "2026-12-04",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Environnement",
+        "Réglementation",
+        "Énergie",
+        "Confort d’été"
+      ],
+      "summary": "Année la plus chaude jamais mesurée en France, 2026 serait pourtant « plutôt fraîche » dans une France à +4 °C. Au-delà du bilan, l'État, Météo-France et l'ONF ont surtout insisté sur ce qu'il faut changer avant l'été prochain. Année la plus chaude jamais mesurée en France, 2026 …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "actu-environnement-rss-1-1796403369000",
       "title": "Maisons fissurées : les députés votent en faveur d'une meilleure indemnisation",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -2557,7 +2682,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-1-1796385708000",
+      "id": "actu-environnement-rss-2-1796385708000",
       "title": "Lire notre dossier d'actu \"Électrification : la France passe à la vitesse supérieure\"",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -2580,7 +2705,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-2-1796384969000",
+      "id": "actu-environnement-rss-3-1796384969000",
       "title": "Un nouveau programme de prêts bonifiés pour financer l'électrification des petites entreprises",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -3077,7 +3202,33 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-0-1796408688000",
+      "id": "reporterre-rss-0-1796410371000",
+      "title": "Écologie radicale, Palestine : qui est Andreas Malm, l'intellectuel suédois expulsé de France ?",
+      "source": "Reporterre",
+      "sourceId": "reporterre",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://reporterre.net/Ecologie-radicale-Palestine-qui-est-Andreas-Malm-l-intellectuel-suedois-expulse-de-France",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/i76a2114-a23f6.jpg?1796410444",
+      "date": "2026-12-04",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Écologie",
+        "Environnement",
+        "Climat",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "Le chercheur, écologiste et militant Andreas Malm a été arrêté et expulsé de France le 4 décembre. Pour ses soutiens, l'affaire marque un dangereux précédent dans la répression des voix écologistes et solidaires de la Palestine, et plus largement pour les libertés publiques. L'un…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "reporterre-rss-1-1796408688000",
       "title": "Du gaz pour faire tourner l'IA : « L'industrie des data centers relance l'industrie des fossiles »",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3103,7 +3254,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-1-1796399186000",
+      "id": "reporterre-rss-2-1796399186000",
       "title": "« Le Téléthon veut nos larmes, pas nos revendications » : pourquoi ils et elles disent stop",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3127,7 +3278,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-2-1796364600000",
+      "id": "reporterre-rss-3-1796364600000",
       "title": "« Cette jeunesse en lutte ne compte pas lâcher l'affaire »",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3152,7 +3303,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-3-1796364300000",
+      "id": "reporterre-rss-4-1796364300000",
       "title": "Que vont devenir les millions de tonnes de bois brûlé cet été ?",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3178,7 +3329,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-4-1796364000000",
+      "id": "reporterre-rss-5-1796364000000",
       "title": "« Aux repas, on évite d'en parler pour ne pas se fâcher » : ce chercheur brise le tabou des essais nucléaires français",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3911,7 +4062,57 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1796400000000",
+      "id": "lenergeek-rss-0-1796423804000",
+      "title": "Stockage électrique : la Grande-Bretagne vise 137 GWh, mais les projets restent à construire",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/04/royaume-uni-stockage-longue-duree-ofgem-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/ac3236c2-loch-lochy-ecosse-coire-glas-1600x1066-1.jpg",
+      "date": "2026-12-04",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Le 4 décembre 2026, Ofgem a retenu seize projets britanniques de stockage de longue durée. Derrière les 7,645 GW annoncés, l’eau devrait fournir près des deux tiers de l’énergie restituable. Les décisions d’investissement, elles, restent à prendre. L’article Stockage électrique :…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1796404978000",
+      "title": "Sur LCI, François Hollande défend le nucléaire, les renouvelables et l’électrification des usages",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/04/francois-hollande-lci-nucleaire-renouvelables-electrifier-usages/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Francois-Hollande-a-la-COP21-au-Bourget-en-2015.jpg",
+      "date": "2026-12-04",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Sur LCI le 4 décembre 2026, François Hollande défend le nucléaire et les renouvelables. Il veut électrifier davantage les usages et maîtriser les prix. L’article Sur LCI, François Hollande défend le nucléaire, les renouvelables et l’électrification des usages est apparu en premie…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1796400000000",
       "title": "Salaires dans l’énergie : « Depuis dix ans, la valeur de la grille des rémunérations a perdu 12,2 % », déplore Laurent Koessler, CFE Énergies",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3936,7 +4137,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1796397980000",
+      "id": "lenergeek-rss-3-1796397980000",
       "title": "Sur BFMTV, Édouard Philippe défend des centres de données plus petits et plus dispersés",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3961,7 +4162,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1796394706000",
+      "id": "lenergeek-rss-4-1796394706000",
       "title": "Fonds chaleur : l’ADEME vise une réouverture en janvier, que faire des dossiers en attente ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3985,7 +4186,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1796389200000",
+      "id": "lenergeek-rss-5-1796389200000",
       "title": "Transition énergétique : les milliardaires comptent sur les États pour financer les grandes ruptures technologiques",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4010,7 +4211,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1796380525000",
+      "id": "lenergeek-rss-6-1796380525000",
       "title": "Photovoltaïque : quels producteurs doivent transmettre leurs comptes à la CRE d’ici le 11 janvier ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4035,7 +4236,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1796380116000",
+      "id": "lenergeek-rss-7-1796380116000",
       "title": "Mégafusion Tesla-SpaceX : enjeux énergétiques majeurs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4059,7 +4260,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1796368819000",
+      "id": "lenergeek-rss-8-1796368819000",
       "title": "En 1976, il acquiert 1 150 cassettes à la NASA pour 185 euros, 32 ans après, trois d’entre elles dépassent 1,6 million d’euros",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4084,7 +4285,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1796367019000",
+      "id": "lenergeek-rss-9-1796367019000",
       "title": "Il y a 2 500 ans, quelqu’un a caché 20 lingots de fer dans une forêt allemande, les chercheurs pensent maintenant qu’ils pourraient être originaires de Lorraine",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4109,7 +4310,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1796365258000",
+      "id": "lenergeek-rss-10-1796365258000",
       "title": "Un pétrolier chargé de diesel russe quitte la côte américaine après trois semaines à la dérive",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4133,7 +4334,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1796353245000",
+      "id": "lenergeek-rss-11-1796353245000",
       "title": "Prix des panneaux solaires au Québec : ce que les fourchettes ne disent jamais",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4156,84 +4357,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Demandez trois soumissions pour le même toit et vous obtiendrez trois montants séparés par plusieurs milliers de dollars. Le prix des panneaux solaires au Québec se situe généralement entre 2 ... L’article Prix des panneaux solaires au Québec : ce que les fourchettes ne disent ja…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1796410291000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1796410291000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1796410291000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "le-journal-du-grand-paris-rss-0-1796378879000",
@@ -4914,7 +5037,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-3-1796323231000",
+      "id": "actu-environnement-rss-4-1796323231000",
       "title": "Lire notre dossier d'actu \"Présidentielle 2027 : l'environnement en campagne\"",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -4940,7 +5063,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-4-1796318480000",
+      "id": "actu-environnement-rss-5-1796318480000",
       "title": "Politique de l'eau : Intercommunalités de France et la FP2E passent au crible les intentions de sept candidats",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -4964,7 +5087,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-5-1796318024000",
+      "id": "actu-environnement-rss-6-1796318024000",
       "title": "Appel de Saint-Martin : 34 acteurs unis contre les reculs du Gouvernement",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -4987,7 +5110,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-6-1796316935000",
+      "id": "actu-environnement-rss-7-1796316935000",
       "title": "Allocation de quotas gratuits : le Tribunal de l'UE recadre la Commission européenne",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -5010,7 +5133,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-7-1796314451000",
+      "id": "actu-environnement-rss-8-1796314451000",
       "title": "Face aux crises, l'Europe veut renforcer sa résilience énergétique",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -5034,7 +5157,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-8-1796314219000",
+      "id": "actu-environnement-rss-9-1796314219000",
       "title": "Projet de loi sur le logement : députés et sénateurs ne trouvent pas d'accord",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -5058,7 +5181,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-9-1796311440000",
+      "id": "actu-environnement-rss-10-1796311440000",
       "title": "L'invocation de nouvelles espèces protégées après la cristallisation des moyens n'est pas recevable",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -5081,7 +5204,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-10-1796311306000",
+      "id": "actu-environnement-rss-11-1796311306000",
       "title": "Accord européen pour alléger les obligations REP des petits producteurs",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -5104,7 +5227,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-11-1796299744000",
+      "id": "actu-environnement-rss-12-1796299744000",
       "title": "Lire notre dossier d'actu \"Scénarios énergétiques : à quoi ressemblera la France en 2050 ?\"",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -5129,7 +5252,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-12-1796298988000",
+      "id": "actu-environnement-rss-13-1796298988000",
       "title": "La France condamnée par la justice européenne pour défaut de plans d'action pour 68 grands axes routiers",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -5152,7 +5275,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-13-1796295488000",
+      "id": "actu-environnement-rss-14-1796295488000",
       "title": "Le chiffre du jour : 59 %",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -5177,7 +5300,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-14-1796290200000",
+      "id": "actu-environnement-rss-15-1796290200000",
       "title": "Droit de l'eau : retour sur l'année 2025-2026",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
@@ -5710,7 +5833,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-5-1796337616000",
+      "id": "reporterre-rss-6-1796337616000",
       "title": "Andreas Malm arrêté par la police à Paris",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -5736,7 +5859,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-6-1796317200000",
+      "id": "reporterre-rss-7-1796317200000",
       "title": "Frappés, affamés, épuisés : le calvaire de petits veaux dans un poste de contrôle français",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -5762,7 +5885,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-7-1796312580000",
+      "id": "reporterre-rss-8-1796312580000",
       "title": "« Pas d'oiseaux, pas d'insectes, pas de vie » : les coupes rases, symboles de l'industrialisation de la forêt",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -5788,7 +5911,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-8-1796309962000",
+      "id": "reporterre-rss-9-1796309962000",
       "title": "Les centres de données pourraient accaparer autant d'eau que 8,8 millions de Français",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -5814,7 +5937,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-9-1796306815000",
+      "id": "reporterre-rss-10-1796306815000",
       "title": "+2,05 °C : le monde a vécu son mois de novembre le plus chaud depuis l'ère préindustrielle",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -5839,7 +5962,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-10-1796298300000",
+      "id": "reporterre-rss-11-1796298300000",
       "title": "L'Assemblée vote pour inscrire le cancer du sein au registre des maladies professionnelles",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -5864,7 +5987,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-11-1796292981000",
+      "id": "reporterre-rss-12-1796292981000",
       "title": "Les députés adoptent un test sur les embryons afin d'éviter les arrêts de grossesse",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -5890,7 +6013,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-12-1796286715000",
+      "id": "reporterre-rss-13-1796286715000",
       "title": "Pour être en bonne santé, cette médecin conseille de démanteler le capitalisme",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -5915,7 +6038,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-13-1796277600000",
+      "id": "reporterre-rss-14-1796277600000",
       "title": "« Je reçois tous les lobbyistes qui souhaitent me rencontrer » : le RN, porte-voix de l'industrie du tabac au Parlement européen",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -5941,7 +6064,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-14-1796274060000",
+      "id": "reporterre-rss-15-1796274060000",
       "title": "Le monde s'électrifie et les batteries s'accumulent... sans qu'on sache quoi en faire",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6271,7 +6394,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1796337535000",
+      "id": "lenergeek-rss-12-1796337535000",
       "title": "Sans nouveaux EPR, comment passer les pointes d’hiver ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6296,7 +6419,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1796337522000",
+      "id": "lenergeek-rss-13-1796337522000",
       "title": "Malaisie : deux nouveaux champs gaziers pour alimenter une usine de GNL déjà en service",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6322,7 +6445,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1796337480000",
+      "id": "lenergeek-rss-14-1796337480000",
       "title": "À Cannes, le pari des réseaux de chaleur de David Lisnard",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6347,7 +6470,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1796309700000",
+      "id": "lenergeek-rss-15-1796309700000",
       "title": "Précarité énergétique : pourquoi la retraite ne met pas à l’abri des factures",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6371,7 +6494,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1796308311000",
+      "id": "lenergeek-rss-16-1796308311000",
       "title": "Gaz renouvelables : où GRDF et GreenAlp vont-ils renforcer leurs réseaux ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6396,7 +6519,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1796301000000",
+      "id": "lenergeek-rss-17-1796301000000",
       "title": "Une torche à plasma d’hydrogène pour recycler le plastique à 2 000 °C",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6422,7 +6545,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1796294100000",
+      "id": "lenergeek-rss-18-1796294100000",
       "title": "Nucléaire : à Fessenheim, une fuite de gazole rappelle les risques du démantèlement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6447,7 +6570,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1796290620000",
+      "id": "lenergeek-rss-19-1796290620000",
       "title": "Pétrole du Venezuela : des banques contestent certains transferts de recettes",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6472,7 +6595,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1796290068000",
+      "id": "lenergeek-rss-20-1796290068000",
       "title": "Sécurité énergétique : Bruxelles révolutionne l’approvisionnement en gaz",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6497,7 +6620,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1796288400000",
+      "id": "lenergeek-rss-21-1796288400000",
       "title": "Crues au Népal : douze projets hydroélectriques frappés par la catastrophe",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6521,7 +6644,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1796288028000",
+      "id": "lenergeek-rss-22-1796288028000",
       "title": "Passoires thermiques : l’échec du compromis sur le logement laisse les règles en place",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6547,7 +6670,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1796287388000",
+      "id": "lenergeek-rss-23-1796287388000",
       "title": "Taxe carbone : l’UE élargit son périmètre, mais ignore l’électricité chère",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6569,56 +6692,6 @@ window.BATIVEILLE_DATA = {
         "Carbone"
       ],
       "summary": "L'Union européenne élargit son mécanisme d'ajustement carbone aux frontières (MACF) à 417 produits manufacturés, mais ignore la problématique majeure de l'électricité chère. Une taxe qui ne règle pas le vrai problème énergétique. L’article Taxe carbone : l’UE élargit son périmètr…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1796280600000",
-      "title": "« Une circulation active du Covid » accompagnée d’une hausse dans les eaux usées : quelles régions françaises sont les plus affectées ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/03/une-circulation-active-du-covid-accompagnee-dune-hausse-dans-les-eaux-usees-quelles-regions-francaises-sont-les-plus-affectees/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Une-circulation-active-du-Covid-accompagnee-dune-hausse-dans-les-eaux-usees-quelles-regions-francaises-sont-les-plus-af.webp",
-      "date": "2026-12-03",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "Covid et grippe repartent à la hausse en France, avec la Lozère en tête des urgences et une progression de 40 % détectée dans les eaux usées. Les personnes à risque doivent se vacciner sans tarder. L’article « Une circulation active du Covid » accompagnée d’une hausse dans les ea…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1796278810000",
-      "title": "Amende record en cas de mauvais tri, voici quels objets ne jamais mettre dans votre poubelle",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/03/amende-record-en-cas-de-mauvais-tri-voici-quels-objets-ne-jamais-mettre-dans-votre-poubelle/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Amende-record-en-cas-de-mauvais-tri-voici-quels-objets-ne-jamais-mettre-dans-votre-poubelle.webp",
-      "date": "2026-12-03",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Économie du bâtiment"
-      ],
-      "summary": "Médicaments, textiles, miroirs, cartons tachés... Un seul mauvais geste de tri peut vous coûter jusqu'à 75 euros. Découvrez la liste complète des objets bannis de votre poubelle classique avant qu'il ne soit trop tard. L’article Amende record en cas de mauvais tri, voici quels ob…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7160,57 +7233,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "urbalyon-rss-0-1796230144000",
-      "title": "L'administration territoriale de l'aire métropolitaine Lyon Saint-Etienne - Edition 2026",
-      "source": "UrbaLyon",
-      "sourceId": "urbalyon",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.urbalyon.org/fr/ladministration-territoriale-de-laire-metropolitaine-lyon-saint-etienne-edition-2026",
-      "image": null,
-      "date": "2026-12-02",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Lyon",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Eau"
-      ],
-      "summary": "L'administration territoriale de l'aire métropolitaine Lyon Saint-Etienne - Edition 2026 webmaster mer 02/12/2026 - 17:49 Réactualisé en 2026, ce support synoptique s’adresse à tous les acteurs de l’aménagement et de l’urbanisme, plus particulièrement dans le cadre de leur travau…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "urbalyon-rss-1-1796222481000",
-      "title": "Les résidences artistiques dans les quartiers populaires : vers une stratégie territoriale lisible, fédératrice et durable. Partie 2",
-      "source": "UrbaLyon",
-      "sourceId": "urbalyon",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.urbalyon.org/fr/observatoire-des-quartiers-populaires/les-residences-artistiques-dans-les-quartiers-populaires-0",
-      "image": null,
-      "date": "2026-12-02",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Lyon",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Les résidences artistiques dans les quartiers populaires : vers une stratégie territoriale lisible, fédératrice et durable. Partie 2 webmaster mer 02/12/2026 - 15:41 À travers une enquête menée auprès d’habitants, d’artistes, de structures d’éducation populaire, de bailleurs soci…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "novabuild-rss-1-1796210366000",
       "title": "L’Ordre des architectes Pays de la Loire s’engage dans la promotion du Manifeste pour la réhabilitation",
       "source": "Novabuild",
@@ -7715,7 +7737,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-15-1796230760000",
+      "id": "reporterre-rss-16-1796230760000",
       "title": "Victoire pour les victimes des essais nucléaires en Polynésie et en Algérie : les députés élargissent les indemnisations",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7740,7 +7762,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-16-1796230285000",
+      "id": "reporterre-rss-17-1796230285000",
       "title": "Feu vert pour le nucléaire : Macron a pris sa décision en se passant de débat démocratique",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7766,7 +7788,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-17-1796224923000",
+      "id": "reporterre-rss-18-1796224923000",
       "title": "Plus de 1 300 scientifiques demandent aux médias de mettre l'écologie au cœur de la présidentielle",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7790,7 +7812,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-18-1796221800000",
+      "id": "reporterre-rss-19-1796221800000",
       "title": "Ces habitants sont formés à reconnaître les puanteurs industrielles près de chez eux",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7815,7 +7837,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-19-1796203332000",
+      "id": "reporterre-rss-20-1796203332000",
       "title": "8 nouveaux réacteurs nucléaires EPR2 annoncés par Macron",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7841,7 +7863,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-20-1796201514000",
+      "id": "reporterre-rss-21-1796201514000",
       "title": "L'alimentation ultratransformée est aussi mauvaise pour l'environnement",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7866,7 +7888,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-21-1796191800000",
+      "id": "reporterre-rss-22-1796191800000",
       "title": "Réparer, réutiliser, recycler... LFI propose un « service public du réemploi »",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7892,7 +7914,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-22-1796191500000",
+      "id": "reporterre-rss-23-1796191500000",
       "title": "« Si le RN gagne, on sait qu'on saute » : les agences environnementales, déjà en péril, serrent les rangs",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7917,7 +7939,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-23-1796191200000",
+      "id": "reporterre-rss-24-1796191200000",
       "title": "Quel sort attend nos forêts pour les cinq prochaines années ? Le plan du gouvernement dévoilé en exclusivité",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8973,7 +8995,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-24-1796137200000",
+      "id": "reporterre-rss-25-1796137200000",
       "title": "Révolte lycéenne : ce penseur de l'écologie avait tout anticipé",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8999,7 +9021,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-25-1796135985000",
+      "id": "reporterre-rss-26-1796135985000",
       "title": "« On vous attend » : des journalistes travaillant sur les mégabassines menacés de mort",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9024,7 +9046,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-26-1796135400000",
+      "id": "reporterre-rss-27-1796135400000",
       "title": "« Si la forêt est encore là, c'est parce qu'on est là » : des militants perchés dans les arbres contre l'A412",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9048,7 +9070,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-27-1796124251000",
+      "id": "reporterre-rss-28-1796124251000",
       "title": "Fuite à la centrale de Fessenheim : 2 500 litres de gazole ont contaminé la nappe phréatique",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9074,7 +9096,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-28-1796122333000",
+      "id": "reporterre-rss-29-1796122333000",
       "title": "Sortie du nucléaire et des énergies fossiles : un virage radical est possible... voici comment",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9100,7 +9122,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-29-1796113796000",
+      "id": "reporterre-rss-30-1796113796000",
       "title": "Marine Tondelier annonce un « accord de coalition » entre Les Écologistes et LFI",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9125,7 +9147,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-30-1796105100000",
+      "id": "reporterre-rss-31-1796105100000",
       "title": "Acheter un chat ou un chien sur un salon animalier, bientôt interdit ?",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9150,7 +9172,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-31-1796104800000",
+      "id": "reporterre-rss-32-1796104800000",
       "title": "« C'est du pipeau » : le gouvernement présente un plan pour rénover les lycées truffé d'incohérences",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9731,7 +9753,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-32-1796060261000",
+      "id": "reporterre-rss-33-1796060261000",
       "title": "« Au Pays basque, on n'a pas la mémoire courte » : 2 300 personnes font barrage à un banquet de l'extrême droite",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9755,7 +9777,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-33-1796059922000",
+      "id": "reporterre-rss-34-1796059922000",
       "title": "Deux jours de garde à vue pour une chasuble géante : les 3 militants enfin libérés",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9780,7 +9802,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-34-1796057655000",
+      "id": "reporterre-rss-35-1796057655000",
       "title": "« Des arguments coloniaux » : des députés dénoncent le revirement du gouvernement sur les essais nucléaires",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9805,7 +9827,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-35-1796055135000",
+      "id": "reporterre-rss-36-1796055135000",
       "title": "12 propositions concrètes pour une alimentation plus saine et plus écologique",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9829,7 +9851,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-36-1796047200000",
+      "id": "reporterre-rss-37-1796047200000",
       "title": "Vortex polaire : une perturbation inédite qui pourrait rendre l'hiver glacial",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9854,7 +9876,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-37-1796039254000",
+      "id": "reporterre-rss-38-1796039254000",
       "title": "À Sainte-Soline, la menace de remplissage de la mégabassine remobilise les opposants",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9879,7 +9901,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-38-1796028911000",
+      "id": "reporterre-rss-39-1796028911000",
       "title": "« Nous passons du côté obscur de l'histoire » : avec l'extrême droite au pouvoir, l'Espagne dit adieu à la transition écologique",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9904,7 +9926,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-39-1796026922000",
+      "id": "reporterre-rss-40-1796026922000",
       "title": "« Combien de temps avons-nous avant une catastrophe nucléaire militaire ? »",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9930,7 +9952,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-40-1796014800000",
+      "id": "reporterre-rss-41-1796014800000",
       "title": "« Renoncer au vélo, la France ne peut pas se le permettre » : l'alerte de 40 députés et sénateurs",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10058,7 +10080,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-41-1795935600000",
+      "id": "reporterre-rss-42-1795935600000",
       "title": "Comment la colère contre le mal-logement s'est transformée en force politique à Marseille",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10084,7 +10106,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-42-1795935600000",
+      "id": "reporterre-rss-43-1795935600000",
       "title": "Ces plongeurs amateurs aident la science en recensant les hippocampes",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10134,7 +10156,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-43-1795855568000",
+      "id": "reporterre-rss-44-1795855568000",
       "title": "« C'est pas récupérable » : le sapin de Noël français va-t-il disparaître ?",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10159,7 +10181,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-44-1795855137000",
+      "id": "reporterre-rss-45-1795855137000",
       "title": "« On a très peur de voir fermer les petites écoles » : le plan de rénovation de Paris hérisse les parents d'élèves",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10185,7 +10207,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-45-1795849200000",
+      "id": "reporterre-rss-46-1795849200000",
       "title": "L'Espagne de Pedro Sánchez n'est pas devenue écologique, mais elle a avancé",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10211,7 +10233,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-46-1795842000000",
+      "id": "reporterre-rss-47-1795842000000",
       "title": "« Fais-pas ton Total » : et si on inventait les dictons du XXIe siècle ?",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10512,7 +10534,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-47-1795798582000",
+      "id": "reporterre-rss-48-1795798582000",
       "title": "De la moisissure pour dépolluer nos sols ? La piste prometteuse des champignons",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10538,7 +10560,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-48-1795791763000",
+      "id": "reporterre-rss-49-1795791763000",
       "title": "« Inspection citoyenne » chez Syngenta : 4 pesticides interdits d'usage en France retrouvés",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10562,7 +10584,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-49-1795788000000",
+      "id": "reporterre-rss-50-1795788000000",
       "title": "Rien pour l'agro-écologie, tout pour l'agro-industrie : la future PAC s'annonce désastreuse",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10587,7 +10609,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-50-1795767392000",
+      "id": "reporterre-rss-51-1795767392000",
       "title": "« Pour nettoyer les corps, je n'ai rien à part du sopalin et du détachant multiusages » : l'indigne business de la mort des animaux de compagnie",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10612,7 +10634,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-51-1795761000000",
+      "id": "reporterre-rss-52-1795761000000",
       "title": "Un pesticide interdit risque de revenir en catimini... pour le plus grand bonheur des betteraviers",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10637,7 +10659,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-52-1795757400000",
+      "id": "reporterre-rss-53-1795757400000",
       "title": "L'IA détruira-t-elle l'humanité ? Un fantasme catastrophiste qui masque les vrais problèmes",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11256,7 +11278,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-53-1795714321000",
+      "id": "reporterre-rss-54-1795714321000",
       "title": "Six jours consécutifs à +2 °C : nouveau record de température",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11282,7 +11304,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-54-1795711336000",
+      "id": "reporterre-rss-55-1795711336000",
       "title": "1 million de grévistes : les ouvrières du textile luttent contre leurs salaires misérables",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11307,7 +11329,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-55-1795710879000",
+      "id": "reporterre-rss-56-1795710879000",
       "title": "« Inexplicable et inexcusable » : les maires manifestent contre les coupes budgétaires dans la rénovation",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11333,7 +11355,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-56-1795699414000",
+      "id": "reporterre-rss-57-1795699414000",
       "title": "Victimes des essais nucléaires : le gouvernement fait volte-face sur leur indemnisation",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11359,7 +11381,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-57-1795699295000",
+      "id": "reporterre-rss-58-1795699295000",
       "title": "Derrière la réautorisation des passoires thermiques, un député RN qui fait fortune dans l'immobilier",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11385,7 +11407,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-58-1795690483000",
+      "id": "reporterre-rss-59-1795690483000",
       "title": "PFAS : poissons, lait infantile et crustacés sont particulièrement contaminés",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11405,31 +11427,6 @@ window.BATIVEILLE_DATA = {
         "Climat"
       ],
       "summary": "Des laits infantiles contaminés par une substance cancérogène, et sous les radars des règlementations. Jeudi 26 novembre, Générations futures a publié les résultats d'une enquête visant à répondre à deux questions : à quel point sommes-nous exposés aux PFAS par notre alimentation…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "reporterre-rss-59-1795689152000",
-      "title": "Tester les polluants dans l'eau de votre robinet, c'est possible. Voici comment",
-      "source": "Reporterre",
-      "sourceId": "reporterre",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://reporterre.net/Vous-pouvez-maintenant-tester-les-polluants-dans-l-eau-de-votre-robinet",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/manki-kim-12kb5ynfxso-unsplash_1_-35c9c.jpg?1795689207",
-      "date": "2026-11-26",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Écologie",
-        "Environnement",
-        "Climat",
-        "Eau"
-      ],
-      "summary": "L'eau de votre robinet contient-elle du TFA, un polluant éternel omniprésent dans les milieux aquatiques et reconnu comme toxique ? Pour le savoir, les ONG Générations futures, Greenpeace, Cancer Colère et la plateforme Greenvoice lancent une campagne de tests citoyens de l'eau p…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -12077,32 +12074,6 @@ window.BATIVEILLE_DATA = {
         "Confort d’été"
       ],
       "summary": "Les communes du Calvados accompagnées pour réussir leurs consultations de maîtrise d’œuvre Maxence NORMANDIE mar 24/11/2026 - 10:34 Une première rencontre consacrée aux étapes préparatoires du projet En ouverture de la soirée Architectures & Territoires 2026 organisée au Pavillon…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "urbalyon-rss-2-1795531758000",
-      "title": "Jeunesse(s) et réalités territoriales : les chemins de l’autonomie",
-      "source": "UrbaLyon",
-      "sourceId": "urbalyon",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.urbalyon.org/fr/jeunesses-et-realites-territoriales-les-chemins-de-lautonomie-0",
-      "image": null,
-      "date": "2026-11-24",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Lyon",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Jeunesse(s) et réalités territoriales : les chemins de l’autonomie webmaster mar 24/11/2026 - 15:49 C’est cette complexité que nous vous proposons d’explorer dans ce dossier, pour mieux comprendre ce que signifie aujourd’hui « être jeune » et comment les territoires créent les co…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -13990,32 +13961,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "urbalyon-rss-3-1795032074000",
-      "title": "Vieillir en quartier populaire : un non-recours spécifique et multiforme",
-      "source": "UrbaLyon",
-      "sourceId": "urbalyon",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.urbalyon.org/fr/observatoire-metropolitain-des-solidarites/vieillir-en-quartier-populaire-un-non-recours-specifique",
-      "image": null,
-      "date": "2026-11-18",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Lyon",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Eau",
-        "Bâtiment"
-      ],
-      "summary": "Vieillir en quartier populaire : un non-recours spécifique et multiforme Anonyme (non vérifié) mer 18/11/2026 - 21:01 Le constat :Longtemps perçus à travers le prisme de la jeunesse, ils connaissent aujourd'hui une progression importante du nombre de personnes âgées confrontées à…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "cd2e-rss-2-1795028456000",
       "title": "PALMARÈS DES DIRIGEANTS : DISTINGUER CEUX QUI FAÇONNENT LE BÂTIMENT DE DEMAIN",
       "source": "CD2E",
@@ -14721,32 +14666,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "urbalyon-rss-4-1794914785000",
-      "title": "Le sans-domicilisme en 2025",
-      "source": "UrbaLyon",
-      "sourceId": "urbalyon",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.urbalyon.org/fr/observatoire-partenarial-de-lhabitat/le-sans-domicilisme-en-2025",
-      "image": null,
-      "date": "2026-11-17",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Lyon",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Eau",
-        "Bâtiment"
-      ],
-      "summary": "Le sans-domicilisme en 2025 webmaster mar 17/11/2026 - 12:26 En 2025, le public concerné est estimé à 23 428 personnes.Les personnes sans abri, qui constituent la partie la plus visible du phénomène, représentent 9,1 % de ces situations. © Illustration IA – OpenAI Image couvertur…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "novabuild-rss-6-1794899100000",
       "title": "Entreprises TPE et PME, faites vous accompagner sur vos parcours des transitions !",
       "source": "Novabuild",
@@ -14873,7 +14792,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-257-1794787200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-233-1794787200000",
       "title": "158 btpcom recteur btp77",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -15346,7 +15265,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-197-1794528000000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-173-1794528000000",
       "title": "parlement senat frederic carre appelle sursaut",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -16959,99 +16878,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-11-1793750400000",
-      "title": "prevenir et guerir les difficultes des entreprises",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/en/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-12-1793750400000",
-      "title": "prevenir et guerir les difficultes des entreprises",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-20-1793750400000",
-      "title": "budget 2027",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/en/actualites-batiment/presse/budget-2027",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-21-1793750400000",
-      "title": "budget 2027",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/presse/budget-2027",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-41-1793750400000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-22-1793750400000",
       "title": "avancees ffb 2026",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17074,7 +16901,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-89-1793750400000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-70-1793750400000",
       "title": "ffb 2026 2027 combats en cours",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17541,32 +17368,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "urbalyon-rss-5-1793627152000",
-      "title": "Repères européens \"Changer nos habitudes, transformer les mobilités : des clés pratiques pour accompagner les changements de comportement\"",
-      "source": "UrbaLyon",
-      "sourceId": "urbalyon",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.urbalyon.org/fr/reperes-europeens-changer-nos-habitudes-transformer-les-mobilites-des-cles-pratiques-pour",
-      "image": null,
-      "date": "2026-11-02",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Lyon",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Repères européens \"Changer nos habitudes, transformer les mobilités : des clés pratiques pour accompagner les changements de comportement\" webmaster lun 02/11/2026 - 14:45 Au programme de la matinée : 9h15 : Accueil café 9h30 : Propos introductif Thomas Moroni | Chargé d’études M…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "envirobatbdm-rss-6-1793607899000",
       "title": "Webinaire \"Ménager le foncier, faire vivre les quartiers \"",
       "source": "EnvirobatBDM",
@@ -17919,32 +17720,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "urbalyon-rss-6-1793286841000",
-      "title": "Surchauffe et populations vulnérables",
-      "source": "UrbaLyon",
-      "sourceId": "urbalyon",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.urbalyon.org/fr/surchauffe-et-populations-vulnerables",
-      "image": null,
-      "date": "2026-10-29",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Lyon",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Eau",
-        "Confort d’été"
-      ],
-      "summary": "Surchauffe et populations vulnérables webmaster jeu 29/10/2026 - 16:14 Les projections climatiques montrent une intensification marquée des épisodes de chaleur. D'ici 2050, l'aire métropolitaine lyonnaise (AML) pourrait connaître 15 nuits tropicales supplémentaires par an, ces nu…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "auran-rss-6-1793269274000",
       "title": "Les lignes régénératives : Quelles synergies territoriales ? Quelles vocations pour ces fonciers ?",
       "source": "AURAN",
@@ -18265,81 +18040,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "urbalyon-rss-7-1793131315000",
-      "title": "Vers une Gestion prévisionnelle des emplois et des compétences territoriale (GPECT) intégrant les enjeux de transition écologique à Lyon",
-      "source": "UrbaLyon",
-      "sourceId": "urbalyon",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.urbalyon.org/fr/opale-economie-emploi-insertion/vers-une-gestion-previsionnelle-des-emplois-et-des-competences",
-      "image": null,
-      "date": "2026-10-27",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Lyon",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Vers une Gestion prévisionnelle des emplois et des compétences territoriale (GPECT) intégrant les enjeux de transition écologique à Lyon Anonyme (non vérifié) mar 27/10/2026 - 21:01 L’étude avait pour objectif premier d’essayer de quantifier et caractériser les emplois et compéte…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "urbalyon-rss-8-1793111058000",
-      "title": "La ville du déjà- là, c'est chaud bouillant : cap sur l'ombre autour de Clément Gaillard !",
-      "source": "UrbaLyon",
-      "sourceId": "urbalyon",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.urbalyon.org/fr/la-ville-du-deja-la-cest-chaud-bouillant-cap-sur-lombre-autour-de-clement-gaillard",
-      "image": null,
-      "date": "2026-10-27",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Lyon",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation"
-      ],
-      "summary": "La ville du déjà- là, c'est chaud bouillant : cap sur l'ombre autour de Clément Gaillard ! webmaster mar 27/10/2026 - 15:24 La ville du déjà- là, c'est chaud bouillant : cap sur l'ombre autour de Clément Gaillard ! webmaster mar 27/10/2026 - 15:24 La ville du déjà- là, c'est chau…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "urbalyon-rss-9-1793107520000",
-      "title": "L’adaptation au changement climatique des métropoles fluviales et portuaires",
-      "source": "UrbaLyon",
-      "sourceId": "urbalyon",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Auvergne-Rhône-Alpes",
-      "url": "https://www.urbalyon.org/fr/ladaptation-au-changement-climatique-des-metropoles-fluviales-et-portuaires",
-      "image": null,
-      "date": "2026-10-27",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Lyon",
-        "Urbanisme",
-        "Habitat",
-        "Foncier"
-      ],
-      "summary": "L’adaptation au changement climatique des métropoles fluviales et portuaires webmaster mar 27/10/2026 - 14:25 L’adaptation au changement climatique des métropoles fluviales et portuaires webmaster mar 27/10/2026 - 14:25 L’adaptation au changement climatique des métropoles fluvial…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "addrn-rss-3-1793108250000",
       "title": "Territoires en mouvement, un podcast de l’addrn",
       "source": "ADDRN",
@@ -18653,7 +18353,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-152-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-134-1792713600000",
       "title": "legislatives prios 1 2",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18676,7 +18376,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-153-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-135-1792713600000",
       "title": "legislatives prios 3 4",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18699,7 +18399,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-154-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-136-1792713600000",
       "title": "legislatives prios 5 6",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18722,7 +18422,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-155-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-137-1792713600000",
       "title": "legislatives prios 7 8",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18745,7 +18445,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-156-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-138-1792713600000",
       "title": "legislatives prios 9 10",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18768,7 +18468,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-157-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-139-1792713600000",
       "title": "legislatives prios 11 12",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18791,7 +18491,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-158-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-140-1792713600000",
       "title": "legislatives prios 13 14",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18814,7 +18514,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-159-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-141-1792713600000",
       "title": "legislatives prios 15 16",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -22428,7 +22128,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-97-1789603200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-79-1789603200000",
       "title": "gouvernement frederic carre rencontre vincent jeanbrun",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -23247,7 +22947,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-346-1788220800000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-322-1788220800000",
       "title": "actu simple 31",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
