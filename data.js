@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-05T14:06:57.387Z",
+  "generatedAt": "2026-12-05T22:13:45.512Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2337,7 +2337,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1796476628000",
+      "id": "enerzine-rss-0-1796479800000",
+      "title": "TSMC en Arizona : comment 100 milliards déjà promis ont gonflé le compteur de Donald Trump",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/tsmc-100-milliards-arizona-investissement/202057-2026-12",
+      "image": null,
+      "date": "2026-12-05",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Réglementation"
+      ],
+      "summary": "Cent milliards de dollars de plus pour graver des puces dans le désert de l’Arizona ; le chiffre lancé par C.C. Wei, patron de TSMC, a d’abord fait applaudir Washington, avant que le fondeur taïwanais ne vienne lui-même en réduire la portée. Sur le papier, le programme avait de q…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-1-1796476628000",
       "title": "PS5 Slim reconditionnée à 499 dollars : pourquoi Sony mise sur la seconde main avant Noël",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2362,7 +2387,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1796472900000",
+      "id": "enerzine-rss-2-1796472900000",
       "title": "Cartes de stationnement handicapé, l’ancienne version expire le 31 décembre 2026",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2388,7 +2413,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1796464200000",
+      "id": "enerzine-rss-3-1796464200000",
       "title": "Vitamine D et sommeil : 23 minutes de moins chez les carencés",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2412,7 +2437,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1796451000000",
+      "id": "enerzine-rss-4-1796451000000",
       "title": "Des mondes cachés dans l’océan profond",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2436,7 +2461,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1796447400000",
+      "id": "enerzine-rss-5-1796447400000",
       "title": "NGE construira deux bâtiments au technicentre SNCF",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2462,7 +2487,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1796443800000",
+      "id": "enerzine-rss-6-1796443800000",
       "title": "Un appaireur d’images zero-shot et un filtre à particules portent la navigation des UAV sans GNSS à une précision de l’ordre du mètre",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2486,7 +2511,57 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1796463346000",
+      "id": "lenergeek-rss-0-1796502755000",
+      "title": "Kérosène de synthèse : 2,1 milliards d’euros pour rapprocher le prix des producteurs et celui des acheteurs",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/05/esaf-aide-europe-double-enchere-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/d828f94c-ravitaillement-avion-carburant-aeroport-vienne-1600x1066-1.jpg",
+      "date": "2026-12-05",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation"
+      ],
+      "summary": "Bruxelles a autorisé, le 3 décembre 2026, un régime d’aides allemand, luxembourgeois et autrichien au carburant aérien de synthèse. Le principe : financer la différence entre les prix de vente et d’achat retenus aux enchères. L’article Kérosène de synthèse : 2,1 milliards d’euros…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1796480520000",
+      "title": "Terres rares : stratégies françaises face à la dépendance",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/05/terres-rares-strategies-dependance-face/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/terres-rares-2.jpg",
+      "date": "2026-12-05",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Biosourcé"
+      ],
+      "summary": "Les terres rares sont au cœur des stratégies françaises pour réduire la dépendance aux métaux critiques. Emmanuel Macron mise sur des stocks stratégiques. L’article Terres rares : stratégies françaises face à la dépendance est apparu en premier sur L'EnerGeek. Les terres rares so…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1796463346000",
       "title": "Guyane : 10 millions d’euros pour l’incinérateur de Macouria, et après ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2512,7 +2587,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1796456034000",
+      "id": "lenergeek-rss-3-1796456034000",
       "title": "Solaire : pourquoi Amarenco réunit 147 centrales dans un seul financement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2536,7 +2611,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1796455200000",
+      "id": "lenergeek-rss-4-1796455200000",
       "title": "Deux randonneurs tombent sur une canette rouillée en forêt : à l’intérieur, près de 600 pièces d’or estimées à 330 000 $",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2560,7 +2635,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1796453581000",
+      "id": "lenergeek-rss-5-1796453581000",
       "title": "Recharge électrique : Paris suspend sept projets de stations souterraines Belib’",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2585,7 +2660,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1796453400000",
+      "id": "lenergeek-rss-6-1796453400000",
       "title": "Cristian, 46 ans, agriculteur : il refuse de céder son terrain à 700 000 euros après l’avoir acquis pour seulement 38 000 euros",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2611,7 +2686,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1796451645000",
+      "id": "lenergeek-rss-7-1796451645000",
       "title": "Explosion sur un site nucléaire en Russie, ce que l’on sait de Sarov, cette ville ultrasecrète disparue sous l’URSS",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2635,7 +2710,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1796479602000",
+      "id": "le-commerce-du-bois-sitemap-0-1796508814000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2661,7 +2736,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1796479602000",
+      "id": "le-commerce-du-bois-sitemap-1-1796508814000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2687,7 +2762,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1796479602000",
+      "id": "le-commerce-du-bois-sitemap-2-1796508814000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -4286,7 +4361,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1796407800000",
+      "id": "enerzine-rss-7-1796407800000",
       "title": "Décret tertiaire : où en sont les obligations et quels leviers activer en priorité",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4312,7 +4387,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1796406300000",
+      "id": "enerzine-rss-8-1796406300000",
       "title": "Gaz en Europe : les stocks fondent au plus vite depuis 2016, les prix chutent quand même",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4337,7 +4412,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-8-1796404200000",
+      "id": "enerzine-rss-9-1796404200000",
       "title": "Air France-KLM fait évoluer son identité corporate en Aravel Group",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4362,33 +4437,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-9-1796402711000",
-      "title": "Terres rares : l’Indonésie promet 200 milliards de dollars sans montrer la moindre réserve",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/terres-rares-indonesie-200-milliards/201999-2026-12",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Économie du bâtiment",
-        "Biosourcé"
-      ],
-      "summary": "Deux cents milliards de dollars de terres rares dans le sous-sol indonésien. Lancé le 3 décembre 2026 au New Asia Forum de Nusa Dua, le montant a immédiatement retenu l’attention d’un marché où la Chine pèse environ 60% de l’extraction des terres rares destinées aux aimants et pr…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-6-1796423804000",
+      "id": "lenergeek-rss-8-1796423804000",
       "title": "Stockage électrique : la Grande-Bretagne vise 137 GWh, mais les projets restent à construire",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4414,7 +4463,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1796404978000",
+      "id": "lenergeek-rss-9-1796404978000",
       "title": "Sur LCI, François Hollande défend le nucléaire, les renouvelables et l’électrification des usages",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4438,7 +4487,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1796400000000",
+      "id": "lenergeek-rss-10-1796400000000",
       "title": "Salaires dans l’énergie : « Depuis dix ans, la valeur de la grille des rémunérations a perdu 12,2 % », déplore Laurent Koessler, CFE Énergies",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4463,7 +4512,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1796397980000",
+      "id": "lenergeek-rss-11-1796397980000",
       "title": "Sur BFMTV, Édouard Philippe défend des centres de données plus petits et plus dispersés",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4488,7 +4537,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1796394706000",
+      "id": "lenergeek-rss-12-1796394706000",
       "title": "Fonds chaleur : l’ADEME vise une réouverture en janvier, que faire des dossiers en attente ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4512,7 +4561,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1796389200000",
+      "id": "lenergeek-rss-13-1796389200000",
       "title": "Transition énergétique : les milliardaires comptent sur les États pour financer les grandes ruptures technologiques",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4537,7 +4586,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1796380525000",
+      "id": "lenergeek-rss-14-1796380525000",
       "title": "Photovoltaïque : quels producteurs doivent transmettre leurs comptes à la CRE d’ici le 11 janvier ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4562,7 +4611,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1796380116000",
+      "id": "lenergeek-rss-15-1796380116000",
       "title": "Mégafusion Tesla-SpaceX : enjeux énergétiques majeurs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4586,7 +4635,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1796368819000",
+      "id": "lenergeek-rss-16-1796368819000",
       "title": "En 1976, il acquiert 1 150 cassettes à la NASA pour 185 euros, 32 ans après, trois d’entre elles dépassent 1,6 million d’euros",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4611,7 +4660,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1796367019000",
+      "id": "lenergeek-rss-17-1796367019000",
       "title": "Il y a 2 500 ans, quelqu’un a caché 20 lingots de fer dans une forêt allemande, les chercheurs pensent maintenant qu’ils pourraient être originaires de Lorraine",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4636,7 +4685,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1796365258000",
+      "id": "lenergeek-rss-18-1796365258000",
       "title": "Un pétrolier chargé de diesel russe quitte la côte américaine après trois semaines à la dérive",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4660,7 +4709,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1796353245000",
+      "id": "lenergeek-rss-19-1796353245000",
       "title": "Prix des panneaux solaires au Québec : ce que les fourchettes ne disent jamais",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6433,7 +6482,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1796337535000",
+      "id": "lenergeek-rss-20-1796337535000",
       "title": "Sans nouveaux EPR, comment passer les pointes d’hiver ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6458,7 +6507,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1796337522000",
+      "id": "lenergeek-rss-21-1796337522000",
       "title": "Malaisie : deux nouveaux champs gaziers pour alimenter une usine de GNL déjà en service",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6484,7 +6533,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1796337480000",
+      "id": "lenergeek-rss-22-1796337480000",
       "title": "À Cannes, le pari des réseaux de chaleur de David Lisnard",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6509,7 +6558,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1796309700000",
+      "id": "lenergeek-rss-23-1796309700000",
       "title": "Précarité énergétique : pourquoi la retraite ne met pas à l’abri des factures",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6529,57 +6578,6 @@ window.BATIVEILLE_DATA = {
         "ENR"
       ],
       "summary": "Si le passage à la retraite permet généralement de réduire certaines dépenses liées au travail, il ne protège pas nécessairement contre la précarité énergétique. Le rapport de novembre 2026 d'Emmaüs révèle le poids particulièrement important des factures d'énergie chez les retrai…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1796308311000",
-      "title": "Gaz renouvelables : où GRDF et GreenAlp vont-ils renforcer leurs réseaux ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/03/gaz-renouvelables-grdf-greenalp-renforcements-2027-2028/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/68cde52c-canalisation-gaz-grdf-tranchee-travaux-1600x1066-1.jpg",
-      "date": "2026-12-03",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "La CRE a validé seize renforcements des réseaux gaziers le 27 novembre 2026. Plus de 57 kilomètres de canalisations sont prévus dans six régions, principalement en 2027. L’article Gaz renouvelables : où GRDF et GreenAlp vont-ils renforcer leurs réseaux ? est apparu en premier sur…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1796301000000",
-      "title": "Une torche à plasma d’hydrogène pour recycler le plastique à 2 000 °C",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/03/plasma-hydrogene-recyclage-plastique-coree-energie/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/df6118ef-electrolyseur-industriel-production-hydrogene-1600x1066-1.jpg",
-      "date": "2026-12-03",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "Carbone"
-      ],
-      "summary": "En Corée du Sud, des chercheurs ont réussi à décomposer des déchets plastiques mélangés en une fraction de seconde grâce à un plasma d’hydrogène. Une technologie qui pourrait contribuer à décarboner la production de matières premières chimiques, à condition de maîtriser ses besoi…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
