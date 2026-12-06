@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:37:39.965Z",
+  "generatedAt": "2026-12-06T18:37:47.811Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,29 @@
   ],
   "articles": [
     {
+      "id": "oreo-bretagne-sitemap-49-1796518821000",
+      "title": "bretagne marees records europe",
+      "source": "OREO Bretagne",
+      "sourceId": "oreo-bretagne",
+      "sourceType": "Observatoire environnement",
+      "region": "Bretagne",
+      "url": "https://bretagne-environnement.fr/article/bretagne-marees-records-europe",
+      "image": null,
+      "date": "2026-12-06",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Énergie",
+        "Climat",
+        "Environnement"
+      ],
+      "summary": "Publication détectée dans le sitemap de OREO Bretagne. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "reporterre-rss-0-1796536800000",
       "title": "« Mais que veux-tu planter ici ? » : après les incendies, forestiers et habitants débattent de l'avenir des Landes",
       "source": "Reporterre",
@@ -2185,7 +2208,83 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1796537400000",
+      "id": "vert-rss-0-1796536800000",
+      "title": "Peluches en laine, jeux en bois, label CE… Comment choisir des jouets sans produits toxiques pour les enfants",
+      "source": "Vert",
+      "sourceId": "vert",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://vert.eco/label-vert/peluches-en-laine-jeux-en-bois-label-ce-comment-choisir-des-jouets-sans-produits-toxiques-pour-les-enfants/",
+      "image": null,
+      "date": "2026-12-06",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Écologie",
+        "Climat",
+        "Politiques publiques",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Certains jouets contiennent des substances nocives pour la santé des enfants : perturbateurs endocriniens ou PFAS. Vert vous aide à vous y retrouver parmi les matières, les labels et les marques pour faire les bons choix. Certains jouets contiennent des substances nocives pour la…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-0-1796563800000",
+      "title": "Crédit immobilier où comment Bâle IV menace le taux fixe d’ici 2032",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/taux-fixe-menace-disparition-credit-immobilier-2032/202071-2026-12",
+      "image": null,
+      "date": "2026-12-06",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR"
+      ],
+      "summary": "Emprunter sur vingt ou vingt-cinq ans à un taux figé dès la signature reste une singularité française. Une réforme prudentielle européenne pourrait toutefois renchérir ce modèle au point de pousser les banques à le restreindre, voire à le retirer de leurs rayons. L’avertissement …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-1-1796553600000",
+      "title": "Bitcoin : pourquoi une alerte cryptographique de Washington a précipité une chute de 30% en 45 heures",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/crach-bitcoin-chute-30-pour-cent-alerte-quantique/202066-2026-12",
+      "image": null,
+      "date": "2026-12-06",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Entre le 3 et le 5 décembre, le bitcoin a décroché de près de 30%, revenant à son plus bas niveau depuis janvier 2024. L’avertissement publié le 2 décembre par les autorités américaines sur la cryptographie post-quantique a joué le rôle de détonateur sur un marché déjà saturé de …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-2-1796537400000",
       "title": "Des pales en caoutchouc changeant de forme pourraient rendre l’énergie hydrolienne moins chère",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2209,32 +2308,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1796533800000",
-      "title": "Inspirés des trompes d’éléphant, ces robots polymorphes se plient, saisissent et font équipe",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/inspires-des-trompes-delephant-ces-robots-polymorphes-se-plient-saisissent-et-font-equipe/201701-2026-12",
-      "image": null,
-      "date": "2026-12-06",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Réglementation"
-      ],
-      "summary": "Des chercheurs de l’Université d’État du Colorado (CSU) ont mis au point un robot flexible qui fonctionne comme une trompe d’éléphant pour saisir des objets, avec l’objectif d’envoyer un jour des équipes de ces machines pour participer à l’exploration spatiale ou aider à accompli…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-2-1796533800000",
+      "id": "enerzine-rss-3-1796533800000",
       "title": "L’intelligence en essaim pour l’exploration de Mars",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2259,7 +2333,32 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1796530200000",
+      "id": "enerzine-rss-4-1796533800000",
+      "title": "Inspirés des trompes d’éléphant, ces robots polymorphes se plient, saisissent et font équipe",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/inspires-des-trompes-delephant-ces-robots-polymorphes-se-plient-saisissent-et-font-equipe/201701-2026-12",
+      "image": null,
+      "date": "2026-12-06",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Réglementation"
+      ],
+      "summary": "Des chercheurs de l’Université d’État du Colorado (CSU) ont mis au point un robot flexible qui fonctionne comme une trompe d’éléphant pour saisir des objets, avec l’objectif d’envoyer un jour des équipes de ces machines pour participer à l’exploration spatiale ou aider à accompli…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-5-1796530200000",
       "title": "Des chercheurs transforment la poussière lunaire en blocs façon LEGO pour des habitats",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2284,7 +2383,58 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1796531900000",
+      "id": "lenergeek-rss-0-1796543400000",
+      "title": "Ils croyaient réduire la pollution avec des poêles à bois modernes, des capteurs montrent ce qui se passe vraiment dans leur salon",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/06/ils-croyaient-reduire-la-pollution-avec-des-poeles-a-bois-modernes-des-capteurs-montrent-ce-qui-se-passe-vraiment-dans-leur-salon/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Ils-croyaient-reduire-la-pollution-avec-des-poeles-a-bois-modernes-des-capteurs-montrent-ce-qui-se-passe-vraiment-dans-.webp",
+      "date": "2026-12-06",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Même les poêles à bois les plus performants libèrent des polluants invisibles chez vous, révèle une étude britannique. Pics d'émissions, ventilation négligée, risques sous-estimés : ce que votre salon respire vraiment pourrait vous surprendre. L’article Ils croyaient réduire la p…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1796541600000",
+      "title": "Des physiciens israéliens viennent de faire rebondir la lumière sur un mur dans le temps, pas dans l’espace : « même nous, on ne s’y attendait pas »",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/06/des-physiciens-israeliens-viennent-de-faire-rebondir-la-lumiere-sur-un-mur-dans-le-temps-pas-dans-lespace-meme-nous-on-ne-sy-attendait-pas/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Des-physiciens-israeliens-viennent-de-faire-rebondir-la-lumiere-sur-un-mur-dans-le-temps-pas-dans-lespace-meme-nous.webp",
+      "date": "2026-12-06",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation"
+      ],
+      "summary": "Un éclair de 8 femtosecondes, un film trois fois plus fin qu'un cheveu, et 70 ans de théorie enfin vérifiés : la lumière a rebroussé chemin en laboratoire. Un exploit qui ouvre la voie à des lasers inédits. L’article Des physiciens israéliens viennent de faire rebondir la lumière…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1796531900000",
       "title": "Thermo-sur-Seine : moins de gaz, mais combien de CO₂ en moins ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2310,7 +2460,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1796524459000",
+      "id": "lenergeek-rss-3-1796524459000",
       "title": "EPR2 de Penly : ce que l’avis de Bruxelles sur les rejets radioactifs ne dit pas",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2334,7 +2484,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1796539046000",
+      "id": "le-commerce-du-bois-sitemap-0-1796582255000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2360,7 +2510,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1796539046000",
+      "id": "le-commerce-du-bois-sitemap-1-1796582255000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2386,7 +2536,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1796539046000",
+      "id": "le-commerce-du-bois-sitemap-2-1796582255000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2410,6 +2560,58 @@
       "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-0-1796573534000",
+      "title": "Katelle Le Guillou – Inextinguible exigence",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/katelle-le-guillou-inextinguible-exigence/",
+      "image": null,
+      "date": "2026-12-06",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "Juriste de formation devenue bâtisseuse, Katelle Le Guillou a fait – presque – toute sa carrière dans l’univers d’Action logement et du logement social et revendique un parcours guidé par la curiosité intellectuelle, l’envie de comprendre et d’être au service d’un projet porteur …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-1-1796572107000",
+      "title": "Eau de Paris achève des travaux d’envergure sur l’aqueduc de l’Avre",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/eau-de-paris-acheve-des-travaux-denvergure-sur-laqueduc-de-lavre/",
+      "image": null,
+      "date": "2026-12-06",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Eau de Paris vient de finaliser des travaux d’ampleur sur le siphon de l’Arche, ouvrage de l’aqueduc de l’Avre situé à Vert-en-Drouais (Eure-et-Loir). Dans ce cadre, la régie publique a mis en œuvre la technique du \"chemisage\", inédite pour un chantier de cette ampleur, permettan…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "batiweb-rss-0-1796457600000",
@@ -2537,7 +2739,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-0-1796450400000",
+      "id": "vert-rss-1-1796450400000",
       "title": "«C’est la course à l’or blanc» : dans les Hautes-Alpes, Serre-Chevalier poursuit l’installation de canons à neige, malgré un avis défavorable",
       "source": "Vert",
       "sourceId": "vert",
@@ -2588,7 +2790,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1796479800000",
+      "id": "enerzine-rss-6-1796479800000",
       "title": "TSMC en Arizona : comment 100 milliards déjà promis ont gonflé le compteur de Donald Trump",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2613,7 +2815,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1796476628000",
+      "id": "enerzine-rss-7-1796476628000",
       "title": "PS5 Slim reconditionnée à 499 dollars : pourquoi Sony mise sur la seconde main avant Noël",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2638,7 +2840,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1796472900000",
+      "id": "enerzine-rss-8-1796472900000",
       "title": "Cartes de stationnement handicapé, l’ancienne version expire le 31 décembre 2026",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2664,7 +2866,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1796464200000",
+      "id": "enerzine-rss-9-1796464200000",
       "title": "Vitamine D et sommeil : 23 minutes de moins chez les carencés",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2688,57 +2890,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-8-1796451000000",
-      "title": "Des mondes cachés dans l’océan profond",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/des-mondes-caches-dans-locean-profond/201720-2026-12",
-      "image": null,
-      "date": "2026-12-05",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR"
-      ],
-      "summary": "Un minuscule foyer dans les grands fonds Les nodules polymétalliques sont des masses sombres de la taille d’un poing, composées d’oxydes de fer et de manganèse, qui croissent extrêmement lentement sur des millions d’années – souvent de quelques millimètres seulement par million d…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1796447400000",
-      "title": "NGE construira deux bâtiments au technicentre SNCF",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/nge-construira-deux-batiments-au-technicentre-sncf/201652-2026-12",
-      "image": null,
-      "date": "2026-12-05",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "RE2020",
-        "Économie du bâtiment"
-      ],
-      "summary": "NGE Bâtiment, mandataire d’un groupement, construit au technicentre SNCF de Saint-Pierre-des-Corps deux infrastructures destinées à la maintenance des trains Transilien, avec une livraison prévue début 2028. Le communiqué est daté du 1er décembre 2026 et localisé à Saint-Pierre-d…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-2-1796502755000",
+      "id": "lenergeek-rss-4-1796502755000",
       "title": "Kérosène de synthèse : 2,1 milliards d’euros pour rapprocher le prix des producteurs et celui des acheteurs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2763,7 +2915,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1796480520000",
+      "id": "lenergeek-rss-5-1796480520000",
       "title": "Terres rares : stratégies françaises face à la dépendance",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2788,7 +2940,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1796463346000",
+      "id": "lenergeek-rss-6-1796463346000",
       "title": "Guyane : 10 millions d’euros pour l’incinérateur de Macouria, et après ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2814,7 +2966,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1796456034000",
+      "id": "lenergeek-rss-7-1796456034000",
       "title": "Solaire : pourquoi Amarenco réunit 147 centrales dans un seul financement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2838,7 +2990,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1796455200000",
+      "id": "lenergeek-rss-8-1796455200000",
       "title": "Deux randonneurs tombent sur une canette rouillée en forêt : à l’intérieur, près de 600 pièces d’or estimées à 330 000 $",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2862,7 +3014,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1796453581000",
+      "id": "lenergeek-rss-9-1796453581000",
       "title": "Recharge électrique : Paris suspend sept projets de stations souterraines Belib’",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2887,7 +3039,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1796453400000",
+      "id": "lenergeek-rss-10-1796453400000",
       "title": "Cristian, 46 ans, agriculteur : il refuse de céder son terrain à 700 000 euros après l’avoir acquis pour seulement 38 000 euros",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2913,7 +3065,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1796451645000",
+      "id": "lenergeek-rss-11-1796451645000",
       "title": "Explosion sur un site nucléaire en Russie, ce que l’on sait de Sarov, cette ville ultrasecrète disparue sous l’URSS",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4052,7 +4204,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-1-1796379352000",
+      "id": "vert-rss-2-1796379352000",
       "title": "Marine Le Pen, David Lisnard et Bruno Retailleau… Ces candidats à la présidentielle qui veulent en finir avec le principe de précaution",
       "source": "Vert",
       "sourceId": "vert",
@@ -4077,7 +4229,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-2-1796377938000",
+      "id": "vert-rss-3-1796377938000",
       "title": "Longtemps en danger d’extinction, le rorqual boréal refait surface",
       "source": "Vert",
       "sourceId": "vert",
@@ -4102,7 +4254,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-3-1796360400000",
+      "id": "vert-rss-4-1796360400000",
       "title": "«Je n’ai jamais pu me résoudre à voir ces terres disparaître» : à Nîmes, le combat victorieux d’un paysan face à la bétonisation",
       "source": "Vert",
       "sourceId": "vert",
@@ -4510,7 +4662,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1796423804000",
+      "id": "lenergeek-rss-12-1796423804000",
       "title": "Stockage électrique : la Grande-Bretagne vise 137 GWh, mais les projets restent à construire",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4536,7 +4688,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1796404978000",
+      "id": "lenergeek-rss-13-1796404978000",
       "title": "Sur LCI, François Hollande défend le nucléaire, les renouvelables et l’électrification des usages",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4560,7 +4712,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1796400000000",
+      "id": "lenergeek-rss-14-1796400000000",
       "title": "Salaires dans l’énergie : « Depuis dix ans, la valeur de la grille des rémunérations a perdu 12,2 % », déplore Laurent Koessler, CFE Énergies",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4585,7 +4737,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1796397980000",
+      "id": "lenergeek-rss-15-1796397980000",
       "title": "Sur BFMTV, Édouard Philippe défend des centres de données plus petits et plus dispersés",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4610,7 +4762,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1796394706000",
+      "id": "lenergeek-rss-16-1796394706000",
       "title": "Fonds chaleur : l’ADEME vise une réouverture en janvier, que faire des dossiers en attente ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4634,7 +4786,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1796389200000",
+      "id": "lenergeek-rss-17-1796389200000",
       "title": "Transition énergétique : les milliardaires comptent sur les États pour financer les grandes ruptures technologiques",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4659,7 +4811,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1796380525000",
+      "id": "lenergeek-rss-18-1796380525000",
       "title": "Photovoltaïque : quels producteurs doivent transmettre leurs comptes à la CRE d’ici le 11 janvier ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4684,7 +4836,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1796380116000",
+      "id": "lenergeek-rss-19-1796380116000",
       "title": "Mégafusion Tesla-SpaceX : enjeux énergétiques majeurs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4708,7 +4860,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1796368819000",
+      "id": "lenergeek-rss-20-1796368819000",
       "title": "En 1976, il acquiert 1 150 cassettes à la NASA pour 185 euros, 32 ans après, trois d’entre elles dépassent 1,6 million d’euros",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4733,7 +4885,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1796367019000",
+      "id": "lenergeek-rss-21-1796367019000",
       "title": "Il y a 2 500 ans, quelqu’un a caché 20 lingots de fer dans une forêt allemande, les chercheurs pensent maintenant qu’ils pourraient être originaires de Lorraine",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4758,7 +4910,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1796365258000",
+      "id": "lenergeek-rss-22-1796365258000",
       "title": "Un pétrolier chargé de diesel russe quitte la côte américaine après trois semaines à la dérive",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4782,7 +4934,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1796353245000",
+      "id": "lenergeek-rss-23-1796353245000",
       "title": "Prix des panneaux solaires au Québec : ce que les fourchettes ne disent jamais",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4807,7 +4959,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-0-1796378879000",
+      "id": "le-journal-du-grand-paris-rss-2-1796378879000",
       "title": "Les marchés du Grand Paris – Stade de France : l’État muscle son pilotage pour la nouvelle concession de 30 ans",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -4832,7 +4984,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-1-1796350221000",
+      "id": "le-journal-du-grand-paris-rss-3-1796350221000",
       "title": "Loi logement : l’Amif appelle les parlementaires à trouver rapidement un compromis",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6249,7 +6401,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-4-1796317454000",
+      "id": "vert-rss-5-1796317454000",
       "title": "«Elle préfigure l’avenir» : 2026 sera l’année la plus chaude jamais mesurée en France",
       "source": "Vert",
       "sourceId": "vert",
@@ -6275,7 +6427,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-5-1796294176000",
+      "id": "vert-rss-6-1796294176000",
       "title": "Exploiter des forêts sans les raser, tout en préservant la biodiversité : dans l’Aisne, ils ont fait ce pari",
       "source": "Vert",
       "sourceId": "vert",
@@ -6555,57 +6707,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1796337535000",
-      "title": "Sans nouveaux EPR, comment passer les pointes d’hiver ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/03/lfi-nucleaire-epr2-pointe-hivernale-reseau-electrique/",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "La France insoumise propose d’arrêter le programme EPR2 et de fermer progressivement les réacteurs existants. Pour évaluer ce calendrier, il faut regarder la puissance disponible lors d’une soirée froide, pas seulement l’électricité produite sur l’année. L’article Sans nouveaux E…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1796337522000",
-      "title": "Malaisie : deux nouveaux champs gaziers pour alimenter une usine de GNL déjà en service",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/03/malaisie-teja-pepulut-gaz-sk408-2029/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/a7a8666a-port-gnl-bintulu-sarawak-malaisie-1600x1066-1.jpg",
-      "date": "2026-12-03",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Carbone",
-        "Eau"
-      ],
-      "summary": "TotalEnergies a annoncé le 3 décembre 2026 le développement de Teja et Pepulut, au large du Sarawak. Attendue en 2029, leur production doit alimenter le complexe de liquéfaction de Bintulu, sans qu'une nouvelle capacité d'exportation soit annoncée. L’article Malaisie : deux nouve…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "bois-com-sitemap-87-1796282820000",
       "title": "foret et avalanche le role protecteur des arbres en montagne",
       "source": "Bois.com",
@@ -6632,7 +6733,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-2-1796335977000",
+      "id": "le-journal-du-grand-paris-rss-4-1796335977000",
       "title": "L’essentiel de la semaine du 30 novembre en quelques clics",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6658,7 +6759,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-3-1796314685000",
+      "id": "le-journal-du-grand-paris-rss-5-1796314685000",
       "title": "Le Fonds pour Paris veut élargir son intervention et s’ouvrir à de nouveaux mécènes",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6683,7 +6784,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-4-1796296998000",
+      "id": "le-journal-du-grand-paris-rss-6-1796296998000",
       "title": "Centre sportif Suzanne-Liébrard : un espace multisport écologique",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6709,7 +6810,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-5-1796294822000",
+      "id": "le-journal-du-grand-paris-rss-7-1796294822000",
       "title": "Un tarif unique pour les trains entre l’Île-de-France et les Hauts-de-France",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6733,7 +6834,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-6-1796271026000",
+      "id": "le-journal-du-grand-paris-rss-8-1796271026000",
       "title": "Thierry Lajoie prend la présidence d’Amor Urbis",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6759,7 +6860,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-7-1796270207000",
+      "id": "le-journal-du-grand-paris-rss-9-1796270207000",
       "title": "Loi Jeanbrun : la CMP échoue, une nouvelle lecture après le vote du budget",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -7900,7 +8001,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-6-1796231046000",
+      "id": "vert-rss-7-1796231046000",
       "title": "La neutralité carbone en 2050, c’est encore possible, selon deux rapports d’experts : avec ou sans nucléaire",
       "source": "Vert",
       "sourceId": "vert",
@@ -7926,7 +8027,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-7-1796214784000",
+      "id": "vert-rss-8-1796214784000",
       "title": "Notre projet pour mettre l’écologie à la une en 2027",
       "source": "Vert",
       "sourceId": "vert",
@@ -7951,7 +8052,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-8-1796208425000",
+      "id": "vert-rss-9-1796208425000",
       "title": "«On ne peut pas laisser la désinformation passer» : un outil participatif face aux fake news pendant la présidentielle",
       "source": "Vert",
       "sourceId": "vert",
@@ -8050,56 +8151,6 @@
       "summary": "Publication détectée dans le sitemap de Bois.com. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-8-1796236225000",
-      "title": "À Boulogne-Billancourt, la livraison de D5 marque l’achèvement du quartier du Trapèze",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/a-boulogne-billancourt-la-livraison-de-d5-marque-lachevement-du-quartier-du-trapeze/",
-      "image": null,
-      "date": "2026-12-02",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "La livraison, en novembre 2026, du programme D5, réalisé en co-promotion par BNP Paribas immobilier promotion et Eiffage immobilier sur les bords de Seine à Boulogne-Billancourt, juste en face de la pointe amont de l'île Seguin, marque l'aboutissement de la reconversion des terra…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-9-1796212686000",
-      "title": "Transformer les intentions en réalisations : le modèle coopératif",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/transformer-les-intentions-en-realisations-le-modele-cooperatif/",
-      "image": null,
-      "date": "2026-12-02",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier"
-      ],
-      "summary": "Une tribune de François de Laportalière, Président du Directoire de la Caisse d'Epargne Ile-de-France Une tribune de François de Laportalière, Président du Directoire de la Caisse d'Epargne Ile-de-France Transformer les intentions en réalisations : le modèle coopératif",
-      "premiumSummary": "",
-      "collectMethod": "rss"
     },
     {
       "id": "acteurs-publics-sitemap-19-1796220960000",
@@ -9130,31 +9181,6 @@
         "Eau"
       ],
       "summary": "Combien de lycées ont besoin d'être rénovés ? Alors que les moyens sont loin d'être suffisants, l'écart est énorme entre la liste de 200 établissements « prioritaires » fournie par le gouvernement et les demandes de leurs usagers. Début octobre, lors d'une conférence de presse, l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "vert-rss-9-1796143001000",
-      "title": "Guerre en Ukraine, climat… Ce que contient l’accord entre Les Écologistes et La France insoumise pour la présidentielle",
-      "source": "Vert",
-      "sourceId": "vert",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://vert.eco/politique/guerre-en-ukraine-climat-ce-que-contient-laccord-entre-les-ecologistes-et-la-france-insoumise-pour-la-presidentielle/",
-      "image": null,
-      "date": "2026-12-01",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Écologie",
-        "Climat",
-        "Politiques publiques",
-        "RE2020"
-      ],
-      "summary": "Les deux partis ont topé sur un projet commun autour de la candidature de Jean-Luc Mélenchon, qu’ils défendront ensemble lors des élections présidentielle et législatives de 2027, à condition que cet accord soit ratifié par les adhérent·es des Écologistes. Les deux partis ont top…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -19972,29 +19998,6 @@
         "Biosourcé"
       ],
       "summary": "Publication détectée dans le sitemap de Bois.com. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "oreo-bretagne-sitemap-49-1791590626000",
-      "title": "bretagne marees records europe",
-      "source": "OREO Bretagne",
-      "sourceId": "oreo-bretagne",
-      "sourceType": "Observatoire environnement",
-      "region": "Bretagne",
-      "url": "https://bretagne-environnement.fr/article/bretagne-marees-records-europe",
-      "image": null,
-      "date": "2026-10-10",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Énergie",
-        "Climat",
-        "Environnement"
-      ],
-      "summary": "Publication détectée dans le sitemap de OREO Bretagne. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
