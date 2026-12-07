@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:37:47.811Z",
+  "generatedAt": "2026-12-07T01:48:56.152Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,84 @@
   ],
   "articles": [
     {
+      "id": "le-commerce-du-bois-sitemap-0-1796608122000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-07",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1796608122000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-07",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1796608122000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-07",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "oreo-bretagne-sitemap-49-1796518821000",
       "title": "bretagne marees records europe",
       "source": "OREO Bretagne",
@@ -2383,7 +2461,58 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1796543400000",
+      "id": "lenergeek-rss-0-1796589730000",
+      "title": "Tempo : le 7 décembre, 20 kWh à 14,59 euros ou à 3,23 euros selon l’heure",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/06/tempo-jour-rouge-7-decembre-2026-prix-heures-creuses/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/398681dc-lave-linge-buanderie-consommation-electricite-1600x1066-1.jpg",
+      "date": "2026-12-06",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation",
+        "Réemploi"
+      ],
+      "summary": "Le lundi 7 décembre 2026 sera un jour rouge pour les abonnés à une offre Tempo. Avec le Tarif Bleu d’EDF, le prix du kilowattheure sera plus de quatre fois supérieur entre 6 h et 22 h à celui des heures creuses qui suivront. L’article Tempo : le 7 décembre, 20 kWh à 14,59 euros o…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1796581559000",
+      "title": "MaPrimeRénov’ et éco-PTZ : ce que changerait le prêt défendu par Edwige Diaz",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/06/maprimerenov-eco-ptz-100-renov-edwige-diaz-franceinfo-6-decembre-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Edwige-Diaz-photo-darchive-de-Sud-Radio.jpg",
+      "date": "2026-12-06",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Rénovation"
+      ],
+      "summary": "Sur franceinfo, Edwige Diaz a défendu le prêt à taux zéro « 100 % Rénov’ ». L’EnerGeek compare ce projet du RN avec l’éco-PTZ et MaPrimeRénov’. L’article MaPrimeRénov’ et éco-PTZ : ce que changerait le prêt défendu par Edwige Diaz est apparu en premier sur L'EnerGeek. Sur francei…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1796543400000",
       "title": "Ils croyaient réduire la pollution avec des poêles à bois modernes, des capteurs montrent ce qui se passe vraiment dans leur salon",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2409,7 +2538,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1796541600000",
+      "id": "lenergeek-rss-3-1796541600000",
       "title": "Des physiciens israéliens viennent de faire rebondir la lumière sur un mur dans le temps, pas dans l’espace : « même nous, on ne s’y attendait pas »",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2434,7 +2563,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1796531900000",
+      "id": "lenergeek-rss-4-1796531900000",
       "title": "Thermo-sur-Seine : moins de gaz, mais combien de CO₂ en moins ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2460,7 +2589,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1796524459000",
+      "id": "lenergeek-rss-5-1796524459000",
       "title": "EPR2 de Penly : ce que l’avis de Bruxelles sur les rejets radioactifs ne dit pas",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2482,84 +2611,6 @@
       "summary": "La Commission européenne a rendu le 1er décembre 2026 son avis sur les rejets radioactifs des deux futurs EPR2 de Penly. Rassurant sur les conséquences transfrontalières étudiées, cet avis ne vaut pas autorisation de mise en service. L’article EPR2 de Penly : ce que l’avis de Bru…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1796582255000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-06",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1796582255000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-06",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1796582255000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-06",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "le-journal-du-grand-paris-rss-0-1796573534000",
@@ -2890,7 +2941,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1796502755000",
+      "id": "lenergeek-rss-6-1796502755000",
       "title": "Kérosène de synthèse : 2,1 milliards d’euros pour rapprocher le prix des producteurs et celui des acheteurs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2915,7 +2966,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1796480520000",
+      "id": "lenergeek-rss-7-1796480520000",
       "title": "Terres rares : stratégies françaises face à la dépendance",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2940,7 +2991,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1796463346000",
+      "id": "lenergeek-rss-8-1796463346000",
       "title": "Guyane : 10 millions d’euros pour l’incinérateur de Macouria, et après ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2966,7 +3017,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1796456034000",
+      "id": "lenergeek-rss-9-1796456034000",
       "title": "Solaire : pourquoi Amarenco réunit 147 centrales dans un seul financement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2990,7 +3041,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1796455200000",
+      "id": "lenergeek-rss-10-1796455200000",
       "title": "Deux randonneurs tombent sur une canette rouillée en forêt : à l’intérieur, près de 600 pièces d’or estimées à 330 000 $",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3014,7 +3065,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1796453581000",
+      "id": "lenergeek-rss-11-1796453581000",
       "title": "Recharge électrique : Paris suspend sept projets de stations souterraines Belib’",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3039,7 +3090,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1796453400000",
+      "id": "lenergeek-rss-12-1796453400000",
       "title": "Cristian, 46 ans, agriculteur : il refuse de céder son terrain à 700 000 euros après l’avoir acquis pour seulement 38 000 euros",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3065,7 +3116,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1796451645000",
+      "id": "lenergeek-rss-13-1796451645000",
       "title": "Explosion sur un site nucléaire en Russie, ce que l’on sait de Sarov, cette ville ultrasecrète disparue sous l’URSS",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4662,7 +4713,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1796423804000",
+      "id": "lenergeek-rss-14-1796423804000",
       "title": "Stockage électrique : la Grande-Bretagne vise 137 GWh, mais les projets restent à construire",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4688,7 +4739,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1796404978000",
+      "id": "lenergeek-rss-15-1796404978000",
       "title": "Sur LCI, François Hollande défend le nucléaire, les renouvelables et l’électrification des usages",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4712,7 +4763,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1796400000000",
+      "id": "lenergeek-rss-16-1796400000000",
       "title": "Salaires dans l’énergie : « Depuis dix ans, la valeur de la grille des rémunérations a perdu 12,2 % », déplore Laurent Koessler, CFE Énergies",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4737,7 +4788,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1796397980000",
+      "id": "lenergeek-rss-17-1796397980000",
       "title": "Sur BFMTV, Édouard Philippe défend des centres de données plus petits et plus dispersés",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4762,7 +4813,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1796394706000",
+      "id": "lenergeek-rss-18-1796394706000",
       "title": "Fonds chaleur : l’ADEME vise une réouverture en janvier, que faire des dossiers en attente ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4786,7 +4837,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1796389200000",
+      "id": "lenergeek-rss-19-1796389200000",
       "title": "Transition énergétique : les milliardaires comptent sur les États pour financer les grandes ruptures technologiques",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4811,7 +4862,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1796380525000",
+      "id": "lenergeek-rss-20-1796380525000",
       "title": "Photovoltaïque : quels producteurs doivent transmettre leurs comptes à la CRE d’ici le 11 janvier ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4836,7 +4887,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1796380116000",
+      "id": "lenergeek-rss-21-1796380116000",
       "title": "Mégafusion Tesla-SpaceX : enjeux énergétiques majeurs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4860,7 +4911,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1796368819000",
+      "id": "lenergeek-rss-22-1796368819000",
       "title": "En 1976, il acquiert 1 150 cassettes à la NASA pour 185 euros, 32 ans après, trois d’entre elles dépassent 1,6 million d’euros",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4885,7 +4936,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1796367019000",
+      "id": "lenergeek-rss-23-1796367019000",
       "title": "Il y a 2 500 ans, quelqu’un a caché 20 lingots de fer dans une forêt allemande, les chercheurs pensent maintenant qu’ils pourraient être originaires de Lorraine",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4906,55 +4957,6 @@
         "Réglementation"
       ],
       "summary": "Vingt lingots de fer enfouis depuis 2 500 ans, jamais récupérés. Offrande rituelle ou cachette oubliée ? Une technique inédite d'analyse isotopique relance l'enquête et bouscule ce que l'on croyait savoir sur le commerce celte. L’article Il y a 2 500 ans, quelqu’un a caché 20 lin…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1796365258000",
-      "title": "Un pétrolier chargé de diesel russe quitte la côte américaine après trois semaines à la dérive",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/04/un-petrolier-charge-de-diesel-russe-quitte-la-cote-americaine-apres-trois-semaines-a-la-derive/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Un-petrolier-charge-de-diesel-russe-quitte-la-cote-americaine-apres-trois-semaines-a-la-derive.webp",
-      "date": "2026-12-04",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "Quatre pétroliers, zéro livraison. Trois semaines à dériver au large des États-Unis avant de rebrousser chemin vers le Brésil ou l'Égypte. L'accord Poutine-Trump sur le diesel russe tourne au fiasco juridique et diplomatique. L’article Un pétrolier chargé de diesel russe quitte l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1796353245000",
-      "title": "Prix des panneaux solaires au Québec : ce que les fourchettes ne disent jamais",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/04/prix-des-panneaux-solaires-au-quebec-ce-que-les-fourchettes-ne-disent-jamais/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/0f1ebbb4dcfb14aeef67a81fe032316c_html_b15e0dc0-1.jpg",
-      "date": "2026-12-04",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "Demandez trois soumissions pour le même toit et vous obtiendrez trois montants séparés par plusieurs milliers de dollars. Le prix des panneaux solaires au Québec se situe généralement entre 2 ... L’article Prix des panneaux solaires au Québec : ce que les fourchettes ne disent ja…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -8443,52 +8445,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "cstb-sitemap-59-1796125454000",
-      "title": "transition energetique parc tertiaire",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/transition-energetique-parc-tertiaire",
-      "image": null,
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "cstb-sitemap-62-1796125454000",
-      "title": "safe plateforme essais assainissement europe",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/safe-plateforme-essais-assainissement-europe",
-      "image": null,
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "ordre-des-architectes-cnoa-rss-0-1796117894000",
       "title": "ARCHINORMAND #2 : l’itinérance débute au Pavillon de Caen",
       "source": "Ordre des Architectes — CNOA",
@@ -10772,29 +10728,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "cstb-sitemap-67-1795704667000",
-      "title": "rapport activite 2025 cstb",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/centre-ressources/toutes-nos-ressources/rapport-activite-2025-cstb",
-      "image": null,
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "ordre-des-architectes-cnoa-rss-2-1795682749000",
       "title": "Convention NIR 2026 : huit régions réunies pour réfléchir à l’avenir de l’Ordre",
       "source": "Ordre des Architectes — CNOA",
@@ -11838,52 +11771,6 @@
       "summary": "Salon des maires 2026 : la CAPEB réaffirme son soutien aux collectivités et valorise sur le Salon l’engagement commun des artisans et des élus locaux au service des territoires",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "cstb-sitemap-52-1795535799000",
-      "title": "nouvelle direction sante ambiances mobilites",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/nouvelle-direction-sante-ambiances-mobilites",
-      "image": null,
-      "date": "2026-11-24",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "cstb-sitemap-60-1795535799000",
-      "title": "developper reparation durable batiment",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/developper-reparation-durable-batiment",
-      "image": null,
-      "date": "2026-11-24",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ordre-des-architectes-cnoa-rss-3-1795512864000",
@@ -22864,30 +22751,6 @@
       "summary": "Paris, le 2 septembre 2026 – La reprise de l’activité se fait toujours attendre dans l’artisanat du bâtiment. Au deuxième trimestre 2026, l’activité recule de 1,5 % sur un an, enregistrant ainsi un 13e trimestre consécutif de baisse. Paris, le 2 septembre 2026 – La reprise de l’a…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "cstb-sitemap-61-1788446713000",
-      "title": "renforcer securite eau potable",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/renforcer-securite-eau-potable",
-      "image": null,
-      "date": "2026-09-03",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction",
-        "Eau"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "oreo-bretagne-sitemap-59-1788341283000",
