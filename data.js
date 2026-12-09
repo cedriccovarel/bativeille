@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-08T21:50:32.517Z",
+  "generatedAt": "2026-12-09T10:26:48.454Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,1055 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "batiweb-rss-0-1796799600000",
+      "title": "REDLIGHT EXPRESS® : enduit de rebouchage et lissage en cartouche",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/publi-redactionnels/redlight-express-enduit-rebouchage-lissage-cartouche-49728",
+      "image": "https://img.batiweb.com/repo-images/publi/49728/thumbnail-6b16801f549bd-1796637001.jpg",
+      "date": "2026-12-09",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation"
+      ],
+      "summary": "Découvrez REDLIGHT EXPRESS® de TOUPRET, l'enduit allégé de rebouchage et de lissage en cartouche de 310 ml, conçu pour réaliser des reprises localisées avec précision et rapidité. Découvrez REDLIGHT EXPRESS® de TOUPRET, l'enduit allégé de rebouchage et de lissage en cartouche de …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-1-1796774700000",
+      "title": "BEYOND COMPONENTS s'étend à la France avec REVEGO",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/publi-redactionnels/beyond-components-france-revego-developpement-49746",
+      "image": "https://img.batiweb.com/repo-images/publi/49746/blum-12-10-une.jpg",
+      "date": "2026-12-09",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Eau"
+      ],
+      "summary": "Blum rend les fabricants de meubles encore plus efficaces grâce à son nouveau service : REVEGO prédécoupé et préassemblé. Blum rend les fabricants de meubles encore plus efficaces grâce à son nouveau service : REVEGO prédécoupé et préassemblé. BEYOND COMPONENTS s'étend à la Franc…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "ordre-des-architectes-cnoa-rss-0-1796805416000",
+      "title": "Entre les murs : le constat de commissaire de justice, un allié pour les architectes",
+      "source": "Ordre des Architectes — CNOA",
+      "sourceId": "ordre-des-architectes-cnoa",
+      "sourceType": "Ordre professionnel",
+      "region": "National",
+      "url": "https://www.architectes.org/actualites/entre-les-murs-le-constat-de-commissaire-de-justice-un-allie-pour-les-architectes-141326",
+      "image": "https://www.architectes.org/sites/cnoa/files/styles/large/public/2026-12/WhatsApp%20Image%202026-11-20%20at%2011.31.262.jpeg?itok=6pYnd8OL",
+      "date": "2026-12-09",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Architecture",
+        "Profession",
+        "Réglementation",
+        "RE2020",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Entre les murs : le constat de commissaire de justice, un allié pour les architectes Maxence NORMANDIE mer 09/12/2026 - 09:36 Un outil pour anticiper les risques et protéger les projets Dans le secteur de la construction, certaines situations peuvent rapidement devenir sources de…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "auat-toulouse-rss-0-1796802747000",
+      "title": "Urbanisme vs habitabilité ?",
+      "source": "AUAT Toulouse",
+      "sourceId": "auat-toulouse",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Occitanie",
+      "url": "https://www.aua-toulouse.org/urbanisme-vs-habitabilite/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Toulouse",
+        "Urbanisme",
+        "Habitat"
+      ],
+      "summary": "L’article Urbanisme vs habitabilité ? est apparu en premier sur AUAT. L’article Urbanisme vs habitabilité ? est apparu en premier sur AUAT . Urbanisme vs habitabilité ?",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "auat-toulouse-rss-1-1796802705000",
+      "title": "Pourquoi RTE appelle à électrifier rapidement les transports, le logement et l’industrie",
+      "source": "AUAT Toulouse",
+      "sourceId": "auat-toulouse",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Occitanie",
+      "url": "https://www.aua-toulouse.org/pourquoi-rte-appelle-a-electrifier-rapidement-les-transports-le-logement-et-lindustrie/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Toulouse",
+        "Urbanisme",
+        "Habitat",
+        "Bâtiment"
+      ],
+      "summary": "L’article Pourquoi RTE appelle à électrifier rapidement les transports, le logement et l’industrie est apparu en premier sur AUAT. L’article Pourquoi RTE appelle à électrifier rapidement les transports, le logement et l&rsquo;industrie est apparu en premier sur AUAT . Pourquoi RT…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "acpresse-rss-0-1796795100000",
+      "title": "Fairmat acquiert Bonna Sabla",
+      "source": "ACPresse",
+      "sourceId": "acpresse",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.acpresse.fr/fairmat-acquiert-bonna-sabla/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Béton",
+        "Matériaux",
+        "Technique",
+        "Réglementation",
+        "Carbone"
+      ],
+      "summary": "Spécialiste dans le recyclage de déchets composites de carbone, le Nantais Fairmat reprend l'industriel du béton Bonna Sabla. The post Fairmat acquiert Bonna Sabla appeared first on ACPresse. Spécialiste dans le recyclage de déchets composites de carbone, le Nantais Fairmat repre…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "novethic-rss-0-1796796000000",
+      "title": "Decathlon : 249 controverses en dix ans, le prix d'une croissance record",
+      "source": "Novethic",
+      "sourceId": "novethic",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.novethic.fr/finance-durable/tendances-de-marche/decathlon-249-controverses-en-dix-ans-le-prix-dune-croissance-record",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "ESG",
+        "Finance durable",
+        "Climat",
+        "Réglementation"
+      ],
+      "summary": "Decathlon ne quitte pas le palmarès des entreprises préférées des Français, elle se hissait encore cette année à la troisième place du podium de l’étude annuelle réalisée par EY sur les groupes de distribution. Mais derrière l’engouement du public pour cette filiale du groupe Mul…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-0-1796803200000",
+      "title": "En Pays de la Loire, la Région supprime les financements des réseaux de l’ESS : Les Ecossolies en première ligne",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/en-pays-de-la-loire-la-region-supprime-les-financements-des-reseaux-de-less-les-ecossolies-en-premiere-ligne/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Après la culture et le monde associatif, la Région Pays de la Loire s’attaque aux structures qui accompagnent et représentent l’économie sociale et solidaire. À Nantes, le réseau des Ecossolies dénonce la suppression de son financement régional à partir de 2027. La Chambre région…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "reporterre-rss-0-1796805761000",
+      "title": "« C'est de la provocation » : Macron veut construire ses EPR2 là où l'État a tué le militant antinucléaire Vital Michalon",
+      "source": "Reporterre",
+      "sourceId": "reporterre",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://reporterre.net/C-est-de-la-provocation-Macron-veut-construire-ses-EPR2-la-ou-l-Etat-a-tue-Vital-Michalon",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/nuclear-e40fb.jpg?1796805847",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Écologie",
+        "Environnement",
+        "Climat",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "Macron a annoncé vouloir construire une nouvelle paire d'EPR2 à Creys-Malville, l'endroit même où le militant écologiste Vital Michalon a été tué en 1977 par les forces de l'État lors d'une manifestation antinucléaire. Un symbole fort qui révolte les opposants. « Réinstaller un E…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "reporterre-rss-1-1796796300000",
+      "title": "« Je dois à tout prix rebondir » : après neuf mois de sécheresse, les agriculteurs martiniquais à bout",
+      "source": "Reporterre",
+      "sourceId": "reporterre",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://reporterre.net/Je-dois-a-tout-prix-rebondir-apres-neuf-mois-de-secheresse-les-agriculteurs-martiniquais",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/1000314654-2fef4.jpg?1796796303",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Écologie",
+        "Environnement",
+        "Climat",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Le phénomène climatique El Niño en provenance du Pacifique frappe le département, placé en alerte sécheresse depuis le mois de juin. Une situation qui met l'ensemble des filières agricoles de l'île dans la détresse. Cela fait une semaine qu'il pleut enfin. (…) Lire la suite - Rep…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "reporterre-rss-2-1796796000000",
+      "title": "« Mettre le feu à l'Élysée » : à 22 ans, le militant écologiste Ritchy Thibault en procès pour ses mots contre l'État",
+      "source": "Reporterre",
+      "sourceId": "reporterre",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://reporterre.net/Mettre-le-feu-a-l-Elysee-a-22-ans-le-militant-ecologiste-Ritchy-Thibault-en-proces-pour",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/13112026_nmn_6458_portrait_ritchythibault__c_nnoman-5faae.jpg?1796796001",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Écologie",
+        "Environnement",
+        "Climat"
+      ],
+      "summary": "Le militant écologiste Ritchy Thibault comparaît le 9 décembre pour avoir appelé à « mettre le feu à l'Élysée » en marge d'un rassemblement lycéen. Après un mois en détention provisoire, il voit ses convictions politiques « renforcées » et continue à dénoncer la répression de l'É…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "vert-rss-0-1796811249000",
+      "title": "«Trop chaud ! Le combat des Aînées pour le climat» : le docu qui retrace la bataille judiciaire historique de retraitées suisses",
+      "source": "Vert",
+      "sourceId": "vert",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://vert.eco/culture/trop-chaud-le-combat-des-ainees-pour-le-climat-le-docu-qui-retrace-la-bataille-judiciaire-historique-de-retraitees-suisses/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Écologie",
+        "Climat",
+        "Politiques publiques"
+      ],
+      "summary": "Dans son documentaire, en salles ce mercredi, le réalisateur Benjamin Weiss raconte le long parcours judiciaire de retraitées suisses qui ont attaqué leur gouvernement pour «inaction climatique». Un récit inspirant. Dans son documentaire, en salles ce mercredi, le réalisateur Ben…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "vert-rss-1-1796809775000",
+      "title": "Notre sélection des cadeaux de l’empire Bolloré à ne pas mettre sous le sapin",
+      "source": "Vert",
+      "sourceId": "vert",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://vert.eco/chaleurs-actuelles/notre-selection-des-cadeaux-de-lempire-bollore-a-ne-pas-mettre-sous-le-sapin/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Écologie",
+        "Climat",
+        "Politiques publiques",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Faire des cadeaux de Noël, oui ; mais si possible sans verser un centime au milliardaire d’extrême droite. Parce que son empire s’étend bien au-delà de quelques médias réactionnaires, Vert vous aide à y voir plus clair. Faire des cadeaux de Noël, oui ; mais si possible sans verse…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-0-1796800035000",
+      "title": "La compatibilité SMR-datacenters reste « à démontrer » [CSF]",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/la-compatibilite-smr-datacenters-reste-a-demontrer-csf-441101/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie"
+      ],
+      "summary": "Exclusif — La séquence nucléaire se poursuit. Après les 14 projets de réacteurs EPR2 engagés par l’Etat, les six supplémentaires envisagés, la validation de la phase 2 de France 2030 pour les petits réacteurs innovants (SMR) et les premiers sites d’implantation, l’association Fra…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "pv-magazine-france-rss-0-1796810400000",
+      "title": "[En direct d’Energaïa] Raccordement gagnant avec Glint Grid",
+      "source": "PV Magazine France",
+      "sourceId": "pv-magazine-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.pv-magazine.fr/2026/12/09/en-direct-denergaia-raccordement-gagnant-avec-glint-grid/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Photovoltaïque",
+        "Autoconsommation",
+        "ENR",
+        "Eau",
+        "Énergie"
+      ],
+      "summary": "Grâce au logiciel de Glint Solar, les développeurs de projets solaires et de stockage peuvent analyser eux-mêmes les flux de puissance sur les réseaux moyenne et haute tension en France avant de déposer une demande de raccordement. Grâce au logiciel de Glint Solar, les développeu…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "pv-magazine-france-rss-1-1796808600000",
+      "title": "pv magazine France vous donne rendez-vous sur le salon Energaia qui ouvre ses portes à Montpellier",
+      "source": "PV Magazine France",
+      "sourceId": "pv-magazine-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.pv-magazine.fr/2026/12/09/pv-magazine-france-vous-donne-rendez-vous-sur-le-salon-energaia-qui-ouvre-ses-portes-a-montpellier/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Photovoltaïque",
+        "Autoconsommation",
+        "ENR",
+        "Eau"
+      ],
+      "summary": "À Montpellier, le salon Energaia réunit cette année plus de 560 exposants autour des enjeux de la transition énergétique. Cette 20e édition se tient dans un contexte marqué par les défis de l’intégration des renouvelables, du stockage et de l’évolution des réseaux. L’équipe de pv…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "pv-magazine-france-rss-2-1796806800000",
+      "title": "Avis de marchés publics dans le PV en France",
+      "source": "PV Magazine France",
+      "sourceId": "pv-magazine-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.pv-magazine.fr/2026/12/09/avis-de-marches-publics-dans-le-pv-en-france-150/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Photovoltaïque",
+        "Autoconsommation",
+        "ENR",
+        "Économie du bâtiment",
+        "Énergie"
+      ],
+      "summary": "Retrouvez chaque semaine dans pv magazine les appels d’offres publiés relatifs aux projets photovoltaïques en France. Retrouvez chaque semaine dans pv magazine les appels d’offres publiés relatifs aux projets photovoltaïques en France. Avis de marchés publics dans le PV en France",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "pv-magazine-france-rss-3-1796801400000",
+      "title": "Cinq entreprises chinoises envoient des cellules et modules PV à pérovskite en orbite pour des essais de longue durée",
+      "source": "PV Magazine France",
+      "sourceId": "pv-magazine-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.pv-magazine.fr/2026/12/09/cinq-entreprises-chinoises-envoient-des-cellules-et-modules-pv-a-perovskite-en-orbite-pour-des-essais-de-longue-duree/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Photovoltaïque",
+        "Autoconsommation",
+        "ENR",
+        "Biosourcé",
+        "Énergie"
+      ],
+      "summary": "Cinq entreprises chinoises ont envoyé des cellules et modules photovoltaïques à pérovskite en orbite terrestre basse afin d'évaluer leur résistance aux conditions spatiales sur une période d'un an. Les essais portent sur différentes architectures de cellules, des technologies d'e…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "revolution-energetique-rss-0-1796801428000",
+      "title": "Four à arc, sous-station : on a visité des chantiers d’hyper-électrification de l’industrie française",
+      "source": "Révolution Énergétique",
+      "sourceId": "revolution-energetique",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.revolution-energetique.com/actus/four-a-arc-sous-station-on-a-visite-des-chantiers-dhyper-electrification-de-lindustrie-francaise/",
+      "image": "https://cdn.revolution-energetique.com/uploads/2026/12/poste-electrique-rte-dunkerquois.jpg",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "ENR",
+        "Stockage",
+        "Réseaux",
+        "Bâtiment"
+      ],
+      "summary": "RTE a ouvert ses chantiers à Révolution Énergétique dans le Dunkerquois, premier foyer d’émissions de CO₂ de l’industrie française. Deux postes géants y sortent de […] L’article Four à arc, sous-station : on a visité des chantiers d’hyper-électrification de l’industrie française …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-0-1796803800000",
+      "title": "Un généreux financement de l’UE pour l’impression 3D innovante",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/un-genereux-financement-de-lue-pour-limpression-3d-innovante/201925-2026-12",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Économie du bâtiment"
+      ],
+      "summary": "Le professeur Bastian Rapp et le professeur Jürgen Rühe ont reçu une « Synergy Grant » du Conseil européen de la recherche (ERC). L’Union européenne (UE) financera leur projet de recherche commun « CHiC2PRINT », qui associe une technologie d’impression 3D innovante et durable à d…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-1-1796797800000",
+      "title": "Rendre les batteries lithium-ion plus rapides et plus efficaces grâce aux réseaux de graphène poreux",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/rendre-les-batteries-lithium-ion-plus-rapides-et-plus-efficaces-grace-aux-reseaux-de-graphene-poreux/200745-2026-12",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Eau"
+      ],
+      "summary": "Concevoir des batteries lithium-ion plus efficaces et plus durables constitue un défi pour les chercheurs, car l’ajout de masse supplémentaire aux batteries limite la vitesse à laquelle l’électricité et les ions lithium peuvent se déplacer. Pour surmonter ce défi, une équipe de r…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-2-1796796600000",
+      "title": "Un laser peut dessiner la supraconductivité à l’échelle nanométrique",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/un-laser-peut-dessiner-la-supraconductivite-a-lechelle-nanometrique/199843-2026-12",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Confort d’été"
+      ],
+      "summary": "Des chercheurs du Politecnico di Milano, de l’ICMAB-CSIC et de l’Université de Liège ont adapté une technique d’écriture laser directe qui leur permet de « dessiner » des propriétés supraconductrices dans un matériau. Le résultat est une nouvelle façon de programmer localement le…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-3-1796793000000",
+      "title": "La régénération du catalyseur permet une production durable d’hydrogène à partir d’ammoniac",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/la-regeneration-du-catalyseur-permet-une-production-durable-dhydrogene-a-partir-dammoniac/201681-2026-12",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR"
+      ],
+      "summary": "Des chercheurs de l’Université nationale de Singapour (NUS) ont développé une stratégie de régénération de catalyseur qui pourrait rendre la production d’hydrogène à partir d’ammoniac plus efficace et plus fiable. En s’attaquant à un problème majeur qui fait perdre aux catalyseur…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-4-1796789400000",
+      "title": "L’outil d’IA CLARA accélère le développement des bioréacteurs",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/loutil-dia-clara-accelere-le-developpement-des-bioreacteurs/201678-2026-12",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR"
+      ],
+      "summary": "Le pilotage des bioréacteurs industriels à grande échelle est l’une des tâches les plus complexes de l’industrie des procédés. Dans ces installations souvent immenses, les moindres différences de température, de pH ou de teneur en oxygène déterminent le succès ou l’échec d’un pro…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-0-1796806548000",
+      "title": "Huit nouveaux EPR2 : Marine Tondelier conteste leur financement, que reste-t-il à trancher ?",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/09/huit-epr2-financement-calendrier-marine-tondelier-lci/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Marine-Tondelier-a-une-tribune-ecologiste-photo-darchive.jpg",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Marine Tondelier critique sur LCI le coût et les délais des huit EPR2 supplémentaires. Le financement de cette deuxième phase reste à préciser avant 2030. L’article Huit nouveaux EPR2 : Marine Tondelier conteste leur financement, que reste-t-il à trancher ? est apparu en premier …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1796800533000",
+      "title": "Gaz : la France a déjà puisé dans près d’un tiers de ses réserves depuis début novembre",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/09/gaz-stocks-france-declin-reserves-hiver-2026-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/f54d4523-station-compression-gaz-beynes-yvelines-1600x1066-1.jpg",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Les stocks français de gaz naturel sont passés sous les 60 % de remplissage le 6 décembre 2026. Et alors que la France continue d’importer du gaz, notamment de Norvège, elle sollicite de plus en plus ses réserves souterraines. Que se passera-t-il si le froid s’installe durablemen…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1796799052000",
+      "title": "Il apparaît que les centres de données IA causent des centaines de décès chaque année",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/09/il-apparait-que-les-centres-de-donnees-ia-causent-des-centaines-de-deces-chaque-annee/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Il-apparait-que-les-centres-de-donnees-IA-causent-des-centaines-de-deces-chaque-annee.webp",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Vous vivez à des centaines de kilomètres d'un centre de données ? Vous êtes peut-être parmi les plus exposés. Une étude du MIT révèle une géographie des victimes aussi inattendue qu'inquiétante. L’article Il apparaît que les centres de données IA causent des centaines de décès ch…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-3-1796798790000",
+      "title": "Albioma rejoint TLS sur le permis de recherches géothermiques Cœur Martinique",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/09/geothermie-permis-coeur-martinique-albioma-tls-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/6f183c16-fort-de-france-baie-martinique-1600x1066-1.jpg",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation"
+      ],
+      "summary": "Un arrêté publié le 8 décembre autorise Albioma à remplacer Storengy aux côtés de TLS Geothermics. Le titre concerne 133,3 km² et reste au stade de l’exploration. L’article Albioma rejoint TLS sur le permis de recherches géothermiques Cœur Martinique est apparu en premier sur L'E…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-4-1796797228000",
+      "title": "Une sonde soviétique prévue pour durer 30 minutes sur Vénus s’y pose en 1982 et tient 127 minutes",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/09/une-sonde-sovietique-prevue-pour-durer-30-minutes-sur-venus-sy-pose-en-1982-et-tient-127-minutes/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Une-sonde-sovietique-prevue-pour-durer-30-minutes-sur-Venus-sy-pose-en-1982-et-tient-127-minutes.webp",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "En 1982, une sonde soviétique a survécu plus de deux heures sur Vénus, là où le plomb fond. Ses images restent uniques au monde, 44 ans après, et personne n'a fait mieux depuis. L’article Une sonde soviétique prévue pour durer 30 minutes sur Vénus s’y pose en 1982 et tient 127 mi…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-5-1796793408000",
+      "title": "Météo : les pluies verglaçantes du 9 décembre menacent aussi le réseau électrique",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/09/meteo-verglas-coupures-electricite-9-decembre-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/0a4c5e8b-lignes-electriques-paysage-hivernal-neige-1600x1066-1.jpg",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau",
+        "Confort d’été"
+      ],
+      "summary": "Météo-France maintient quatre départements en vigilance orange neige-verglas ce mercredi 9 décembre 2026. Si les automobilistes sont les premiers concernés, l'accumulation de glace peut également fragiliser les lignes électriques aériennes et provoquer des coupures de courant. L’…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-6-1796791392000",
+      "title": "Ligne électrique de Fos à Jonquières, l’enquête publique prolongée jusqu’au 23 décembre",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/09/fos-jonquieres-enquete-electrique-prolongation-23-decembre-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/fe018bdc-fos-sur-mer-zone-industrielle-portuaire-1600x1066-1.jpg",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Le registre restera ouvert jusqu’à 16 h 30 le 23 décembre. Une réunion d’information figure également au calendrier, le 16 décembre à Arles. L’article Ligne électrique de Fos à Jonquières, l’enquête publique prolongée jusqu’au 23 décembre est apparu en premier sur L'EnerGeek. Le …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-7-1796787881000",
+      "title": "Deux EPR2 à Creys-Mépieu, les étapes qui attendent le site de Superphénix",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/09/epr2-creys-mepieu-superphenix-etudes-8-decembre-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/eb442699-superphenix-centrale-creys-malville-1600x1066-1.jpg",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Économie du bâtiment"
+      ],
+      "summary": "Le Conseil de politique nucléaire a retenu le site isérois le 8 décembre pour accueillir deux réacteurs. EDF prévoit des études, des procédures d’autorisation et un débat public avant la décision d’investissement visée en 2030. L’article Deux EPR2 à Creys-Mépieu, les étapes qui a…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-8-1796777208000",
+      "title": "L’Union européenne reconnaît le projet australien de terres rares Nolans comme stratégique",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/09/terres-rares-ue-nolans-arafura-c2026-9950/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/01c79f84-vue-aerienne-macdonnell-alice-springs-1600x1066-1.jpg",
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Biosourcé"
+      ],
+      "summary": "La Commission européenne a retenu le projet minier d’Arafura le 8 décembre. Le site doit produire l’oxyde utilisé dans certains aimants d’éoliennes, dont Siemens Gamesa a déjà réservé une partie. L’article L’Union européenne reconnaît le projet australien de terres rares Nolans c…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1796811997000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1796811997000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1796811997000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-0-1796810665000",
+      "title": "Éric Stemer nommé directeur du développement de RATP Solutions Ville",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/eric-stemer-nomme-directeur-du-developpement-de-ratp-solutions-ville/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier"
+      ],
+      "summary": "La RATP a annoncé le 9 décembre le recrutement d'Éric Stemer au poste de directeur du développement de RATP Solutions Ville. \"Cette nomination s’inscrit dans la dynamique de croissance de la filiale\", précise le groupe. La RATP a annoncé le 9 décembre le recrutement d'Éric Stemer…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-1-1796794181000",
+      "title": "Au Simi, l’Entente Axe Seine chasse en meute investisseurs et partenaires",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/au-simi-lentente-axe-seine-chasse-en-meute-investisseurs-et-partenaires/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier"
+      ],
+      "summary": "Pour la troisième année, les intercommunalités riveraines de la Seine, de Paris au Havre, font stand commun au Simi. Mardi 8 décembre, Patrick Ollier, qui cédera en janvier la présidence tournante à Nicolas Mayer-Rossignol, y a dressé le bilan de son mandat. Pour la troisième ann…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "acteurs-publics-sitemap-2-1796803560000",
+      "title": "presidentielle 2027 les regions de france veulent changer la maniere de gouverner",
+      "source": "Acteurs Publics",
+      "sourceId": "acteurs-publics",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://acteurspublics.fr/articles/presidentielle-2027-les-regions-de-france-veulent-changer-la-maniere-de-gouverner/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Politiques publiques",
+        "Collectivités",
+        "Transition"
+      ],
+      "summary": "Publication détectée dans le sitemap de Acteurs Publics. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "acteurs-publics-sitemap-4-1796803500000",
+      "title": "sous la pression des militaires lexecutif recule sur la reforme du bonus de retraite pour les parents de familles nombreuses",
+      "source": "Acteurs Publics",
+      "sourceId": "acteurs-publics",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://acteurspublics.fr/articles/sous-la-pression-des-militaires-lexecutif-recule-sur-la-reforme-du-bonus-de-retraite-pour-les-parents-de-familles-nombreuses/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Politiques publiques",
+        "Collectivités",
+        "Transition",
+        "Réglementation",
+        "Réemploi"
+      ],
+      "summary": "Publication détectée dans le sitemap de Acteurs Publics. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "acteurs-publics-sitemap-5-1796803680000",
+      "title": "intelligence artificielle services publics numerique en sante",
+      "source": "Acteurs Publics",
+      "sourceId": "acteurs-publics",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://acteurspublics.fr/articles/intelligence-artificielle-services-publics-numerique-en-sante/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Politiques publiques",
+        "Collectivités",
+        "Transition"
+      ],
+      "summary": "Publication détectée dans le sitemap de Acteurs Publics. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "acteurs-publics-sitemap-6-1796803620000",
+      "title": "81 des agents publics estiment que les canicules de 2026 ont gene ou empeche leur activite",
+      "source": "Acteurs Publics",
+      "sourceId": "acteurs-publics",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://acteurspublics.fr/articles/81-des-agents-publics-estiment-que-les-canicules-de-2026-ont-gene-ou-empeche-leur-activite/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Politiques publiques",
+        "Collectivités",
+        "Transition",
+        "Confort d’été"
+      ],
+      "summary": "Publication détectée dans le sitemap de Acteurs Publics. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "observatoire-de-l-immobilier-durable-oid-rss-0-1796736240000",
       "title": "Adaptation des bâtiments : une méthode pour chiffrer le coût de l’inaction climatique",
       "source": "Observatoire de l’Immobilier Durable — OID",
@@ -2493,7 +3542,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-0-1796742000000",
+      "id": "batiweb-rss-2-1796742000000",
       "title": "Etex investit 36 millions d’euros dans une nouvelle usine de plaques de plâtre au Pérou",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -2518,7 +3567,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-1-1796740200000",
+      "id": "batiweb-rss-3-1796740200000",
       "title": "aroTHERM pro - La PAC qui s'adapte pour les pros",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -2542,7 +3591,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-2-1796726100000",
+      "id": "batiweb-rss-4-1796726100000",
       "title": "Adaptation climatique des écoles : le plan gouvernemental « pas à la hauteur des enjeux » selon la FNCCR",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -2565,32 +3614,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-3-1796716800000",
-      "title": "Habitabilité l’été : les Français inégaux face aux fortes chaleurs",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/etude/logement-confort-ete-fortes-chaleurs-inegalites-49738",
-      "image": "https://img.batiweb.com/repo-images/article/49738/confortete.jpg",
-      "date": "2026-12-08",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Confort d’été",
-        "Bâtiment"
-      ],
-      "summary": "Un Français sur deux juge son logement inadapté aux fortes chaleurs, selon une étude de La Fabrique de la Cité qui révèle de fortes inégalités. Un Français sur deux juge son logement inadapté aux fortes chaleurs, selon une étude de La Fabrique de la Cité qui révèle de fortes inég…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-4-1796716800000",
+      "id": "batiweb-rss-5-1796716800000",
       "title": "Loi Relance logement : le secteur presse les parlementaires",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -2615,7 +3639,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-5-1796688300000",
+      "id": "batiweb-rss-6-1796716800000",
+      "title": "Habitabilité l’été : les Français inégaux face aux fortes chaleurs",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/etude/logement-confort-ete-fortes-chaleurs-inegalites-49738",
+      "image": "https://img.batiweb.com/repo-images/article/49738/confortete.jpg",
+      "date": "2026-12-08",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Confort d’été",
+        "Bâtiment"
+      ],
+      "summary": "Un Français sur deux juge son logement inadapté aux fortes chaleurs, selon une étude de La Fabrique de la Cité qui révèle de fortes inégalités. Un Français sur deux juge son logement inadapté aux fortes chaleurs, selon une étude de La Fabrique de la Cité qui révèle de fortes inég…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-7-1796688300000",
       "title": "REDLIGHT® EXPRESS : la précision d'une cartouche, la finition d'un enduit !",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -2788,7 +3837,7 @@ window.BATIVEILLE_DATA = {
     },
     {
       "id": "actu-environnement-rss-6-1796727403000",
-      "title": "La CNDP dénonce une régression des droits à la participation du public",
+      "title": "La CNDP dénonce une régression du droit à la participation du public",
       "source": "Actu-Environnement",
       "sourceId": "actu-environnement",
       "sourceType": "Presse spécialisée",
@@ -2979,7 +4028,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-0-1796718788000",
+      "id": "auat-toulouse-rss-2-1796718788000",
       "title": "Catastrophes naturelles : la proposition de loi Barusseau fixe un principe de réparation résiliente",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -3004,7 +4053,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-1-1796718755000",
+      "id": "auat-toulouse-rss-3-1796718755000",
       "title": "Matières premières stratégiques : les préconisations du CESE pour limiter les dépendances",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -3402,7 +4451,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "techniques-de-lingenieur-actualites-sitemap-22-1796738618000",
+      "id": "techniques-de-lingenieur-actualites-sitemap-22-1796741991000",
       "title": "articles",
       "source": "Techniques de l’Ingénieur Actualités",
       "sourceId": "techniques-de-lingenieur-actualites",
@@ -3427,7 +4476,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "novethic-rss-0-1796736423000",
+      "id": "novethic-rss-1-1796736423000",
       "title": "Greenwashing : le \"transition-washing\", un risque croissant pour les secteurs de la transition écologique",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -3452,7 +4501,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-1-1796730029000",
+      "id": "novethic-rss-2-1796730029000",
       "title": "Wall Street ne dort plus : les Bourses américaines passent au 23h sur 24, symbole des dérives des marchés",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -3478,7 +4527,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-2-1796709600000",
+      "id": "novethic-rss-3-1796709600000",
       "title": "Conférence des Nations Unies sur l’eau : \"Le manque d’eau n’est pas une question de RSE, mais d’Ebitda\"",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -3504,7 +4553,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "mediatico-rss-0-1796729400000",
+      "id": "mediatico-rss-1-1796729400000",
       "title": "Protection de l’enfance :plus de 1 000 jeunes donnent leur avis sur l’impact de leur accompagnement",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -3528,7 +4577,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "mediatico-rss-1-1796716800000",
+      "id": "mediatico-rss-2-1796716800000",
       "title": "Protection de l’enfance : un nouveau référentiel de mesure d’impact pour les associations et les financeurs",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -3553,7 +4602,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "mediatico-rss-2-1796716500000",
+      "id": "mediatico-rss-3-1796716500000",
       "title": "La mesure d’impact, clé des financements 2027 dans l’ESS ?",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -3579,8 +4628,8 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-0-1796747156000",
-      "title": "« Arrêtez de parler de camions » : la Coupe du monde de biathlon en Savoie mise toujours sur de la neige acheminée par la route",
+      "id": "reporterre-rss-3-1796747156000",
+      "title": "« Arrêtez de parler de camions » : la Coupe du monde de biathlon mise toujours sur de la neige acheminée par la route",
       "source": "Reporterre",
       "sourceId": "reporterre",
       "sourceType": "Presse professionnelle",
@@ -3604,7 +4653,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-1-1796746664000",
+      "id": "reporterre-rss-4-1796746664000",
       "title": "L'acidification de l'océan affecte la reproduction des poissons",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3629,7 +4678,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-2-1796745473000",
+      "id": "reporterre-rss-5-1796745473000",
       "title": "« Elles me protègent du froid » : ils font revivre les maisons en argile au milieu des ruines",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3655,7 +4704,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-3-1796733151000",
+      "id": "reporterre-rss-6-1796733151000",
       "title": "Macron dévoile les sites des 8 EPR2 et en sort quelques-uns de plus de son chapeau",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3681,7 +4730,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-4-1796727882000",
+      "id": "reporterre-rss-7-1796727882000",
       "title": "Bruxelles donne un premier feu vert au programme de relance du nucléaire français",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3706,7 +4755,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-5-1796727604000",
+      "id": "reporterre-rss-8-1796727604000",
       "title": "Loup d'Intermarché : l'enseigne mise sur l'émotion... pour faire oublier le prix du caddie",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3732,13 +4781,13 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-6-1796726601000",
-      "title": "Le plan sans un sous du gouvernement pour l'adaptation au changement climatique",
+      "id": "reporterre-rss-9-1796726601000",
+      "title": "Le plan sans un sou du gouvernement pour l'adaptation au changement climatique",
       "source": "Reporterre",
       "sourceId": "reporterre",
       "sourceType": "Presse professionnelle",
       "region": "National",
-      "url": "https://reporterre.net/Le-plan-sans-un-sous-du-gouvernement-pour-l-adaptation-au-changement-climatique",
+      "url": "https://reporterre.net/Le-plan-sans-un-sou-du-gouvernement-pour-l-adaptation-au-changement-climatique",
       "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20261006__hl_jcmilhet_3323741__v1__highres__francehighschoolcollegestudentprote_1_-763a9.jpg?1796726707",
       "date": "2026-12-08",
       "access": "Gratuit",
@@ -3758,7 +4807,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-7-1796722831000",
+      "id": "reporterre-rss-10-1796722831000",
       "title": "Ces additifs cachés dans notre assiette menacent le cœur",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3782,7 +4831,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-8-1796718928000",
+      "id": "reporterre-rss-11-1796718928000",
       "title": "Expulsion d'Andreas Malm : « Une mesure antiterroriste appliquée à un universitaire venu donner une conférence »",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3807,7 +4856,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-9-1796709600000",
+      "id": "reporterre-rss-12-1796709600000",
       "title": "Un choix irraisonné : Macron veut créer 8 EPR2 sur des sites déjà vulnérables au chaos climatique",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -3833,7 +4882,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-0-1796748989000",
+      "id": "vert-rss-2-1796748989000",
       "title": "Présidentielle 2027 : La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d’euros",
       "source": "Vert",
       "sourceId": "vert",
@@ -3858,7 +4907,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-1-1796727000000",
+      "id": "vert-rss-3-1796727000000",
       "title": "Serge Zaka, agroclimatologue menacé de mort : «Je suis juste une personne qui parle de tomates et de cornichons»",
       "source": "Vert",
       "sourceId": "vert",
@@ -3882,7 +4931,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-2-1796726661000",
+      "id": "vert-rss-4-1796726661000",
       "title": "Qu’avons-nous fait de votre argent ? Vert présente son bilan pour 2026",
       "source": "Vert",
       "sourceId": "vert",
@@ -3906,7 +4955,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-3-1796725022000",
+      "id": "vert-rss-5-1796725022000",
       "title": "Immersion à la prison de Bois-d’Arcy avec des détenus qui reconditionnent les jouets de Noël : «On leur fait confiance»",
       "source": "Vert",
       "sourceId": "vert",
@@ -3932,7 +4981,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-0-1796747976000",
+      "id": "greenunivers-rss-1-1796747976000",
       "title": "Le volume de l’appel d’offres « super neutre » suspendu au vote du budget",
       "source": "GreenUnivers",
       "sourceId": "greenunivers",
@@ -3957,7 +5006,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-1-1796747810000",
+      "id": "greenunivers-rss-2-1796747810000",
       "title": "Le gouvernement s’attaque à la surchauffe des bâtiments",
       "source": "GreenUnivers",
       "sourceId": "greenunivers",
@@ -3983,7 +5032,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-2-1796747196000",
+      "id": "greenunivers-rss-3-1796747196000",
       "title": "Un fort déséquilibre électrique fait la fortune des centrales flexibles",
       "source": "GreenUnivers",
       "sourceId": "greenunivers",
@@ -4008,7 +5057,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-3-1796745725000",
+      "id": "greenunivers-rss-4-1796745725000",
       "title": "Présidentielle : les premiers repères du programme « énergie » de David Lisnard",
       "source": "GreenUnivers",
       "sourceId": "greenunivers",
@@ -4033,7 +5082,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-4-1796735415000",
+      "id": "greenunivers-rss-5-1796735415000",
       "title": "Huit nouveaux EPR2 confirmés, une troisième salve préparée",
       "source": "GreenUnivers",
       "sourceId": "greenunivers",
@@ -4059,7 +5108,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "pv-magazine-france-rss-0-1796742000000",
+      "id": "pv-magazine-france-rss-4-1796742000000",
       "title": "Une solution de crédit-bail pour aider les TPE-PME à se solariser",
       "source": "PV Magazine France",
       "sourceId": "pv-magazine-france",
@@ -4085,7 +5134,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "pv-magazine-france-rss-1-1796738400000",
+      "id": "pv-magazine-france-rss-5-1796738400000",
       "title": "C My Energie rejoint l’Accélérateur Solarock",
       "source": "PV Magazine France",
       "sourceId": "pv-magazine-france",
@@ -4110,7 +5159,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "pv-magazine-france-rss-2-1796734800000",
+      "id": "pv-magazine-france-rss-6-1796734800000",
       "title": "« Eviter un Tchernobyl solaire » : la cybersécurité devient un enjeu majeur pour le secteur photovoltaïque",
       "source": "PV Magazine France",
       "sourceId": "pv-magazine-france",
@@ -4136,7 +5185,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "pv-magazine-france-rss-3-1796724000000",
+      "id": "pv-magazine-france-rss-7-1796724000000",
       "title": "OneHo dévoile des batteries résidentielles de 24 kWh de capacité, avec 12 kW de puissance photovoltaïque",
       "source": "PV Magazine France",
       "sourceId": "pv-magazine-france",
@@ -4161,7 +5210,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "pv-magazine-france-rss-4-1796718600000",
+      "id": "pv-magazine-france-rss-8-1796718600000",
       "title": "Gradient propose une pompe à chaleur de fenêtre avec un COP de 4,04 sur le marché résidentiel",
       "source": "PV Magazine France",
       "sourceId": "pv-magazine-france",
@@ -4187,7 +5236,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "pv-magazine-france-rss-5-1796715000000",
+      "id": "pv-magazine-france-rss-9-1796715000000",
       "title": "JinkoSolar poursuit Tongwei pour violation de brevet, tandis que JA Solar engage une action contre Longi en Europe",
       "source": "PV Magazine France",
       "sourceId": "pv-magazine-france",
@@ -4213,7 +5262,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-0-1796714503000",
+      "id": "revolution-energetique-rss-1-1796714503000",
       "title": "Hyper-électrification : la France a toutes les cartes en main pour y parvenir",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -4265,7 +5314,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1796743500000",
+      "id": "enerzine-rss-5-1796743500000",
       "title": "Huit EPR2 de plus, la France mise sur le nucléaire sans connaître la facture",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4291,7 +5340,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1796741400000",
+      "id": "enerzine-rss-6-1796741400000",
       "title": "Installation panneau solaire : par où commencer avec Ensol ?",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4317,7 +5366,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1796740500000",
+      "id": "enerzine-rss-7-1796740500000",
       "title": "Le barrage de Beaulieu reconstruit pour moderniser la régulation de la Seine",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4343,7 +5392,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1796740200000",
+      "id": "enerzine-rss-8-1796740200000",
       "title": "Nogent-sur-Seine retenue parmi sept candidatures pour deux EPR2",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4369,7 +5418,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1796736900000",
+      "id": "enerzine-rss-9-1796736900000",
       "title": "À Hénin-Carvin, des bassins pour limiter les rejets d’eaux non traitées",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4395,40 +5444,14 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1796731800000",
-      "title": "Batteries tout-solide : Argylium ouvre une levée de fonds pour démarrer sa série A",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
+      "id": "lenergeek-rss-9-1796769837000",
+      "title": "Production et stockage : la CRE soutient le raccordement des sites hybrides de moins de 25 MW",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
       "sourceType": "Presse professionnelle",
       "region": "National",
-      "url": "https://www.enerzine.com/batteries-tout-solide-argylium-ouvre-une-levee-de-fonds-pour-demarrer-sa-serie-a/202175-2026-12",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Eau",
-        "Confort d’été"
-      ],
-      "summary": "Argylium, jeune PME industrielle spécialisée dans les matériaux pour batteries tout-solide, a lancé une levée de fonds pour démarrer sa série A. Le communiqué publié par la société fait mention de deux nouveaux investisseurs en due diligence, la participation confirmée d’Axens et…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-6-1796727000000",
-      "title": "Un moteur sans aimants ni balais primé aux R&D 100",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/un-moteur-sans-aimants-ni-balais-prime-aux-rd-100/202159-2026-12",
-      "image": null,
+      "url": "https://lenergeek.com/2026/12/08/cre-raccordement-hybride-production-stockage-25-mw-decembre-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/9da3e210-centrale-photovoltaique-rochefort-du-gard-1600x1066-1.jpg",
       "date": "2026-12-08",
       "access": "Gratuit",
       "official": false,
@@ -4437,92 +5460,17 @@ window.BATIVEILLE_DATA = {
       "tags": [
         "Presse professionnelle",
         "Énergie",
-        "Innovation",
-        "ENR",
-        "RE2020",
-        "Biosourcé"
-      ],
-      "summary": "Développée au National Transportation Research Center, une conception de moteur électrique sans aimants en terres rares et sans balais a remporté le prix R&D 100 en 2025. Selon leur communiqué, elle pourrait contribuer à réduire la dépendance aux matériaux critiques et à diminuer…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-7-1796725875000",
-      "title": "Une Freebox Kit 5G pour les zones sans Fibre Free",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/une-freebox-kit-5g-pour-les-zones-sans-fibre-free/202155-2026-12",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
+        "Politiques publiques",
         "ENR",
         "Réglementation",
         "Eau"
       ],
-      "summary": "Free propose des offres Freebox avec un Kit 5G aux nouveaux abonnés dont le logement est couvert en 4G ou 5G mais n’est pas éligible à la Fibre Free. Les tarifs annoncés sont les mêmes que ceux des offres Fibre correspondantes, sans engagement. Le Kit 5G capte le signal mobile 4G…",
+      "summary": "Un projet d’arrêté permettrait à des installations associant production d’électricité et stockage de demander un raccordement au réseau de distribution en haute tension A. L’injection resterait limitée à 17 MW. L’article Production et stockage : la CRE soutient le raccordement de…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-8-1796713800000",
-      "title": "Chalmers ouvrira un master dédié au New Space et à l’entrepreneuriat",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/chalmers-ouvrira-un-master-dedie-au-new-space-et-a-lentrepreneuriat/201834-2026-12",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Réglementation"
-      ],
-      "summary": "L’Université de technologie Chalmers, à Göteborg, ouvrira à l’automne 2027 un master « New Space Systems Engineering » consacré au New Space et à l’entrepreneuriat. Les candidatures sont ouvertes jusqu’au 15 janvier 2027 pour former des ingénieurs capables de relier technologies …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1796711400000",
-      "title": "Une installation corallienne en mer Rouge fait progresser l’expertise scientifique saoudienne et la conservation marine",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/une-installation-corallienne-en-mer-rouge-fait-progresser-lexpertise-scientifique-saoudienne-et-la-conservation-marine/201715-2026-12",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR"
-      ],
-      "summary": "KAUST a inauguré une installation corallienne emblématique en mer Rouge, faisant progresser l’expertise scientifique saoudienne et la conservation marine L’Université des sciences et technologies roi Abdallah (KAUST) lance la grande installation corallienne de la KAUST Coral Rest…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-0-1796761133000",
+      "id": "lenergeek-rss-10-1796761133000",
       "title": "Pompes à chaleur : ce que changerait le plan de sortie du gaz proposé par Fabien Roussel",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4546,7 +5494,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1796753877000",
+      "id": "lenergeek-rss-11-1796753877000",
       "title": "EPR2 à Nogent-sur-Seine : comment loger les salariés du chantier ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4571,7 +5519,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1796743800000",
+      "id": "lenergeek-rss-12-1796743800000",
       "title": "Blue Origin : l’espace peut-il résoudre le problème électrique de l’intelligence artificielle ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4595,7 +5543,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1796742900000",
+      "id": "lenergeek-rss-13-1796742900000",
       "title": "Comment le secteur aérien fait face à la crise énergétique",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4620,7 +5568,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1796740952000",
+      "id": "lenergeek-rss-14-1796740952000",
       "title": "Enedis prévoit de remplacer 15 000 km de câbles souterrains sensibles à la chaleur",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4645,7 +5593,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1796740763000",
+      "id": "lenergeek-rss-15-1796740763000",
       "title": "Transformateurs secs : cinq menaces silencieuses pour l’isolation, et comment les prévenir",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4671,7 +5619,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1796740758000",
+      "id": "lenergeek-rss-16-1796740758000",
       "title": "Nucléaire : après le recul de novembre, combien EDF doit-il produire en décembre ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4695,7 +5643,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1796739127000",
+      "id": "lenergeek-rss-17-1796739127000",
       "title": "GNL russe : la France reçoit la 200e cargaison européenne de Yamal avant l’embargo",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4721,7 +5669,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1796738970000",
+      "id": "lenergeek-rss-18-1796738970000",
       "title": "ENGIE : des dons de points pour lutter contre la précarité énergétique",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4745,7 +5693,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1796737500000",
+      "id": "lenergeek-rss-19-1796737500000",
       "title": "Énergie : 74 % des entreprises n’ont pas de plan pour réduire leur consommation",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4769,7 +5717,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1796737383000",
+      "id": "lenergeek-rss-20-1796737383000",
       "title": "Recharge électrique en Europe, un guichet unique pour déclarer la TVA dès janvier",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4793,7 +5741,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1796736834000",
+      "id": "lenergeek-rss-21-1796736834000",
       "title": "EPR2 de Penly : ce que change le décret de création des deux réacteurs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4818,7 +5766,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1796734800000",
+      "id": "lenergeek-rss-22-1796734800000",
       "title": "Électricité : pourquoi les alertes se multiplient en Grande-Bretagne",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4843,7 +5791,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1796733300000",
+      "id": "lenergeek-rss-23-1796733300000",
       "title": "Fusion Tesla-SpaceX abandonnée : que vont devenir les contrats de batteries ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4867,334 +5815,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1796733000000",
-      "title": "Électrification des logements : près d’un propriétaire sur deux n’en avait jamais entendu parler",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/08/electrification-logements-proprietaires-pompes-chaleur/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/49ff4660-electrification-logement-pompe-chaleur-1600x1066-1.jpg",
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Bâtiment"
-      ],
-      "summary": "Alors que le gouvernement français entend accélérer l’électrification des usages domestiques, une enquête Ifop pour HomeServe, réalisée en novembre 2026, révèle que les propriétaires connaissent encore mal les équipements qui doivent leur permettre de s’affranchir des énergies fo…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-15-1796732179000",
-      "title": "Avant les nouveaux EPR2, comment produire l’électricité dont les centres de données auront besoin ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/08/epr2-centres-de-donnees-electricite-2035-olga-givernet/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Olga-Givernet-au-Palais-Bourbon-en-juin-2017-%E2%80%93-Jean-Luc-Hauser.jpg",
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "Après l’annonce de huit nouveaux EPR2, Olga Givernet mise sur le parc existant et les renouvelables. RTE projette de 15 à 40 TWh pour les centres de données en 2035. L’article Avant les nouveaux EPR2, comment produire l’électricité dont les centres de données auront besoin ? est …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-16-1796730044000",
-      "title": "Gaz et électricité, les prix payés par les entreprises repartent à la hausse",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/08/prix-gaz-electricite-entreprises-premier-semestre-2026-sdes/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/88baf23a-poste-gaz-montigny-le-bretonneux-1600x1066-1.jpg",
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Économie du bâtiment"
-      ],
-      "summary": "Au premier semestre 2026, le gaz a coûté 4,6 % de plus aux entreprises françaises qu’au semestre précédent. Les petits consommateurs ont pourtant payé moins cher, selon les chiffres publiés le 4 décembre. L’article Gaz et électricité, les prix payés par les entreprises repartent …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-17-1796729868000",
-      "title": "Batteries : pourquoi un lithium moins cher ne suffit pas à sécuriser les approvisionnements",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/08/batteries-lithium-mineraux-critiques-ocde-2026/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/bb316c21-bassins-lithium-salar-atacama-chili-1600x1066-1.jpg",
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "Dans un rapport publié le 7 décembre 2026, l’OCDE compare la concentration des exportations de minéraux critiques. Trois pays assurent à eux seuls l’essentiel du commerce de certains matériaux nécessaires aux batteries, et la baisse des cours ne change pas forcément la donne. L’a…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-18-1796723340000",
-      "title": "Recharge rapide le week-end : combien de puissance faut-il quand les voitures arrivent ensemble ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/08/recharge-rapide-week-end-pointe-reseau-electrique/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/2df75ce3-station-recharge-rapide-autoroute-a43-1600x1066-1.jpg",
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "Sur le réseau français d’Allego, 33,1 % des sessions de recharge ont lieu le samedi ou le dimanche. C’est la plus forte proportion parmi les sept pays étudiés par l’opérateur. Pour le réseau électrique, le chiffre décisif est ailleurs : combien de voitures tirent de la puissance …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-19-1796723118000",
-      "title": "RTE et Airtelis, la CRE approuve deux contrats pour les interventions héliportées",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/08/rte-airtelis-cre-contrats-helicopteres-lignes-electriques/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/7b420b8a-pylones-reseau-transport-electricite-1600x1066-1.jpg",
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Bâtiment"
-      ],
-      "summary": "Le régulateur a validé les accords qui permettent à la filiale de RTE et à ses partenaires de concourir pour des chantiers et des inspections après avarie. RTE devra justifier chaque attribution au groupement. L’article RTE et Airtelis, la CRE approuve deux contrats pour les inte…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-20-1796719259000",
-      "title": "Ligne Marmagne–Tabarderie, la CRE fixe un budget cible de 117,3 millions d’euros",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/08/cre-2026-220-renouvellement-ligne-marmagne-tabarderie-rte/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/194043d3-pylone-tres-haute-tension-rte-plessis-gassot-1600x1066-1.jpg",
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "RTE prévoit de renouveler 90 kilomètres de ligne à très haute tension. La décision publiée le 7 décembre fixe le montant qui servira à calculer une éventuelle prime ou pénalité. L’article Ligne Marmagne–Tabarderie, la CRE fixe un budget cible de 117,3 millions d’euros est apparu …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-21-1796716763000",
-      "title": "Éteindre ses guirlandes de Noël : combien économise-t-on vraiment ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/08/guirlandes-noel-cout-electricite-heures-creuses/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/3e6928ef-guirlande-lumineuse-sapin-noel-1600x1066-1.jpg",
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "Économie du bâtiment"
-      ],
-      "summary": "Dans un sondage Discurv pour LibertéWatts diffusé le 8 décembre 2026, 21 % des répondants disent vouloir renoncer aux illuminations de Noël. Sur la facture d’électricité, tout dépend de ce qu’on débranche : pendant un mois, une guirlande de 10 watts coûte environ 36 centimes, con…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1796715704000",
-      "title": "EPR2 d’EDF, Bruxelles donne un premier signal sur le financement",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/08/epr2-edf-lettre-confort-bruxelles-aides-etat-decembre-2026/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/ff4d75d5-centrale-penly-seine-maritime-vue-cotiere-1600x1066-1.jpg",
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "Selon Le Monde et l’AFP, la Commission européenne a adressé un courrier favorable à Paris le 7 décembre. La décision sur les aides d’État reste attendue, tout comme l’engagement définitif d’EDF. L’article EPR2 d’EDF, Bruxelles donne un premier signal sur le financement est apparu…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1796714400000",
-      "title": "Pourquoi il est recommandé d’éteindre votre box Internet chaque soir avant de dormir, sauf dans quelques cas",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/08/pourquoi-il-est-recommande-deteindre-votre-box-internet-chaque-soir-avant-de-dormir-sauf-dans-quelques-cas/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Pourquoi-il-est-recommande-deteindre-votre-box-Internet-chaque-soir-avant-de-dormir-sauf-dans-quelques-cas.webp",
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "RE2020"
-      ],
-      "summary": "Éteindre sa box chaque nuit : geste écolo sympa ou fausse bonne idée ? Entre 6 et 20 euros d'économie annuelle, mais des exceptions à connaître avant de tout couper. L’article Pourquoi il est recommandé d’éteindre votre box Internet chaque soir avant de dormir, sauf dans quelques…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1796766620000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1796766620000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1796766620000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-0-1796759712000",
+      "id": "le-journal-du-grand-paris-rss-2-1796759712000",
       "title": "LFI présente un contre-budget pour Paris financé par une hausse de 5 points de la taxe foncière",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -5219,7 +5840,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-1-1796718479000",
+      "id": "le-journal-du-grand-paris-rss-3-1796718479000",
       "title": "Olivier Charbonnier – Robuste",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -5245,7 +5866,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-2-1796717155000",
+      "id": "le-journal-du-grand-paris-rss-4-1796717155000",
       "title": "Au lendemain de la votation citoyenne, Pierre Bell-Lloch affirme son opposition résolue à Thermo-sur-Seine",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -5294,30 +5915,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-2-1796736780000",
-      "title": "presidentielle 2027 les regions de france veulent changer la maniere de gouverner",
-      "source": "Acteurs Publics",
-      "sourceId": "acteurs-publics",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://acteurspublics.fr/articles/presidentielle-2027-les-regions-de-france-veulent-changer-la-maniere-de-gouverner/",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Politiques publiques",
-        "Collectivités",
-        "Transition"
-      ],
-      "summary": "Publication détectée dans le sitemap de Acteurs Publics. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "acteurs-publics-sitemap-3-1796736540000",
       "title": "maladie professionnelle dans la fonction publique lautorite de la chose jugee ne fait pas obstacle a une nouvelle indemnisation",
       "source": "Acteurs Publics",
@@ -5336,81 +5933,6 @@ window.BATIVEILLE_DATA = {
         "Politiques publiques",
         "Collectivités",
         "Transition"
-      ],
-      "summary": "Publication détectée dans le sitemap de Acteurs Publics. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "acteurs-publics-sitemap-4-1796734980000",
-      "title": "sous la pression des militaires lexecutif recule sur la reforme du bonus de retraite pour les parents de familles nombreuses",
-      "source": "Acteurs Publics",
-      "sourceId": "acteurs-publics",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://acteurspublics.fr/articles/sous-la-pression-des-militaires-lexecutif-recule-sur-la-reforme-du-bonus-de-retraite-pour-les-parents-de-familles-nombreuses/",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Politiques publiques",
-        "Collectivités",
-        "Transition",
-        "Réglementation",
-        "Réemploi"
-      ],
-      "summary": "Publication détectée dans le sitemap de Acteurs Publics. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "acteurs-publics-sitemap-5-1796732520000",
-      "title": "intelligence artificielle services publics numerique en sante",
-      "source": "Acteurs Publics",
-      "sourceId": "acteurs-publics",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://acteurspublics.fr/articles/intelligence-artificielle-services-publics-numerique-en-sante/",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Politiques publiques",
-        "Collectivités",
-        "Transition"
-      ],
-      "summary": "Publication détectée dans le sitemap de Acteurs Publics. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "acteurs-publics-sitemap-6-1796731140000",
-      "title": "81 des agents publics estiment que les canicules de 2026 ont gene ou empeche leur activite",
-      "source": "Acteurs Publics",
-      "sourceId": "acteurs-publics",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://acteurspublics.fr/articles/81-des-agents-publics-estiment-que-les-canicules-de-2026-ont-gene-ou-empeche-leur-activite/",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Politiques publiques",
-        "Collectivités",
-        "Transition",
-        "Confort d’été"
       ],
       "summary": "Publication détectée dans le sitemap de Acteurs Publics. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
@@ -5588,7 +6110,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-6-1796656200000",
+      "id": "batiweb-rss-8-1796656200000",
       "title": "Anru 3 : cinq milliards d'euros en jeu dans la reprise de l'examen du projet de loi logement",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5613,7 +6135,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-7-1796653800000",
+      "id": "batiweb-rss-9-1796653800000",
       "title": "aroTHERM pro - Allier performance et compacité",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5637,7 +6159,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-8-1796648700000",
+      "id": "batiweb-rss-10-1796648700000",
       "title": "Budget 2027 : des économies sur le solaire qui ne plaisent pas à la filière",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5662,7 +6184,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-9-1796648400000",
+      "id": "batiweb-rss-11-1796648400000",
       "title": "Projet de loi logement : le gouvernement cherche un compromis",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5687,7 +6209,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-10-1796632200000",
+      "id": "batiweb-rss-12-1796632200000",
       "title": "Catastrophes naturelles : le Parlement adopte une loi sur la résilience",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5712,7 +6234,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-11-1796630400000",
+      "id": "batiweb-rss-13-1796630400000",
       "title": "Projet de loi Relance logement : le bâtiment veut une reprise rapide de l'examen",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5737,7 +6259,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-12-1796626800000",
+      "id": "batiweb-rss-14-1796626800000",
       "title": "Présidentielle 2027 : quelles attentes des acteurs de la construction envers les candidats ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5762,7 +6284,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-13-1796626800000",
+      "id": "batiweb-rss-15-1796626800000",
       "title": "Profils Systèmes réunit ses réseaux à Grenoble pour préparer 2027",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5786,225 +6308,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "actu-environnement-rss-8-1796663054000",
-      "title": "Après la canicule, de nouvelles mesures pour permettre à la France de s'adapter",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/adaptation-climatique-pnacc-mesures-financement-monique-barbut-48899.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/news/48899_large.jpg",
-      "date": "2026-12-07",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie",
-        "Eau",
-        "Confort d’été",
-        "Bâtiment"
-      ],
-      "summary": "Logements, écoles, hôpitaux, eau, forêts, etc. Face aux canicules et incendies de l'été 2026, la ministre Monique Barbut présente quinze mesures pour accélérer l'adaptation climatique de la France, mobilisant 50 milliards d'euros sur cinq ans. Logements, écoles, hôpitaux, eau, fo…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-9-1796663006000",
-      "title": "La Conférence des Nations unies sur l'eau douce s'ouvre à Abou Dhabi",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/conference-nations-unis-eau-douce-abou-dhabi-ouverture-48898.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/news/48898_large.jpg",
-      "date": "2026-12-07",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Après New York en 2023, c'est désormais Abou Dhabi qui accueillera la conférence des Nations unies sur l'eau. Dans un contexte de tensions sur la ressource, le dialogue entre États est capital. Reste à voir si le rendez-vous sera à la hauteur des ... Après New York en 2023, c'est…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-10-1796660518000",
-      "title": "Neva Process prépare la première usine de recyclage industriel en France",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/neva-process-detruit-fibres-amiante-dans-dechets-avec-charges-minerales-48893.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/news/48893_large.jpg",
-      "date": "2026-12-07",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 72,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "Explorées depuis plusieurs années, les alternatives à l'enfouissement des déchets amiantés tardent à prendre forme. Dans ce contexte, Neva Process prépare sa percée opérationnelle avec l'implantation d'une première unité industrielle de recyclage. Explorées depuis plusieurs année…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-11-1796660092000",
-      "title": "La révision d'un PLU annulée pour défaut d'évaluation environnementale malgré la dispense de la MRAe",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/plu-revision-annulation-evaluation-environnementale-mrae-48897.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/breve/48897_large.jpg",
-      "date": "2026-12-07",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 72,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "Par une décision du 24 novembre 2026, la cour administrative d'appel de Versailles a annulé la révision du plan local d'urbanisme (PLU) de la commune de Septeuil (Yvelines) pour défaut d'évaluation environnementale. Le conseil municipal avait, pa... Par une décision du 24 novembr…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-12-1796656875000",
-      "title": "L'UE étend son ajustement carbone aux frontières à 417 produits dérivés de l'acier et de l'aluminium",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/macf-extension-produits-acier-aluminium-48896.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/interface/common/logo_standard_carre.jpg",
-      "date": "2026-12-07",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie",
-        "Carbone",
-        "Économie du bâtiment"
-      ],
-      "summary": "Les produits finis riches en acier ou en aluminium n'échapperont plus au prix du carbone à l'entrée du marché européen. Dans la nuit du 30 novembre au 1er décembre, les négociateurs du Parlement européen et des États membres se sont entendus sur l... Les produits finis riches en …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-13-1796654802000",
-      "title": "La dérogation espèces protégées s'impose en cas de risque suffisamment caractérisé",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/derogation-especes-protegees-photovoltaique-flottant-prefet-48895.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/news/48895_large.jpg",
-      "date": "2026-12-07",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie",
-        "Bâtiment"
-      ],
-      "summary": "Le préfet doit mettre en demeure le porteur de projet de déposer une demande de dérogation « espèces protégées » en présence de risques suffisamment caractérisés même si les travaux de construction n'ont pas encore débuté. Le préfet doit mettre en demeure le porteur de projet de …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-14-1796651607000",
-      "title": "Le chiffre du jour : 5,2 milliards d'euros",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/dit-aujourdhui/1853.html#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/interface/common/logo_standard_carre.jpg",
-      "date": "2026-12-07",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie",
-        "Carbone",
-        "Eau",
-        "Économie du bâtiment"
-      ],
-      "summary": "C'est le montant que la Commission européenne met à disposition des technologies propres, à travers cinq nouveaux appels à projets du Fonds pour l'innovation, financé par les recettes du marché carbone européen (SEQE-UE). Dans le détail : 3,3 mill... C'est le montant que la Commi…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-15-1796651023000",
-      "title": "L'OMI renvoie à 2027 les négociations sur son cadre « zéro émission nette »",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/news/omi-mepc-negociations-emissions-maritimes-48894.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/breve/48894_large.jpg",
-      "date": "2026-12-07",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 72,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "Le rendez-vous de décembre n'aura pas permis de trancher. Les États membres de l'Organisation maritime internationale (OMI) se sont réunis à Londres du 30 novembre au 4 décembre, pour la 85e session du Comité de la protection du milieu marin (... Le rendez-vous de décembre n'aura…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "actu-environnement-rss-16-1796630400000",
-      "title": "Mégots : cartographie et nudges pour une prévention adaptée à chaque territoire",
-      "source": "Actu-Environnement",
-      "sourceId": "actu-environnement",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.actu-environnement.com/ae/pdt/alcome-megots-cartographie-nudges-prevention-territoire-hotspot-1515.php4#xtor=RSS-6",
-      "image": "https://www.actu-environnement.com/images/illustrations/publireportages/1515.jpg",
-      "date": "2026-12-07",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 72,
-      "tags": [
-        "Environnement",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "Mégots : cartographie et nudges pour une prévention adaptée à chaque territoire",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "ordre-des-architectes-cnoa-rss-0-1796644642000",
+      "id": "ordre-des-architectes-cnoa-rss-1-1796644642000",
       "title": "Cérémonie des vœux et Prestation de Serment 2027",
       "source": "Ordre des Architectes — CNOA",
       "sourceId": "ordre-des-architectes-cnoa",
@@ -6080,7 +6384,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-2-1796651711000",
+      "id": "auat-toulouse-rss-4-1796651711000",
       "title": "Incertitudes",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -6104,7 +6408,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-3-1796651158000",
+      "id": "auat-toulouse-rss-5-1796651158000",
       "title": "Numéro « Incertitudes » de la revue BelvedeR",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -6128,7 +6432,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-4-1796631291000",
+      "id": "auat-toulouse-rss-6-1796631291000",
       "title": "Climat : l’assurance au bord de la rupture",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -6152,7 +6456,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-5-1796631219000",
+      "id": "auat-toulouse-rss-7-1796631219000",
       "title": "Restauration des écosystèmes urbains : une instruction met en ordre de marche les 4.211 communes concernées",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -6432,7 +6736,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-3-1796649058000",
+      "id": "novethic-rss-4-1796649058000",
       "title": "Bonnes pratiques CSRD : des objectifs alignés sur la taxonomie chez Dassault Systèmes (2/3)",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -6458,7 +6762,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-4-1796642132000",
+      "id": "novethic-rss-5-1796642132000",
       "title": "Say on climate : l’essoufflement d’un dispositif pourtant apprécié des investisseurs",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -6484,7 +6788,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-5-1796623200000",
+      "id": "novethic-rss-6-1796623200000",
       "title": "Turbopoulets : le double discours de LDC sur le bien-être animal devant la justice",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -6510,7 +6814,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "mediatico-rss-3-1796630400000",
+      "id": "mediatico-rss-4-1796630400000",
       "title": "Commande publique : l’État s’auto-félicite d’acheter 2,75 % à l’ESS, un secteur qui pèse cinq fois plus",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -6536,7 +6840,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-10-1796659620000",
+      "id": "reporterre-rss-13-1796659620000",
       "title": "Un Commun accord de Jean-Marc Jancovici : des citoyens motivés... qui craignent d'être ignorés",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6560,7 +6864,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-11-1796656501000",
+      "id": "reporterre-rss-14-1796656501000",
       "title": "Le Québec privé de neige",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6586,7 +6890,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-12-1796655940000",
+      "id": "reporterre-rss-15-1796655940000",
       "title": "« Qu'ils arrêtent de nous dire que c'est impossible ! » Des militants bloquent une usine pour réclamer la fin des pesticides",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6611,7 +6915,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-13-1796652284000",
+      "id": "reporterre-rss-16-1796652284000",
       "title": "L'Agence bio pourrait ne plus être en mesure de payer ses salariés",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6636,7 +6940,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-14-1796643517000",
+      "id": "reporterre-rss-17-1796643517000",
       "title": "Le Giec reste en crise, aucun accord n'ayant été trouvé sur l'agenda de publication",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6661,7 +6965,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-15-1796630753000",
+      "id": "reporterre-rss-18-1796630753000",
       "title": "« C'est toujours sur nous qu'on s'essuie les pieds » : la colère des Hauts-de-France contre les data centers",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6687,7 +6991,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-16-1796623500000",
+      "id": "reporterre-rss-19-1796623500000",
       "title": "« J'en ai besoin » : en plein mouvement contre la vie chère, ils cultivent leurs propres légumes",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6713,7 +7017,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-17-1796623200000",
+      "id": "reporterre-rss-20-1796623200000",
       "title": "Mâchoire arrachée, nageoires sectionnées : les baleines mutilées par les bateaux toujours plus rapides",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6739,7 +7043,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-4-1796660939000",
+      "id": "vert-rss-6-1796660939000",
       "title": "«Stopper une machine à tuer» : dans le Gard, près de 150 manifestants bloquent l’usine du géant des pesticides Syngenta",
       "source": "Vert",
       "sourceId": "vert",
@@ -6763,7 +7067,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-5-1796619600000",
+      "id": "vert-rss-7-1796619600000",
       "title": "En Indonésie, ils se battent contre le plus grand projet de déforestation au monde : «Nous sommes un pilier de la lutte contre le changement climatique»",
       "source": "Vert",
       "sourceId": "vert",
@@ -6788,7 +7092,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-5-1796662356000",
+      "id": "greenunivers-rss-6-1796662356000",
       "title": "L’électricité au plus haut de l’année, à l’inverse des stocks de gaz [Marchés]",
       "source": "GreenUnivers",
       "sourceId": "greenunivers",
@@ -6814,7 +7118,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-6-1796662158000",
+      "id": "greenunivers-rss-7-1796662158000",
       "title": "Alpiq conclut plusieurs PPA avec de plus petits acheteurs",
       "source": "GreenUnivers",
       "sourceId": "greenunivers",
@@ -6834,12 +7138,12 @@ window.BATIVEILLE_DATA = {
         "Marché énergie",
         "Énergie"
       ],
-      "summary": "Le fournisseur et agrégateur Alpiq vient de conclure plusieurs PPA, en s’approvisionnant auprès de centrales éoliennes et solaires, dont L’article Alpiq conclut plusieurs PPA avec de plus petits acheteurs est apparu en premier sur GreenUnivers. &#160;Le fournisseur et agrégateur …",
+      "summary": "Le fournisseur et agrégateur Alpiq vient de conclure plusieurs PPA, en s’approvisionnant auprès de centrales éoliennes et solaires, dont L’article Alpiq conclut plusieurs PPA avec de plus petits acheteurs est apparu en premier sur GreenUnivers. Le fournisseur et agrégateur Alpiq …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-7-1796661408000",
+      "id": "greenunivers-rss-8-1796661408000",
       "title": "Eolien en mer : la révision des contrats est un enjeu pour RTE",
       "source": "GreenUnivers",
       "sourceId": "greenunivers",
@@ -6865,7 +7169,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-8-1796660386000",
+      "id": "greenunivers-rss-9-1796660386000",
       "title": "TSE s’apprête à licencier les deux tiers de ses salariés",
       "source": "GreenUnivers",
       "sourceId": "greenunivers",
@@ -6890,135 +7194,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-9-1796658838000",
-      "title": "Une semaine déterminante pour la relance du nucléaire",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/une-semaine-determinante-pour-la-relance-du-nucleaire-440815/",
-      "image": null,
-      "date": "2026-12-07",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Eau"
-      ],
-      "summary": "Emmanuel Macron se penche à nouveau sur le nucléaire. Ce 8 décembre, le Président de la République organisera à l’Élysée un Conseil de politique nucléaire, vraisemblablement le dernier de son mandat. L’évènement, qui réunira les ministres concernés, est un jalon L’article Une sem…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "pv-magazine-france-rss-6-1796655600000",
-      "title": "En Espagne, GreenYellow ajoute 7,8 MWc de capacité solaire à son portefeuille",
-      "source": "PV Magazine France",
-      "sourceId": "pv-magazine-france",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.pv-magazine.fr/2026/12/07/en-espagne-greenyellow-ajoute-78-mwc-de-capacite-solaire-a-son-portefeuille/",
-      "image": null,
-      "date": "2026-12-07",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Photovoltaïque",
-        "Autoconsommation",
-        "ENR",
-        "Énergie"
-      ],
-      "summary": "Le producteur français poursuit sa croissance externe en Espagne avec l’acquisition de Getting Greener. Le producteur français poursuit sa croissance externe en Espagne avec l’acquisition de Getting Greener. En Espagne, GreenYellow ajoute 7,8 MWc de capacité solaire à son portefe…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "pv-magazine-france-rss-7-1796652000000",
-      "title": "Des pompes à chaleur à technologie Inverter pour la rénovation des bâtiments résidentiels et commerciaux",
-      "source": "PV Magazine France",
-      "sourceId": "pv-magazine-france",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.pv-magazine.fr/2026/12/07/des-pompes-a-chaleur-a-technologie-inverter-pour-la-renovation-des-batiments-residentiels-et-commerciaux/",
-      "image": null,
-      "date": "2026-12-07",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Photovoltaïque",
-        "Autoconsommation",
-        "ENR",
-        "Rénovation",
-        "Énergie"
-      ],
-      "summary": "Le fabricant américain MRCool a dévoilé une gamme de pompes à chaleur monoblocs à installation murale, destinées aux applications commerciales et résidentielles. Ces appareils affichent des puissances comprises entre 2,6 et 4,4 kW et des coefficients de performance pouvant attein…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "pv-magazine-france-rss-8-1796650200000",
-      "title": "En Algérie, la Sonelgaz lance un appel d’offres pour 300 MW de batteries couplées au solaire existant",
-      "source": "PV Magazine France",
-      "sourceId": "pv-magazine-france",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.pv-magazine.fr/2026/12/07/en-algerie-la-sonelgaz-lance-un-appel-doffres-pour-300-mw-de-batteries-couplees-au-solaire-existant/",
-      "image": null,
-      "date": "2026-12-07",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Photovoltaïque",
-        "Autoconsommation",
-        "ENR",
-        "Eau",
-        "Énergie"
-      ],
-      "summary": "Le groupe public algérien Sonelgaz engage un nouveau projet de stockage d’électricité par batteries, destiné à accompagner plusieurs centrales photovoltaïques existantes. L’appel d’offres porte sur une capacité totale de 300 MW, répartie sur trois sites dans les wilayas d’El Oued…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "pv-magazine-france-rss-9-1796637600000",
-      "title": "Centrales photovoltaïques au sol : la France réduit de moitié son écart de prix avec l’Allemagne",
-      "source": "PV Magazine France",
-      "sourceId": "pv-magazine-france",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.pv-magazine.fr/2026/12/07/centrales-photovoltaiques-au-sol-la-france-reduit-de-moitie-son-ecart-de-prix-avec-lallemagne/",
-      "image": null,
-      "date": "2026-12-07",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Photovoltaïque",
-        "Autoconsommation",
-        "ENR",
-        "RE2020",
-        "Économie du bâtiment"
-      ],
-      "summary": "Les résultats du dernier appel d’offres de la CRE marquent un tournant : avec un prix moyen de 61,33 euros/MWh, les prix français réduisent de moitié leur écart avec l’Allemagne. Cette convergence demeure cependant fragile, compte-tenu des différences structurelles entre les deux…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-3-1796687255000",
+      "id": "le-journal-du-grand-paris-rss-5-1796687255000",
       "title": "Ch. Znaty (Medef Paris) : « Il faut réformer le PLU pour redonner de la souplesse aux porteurs de projets »",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -7044,7 +7220,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-4-1796686786000",
+      "id": "le-journal-du-grand-paris-rss-6-1796686786000",
       "title": "Emmanuel Grégoire visite le chantier d’un centre d’hébergement de 114 lits dans le 13e",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -7069,7 +7245,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-5-1796660644000",
+      "id": "le-journal-du-grand-paris-rss-7-1796660644000",
       "title": "Fadia Karam : « Il faut construire plus et plus vite, et le foncier ferroviaire est prêt »",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -7094,7 +7270,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-6-1796660576000",
+      "id": "le-journal-du-grand-paris-rss-8-1796660576000",
       "title": "Orcod-In de Clichy-sous-Bois : une première résidence inaugurée dans la ZAC Cœur de ville",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -7120,7 +7296,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-7-1796645262000",
+      "id": "le-journal-du-grand-paris-rss-9-1796645262000",
       "title": "Les coulisses du Grand Paris",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -7140,58 +7316,6 @@ window.BATIVEILLE_DATA = {
         "Immobilier"
       ],
       "summary": "Chaque semaine, retrouvez les coulisses de l’actualité de l’Île-de-France publiées dans notre hebdomadaire, désormais en format 100 % numérique. Chaque semaine, retrouvez les coulisses de l’actualité de l’Île-de-France publiées dans notre hebdomadaire, désormais en format 100 % n…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-8-1796645098000",
-      "title": "À Vitry-sur-Seine, la votation citoyenne rejette Thermo-sur-Seine à 98,73 %",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/a-vitry-sur-seine-la-votation-citoyenne-rejette-thermo-sur-seine-a-9873/",
-      "image": null,
-      "date": "2026-12-07",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Énergie",
-        "Bâtiment"
-      ],
-      "summary": "Consultés dimanche 6 décembre, 6 049 habitants de Vitry-sur-Seine ont rejeté presque unanimement le projet de chaufferie aux combustibles solides de récupération porté par Énergies du Grand Paris. Le maire (PCF) Pierre Bell-Lloch, qui avait annoncé qu'il s'opposerait au chantier …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-9-1796644836000",
-      "title": "Eau de Paris engage 640 millions d’euros dans son programme d’investissements 2027-2032",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/eau-de-paris-engage-640-millions-deuros-dans-son-programme-pluriannuel-dinvestissement-2027-2032/",
-      "image": null,
-      "date": "2026-12-07",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Eau",
-        "Économie du bâtiment"
-      ],
-      "summary": "Après avoir adopté le 10 novembre son nouveau programme pluriannuel d’investissements (PPAI) de 640 millions d’euros sur la période 2027-2032, le conseil d'administration d'Eau de Paris a voté ce lundi 7 décembre sa nouvelle grille tarifaire. La régie publique de l'eau assure mai…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7412,7 +7536,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "reporterre-rss-18-1796536800000",
+      "id": "reporterre-rss-21-1796536800000",
       "title": "« Mais que veux-tu planter ici ? » : après les incendies, forestiers et habitants débattent de l'avenir des Landes",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7436,7 +7560,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-6-1796536800000",
+      "id": "vert-rss-8-1796536800000",
       "title": "Peluches en laine, jeux en bois, label CE… Comment choisir des jouets sans produits toxiques pour les enfants",
       "source": "Vert",
       "sourceId": "vert",
@@ -7462,7 +7586,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-14-1796457600000",
+      "id": "batiweb-rss-16-1796457600000",
       "title": "Collectivités territoriales : comment maintenir l'investissement dans les infrastructures ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -7488,7 +7612,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-19-1796451000000",
+      "id": "reporterre-rss-22-1796451000000",
       "title": "Le bulot, star des plateaux de fruits de mer, s'effondre en France",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7514,7 +7638,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-20-1796450700000",
+      "id": "reporterre-rss-23-1796450700000",
       "title": "« Tout le monde est le bienvenu, sauf... » : les banquets du Canon français excluent au nom de la convivialité",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7539,7 +7663,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-21-1796450400000",
+      "id": "reporterre-rss-24-1796450400000",
       "title": "« Hors de prix et déconnectée de la réalité » : les débuts calamiteux de l'autoroute A69",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -7563,7 +7687,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-7-1796450400000",
+      "id": "vert-rss-9-1796450400000",
       "title": "«C’est la course à l’or blanc» : dans les Hautes-Alpes, Serre-Chevalier poursuit l’installation de canons à neige, malgré un avis défavorable",
       "source": "Vert",
       "sourceId": "vert",
@@ -7589,7 +7713,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-1-1796451303000",
+      "id": "revolution-energetique-rss-2-1796451303000",
       "title": "Enedis contraint de déployer 20 groupes électrogènes après un incendie criminel",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -7665,7 +7789,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-15-1796395800000",
+      "id": "batiweb-rss-17-1796395800000",
       "title": "Rikutec France confie sa direction générale à Aurélien Bastien",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -7689,7 +7813,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-16-1796394600000",
+      "id": "batiweb-rss-18-1796394600000",
       "title": "aroTHERM pro - Une PAC qui peut s’implanter absolument partout !",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -7713,7 +7837,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-17-1796392800000",
+      "id": "batiweb-rss-19-1796392800000",
       "title": "Joël Pirotte, nouveau président de SNPU",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -7735,30 +7859,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "Élu président du SNPU, Joël Pirotte veut renforcer la place des isolants en polyuréthane dans la rénovation et la décarbonation des bâtiments. Élu président du SNPU, Joël Pirotte veut renforcer la place des isolants en polyuréthane dans la rénovation et la décarbonation des bâtim…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-18-1796379900000",
-      "title": "Drame de la rue d’Aubagne : l’avocat du syndic conteste les accusations",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/justice/drame-rue-aubagne-proces-appel-avocat-syndic-49721",
-      "image": "https://img.batiweb.com/repo-images/article/49721/aubagne.jpg",
-      "date": "2026-12-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Bâtiment"
-      ],
-      "summary": "Condamné en première instance à quatre ans de prison, Xavier Cachard, avocat du syndic de l’immeuble et copropriétaire est mis en cause pour sa gestion des alertes sur l'état du bâtiment. Condamné en première instance à quatre ans de prison, Xavier Cachard, avocat du syndic de l’…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7834,7 +7934,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-6-1796371209000",
+      "id": "auat-toulouse-rss-8-1796371209000",
       "title": "Réduire la place de la voiture en ville : vingt-cinq ans de perdus sur la base d’un malentendu",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -7857,7 +7957,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-7-1796371181000",
+      "id": "auat-toulouse-rss-9-1796371181000",
       "title": "Les « contrats locaux des solidarités », des renforts bienvenus dans la lutte contre la pauvreté",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -8030,7 +8130,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acpresse-rss-0-1796393460000",
+      "id": "acpresse-rss-1-1796393460000",
       "title": "Blocs Isotex : Pour une démarche RSE ambitieuse à Romainville",
       "source": "ACPresse",
       "sourceId": "acpresse",
@@ -8055,7 +8155,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acpresse-rss-1-1796371740000",
+      "id": "acpresse-rss-2-1796371740000",
       "title": "Cir Préfa relève le défi du projet Halley",
       "source": "ACPresse",
       "sourceId": "acpresse",
@@ -8081,7 +8181,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-6-1796391420000",
+      "id": "novethic-rss-7-1796391420000",
       "title": "L’Europe n’a pas à choisir entre \"la tech et la vertu\" : elle doit faire les deux !",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -8107,7 +8207,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-7-1796383471000",
+      "id": "novethic-rss-8-1796383471000",
       "title": "Démocratie actionnariale : vent de révolte des investisseurs contre la SEC",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -8133,7 +8233,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-8-1796363100000",
+      "id": "novethic-rss-9-1796363100000",
       "title": "Présidentielles : derrière les propositions de dérégulation, l'industrie verte absente",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -8159,7 +8259,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "mediatico-rss-4-1796371200000",
+      "id": "mediatico-rss-5-1796371200000",
       "title": "Le Noël de l’ESS : des cadeaux plus solidaires, mais sans dépenser plus",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -8185,7 +8285,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-22-1796410371000",
+      "id": "reporterre-rss-25-1796410371000",
       "title": "Écologie radicale, Palestine : qui est Andreas Malm, l'intellectuel suédois expulsé de France ?",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8211,7 +8311,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-23-1796408688000",
+      "id": "reporterre-rss-26-1796408688000",
       "title": "À cause de l'IA, une ruée vers le gaz fossile débute en France",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8237,7 +8337,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-24-1796399186000",
+      "id": "reporterre-rss-27-1796399186000",
       "title": "« Le Téléthon veut nos larmes, pas nos revendications » : pourquoi ils et elles disent stop",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8261,7 +8361,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-25-1796364600000",
+      "id": "reporterre-rss-28-1796364600000",
       "title": "« Cette jeunesse en lutte ne compte pas lâcher l'affaire »",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8286,7 +8386,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-26-1796364300000",
+      "id": "reporterre-rss-29-1796364300000",
       "title": "Que vont devenir les millions de tonnes de bois brûlé cet été ?",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8312,7 +8412,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-27-1796364000000",
+      "id": "reporterre-rss-30-1796364000000",
       "title": "« Aux repas, on évite d'en parler pour ne pas se fâcher » : ce chercheur brise le tabou des essais nucléaires français",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8337,57 +8437,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-8-1796379352000",
-      "title": "Marine Le Pen, David Lisnard et Bruno Retailleau… Ces candidats à la présidentielle qui veulent en finir avec le principe de précaution",
-      "source": "Vert",
-      "sourceId": "vert",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://vert.eco/politique/marine-le-pen-david-lisnard-et-bruno-retailleau-ces-candidats-a-la-presidentielle-qui-veulent-en-finir-avec-le-principe-de-precaution/",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Écologie",
-        "Climat",
-        "Politiques publiques",
-        "Eau"
-      ],
-      "summary": "Ces candidat·es de droite et d'extrême droite veulent supprimer le principe de précaution en cas d'accession au pouvoir en 2027. Ce mécanisme, inscrit dans la Constitution depuis 2005, vise à prévenir des dommages irréversibles sur l’environnement et la santé. Ces candidat·es de …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "vert-rss-9-1796377938000",
-      "title": "Longtemps en danger d’extinction, le rorqual boréal refait surface",
-      "source": "Vert",
-      "sourceId": "vert",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://vert.eco/biodiversite/longtemps-en-danger-dextinction-le-rorqual-boreal-refait-surface/",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Écologie",
-        "Climat",
-        "Politiques publiques",
-        "Réglementation"
-      ],
-      "summary": "Ce grand mammifère marin passe de la catégorie «en danger» à «vulnérable» dans la liste rouge mondiale, actualisée jeudi par l’Union internationale pour la conservation de la nature. Les rorquals boréaux ont vu leur population tripler en cinquante ans, notamment à la faveur de l’…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "revolution-energetique-rss-2-1796378431000",
+      "id": "revolution-energetique-rss-3-1796378431000",
       "title": "Tout sur le contrat de gaz naturel en 2027 : sécurité tarifaire, biométhane et transition énergétique",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -8413,7 +8463,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-3-1796364142000",
+      "id": "revolution-energetique-rss-4-1796364142000",
       "title": "La dernière turbine du parc éolien Dieppe-Le Tréport vient enfin d’être installée",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -8679,78 +8729,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-42-1796294720000",
-      "title": "webinaire 9 novembre 2026 10h 11h30 demarrer et structurer observatoire friches en 6",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-9-novembre-2026-10h-11h30-demarrer-et-structurer-observatoire-friches-en-6",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-47-1796294643000",
-      "title": "webinaire national des observatoires lhabitat et du foncier ohf mardi 1er decembre 14h",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-national-des-observatoires-lhabitat-et-du-foncier-ohf-mardi-1er-decembre-14h",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-49-1796288361000",
-      "title": "replay du webinaire 01 decembre 2026 des observatoires lhabitat et du foncier",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-01-decembre-2026-des-observatoires-lhabitat-et-du-foncier",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "ademe-rss-0-1796304738000",
       "title": "Décembre 2026",
       "source": "ADEME",
@@ -8796,30 +8774,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "Changement climatique : quel impact sur les feux de forêt ? Les conditions de propagation et d’intensité des feux de forêt sont fortement liées aux conditions météorologiques : températures élevées, absence de pluie, faible humidité de l’air, force du vent mais également à l’état…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-19-1796312400000",
-      "title": "Saint-Gobain annonce investir un milliard d’euros en Inde",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/industrie/saint-gobain-investissement-milliard-euros-inde-49717",
-      "image": "https://img.batiweb.com/repo-images/article/49717/saintgobainmilliard.jpg",
-      "date": "2026-12-03",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Bâtiment"
-      ],
-      "summary": "Le groupe Saint-Gobain prévoit de nouvelles usines de verre, de plâtre, d'isolants et de chimie de la construction en Inde, où il réalise déjà environ 1,7 milliard d'euros de chiffre d'affaires. Le groupe Saint-Gobain prévoit de nouvelles usines de verre, de plâtre, d'isolants et…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -8951,7 +8905,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-8-1796288253000",
+      "id": "auat-toulouse-rss-10-1796288253000",
       "title": "RTE met à jour ses scénarios énergétiques à l’horizon 2050",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -8974,7 +8928,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-9-1796288212000",
+      "id": "auat-toulouse-rss-11-1796288212000",
       "title": "Comment les futurs data centers en France risquent d’accaparer l’eau et l’électricité",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -9017,9 +8971,9 @@ window.BATIVEILLE_DATA = {
         "Réglementation",
         "RE2020",
         "Eau",
-        "Réemploi"
+        "Économie du bâtiment"
       ],
-      "summary": "Vaconsin-Mazaud Architectes ASureau jeu 03/12/2026 - 09:30 Logo logo vaconsin mazaud Présentation Fondée dans les années 1980 et implantée en Centre-Val de Loire, Vaconsin Mazaud Architectes intervient principalement sur des projets publics : équipements scolaires, logements soci…",
+      "summary": "Vaconsin-Mazaud Architectes ASureau jeu 03/12/2026 - 09:30 Logo logo vaconsin mazaud v2 Présentation Établie depuis le milieu des années 80, l'agence VACONSIN-MAZAUD Architectes (ex VACONSIN-GAILLEDRAT) a su se faire connaître et apprécier des principaux donneurs d'ordre régionau…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -9205,33 +9159,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-9-1796306019000",
-      "title": "1083 en redressement judiciaire : \"Nos difficultés ne sont pas liées au made in France\"",
-      "source": "Novethic",
-      "sourceId": "novethic",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/1083-en-redressement-judiciaire-nos-difficultes-ne-sont-pas-liees-au-made-in-france",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "RSE",
-        "ESG",
-        "Finance durable",
-        "Climat",
-        "Confort d’été"
-      ],
-      "summary": "C'est un coup dur pour l'une des marques emblématiques du jean made in France. Fondée en 2013 par Thomas Huriez, 1083 vient d'être placée en redressement judiciaire. En cause : plusieurs mois de baisse des ventes, qui ont fragilisé la trésorerie de l'entreprise. Le dirigeant poin…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "mediatico-rss-5-1796284800000",
+      "id": "mediatico-rss-6-1796284800000",
       "title": "Journée mondiale du bénévolat : après le Black Friday, place au Samedi bien !",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -9255,7 +9183,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-28-1796337616000",
+      "id": "reporterre-rss-31-1796337616000",
       "title": "Andreas Malm arrêté par la police à Paris",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9281,7 +9209,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-29-1796317200000",
+      "id": "reporterre-rss-32-1796317200000",
       "title": "Frappés, affamés, épuisés : le calvaire de petits veaux dans un poste de contrôle français",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9307,7 +9235,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-30-1796312580000",
+      "id": "reporterre-rss-33-1796312580000",
       "title": "« Pas d'oiseaux, pas d'insectes, pas de vie » : les coupes rases, symboles de l'industrialisation de la forêt",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9333,7 +9261,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-31-1796309962000",
+      "id": "reporterre-rss-34-1796309962000",
       "title": "Les centres de données pourraient accaparer autant d'eau que 8,8 millions de Français",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9359,7 +9287,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-32-1796306815000",
+      "id": "reporterre-rss-35-1796306815000",
       "title": "+2,05 °C : le monde a vécu son mois de novembre le plus chaud depuis l'ère préindustrielle",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9384,7 +9312,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-33-1796298300000",
+      "id": "reporterre-rss-36-1796298300000",
       "title": "L'Assemblée vote pour inscrire le cancer du sein au registre des maladies professionnelles",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9409,7 +9337,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-34-1796292981000",
+      "id": "reporterre-rss-37-1796292981000",
       "title": "Les députés adoptent un test sur les embryons afin d'éviter les arrêts de grossesse",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9435,7 +9363,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-35-1796286715000",
+      "id": "reporterre-rss-38-1796286715000",
       "title": "Pour être en bonne santé, cette médecin conseille de démanteler le capitalisme",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9460,7 +9388,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-36-1796277600000",
+      "id": "reporterre-rss-39-1796277600000",
       "title": "« Je reçois tous les lobbyistes qui souhaitent me rencontrer » : le RN, porte-voix de l'industrie du tabac au Parlement européen",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9486,7 +9414,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-37-1796274060000",
+      "id": "reporterre-rss-40-1796274060000",
       "title": "Le monde s'électrifie et les batteries s'accumulent... sans qu'on sache quoi en faire",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9510,7 +9438,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-4-1796291495000",
+      "id": "revolution-energetique-rss-5-1796291495000",
       "title": "Nucléaire : Macron s’apprête à officialiser la construction de 8 EPR2 supplémentaires",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -9707,7 +9635,7 @@ window.BATIVEILLE_DATA = {
     },
     {
       "id": "urbalyon-rss-2-1796222481000",
-      "title": "Les résidences artistiques dans les quartiers populaires : vers une stratégie territoriale lisible, fédératrice et durable. Partie 2",
+      "title": "Les résidences artistiques dans les quartiers populaires : vers une stratégie territoriale lisible, fédératrice et durable - Partie 2",
       "source": "UrbaLyon",
       "sourceId": "urbalyon",
       "sourceType": "Agence urbanisme / observatoire",
@@ -9727,7 +9655,7 @@ window.BATIVEILLE_DATA = {
         "Réglementation",
         "Eau"
       ],
-      "summary": "Les résidences artistiques dans les quartiers populaires : vers une stratégie territoriale lisible, fédératrice et durable. Partie 2 webmaster mer 02/12/2026 - 15:41 À travers une enquête menée auprès d’habitants, d’artistes, de structures d’éducation populaire, de bailleurs soci…",
+      "summary": "Les résidences artistiques dans les quartiers populaires : vers une stratégie territoriale lisible, fédératrice et durable - Partie 2 webmaster mer 02/12/2026 - 15:41 À travers une enquête menée auprès d’habitants, d’artistes, de structures d’éducation populaire, de bailleurs soc…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -9756,7 +9684,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-10-1796199250000",
+      "id": "auat-toulouse-rss-12-1796199250000",
       "title": "Été 2026 : anomalie ou nouvelle norme climatique de la France ?",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -9781,7 +9709,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-11-1796199222000",
+      "id": "auat-toulouse-rss-13-1796199222000",
       "title": "Le nouveau scénario négaWatt, ou comment arrêter de se faire du mal avec le pétrole cher",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -9930,7 +9858,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acpresse-rss-2-1796227920000",
+      "id": "acpresse-rss-3-1796227920000",
       "title": "Les bétons Cemex accompagnent la renaissance du château de Dampierre",
       "source": "ACPresse",
       "sourceId": "acpresse",
@@ -9955,7 +9883,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acpresse-rss-3-1796226516000",
+      "id": "acpresse-rss-4-1796226516000",
       "title": "Bau",
       "source": "ACPresse",
       "sourceId": "acpresse",
@@ -9980,7 +9908,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acpresse-rss-4-1796209200000",
+      "id": "acpresse-rss-5-1796209200000",
       "title": "A Mérignac, Edycem donne une seconde vie aux granulats de chantier",
       "source": "ACPresse",
       "sourceId": "acpresse",
@@ -10056,7 +9984,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "mediatico-rss-6-1796198400000",
+      "id": "mediatico-rss-7-1796198400000",
       "title": "Exclusif – Le quotidien La Marseillaise intègre l’ESS et place ses lecteurs au cœur de sa gouvernance",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -10082,7 +10010,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-38-1796230760000",
+      "id": "reporterre-rss-41-1796230760000",
       "title": "Victoire pour les victimes des essais nucléaires en Polynésie et en Algérie : les députés élargissent les indemnisations",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10107,7 +10035,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-39-1796230285000",
+      "id": "reporterre-rss-42-1796230285000",
       "title": "Feu vert pour le nucléaire : Macron a pris sa décision en se passant de débat démocratique",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10133,7 +10061,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-40-1796224923000",
+      "id": "reporterre-rss-43-1796224923000",
       "title": "Plus de 1 300 scientifiques demandent aux médias de mettre l'écologie au cœur de la présidentielle",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10157,7 +10085,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-41-1796221800000",
+      "id": "reporterre-rss-44-1796221800000",
       "title": "Ces habitants sont formés à reconnaître les puanteurs industrielles près de chez eux",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10182,7 +10110,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-42-1796203332000",
+      "id": "reporterre-rss-45-1796203332000",
       "title": "8 nouveaux réacteurs nucléaires EPR2 annoncés par Macron",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10208,7 +10136,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-43-1796201514000",
+      "id": "reporterre-rss-46-1796201514000",
       "title": "L'alimentation ultratransformée est aussi mauvaise pour l'environnement",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10233,7 +10161,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-44-1796191800000",
+      "id": "reporterre-rss-47-1796191800000",
       "title": "Réparer, réutiliser, recycler... LFI propose un « service public du réemploi »",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10259,7 +10187,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-45-1796191500000",
+      "id": "reporterre-rss-48-1796191500000",
       "title": "« Si le RN gagne, on sait qu'on saute » : les agences environnementales, déjà en péril, serrent les rangs",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10284,7 +10212,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-46-1796191200000",
+      "id": "reporterre-rss-49-1796191200000",
       "title": "Quel sort attend nos forêts pour les cinq prochaines années ? Le plan du gouvernement dévoilé en exclusivité",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10309,7 +10237,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-5-1796193477000",
+      "id": "revolution-energetique-rss-6-1796193477000",
       "title": "Comment l’éolien secoue le marché de l’électricité en France",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -10482,7 +10410,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ordre-des-architectes-cnoa-rss-1-1796117894000",
+      "id": "ordre-des-architectes-cnoa-rss-2-1796117894000",
       "title": "ARCHINORMAND #2 : l’itinérance débute au Pavillon de Caen",
       "source": "Ordre des Architectes — CNOA",
       "sourceId": "ordre-des-architectes-cnoa",
@@ -10554,7 +10482,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-12-1796138080000",
+      "id": "auat-toulouse-rss-14-1796138080000",
       "title": "Pourquoi les ressources naturelles conditionnent-elles le développement de nos territoires ?",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -10577,7 +10505,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-13-1796111361000",
+      "id": "auat-toulouse-rss-15-1796111361000",
       "title": "Evian Summit 2026 : le temps de la révolution de l’eau est venu",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -10601,7 +10529,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-14-1796111328000",
+      "id": "auat-toulouse-rss-16-1796111328000",
       "title": "Stockages par batteries connectées au réseau : les élus soumis aux pressions des démarcheurs",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -10930,7 +10858,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acpresse-rss-5-1796140560000",
+      "id": "acpresse-rss-6-1796140560000",
       "title": "A la MFR de Saint-Gilles-Croix-de-Vie, Albertine Rabillé trace sa route",
       "source": "ACPresse",
       "sourceId": "acpresse",
@@ -10955,7 +10883,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acpresse-rss-6-1796137320000",
+      "id": "acpresse-rss-7-1796137320000",
       "title": "OB Ingénierie coordonne un chantier aux fortes contraintes techniques",
       "source": "ACPresse",
       "sourceId": "acpresse",
@@ -10980,7 +10908,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acpresse-rss-7-1796135280000",
+      "id": "acpresse-rss-8-1796135280000",
       "title": "L’Unicem Occitanie et la LPO préservent la biodiversité",
       "source": "ACPresse",
       "sourceId": "acpresse",
@@ -11030,7 +10958,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "mediatico-rss-7-1796111100000",
+      "id": "mediatico-rss-8-1796111100000",
       "title": "Fondations : quand la peur des extrêmes pousse déjà à l’autocensure",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -11054,7 +10982,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-47-1796137200000",
+      "id": "reporterre-rss-50-1796137200000",
       "title": "Révolte lycéenne : ce penseur de l'écologie avait tout anticipé",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11080,7 +11008,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-48-1796135985000",
+      "id": "reporterre-rss-51-1796135985000",
       "title": "« On vous attend » : des journalistes travaillant sur les mégabassines menacés de mort",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11105,7 +11033,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-49-1796135400000",
+      "id": "reporterre-rss-52-1796135400000",
       "title": "« Si la forêt est encore là, c'est parce qu'on est là » : des militants perchés dans les arbres contre l'A412",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11129,7 +11057,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-50-1796124251000",
+      "id": "reporterre-rss-53-1796124251000",
       "title": "Fuite à la centrale de Fessenheim : 2 500 litres de gazole ont contaminé la nappe phréatique",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11155,7 +11083,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-51-1796122333000",
+      "id": "reporterre-rss-54-1796122333000",
       "title": "Sortie du nucléaire et des énergies fossiles : un virage radical est possible... voici comment",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11181,7 +11109,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-52-1796113796000",
+      "id": "reporterre-rss-55-1796113796000",
       "title": "Marine Tondelier annonce un « accord de coalition » entre Les Écologistes et LFI",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11206,7 +11134,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-53-1796105100000",
+      "id": "reporterre-rss-56-1796105100000",
       "title": "Acheter un chat ou un chien sur un salon animalier, bientôt interdit ?",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11231,7 +11159,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-54-1796104800000",
+      "id": "reporterre-rss-57-1796104800000",
       "title": "« C'est du pipeau » : le gouvernement présente un plan pour rénover les lycées truffé d'incohérences",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11257,7 +11185,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-6-1796129404000",
+      "id": "revolution-energetique-rss-7-1796129404000",
       "title": "Le mix électrique allemand à la merci des conditions météo hivernales",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -11309,7 +11237,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ordre-des-architectes-cnoa-rss-2-1796029429000",
+      "id": "ordre-des-architectes-cnoa-rss-3-1796029429000",
       "title": "Webinaire de présentation - Elections 2027",
       "source": "Ordre des Architectes — CNOA",
       "sourceId": "ordre-des-architectes-cnoa",
@@ -11712,7 +11640,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "mediatico-rss-8-1796025600000",
+      "id": "mediatico-rss-9-1796025600000",
       "title": "Économie de la fonctionnalité : et si l’industrie française vendait moins d’objets, mais plus d’usages ?",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -11738,7 +11666,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-55-1796060261000",
+      "id": "reporterre-rss-58-1796060261000",
       "title": "« Au Pays basque, on n'a pas la mémoire courte » : 2 300 personnes font barrage à un banquet de l'extrême droite",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11762,7 +11690,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-56-1796059922000",
+      "id": "reporterre-rss-59-1796059922000",
       "title": "Deux jours de garde à vue pour une chasuble géante : les 3 militants enfin libérés",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11787,81 +11715,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-57-1796057655000",
-      "title": "« Des arguments coloniaux » : des députés dénoncent le revirement du gouvernement sur les essais nucléaires",
-      "source": "Reporterre",
-      "sourceId": "reporterre",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://reporterre.net/Des-arguments-coloniaux-des-deputes-denoncent-le-revirement-du-gouvernement-sur-les",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/boum-2-8166b.jpg?1796057656",
-      "date": "2026-11-30",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Écologie",
-        "Environnement",
-        "Climat",
-        "Réglementation"
-      ],
-      "summary": "« On fait donc un pas de seize ans en arrière. » Le choc et la consternation transparaissaient dans la voix de Mereana Reid Arbelot, députée de Polynésie française et corapporteuse de la proposition de loi visant à améliorer l'indemnisation des victimes des essais nucléaires fran…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "reporterre-rss-58-1796055135000",
-      "title": "12 propositions concrètes pour une alimentation plus saine et plus écologique",
-      "source": "Reporterre",
-      "sourceId": "reporterre",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://reporterre.net/12-propositions-concretes-pour-une-alimentation-plus-saine-et-plus-ecologique",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20250909__hl_qtop_2871680__v1__highres__francerepressionfraudvegetablemarket_1_-45424.jpg?1796055139",
-      "date": "2026-11-30",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Écologie",
-        "Environnement",
-        "Climat"
-      ],
-      "summary": "Reconnaître un droit à l'alimentation, réduire les pesticides, soutenir la production et la consommation d'aliments végétaux, interdire les pires pratiques d'élevage et la pêche mégaindustrielle… À l'approche de l'élection présidentielle de 2027, 141 associations et plus de 300 s…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "reporterre-rss-59-1796047200000",
-      "title": "Vortex polaire : une perturbation inédite qui pourrait rendre l'hiver glacial",
-      "source": "Reporterre",
-      "sourceId": "reporterre",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://reporterre.net/Vortex-polaire-une-perturbation-inedite-qui-pourrait-rendre-l-hiver-glacial",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/levortexdupolenordbientotcheznousenfinpeutetre-637c8.jpg?1796047202",
-      "date": "2026-11-30",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Écologie",
-        "Environnement",
-        "Climat",
-        "Confort d’été"
-      ],
-      "summary": "Le vortex polaire, un tourbillon de vents froids au-dessus de l'Arctique, a connu une perturbation majeure début novembre. Un phénomène jamais vu dans le climat récent, qui pourrait entraîner des vagues glaciales sur l'Europe de l'Ouest. Début novembre, des météorologues ont rele…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "revolution-energetique-rss-7-1796019432000",
+      "id": "revolution-energetique-rss-8-1796019432000",
       "title": "La Corse va-t-elle devenir autonome en énergie grâce à l’hydrogène vert ?",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -11939,7 +11793,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-8-1795936080000",
+      "id": "revolution-energetique-rss-9-1795936080000",
       "title": "Ces essais de barrage peuvent faire brusquement varier le niveau du Rhône",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -11965,7 +11819,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-9-1795846139000",
+      "id": "revolution-energetique-rss-10-1795846139000",
       "title": "Encerclé par les éoliennes, ce village breton produit de l’électricité pour 100 000 habitants",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -12064,7 +11918,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-15-1795767079000",
+      "id": "auat-toulouse-rss-17-1795767079000",
       "title": "Moderniser les réseaux d’eau est rentable d’un point de vue économique et environnemental",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -12088,7 +11942,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-16-1795767042000",
+      "id": "auat-toulouse-rss-18-1795767042000",
       "title": "Le bail réel solidaire : une forme de propriété du logement qui convainc élus et acheteurs",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -12139,7 +11993,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acpresse-rss-8-1795785480000",
+      "id": "acpresse-rss-9-1795785480000",
       "title": "A Tour-de-Faure, le béton ouvre la voie aux jeunes arbres",
       "source": "ACPresse",
       "sourceId": "acpresse",
@@ -12163,58 +12017,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acpresse-rss-9-1795780500000",
-      "title": "La cimenterie Eqiom de Rochefort-sur-Nenon, entre décarbonation et suppression de postes",
-      "source": "ACPresse",
-      "sourceId": "acpresse",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.acpresse.fr/la-cimenterie-eqiom-de-rochefort-sur-nenon-entre-decarbonation-et-suppression-de-postes/",
-      "image": null,
-      "date": "2026-11-27",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Béton",
-        "Matériaux",
-        "Technique",
-        "Réglementation",
-        "Carbone"
-      ],
-      "summary": "Eqiom annonce un projet d’adaptation pour sa cimenterie de Rochefort-sur-Nenon (39), accompagné de la suppression de 50 emplois. The post La cimenterie Eqiom de Rochefort-sur-Nenon, entre décarbonation et suppression de postes appeared first on ACPresse. Eqiom annonce un projet d…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "mediatico-rss-9-1795766400000",
-      "title": "Tourisme associatif : Michelle Demessine passe le relais après douze ans à la tête de l’UNAT",
-      "source": "Mediatico",
-      "sourceId": "mediatico",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://mediatico.fr/tourisme-associatif-michelle-demessine-passe-le-relais-apres-douze-ans-a-la-tete-de-lunat/",
-      "image": null,
-      "date": "2026-11-27",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "RSE",
-        "Transition écologique",
-        "Économie sociale",
-        "Eau"
-      ],
-      "summary": "L’Union nationale des associations de tourisme et de plein air (UNAT) ouvre un nouveau chapitre de son histoire. L’organisation qui fédère les acteurs du tourisme social et solidaire a élu à l’unanimité Jean Pinard à sa présidence, lors de son assemblée générale du 17 novembre 20…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "revolution-energetique-rss-10-1795786994000",
+      "id": "revolution-energetique-rss-11-1795786994000",
       "title": "Framatome va construire la plus grande forge du monde au Creusot",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -12240,7 +12043,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-11-1795761252000",
+      "id": "revolution-energetique-rss-12-1795761252000",
       "title": "Le monde ne se décarbone pas assez vite selon le dernier rapport de l’Agence internationale de l’énergie",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -12389,7 +12192,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ordre-des-architectes-cnoa-rss-3-1795682749000",
+      "id": "ordre-des-architectes-cnoa-rss-4-1795682749000",
       "title": "Convention NIR 2026 : huit régions réunies pour réfléchir à l’avenir de l’Ordre",
       "source": "Ordre des Architectes — CNOA",
       "sourceId": "ordre-des-architectes-cnoa",
@@ -12439,7 +12242,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-17-1795683553000",
+      "id": "auat-toulouse-rss-19-1795683553000",
       "title": "Crises de l’eau : les élus plaident pour un meilleur partage de la ressource",
       "source": "AUAT Toulouse",
       "sourceId": "auat-toulouse",
@@ -12459,29 +12262,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "L’article Crises de l’eau : les élus plaident pour un meilleur partage de la ressource est apparu en premier sur AUAT. L’article Crises de l&rsquo;eau : les élus plaident pour un meilleur partage de la ressource est apparu en premier sur AUAT . Crises de l’eau : les élus plaident…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "auat-toulouse-rss-18-1795683529000",
-      "title": "Comment on lutte contre l’isolement avec un service de navettes citoyennes",
-      "source": "AUAT Toulouse",
-      "sourceId": "auat-toulouse",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Occitanie",
-      "url": "https://www.aua-toulouse.org/comment-on-lutte-contre-lisolement-avec-un-service-de-navettes-citoyennes/",
-      "image": null,
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Toulouse",
-        "Urbanisme",
-        "Habitat"
-      ],
-      "summary": "L’article Comment on lutte contre l’isolement avec un service de navettes citoyennes est apparu en premier sur AUAT. L’article Comment on lutte contre l&rsquo;isolement avec un service de navettes citoyennes est apparu en premier sur AUAT . Comment on lutte contre l’isolement ave…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -12735,7 +12515,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-12-1795673262000",
+      "id": "revolution-energetique-rss-13-1795673262000",
       "title": "Fusion nucléaire : la France a un plan jusqu’en 2035… mais pas d’argent",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -12990,29 +12770,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auat-toulouse-rss-19-1795593218000",
-      "title": "Nuits chaudes plus fréquentes, risque incendie plus élevé : découvrez à quoi ressemblera le climat à Toulouse en 2050",
-      "source": "AUAT Toulouse",
-      "sourceId": "auat-toulouse",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Occitanie",
-      "url": "https://www.aua-toulouse.org/nuits-chaudes-plus-frequentes-risque-incendie-plus-eleve-decouvrez-a-quoi-ressemblera-le-climat-a-toulouse-en-2050/",
-      "image": null,
-      "date": "2026-11-25",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Toulouse",
-        "Urbanisme",
-        "Habitat"
-      ],
-      "summary": "L’article Nuits chaudes plus fréquentes, risque incendie plus élevé : découvrez à quoi ressemblera le climat à Toulouse en 2050 est apparu en premier sur AUAT. L’article Nuits chaudes plus fréquentes, risque incendie plus élevé : découvrez à quoi ressemblera le climat à Toulouse …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "arb-nouvelle-aquitaine-rss-4-1795598866000",
       "title": "L’appel à projets Mission Nature 2027 est ouvert !",
       "source": "ARB Nouvelle-Aquitaine",
@@ -13060,7 +12817,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-13-1795613938000",
+      "id": "revolution-energetique-rss-14-1795613938000",
       "title": "Vague de froid : le premier jour rouge Tempo de l’hiver sera activé le 26 novembre",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -13086,7 +12843,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-14-1795610885000",
+      "id": "revolution-energetique-rss-15-1795610885000",
       "title": "Ces 3 batteries domestiques prêtes à brancher cassent leurs prix pour le Black Friday",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -13111,7 +12868,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-15-1795604370000",
+      "id": "revolution-energetique-rss-16-1795604370000",
       "title": "Ce tunnel de 17 km qu’EDF veut creuser pour transformer un barrage en système de stockage d’électricité géant",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -13137,7 +12894,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-16-1795600101000",
+      "id": "revolution-energetique-rss-17-1795600101000",
       "title": "Black Friday : la batterie solaire Anker Solarbank 2 Plus chute à 579 € sur Amazon",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -13162,7 +12919,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-17-1795599032000",
+      "id": "revolution-energetique-rss-18-1795599032000",
       "title": "Black Friday : le pack de 4 têtes thermostatiques Netatmo tombe à 190,99 € sur Amazon",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -13187,7 +12944,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-18-1795586851000",
+      "id": "revolution-energetique-rss-19-1795586851000",
       "title": "La France va s’équiper pour résister à un black-out",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -13307,7 +13064,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ordre-des-architectes-cnoa-rss-4-1795512864000",
+      "id": "ordre-des-architectes-cnoa-rss-5-1795512864000",
       "title": "Les communes du Calvados accompagnées pour réussir leurs consultations de maîtrise d’œuvre",
       "source": "Ordre des Architectes — CNOA",
       "sourceId": "ordre-des-architectes-cnoa",
@@ -13724,7 +13481,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-19-1795514147000",
+      "id": "revolution-energetique-rss-20-1795514147000",
       "title": "Cette future raffinerie d’e-méthanol sera électrifiée par les réacteurs nucléaires d’EDF",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -13749,7 +13506,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-20-1795499820000",
+      "id": "revolution-energetique-rss-21-1795499820000",
       "title": "Voici comment les drones pourraient réduire l’impact environnemental des éoliennes",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -13950,7 +13707,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-21-1795445524000",
+      "id": "revolution-energetique-rss-22-1795445524000",
       "title": "Black week : wifi offert sur ce climatiseur réversible à installer soi-même",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -13976,7 +13733,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-22-1795413554000",
+      "id": "revolution-energetique-rss-23-1795413554000",
       "title": "Ce parc éolien va produire 40 % d’électricité en plus avec 10 fois moins de turbines",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -14026,7 +13783,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-23-1795335382000",
+      "id": "revolution-energetique-rss-24-1795335382000",
       "title": "Cette nouvelle technologie de batterie va-t-elle rendre possible l’aviation électrique ?",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -14051,7 +13808,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-24-1795244660000",
+      "id": "revolution-energetique-rss-25-1795244660000",
       "title": "Du pneu aux hydroliennes : Michelin veut fabriquer des pales en caoutchouc",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -14074,30 +13831,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Le salut de l’énergie marémotrice viendra-t-il de Clermont-Ferrand ? Prometteuse, l’énergie des marées peine à se développer, notamment à cause de contraintes techniques très importantes. […] L’article Du pneu aux hydroliennes : Michelin veut fabriquer des pales en caoutchouc est…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-48-1795167990000",
-      "title": "publication des espaces urbanises issues locs ge",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/publication-des-espaces-urbanises-issues-locs-ge",
-      "image": null,
-      "date": "2026-11-20",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "capeb-rss-5-1795187224000",
@@ -14149,7 +13882,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ordre-des-architectes-cnoa-rss-5-1795163250000",
+      "id": "ordre-des-architectes-cnoa-rss-6-1795163250000",
       "title": "Réunions d’information sur les élections ordinales 2027",
       "source": "Ordre des Architectes — CNOA",
       "sourceId": "ordre-des-architectes-cnoa",
@@ -14317,7 +14050,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-25-1795187136000",
+      "id": "revolution-energetique-rss-26-1795187136000",
       "title": "Cette entreprise veut remplacer l’eau des STEP pour produire plus d’électricité",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -14343,7 +14076,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-26-1795156159000",
+      "id": "revolution-energetique-rss-27-1795156159000",
       "title": "Des petites centrales hydroélectriques françaises victimes de cyberattaques attribuées à l’Iran",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -14395,7 +14128,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ordre-des-architectes-cnoa-rss-6-1795095135000",
+      "id": "ordre-des-architectes-cnoa-rss-7-1795095135000",
       "title": "Devenir architecte de l'urgence",
       "source": "Ordre des Architectes — CNOA",
       "sourceId": "ordre-des-architectes-cnoa",
@@ -14420,7 +14153,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ordre-des-architectes-cnoa-rss-7-1795081206000",
+      "id": "ordre-des-architectes-cnoa-rss-8-1795081206000",
       "title": "Rencontre Prescription Rouen : une journée dédiée à la réhabilitation et à l’extension des bâtiments existants",
       "source": "Ordre des Architectes — CNOA",
       "sourceId": "ordre-des-architectes-cnoa",
@@ -14672,7 +14405,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-27-1795094350000",
+      "id": "revolution-energetique-rss-28-1795094350000",
       "title": "Ces aides à la transition énergétique supprimées par le gouvernement après en avoir fait la promotion",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15247,7 +14980,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-28-1795020641000",
+      "id": "revolution-energetique-rss-29-1795020641000",
       "title": "Le réseau électrique français aborde l’hiver sans craintes, même en cas de vague de froid",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15273,7 +15006,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-29-1795007755000",
+      "id": "revolution-energetique-rss-30-1795007755000",
       "title": "Heures creuses : il y en aura moins la nuit pour 10 millions d’abonnés à l’électricité",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15299,7 +15032,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-30-1794992459000",
+      "id": "revolution-energetique-rss-31-1794992459000",
       "title": "Comment calculer son taux d’autoconsommation avant d’installer une batterie solaire ?",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15496,7 +15229,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-31-1794906011000",
+      "id": "revolution-energetique-rss-32-1794906011000",
       "title": "Courtier en énergie : comment réduire sa facture grâce à un expert du marché",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15640,7 +15373,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ordre-des-architectes-cnoa-rss-8-1794835506000",
+      "id": "ordre-des-architectes-cnoa-rss-9-1794835506000",
       "title": "AT 2026 : une soirée placée sous le signe du dialogue et de la construction collective",
       "source": "Ordre des Architectes — CNOA",
       "sourceId": "ordre-des-architectes-cnoa",
@@ -15662,32 +15395,6 @@ window.BATIVEILLE_DATA = {
         "Bâtiment"
       ],
       "summary": "AT 2026 : une soirée placée sous le signe du dialogue et de la construction collective Maxence NORMANDIE lun 16/11/2026 - 14:25 Jeudi dernier, le Conseil Régional de l’Ordre des Architectes de Normandie organisait à Caen sa soirée Architectures & Territoires 2026, un rendez-vous …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "ordre-des-architectes-cnoa-rss-9-1794826724000",
-      "title": "COREPRO 2026 : une journée d’échanges pour construire ensemble l’avenir du bâtiment en Normandie",
-      "source": "Ordre des Architectes — CNOA",
-      "sourceId": "ordre-des-architectes-cnoa",
-      "sourceType": "Ordre professionnel",
-      "region": "National",
-      "url": "https://www.architectes.org/evenements/corepro-2026-une-journee-dechanges-pour-construire-ensemble-lavenir-du-batiment-en",
-      "image": "https://www.architectes.org/sites/cnoa/files/styles/large/public/2026-11/20261023-Invitation_Corepro-19nov2026.png?itok=kHdmf1cb",
-      "date": "2026-11-16",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Architecture",
-        "Profession",
-        "Réglementation",
-        "RE2020",
-        "Eau",
-        "Rénovation"
-      ],
-      "summary": "COREPRO 2026 : une journée d’échanges pour construire ensemble l’avenir du bâtiment en Normandie Maxence NORMANDIE lun 16/11/2026 - 11:58 Le Comité Régional des Professionnels du Bâtiment (COREPRO) constitue un espace privilégié de dialogue entre les différents acteurs de la cons…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -15792,7 +15499,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-32-1794846971000",
+      "id": "revolution-energetique-rss-33-1794846971000",
       "title": "Black Friday 2026 : Zendure offre des accessoires indispensables avec ses batteries",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15817,7 +15524,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-33-1794809816000",
+      "id": "revolution-energetique-rss-34-1794809816000",
       "title": "Les data centers représenteront 10 % de la consommation électrique française en 2035",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15917,7 +15624,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-34-1794731228000",
+      "id": "revolution-energetique-rss-35-1794731228000",
       "title": "Cette centrale géothermique française va bientôt redémarrer malgré les séismes",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15966,7 +15673,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "revolution-energetique-rss-35-1794643926000",
+      "id": "revolution-energetique-rss-36-1794643926000",
       "title": "Un million d’euros de préjudice : les vols de câbles se multiplient sur les centrales photovoltaïques",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16187,7 +15894,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-36-1794583505000",
+      "id": "revolution-energetique-rss-37-1794583505000",
       "title": "Les Français, trop fauchés pour s’hyper-électrifier ?",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16212,7 +15919,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-37-1794578456000",
+      "id": "revolution-energetique-rss-38-1794578456000",
       "title": "Quel budget prévoir pour le prix d’une PAC air-eau en rénovation thermique ?",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16462,7 +16169,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-38-1794496912000",
+      "id": "revolution-energetique-rss-39-1794496912000",
       "title": "Tchernobyl : cette cagnotte participative va aider à réparer l’arche de la centrale nucléaire accidentée",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16487,7 +16194,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-39-1794467783000",
+      "id": "revolution-energetique-rss-40-1794467783000",
       "title": "Démarrages et arrêts brutaux des parcs éoliens et solaires : RTE veut les empêcher",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16513,7 +16220,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-40-1794385177000",
+      "id": "revolution-energetique-rss-41-1794385177000",
       "title": "Nouveaux réacteurs nucléaires EPR : le bras de fer continue entre la France et l’Europe",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16560,53 +16267,6 @@ window.BATIVEILLE_DATA = {
         "Énergie"
       ],
       "summary": "Trois ans après la publication de ses premières recommandations, la Taskforce on Nature-related Financial Disclosures (TNFD) franchit une nouvelle étape dans la structuration du reporting biodiversité. En septembre et octobre […] L’article Reporting Biodiversité : la TNFD actuali…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-46-1794323711000",
-      "title": "replay du webinaire 09 novembre 2026 demarrer et structurer observatoire friches en 6",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-09-novembre-2026-demarrer-et-structurer-observatoire-friches-en-6",
-      "image": null,
-      "date": "2026-11-10",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "bellastock-rss-0-1794319851000",
-      "title": "Sans titre",
-      "source": "Bellastock",
-      "sourceId": "bellastock",
-      "sourceType": "Centre ressources",
-      "region": "National",
-      "url": "https://www.bellastock.com/61759-2/",
-      "image": null,
-      "date": "2026-11-10",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Réemploi",
-        "Urbanisme transitoire",
-        "Matériaux"
-      ],
-      "summary": "The post appeared first on Bellastock. The post appeared first on Bellastock .",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -16707,7 +16367,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-41-1794293957000",
+      "id": "revolution-energetique-rss-42-1794293957000",
       "title": "Son réseau électrique ne suit pas, la Chine réduit la cadence sur les éoliennes et centrales solaires",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16833,30 +16493,6 @@ window.BATIVEILLE_DATA = {
         "Biosourcé"
       ],
       "summary": "Publication détectée dans le sitemap de Bois.com. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-45-1794215211000",
-      "title": "artificialisation des sols replay du webinaire decouvrez les premieres donnees du 3",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-replay-du-webinaire-decouvrez-les-premieres-donnees-du-3",
-      "image": null,
-      "date": "2026-11-09",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -17060,7 +16696,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-42-1794241074000",
+      "id": "revolution-energetique-rss-43-1794241074000",
       "title": "Se faire payer des kilowattheures non consommés : voilà ce que propose ce fournisseur d’électricité",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17086,7 +16722,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-43-1794236853000",
+      "id": "revolution-energetique-rss-44-1794236853000",
       "title": "Pour gagner en flexibilité sur le réseau électrique, RTE et Enedis testent un portail commun",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17136,7 +16772,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-44-1794125999000",
+      "id": "revolution-energetique-rss-45-1794125999000",
       "title": "Cette ombrière photovoltaïque géante de 22 000 m² est l’une des plus grandes de France",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17162,7 +16798,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-45-1794036423000",
+      "id": "revolution-energetique-rss-46-1794036423000",
       "title": "Le géant des énergies renouvelables BayWa r.e. réduit ses effectifs pour se maintenir à flot",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17310,7 +16946,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-46-1793983997000",
+      "id": "revolution-energetique-rss-47-1793983997000",
       "title": "La centrale nucléaire de Chooz redémarre après 3 mois d’arrêt causés par la sécheresse",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17556,7 +17192,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-47-1793895856000",
+      "id": "revolution-energetique-rss-48-1793895856000",
       "title": "L’État supprime le programme d’aides aux collectivités pour la rénovation thermique des bâtiments publics",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17819,7 +17455,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-48-1793809618000",
+      "id": "revolution-energetique-rss-49-1793809618000",
       "title": "À quel point la tempête Austen a mis à mal le réseau électrique français",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -18058,31 +17694,6 @@ window.BATIVEILLE_DATA = {
         "Protection solaire"
       ],
       "summary": "La collecte des Stations Électriques Portables pour l'opération “Chaleur et Lumière pour Kharkiv à Nöel 2026\" à l'initiative des Menuisiers Français pour le Peuple d’Ukraine et parrainée par l'Ambassade de France en Ukraine bat son plein ! Plusieurs plateformes de... L’article L’…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "revolution-energetique-rss-49-1793717768000",
-      "title": "Voiture électrique : pourquoi deux conducteurs sur trois ne programment toujours pas leur recharge",
-      "source": "Révolution Énergétique",
-      "sourceId": "revolution-energetique",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.revolution-energetique.com/actus/voiture-electrique-pourquoi-deux-conducteurs-sur-trois-ne-programment-toujours-pas-leur-recharge/",
-      "image": "https://cdn.revolution-energetique.com/uploads/2026/10/recharge-renaut-r5-photomontage.jpg",
-      "date": "2026-11-03",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "ENR",
-        "Stockage",
-        "Réseaux"
-      ],
-      "summary": "La part des conducteurs de voitures électriques qui programment leur recharge à domicile ne décolle pas, selon une enquête d’Enedis. Un curieux comportement, alors que […] L’article Voiture électrique : pourquoi deux conducteurs sur trois ne programment toujours pas leur recharge…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -19752,30 +19363,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-44-1792153092000",
-      "title": "replay du webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces",
-      "image": null,
-      "date": "2026-10-16",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "atmo-france-sitemap-40-1792149522000",
       "title": "le fonctionnement datmo france",
       "source": "Atmo France",
@@ -21332,30 +20919,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Visite de chantier, webinaires, rencontres avec d'autres professionnels, échange sur les innovations ...Découvrez les temps forts qui ont eu lieu dans votre région ! L’article Actualités régionales : les temps forts du mois de septembre est apparu en premier sur Fibois France. Vi…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-43-1790770265000",
-      "title": "artificialisation des sols decouvrez les premieres donnees du 3 millesime jeudi 5",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-decouvrez-les-premieres-donnees-du-3-millesime-jeudi-5",
-      "image": null,
-      "date": "2026-09-30",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "capeb-rss-17-1790726400000",
@@ -24509,32 +24072,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "bellastock-rss-1-1785339156000",
-      "title": "Le Festival des cannes à Marseille",
-      "source": "Bellastock",
-      "sourceId": "bellastock",
-      "sourceType": "Centre ressources",
-      "region": "National",
-      "url": "https://www.bellastock.com/festival-des-cannes-ville-ephemere/",
-      "image": null,
-      "date": "2026-07-29",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Réemploi",
-        "Urbanisme transitoire",
-        "Matériaux",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "La ville éphémère en canne de Provence et en tuile de réemploi de la Biennale Beaux Détours. The post Le Festival des cannes à Marseille appeared first on Bellastock. La ville éphémère en canne de Provence et en tuile de réemploi de la Biennale Beaux Détours. The post Le Festival…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "ekopolis-sitemap-2-1785316546000",
+      "id": "ekopolis-sitemap-0-1785316546000",
       "title": "site jagis pour la qualite de lair en ile de france",
       "source": "Ekopolis",
       "sourceId": "ekopolis",
@@ -24557,7 +24095,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ekopolis-sitemap-74-1785314239000",
+      "id": "ekopolis-sitemap-72-1785314239000",
       "title": "societe resiliente transition ecologique et cohesion sociale etudes de quelques",
       "source": "Ekopolis",
       "sourceId": "ekopolis",
@@ -24580,7 +24118,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ekopolis-sitemap-114-1785313782000",
+      "id": "ekopolis-sitemap-112-1785313782000",
       "title": "guide amenagement et construction durable de lenseignement superieur de la recherche et",
       "source": "Ekopolis",
       "sourceId": "ekopolis",
@@ -24604,7 +24142,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ekopolis-sitemap-133-1785314102000",
+      "id": "ekopolis-sitemap-131-1785314102000",
       "title": "les opportunites de developpement de leconomie sociale et solidaire dans la filiere du",
       "source": "Ekopolis",
       "sourceId": "ekopolis",
@@ -24627,7 +24165,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ekopolis-sitemap-196-1785313963000",
+      "id": "ekopolis-sitemap-194-1785313963000",
       "title": "presentation programme sante ville amenagement durable",
       "source": "Ekopolis",
       "sourceId": "ekopolis",
@@ -24650,7 +24188,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ekopolis-sitemap-291-1785316581000",
+      "id": "ekopolis-sitemap-289-1785316581000",
       "title": "guide construire sain ed 2013",
       "source": "Ekopolis",
       "sourceId": "ekopolis",
@@ -24673,7 +24211,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ekopolis-sitemap-422-1785316517000",
+      "id": "ekopolis-sitemap-420-1785316517000",
       "title": "la biodiversite publications du ministere",
       "source": "Ekopolis",
       "sourceId": "ekopolis",
@@ -24696,7 +24234,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ekopolis-sitemap-426-1785313612000",
+      "id": "ekopolis-sitemap-424-1785313612000",
       "title": "label ever espaces verts ecologiques pour la gestion ecologique des espaces verts",
       "source": "Ekopolis",
       "sourceId": "ekopolis",
@@ -24719,7 +24257,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ekopolis-sitemap-439-1785316763000",
+      "id": "ekopolis-sitemap-437-1785316763000",
       "title": "de la nature en ville mais quelle idee",
       "source": "Ekopolis",
       "sourceId": "ekopolis",
@@ -24765,30 +24303,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Le Rapport de l&rsquo;Observatoire de la Qualité de la Construction confirme la première place de la couverture en petits éléments dans les maisons individuelles, tandis que la sinistralité des équipements sanitaires poursuit sa progression inquiétante. Maisons individuelles : qu…",
       "premiumSummary": "",
       "collectMethod": "wordpress_api"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-41-1785237848000",
-      "title": "webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces naturels",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces-naturels",
-      "image": null,
-      "date": "2026-07-28",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "capeb-rss-26-1785222916000",
@@ -26251,30 +25765,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Identifiez les leviers pertinents pour réduire l’empreinte eau de vos projets ! En partenariat avec L’eau : un enjeu encore trop peu intégré dans les choix de conception ! Face aux tensions croissantes sur la ressource, la question de l’eau devient un sujet de plus en plus struct…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-40-1782884876000",
-      "title": "parution des donnees consommation despaces naturels agricoles et forestiers 2011 2025",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/parution-des-donnees-consommation-despaces-naturels-agricoles-et-forestiers-2011-2025",
-      "image": null,
-      "date": "2026-07-01",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ademe-rss-5-1782924567000",
