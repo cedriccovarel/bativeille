@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:51:42.730Z",
+  "generatedAt": "2026-12-17T01:22:05.447Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,84 @@
   ],
   "articles": [
     {
+      "id": "le-commerce-du-bois-sitemap-0-1797470513000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1797470513000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1797470513000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "base-inies-rss-0-1797414514000",
       "title": "La base INIES franchit de nouveaux seuils !",
       "source": "Base INIES",
@@ -2185,6 +2263,30 @@
       "summary": "La base INIES franchit de nouveaux seuils ! Avec plus de 6 000 FDES, plus […] L’article La base INIES franchit de nouveaux seuils ! est apparu en premier sur Inies. La base INIES franchit de nouveaux seuils ! Avec plus de 6 000 FDES, plus [&#8230;] L’article La base INIES franchi…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-52-1797432507000",
+      "title": "ressources et outils",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/les-observatoires-lhabitat-et-du-foncier-ohf/ressources-et-outils",
+      "image": null,
+      "date": "2026-12-16",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ffb-federation-francaise-du-batiment-sitemap-390-1797379200000",
@@ -2523,7 +2625,7 @@
         "Réglementation",
         "Énergie"
       ],
-      "summary": "Le PLF 2027 est considéré comme adopté après le rejet de nouvelles motions de censure. Tour d'horizon de la deuxième partie marquée par une baisse de crédits de l'Écologie, la résiliation des contrats photovoltaïques et le soutien au nucléaire. Le PLF 2027 est considéré comme ado…",
+      "summary": "Le PLF 2027 a presque achevé son marathon après le rejet de nouvelles motions de censure. Tour d'horizon de la deuxième partie marquée par une baisse de crédits de l'Écologie, la résiliation des contrats photovoltaïques et le soutien au nucléaire. Le PLF 2027 a presque achevé son…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -3226,6 +3328,31 @@
         "Confort d’été"
       ],
       "summary": "C’est encore trop souvent l’angle mort des politiques environnementales des entreprises. Mais la multiplication des crises et la fragmentation du monde viennent les rappeler à l’ordre sur les risques liés aux ressources et aux matières premières. C’est dans ce contexte que la coa…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-0-1797408000000",
+      "title": "Appels à projets : le coût caché que personne n’a encore compté",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/appels-a-projets-le-cout-cache-que-personne-na-encore-compte/",
+      "image": null,
+      "date": "2026-12-16",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Économie du bâtiment"
+      ],
+      "summary": "Dossiers qui s'accumulent, équipes qui s'épuisent, jurys qui croulent : les appels à projets coûtent du temps à ceux qui les lancent comme à ceux qui y répondent. Une étude inédite veut enfin le chiffrer, en commençant par interpeler les fondations. L’article Appels à projets : l…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4063,7 +4190,32 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1797443524000",
+      "id": "lenergeek-rss-0-1797461680000",
+      "title": "Nucléaire innovant : la France ouvre un appel à projets, avec un seuil supérieur à 50 millions d’euros",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/16/nucleaire-innovant-piiec-appel-projets-france-50-millions-janvier-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/1191dce9-centrale-edf-nogent-sur-seine-2022-1600x1066-1.jpg",
+      "date": "2026-12-16",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Économie du bâtiment"
+      ],
+      "summary": "Les candidats ont jusqu’au 15 janvier 2027 pour déposer un dossier. Le seuil porte sur le coût des travaux, pas sur le montant d’une subvention, et la sélection française ne vaudra pas autorisation européenne. L’article Nucléaire innovant : la France ouvre un appel à projets, ave…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1797443524000",
       "title": "Flexibilité électrique : pourquoi la CRE ne préconise pas de nouveau soutien pour l’instant",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4088,7 +4240,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1797436080000",
+      "id": "lenergeek-rss-2-1797436080000",
       "title": "Gaz en 2027 : la facture pourrait augmenter de 221 euros malgré les économies de chauffage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4113,7 +4265,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1797425460000",
+      "id": "lenergeek-rss-3-1797425460000",
       "title": "DPE : une décote estimée à 25 % pour les maisons classées G",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4138,7 +4290,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1797413520000",
+      "id": "lenergeek-rss-4-1797413520000",
       "title": "Voiture électrique : pourquoi le prix de la recharge change tout sur la route des vacances",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4163,7 +4315,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1797412003000",
+      "id": "lenergeek-rss-5-1797412003000",
       "title": "Chauffe-eau électriques : la CRE veut vérifier ce qu’on décale au moment d’un pic",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4189,7 +4341,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1797410400000",
+      "id": "lenergeek-rss-6-1797410400000",
       "title": "Poids lourds électriques : près d’un camion sur deux aurait besoin de recharger hors de son dépôt",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4213,7 +4365,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1797405600000",
+      "id": "lenergeek-rss-7-1797405600000",
       "title": "Mauvaise nouvelle pour les 35 millions de foyers avec Linky, Enedis peut maintenant collecter vos données sans votre consentement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4238,7 +4390,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1797404465000",
+      "id": "lenergeek-rss-8-1797404465000",
       "title": "DPE 2027 : le nouveau calcul pour les pompes à chaleur dépendra de vos radiateurs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4263,7 +4415,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1797403812000",
+      "id": "lenergeek-rss-9-1797403812000",
       "title": "Ce mardi, ce réseau Internet s’éteint : environ 1,7 million d’appareils deviendront inutilisables dès aujourd’hui",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4288,7 +4440,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1797402600000",
+      "id": "lenergeek-rss-10-1797402600000",
       "title": "Pourquoi la France cherche du gazole jusqu’au Canada",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4312,7 +4464,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1797402030000",
+      "id": "lenergeek-rss-11-1797402030000",
       "title": "Espagne, la livraison du nouveau sous-marin vire au scandale d’État avec 1 milliard d’€ perdus, l’armée refuse de le prendre en charge",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4337,7 +4489,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1797393176000",
+      "id": "lenergeek-rss-12-1797393176000",
       "title": "En Gironde, une batterie solaire à l’essai avec des restrictions de charge sur le réseau",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4362,7 +4514,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1797389772000",
+      "id": "lenergeek-rss-13-1797389772000",
       "title": "Stockage du gaz : la CRE élargit l’offre de capacités garanties à partir d’avril",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4387,7 +4539,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1797382317000",
+      "id": "lenergeek-rss-14-1797382317000",
       "title": "EDF : quels dossiers Olivier Lamarre reprend-il à la tête du nucléaire et du thermique ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4411,84 +4563,6 @@
       "summary": "EDF a nommé Olivier Lamarre directeur de la production nucléaire et thermique à compter du 4 janvier 2027. Il succède à Cédric Lewandowski avec trois chantiers déjà ouverts : le parc en service, son adaptation au climat et la préparation des nouveaux réacteurs. L’article EDF : qu…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1797450689000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-16",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1797450689000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-16",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1797450689000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-16",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "le-journal-du-grand-paris-rss-0-1797446674000",
@@ -5360,7 +5434,7 @@
         "Énergie",
         "Confort d’été"
       ],
-      "summary": "Après le rejet de deux motions de censure, la première partie du PLF 2027 est considérée comme adoptée. Zoom sur les dispositions portant sur l'environnement et l'énergie. Après le rejet de deux motions de censure, la première partie du PLF 2027 est considérée comme adoptée. Zoom…",
+      "summary": "Après le rejet de deux motions de censure, la première partie du PLF 2027 est considérée comme adoptée en nouvelle lecture par l'Assemblée nationale. Zoom sur les dispositions portant sur l'environnement et l'énergie. Après le rejet de deux motions de censure, la première partie …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6030,6 +6104,32 @@
         "Réglementation"
       ],
       "summary": "Le marché de l'emploi dans les métiers de la Responsabilité sociétale des entreprises (RSE) marque encore le pas. C'est ce que montre l'étude annuelle sur les métiers et salaires du secteur, publiée par le cabinet de recrutement spécialisé Birdeo et dévoilée en exclusivité par No…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-1-1797321300000",
+      "title": "Et si l’on instaurait trois règles d’or : budgétaire, sociale et fiscale ?",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/budget-2027-et-si-lon-instaurait-trois-regles-dor-budgetaire-sociale-et-fiscale/",
+      "image": null,
+      "date": "2026-12-15",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Au moment où se décide l’avenir de l’Agence nationale du sport, celui de l’ADEME, de l’Agence BIO et des agences de l’eau, sommées de contribuer au redressement des comptes publics, je me pose une question : que cherche-t-on exactement à préserver lorsque l’on fait des économies …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6816,7 +6916,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1797375546000",
+      "id": "lenergeek-rss-15-1797375546000",
       "title": "Réseaux énergétiques : Bruxelles ouvre la consultation, pas le guichet des subventions",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6841,7 +6941,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1797371775000",
+      "id": "lenergeek-rss-16-1797371775000",
       "title": "Stockage de gaz : la CRE relève les capacités d’injection garanties dans deux zones",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6865,7 +6965,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1797369757000",
+      "id": "lenergeek-rss-17-1797369757000",
       "title": "Sortir du marché européen de l’électricité ferait-il baisser la facture ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6890,7 +6990,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1797357098000",
+      "id": "lenergeek-rss-18-1797357098000",
       "title": "Gaz : l’Union européenne se dit prête pour l’hiver et refait le point en janvier",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6914,7 +7014,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1797353517000",
+      "id": "lenergeek-rss-19-1797353517000",
       "title": "Électricité : pourquoi la CRE veut mieux justifier les nouvelles interconnexions",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6939,7 +7039,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1797351600000",
+      "id": "lenergeek-rss-20-1797351600000",
       "title": "Carburants : pourquoi le gazole pourrait rester cher en 2027 malgré la baisse du pétrole",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6964,7 +7064,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1797349200000",
+      "id": "lenergeek-rss-21-1797349200000",
       "title": "Ukraine : la trêve de Noël peut-elle offrir un répit au réseau électrique ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6990,7 +7090,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1797342353000",
+      "id": "lenergeek-rss-22-1797342353000",
       "title": "Réseaux électriques : pourquoi il faut former plus de techniciens",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -7016,7 +7116,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1797338754000",
+      "id": "lenergeek-rss-23-1797338754000",
       "title": "Gaz en Europe, les terminaux français alimentent aussi les pays voisins",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -7037,30 +7137,6 @@
         "Eau"
       ],
       "summary": "Le nouveau bilan de la Commission de régulation de l’énergie montre comment le gaz naturel liquéfié reçu en France circule ensuite vers le reste de l’Europe. Ce rôle de transit change l’utilisation des gazoducs frontaliers et la façon de financer leur maintien. L’article Gaz en E…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1797328070000",
-      "title": "Électricité sous la Manche, une seconde chance pour les enchères interrompues",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/15/ifa-ifa2-encheres-repli-cre-2026-235/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/78fb574f-station-conversion-ifa-sellindge-1600x1066-1.jpg",
-      "date": "2026-12-15",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "Les régulateurs français et britannique ont validé une procédure de repli sur IFA et IFA 2. La plateforme pourra reporter ou relancer une enchère pour les mêmes heures de livraison si le délai le permet. L’article Électricité sous la Manche, une seconde chance pour les enchères i…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -8216,6 +8292,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-2-1797235200000",
+      "title": "Face aux difficultés urgentes de l’ESS, les dispositifs d’accompagnement se coordonnent",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/face-aux-difficultes-urgentes-de-less-les-dispositifs-daccompagnement-se-coordonnent/",
+      "image": null,
+      "date": "2026-12-14",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Alors que les défaillances d’associations et d’entreprises de l’économie sociale et solidaire se multiplient, les réseaux représentatifs du secteur organisent une réponse collective pour colmater les brèches, accompagner les structures fragilisées et préserver les emplois. Dans l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-21-1797274650000",
       "title": "Raoni Metuktire, voix de l'Amazonie, est mort",
       "source": "Reporterre",
@@ -9125,6 +9227,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-50-1797003134000",
+      "title": "fiches ressources pour les observatoires lhabitat et du foncier",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/fiches-ressources-pour-les-observatoires-lhabitat-et-du-foncier",
+      "image": null,
+      "date": "2026-12-11",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "booster-du-reemploi-rss-0-1796976754000",
       "title": "Et si la circularité aidait à réinventer le modèle économique des promoteurs ?",
       "source": "Booster du Réemploi",
@@ -9936,6 +10062,31 @@
         "Climat"
       ],
       "summary": "24%, c’est la part des entreprises mondiales qui sont alignées sur le scénario 2°C (*) de l’Accord de Paris. C’est le chiffre que nous révélons en exclusivité avec la fintech Iceberg Data Lab, spécialisée dans la fourniture de solutions de gestion de données environnementales aup…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-3-1796976000000",
+      "title": "Gazcoop, bientôt premier fournisseur de gaz coopératif en France",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/gazcoop-bientot-premier-fournisseur-de-gaz-cooperatif-en-france/",
+      "image": null,
+      "date": "2026-12-11",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Confort d’été"
+      ],
+      "summary": "Et si votre fournisseur de gaz appartenait à ses clients plutôt qu'à des multinationales ou à des milliardaires ? C'est le pari de Gazcoop, une société coopérative d'intérêt collectif (SCIC) en cours de lancement. Son ambition : développer un modèle énergétique citoyen, fondé sur…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -10951,6 +11102,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-4-1796889600000",
+      "title": "Présidentielle 2027 : comment les dirigeants de l’ESS peuvent anticiper l’incertitude",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/presidentielle-2027-comment-les-dirigeants-de-less-peuvent-anticiper-lincertitude/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Économie du bâtiment"
+      ],
+      "summary": "Trésoreries fragilisées, financements publics incertains, besoins sociaux croissants : les dirigeants de l’économie sociale et solidaire doivent apprendre à piloter leurs structures dans un environnement de plus en plus imprévisible. À HEC Paris, l’Accélérateur ESS les accompagne…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-47-1796921306000",
       "title": "Un orchestre anti-Bolloré bloque le Relay de la gare de Lyon",
       "source": "Reporterre",
@@ -11708,6 +11884,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-5-1796803200000",
+      "title": "En Pays de la Loire, la Région supprime les financements des réseaux de l’ESS : Les Ecossolies en première ligne",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/en-pays-de-la-loire-la-region-supprime-les-financements-des-reseaux-de-less-les-ecossolies-en-premiere-ligne/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Après la culture et le monde associatif, la Région Pays de la Loire s’attaque aux structures qui accompagnent et représentent l’économie sociale et solidaire. À Nantes, le réseau des Ecossolies dénonce la suppression de son financement régional à partir de 2027. La Chambre région…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-57-1796835482000",
       "title": "« C'est presque criminel » : cette réforme acte la fin du grand ministère de la Transition écologique",
       "source": "Reporterre",
@@ -12306,6 +12508,81 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-6-1796729400000",
+      "title": "Özlem Kaya, Nexem : plus de 1 000 jeunes donnent leur avis sur l’impact de leur accompagnement en protection de l’enfance",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/protection-de-lenfance-1-009-jeunes-donnent-leur-avis-sur-limpact-de-leur-accompagnement/",
+      "image": null,
+      "date": "2026-12-08",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale"
+      ],
+      "summary": "Comment mesurer concrètement les effets de l’accompagnement en protection de l’enfance ? Nexem a conduit une expérimentation collective auprès de 23 structures, en donnant notamment la parole à 1 009 jeunes. Objectif : mieux comprendre ce que cet accompagnement change dans leur v…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-7-1796716800000",
+      "title": "Protection de l’enfance : un nouveau référentiel de mesure d’impact pour les associations et les financeurs",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/protection-de-lenfance-un-nouveau-referentiel-de-mesure-dimpact-pour-les-associations-et-les-financeurs/",
+      "image": null,
+      "date": "2026-12-08",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Eau"
+      ],
+      "summary": "Comment savoir ce que produit réellement l'accompagnement éducatif ? Nexem, avec l'appui d'Impact Track et le soutien de Caisse d'Epargne et d'Aésio Mutuelle, a testé un référentiel commun de mesure d'impact auprès de plus de 1 000 jeunes accueillis dans 23 structures. Les résult…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-8-1796716500000",
+      "title": "La mesure d’impact, clé des financements 2027 dans l’ESS ?",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/1788415-2/",
+      "image": null,
+      "date": "2026-12-08",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Économie du bâtiment"
+      ],
+      "summary": "À l’exemple de Nexem dans la protection de l’enfance, l’ESS doit prouver son utilité face à la raréfaction des financements. La mesure d’impact devient un sésame, même si son coût reste parfois difficile à assumer. L’ESS n’a jamais manqué de convictions, mais les convictions ne s…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "revolution-energetique-rss-9-1796714503000",
       "title": "Hyper-électrification : la France a toutes les cartes en main pour y parvenir",
       "source": "Révolution Énergétique",
@@ -12829,6 +13106,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-9-1796630400000",
+      "title": "Commande publique : l’État s’auto-félicite d’acheter 2,75 % à l’ESS, un secteur qui pèse cinq fois plus",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/commande-publique-letat-sauto-felicite-dacheter-275-a-less-un-secteur-qui-pese-cinq-fois-plus/",
+      "image": null,
+      "date": "2026-12-07",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Économie du bâtiment"
+      ],
+      "summary": "Quelle incongruité. L’économie sociale et solidaire, qui représente près de 14 % de l’emploi privé et 10 % du PIB français, ne capte que 2,75 % des dépenses d’achat de l’État. C’est l’un des enseignements du premier bilan du Schéma de promotion des achats publics socialement et é…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "oreo-bretagne-sitemap-49-1796518821000",
       "title": "bretagne marees records europe",
       "source": "OREO Bretagne",
@@ -13344,6 +13647,78 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-42-1796294720000",
+      "title": "webinaire 9 novembre 2026 10h 11h30 demarrer et structurer observatoire friches en 6",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-9-novembre-2026-10h-11h30-demarrer-et-structurer-observatoire-friches-en-6",
+      "image": null,
+      "date": "2026-12-03",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-47-1796294643000",
+      "title": "webinaire national des observatoires lhabitat et du foncier ohf mardi 1er decembre 14h",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-national-des-observatoires-lhabitat-et-du-foncier-ohf-mardi-1er-decembre-14h",
+      "image": null,
+      "date": "2026-12-03",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-49-1796288361000",
+      "title": "replay du webinaire 01 decembre 2026 des observatoires lhabitat et du foncier",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-01-decembre-2026-des-observatoires-lhabitat-et-du-foncier",
+      "image": null,
+      "date": "2026-12-03",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "ademe-rss-0-1796304738000",
       "title": "Décembre 2026",
       "source": "ADEME",
@@ -13363,6 +13738,32 @@
         "Économie circulaire"
       ],
       "summary": "L’article Décembre 2026 est apparu en premier sur ADEME Infos. L’article Décembre 2026 est apparu en premier sur ADEME Infos . Décembre 2026",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "meteo-france-rss-0-1796292957000",
+      "title": "Changement climatique : quel impact sur les feux de forêt ?",
+      "source": "Météo-France",
+      "sourceId": "meteo-france",
+      "sourceType": "Institution publique",
+      "region": "National",
+      "url": "https://meteofrance.com/changement-climatique/changement-climatique-quel-impact-sur-les-feux-de-foret",
+      "image": "https://meteofrance.com/sites/default/files/styles/free_crop/public/images/editorial/TRACC-cartes_IFM-v6.png?itok=C7NK04AD",
+      "date": "2026-12-03",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Climat",
+        "Canicule",
+        "Données météo",
+        "Réglementation",
+        "Carbone",
+        "Eau"
+      ],
+      "summary": "Changement climatique : quel impact sur les feux de forêt ? Les conditions de propagation et d’intensité des feux de forêt sont fortement liées aux conditions météorologiques : températures élevées, absence de pluie, faible humidité de l’air, force du vent mais également à l’état…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -13992,50 +14393,28 @@
       "collectMethod": "rss"
     },
     {
-      "id": "cstb-sitemap-59-1796125454000",
-      "title": "transition energetique parc tertiaire",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
+      "id": "meteo-france-rss-1-1796108654000",
+      "title": "Pourquoi les saisons météorologiques diffèrent-elles des saisons astronomiques ?",
+      "source": "Météo-France",
+      "sourceId": "meteo-france",
+      "sourceType": "Institution publique",
       "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/transition-energetique-parc-tertiaire",
-      "image": null,
+      "url": "https://meteofrance.com/meteo-a-z/pourquoi-les-saisons-meteorologiques-different-elles-des-saisons-astronomiques",
+      "image": "https://meteofrance.com/sites/default/files/styles/756_425/public/images/articles/QR25-Les-saisons-GettyImages-1069613178.jpg?itok=8NaTOR2B",
       "date": "2026-12-01",
-      "access": "open",
-      "official": false,
+      "access": "official",
+      "official": true,
       "highImpact": false,
-      "impactScore": 72,
+      "impactScore": 90,
       "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
+        "Climat",
+        "Canicule",
+        "Données météo",
+        "Confort d’été"
       ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "summary": "Pourquoi les saisons météorologiques diffèrent-elles des saisons astronomiques ? Si l'hiver calendaire débute cette année le lundi 21 décembre, pour les météorologues il commence le 1er décembre. Quelques explications sur cette différence. Prenons d'ailleurs l’été comme exemple. …",
       "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "cstb-sitemap-62-1796125454000",
-      "title": "safe plateforme essais assainissement europe",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/safe-plateforme-essais-assainissement-europe",
-      "image": null,
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
+      "collectMethod": "rss"
     },
     {
       "id": "ordre-des-architectes-cnoa-rss-4-1796117894000",
@@ -14462,29 +14841,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "audiar-rennes-rss-0-1796051557000",
-      "title": "L’Audiar mobilisée pour le séminaire de la Communauté ZAN",
-      "source": "AUDIAR Rennes",
-      "sourceId": "audiar-rennes",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Bretagne",
-      "url": "https://www.audiar.org/2026/11/30/laudiar-mobilisee-pour-le-seminaire-de-la-communaute-zan/",
-      "image": null,
-      "date": "2026-11-30",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Rennes",
-        "Urbanisme",
-        "Habitat"
-      ],
-      "summary": "Les 19 et 20 novembre 2026, l’Audiar a contribué à la préparation du séminaire de la Communauté ZAN organisé à Rennes autour du thème : « Changer de regard sur les sols : préserver, restaurer et valoriser leurs fonctions à l’heure du Zéro Artificialisation Nette (ZAN) ». Réunissa…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "cd2e-rss-2-1796063598000",
       "title": "Isoler par l’intérieur le bâti brique des Hauts-de-France avec des biosourcés : pourquoi ça coince, comment réussir ?",
       "source": "CD2E",
@@ -14869,6 +15225,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "meteo-france-rss-2-1795773445000",
+      "title": "Le vortex polaire",
+      "source": "Météo-France",
+      "sourceId": "meteo-france",
+      "sourceType": "Institution publique",
+      "region": "National",
+      "url": "https://meteofrance.com/meteo-a-z/le-vortex-polaire",
+      "image": "https://meteofrance.com/sites/default/files/styles/756_425/public/images/articles/Vortex%20polaire.jpg?itok=gxpUNjZo",
+      "date": "2026-11-27",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Climat",
+        "Canicule",
+        "Données météo",
+        "Réglementation",
+        "RE2020",
+        "Eau"
+      ],
+      "summary": "Le vortex polaire L'info en + Une perturbation majeure du vortex dans la haute atmosphère (la stratosphère, entre 10 et 50 km d’altitude) s’est formée au début du mois de novembre. Une telle perturbation ne s’est jamais produite avant fin novembre dans la reconstruction du climat…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "atmo-france-sitemap-546-1795767210000",
       "title": "particules ultrafines mieux connaitre pour mieux agir",
       "source": "Atmo France",
@@ -15093,29 +15475,6 @@
       "summary": "Faites le point sur les compétences de votre équipe grâce à ARTICompétences !",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "cstb-sitemap-67-1795704667000",
-      "title": "rapport activite 2025 cstb",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/centre-ressources/toutes-nos-ressources/rapport-activite-2025-cstb",
-      "image": null,
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ordre-des-architectes-cnoa-rss-6-1795682749000",
@@ -15565,14 +15924,14 @@
       "collectMethod": "rss"
     },
     {
-      "id": "agence-qualite-construction-aqc-wp-22218-1795606068000",
-      "title": "22e Concours Photo de l&rsquo;AQC : participez à l&rsquo;édition 2027 !",
+      "id": "agence-qualite-construction-aqc-sitemap-0-1795606069000",
+      "title": "actualites evenements",
       "source": "Agence Qualité Construction — AQC",
       "sourceId": "agence-qualite-construction-aqc",
       "sourceType": "Observatoire / organisme technique",
       "region": "National",
-      "url": "https://qualiteconstruction.com/actualite/22e-concours-photo-aqc-2027/",
-      "image": "https://qualiteconstruction.com/wp-content/uploads/2026/11/concours-photo-2027-desordres-batiment-aqc.png",
+      "url": "https://qualiteconstruction.com/actualites-evenements/",
+      "image": null,
       "date": "2026-11-25",
       "access": "open",
       "official": false,
@@ -15585,9 +15944,34 @@
         "Observatoire",
         "Bâtiment"
       ],
-      "summary": "Photographiez les désordres dans le bâtiment et contribuez à la prévention des pathologies de la construction. L&rsquo;Agence Qualité Construction (AQC) lance la 22e édition de son concours photo Éviter les désordres dans le bâtiment, apprendre par l&rsquo;image. Ouvert aux profe…",
+      "summary": "Publication détectée dans le sitemap de Agence Qualité Construction — AQC. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
-      "collectMethod": "wordpress_api"
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "agence-qualite-construction-aqc-sitemap-32-1795606069000",
+      "title": "22e concours photo aqc 2027",
+      "source": "Agence Qualité Construction — AQC",
+      "sourceId": "agence-qualite-construction-aqc",
+      "sourceType": "Observatoire / organisme technique",
+      "region": "National",
+      "url": "https://qualiteconstruction.com/actualite/22e-concours-photo-aqc-2027/",
+      "image": null,
+      "date": "2026-11-25",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Qualité construction",
+        "Sinistralité",
+        "Pathologies",
+        "Observatoire",
+        "Bâtiment"
+      ],
+      "summary": "Publication détectée dans le sitemap de Agence Qualité Construction — AQC. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "capeb-rss-5-1795619236000",
@@ -15989,52 +16373,6 @@
       "summary": "Salon des maires 2026 : la CAPEB réaffirme son soutien aux collectivités et valorise sur le Salon l’engagement commun des artisans et des élus locaux au service des territoires",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "cstb-sitemap-52-1795535799000",
-      "title": "nouvelle direction sante ambiances mobilites",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/nouvelle-direction-sante-ambiances-mobilites",
-      "image": null,
-      "date": "2026-11-24",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "cstb-sitemap-60-1795535799000",
-      "title": "developper reparation durable batiment",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/developper-reparation-durable-batiment",
-      "image": null,
-      "date": "2026-11-24",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ordre-des-architectes-cnoa-rss-7-1795512864000",
@@ -16515,6 +16853,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-48-1795167990000",
+      "title": "publication des espaces urbanises issues locs ge",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/publication-des-espaces-urbanises-issues-locs-ge",
+      "image": null,
+      "date": "2026-11-20",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "capeb-rss-7-1795187224000",
       "title": "COP31 : les entreprises artisanales du bâtiment, actrices incontournables de la transition climatique",
       "source": "CAPEB",
@@ -16631,30 +16993,6 @@
         "Eau"
       ],
       "summary": "Dans le cadre de la déclinaison de la Stratégie Régionale relative aux Espèces Exotiques Envahissantes (SREEE) en Nouvelle-Aquitaine, deux nouveaux […] The post De nouvelles ressources à découvrir sur les espèces exotiques envahissantes appeared first on Agence Régionale de la Bi…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "audiar-rennes-rss-1-1795183761000",
-      "title": "L’Audiar a coanimé un atelier d’écriture",
-      "source": "AUDIAR Rennes",
-      "sourceId": "audiar-rennes",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Bretagne",
-      "url": "https://www.audiar.org/2026/11/20/laudiar-anime-un-atelier-decriture-autour-des-recits-de-vies/",
-      "image": null,
-      "date": "2026-11-20",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Rennes",
-        "Urbanisme",
-        "Habitat",
-        "Confort d’été"
-      ],
-      "summary": "Dans le cadre du cycle « Futurs désirables » des bibliothèques de Rennes, l’Audiar a coanimé le 4 décembre au soir, un atelier d’écriture s’appuyant sur sa publication « Récits de vies en 2050 ». Les participants ont été invités à se projeter en 2050 et à écrire un récit venant c…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -18164,31 +18502,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "audiar-rennes-rss-2-1794487544000",
-      "title": "Olivier Dehaese invité de TVR pour présenter les missions de l’Audiar",
-      "source": "AUDIAR Rennes",
-      "sourceId": "audiar-rennes",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Bretagne",
-      "url": "https://www.audiar.org/2026/11/12/olivier-dehaese-invite-de-tvr-pour-presenter-les-missions-de-laudiar/",
-      "image": null,
-      "date": "2026-11-12",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Rennes",
-        "Urbanisme",
-        "Habitat",
-        "Énergie",
-        "Bâtiment"
-      ],
-      "summary": "Invité de 6 minutes éco sur TVR, Olivier Dehaese, président de l’Audiar, a présenté les missions de l’agence et son rôle d’ingénierie partagée au service des collectivités. L’entretien a mis en lumière plusieurs outils d’observation développés par l’agence, notamment dans les dom…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "revolution-energetique-rss-47-1794496912000",
       "title": "Tchernobyl : cette cagnotte participative va aider à réparer l’arche de la centrale nucléaire accidentée",
       "source": "Révolution Énergétique",
@@ -18287,6 +18600,53 @@
         "Énergie"
       ],
       "summary": "Trois ans après la publication de ses premières recommandations, la Taskforce on Nature-related Financial Disclosures (TNFD) franchit une nouvelle étape dans la structuration du reporting biodiversité. En septembre et octobre […] L’article Reporting Biodiversité : la TNFD actuali…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-46-1794323711000",
+      "title": "replay du webinaire 09 novembre 2026 demarrer et structurer observatoire friches en 6",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-09-novembre-2026-demarrer-et-structurer-observatoire-friches-en-6",
+      "image": null,
+      "date": "2026-11-10",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "bellastock-rss-0-1794319851000",
+      "title": "Sans titre",
+      "source": "Bellastock",
+      "sourceId": "bellastock",
+      "sourceType": "Centre ressources",
+      "region": "National",
+      "url": "https://www.bellastock.com/61759-2/",
+      "image": null,
+      "date": "2026-11-10",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Réemploi",
+        "Urbanisme transitoire",
+        "Matériaux"
+      ],
+      "summary": "The post appeared first on Bellastock. The post appeared first on Bellastock .",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -18418,6 +18778,30 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-45-1794215211000",
+      "title": "artificialisation des sols replay du webinaire decouvrez les premieres donnees du 3",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-replay-du-webinaire-decouvrez-les-premieres-donnees-du-3",
+      "image": null,
+      "date": "2026-11-09",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "ademe-rss-1-1794231955000",
       "title": "Novembre 2026",
       "source": "ADEME",
@@ -18462,30 +18846,6 @@
         "Bâtiment"
       ],
       "summary": "Rester chez soi pour vieillir : le défi de l’adaptation du parc de logements sur le territoire Estuaires et Littoral Loire Océan Le vieillissement de la population est trop souvent réduit à la seule augmentation du nombre de personnes âgées. Le vieillissement traduit avant tout u…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "audiar-rennes-rss-3-1794214216000",
-      "title": "La newsletter de l’Audiar est en ligne : découvrez les dernières publications et actualités de l’agence",
-      "source": "AUDIAR Rennes",
-      "sourceId": "audiar-rennes",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Bretagne",
-      "url": "https://www.audiar.org/2026/11/09/la-newsletter-de-laudiar-est-en-ligne-decouvrez-les-dernieres-publications-et-actualites-de-lagence-5/",
-      "image": null,
-      "date": "2026-11-09",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Rennes",
-        "Urbanisme",
-        "Habitat",
-        "Réglementation"
-      ],
-      "summary": "Aperçu de la newsletter non exhaustif (cliquez sur l’image pour la voir dans sa globalité) Retrouvez l’intégralité de notre newsletter Cliquez ici pour vous abonner à notre newsletter mensuelle L’article La newsletter de l’Audiar est en ligne : découvrez les dernières publication…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -19071,53 +19431,6 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "audiar-rennes-rss-4-1793716583000",
-      "title": "Présentation des résultats de l’étude « La ville à hauteur d’enfants » à Rennes Métropole",
-      "source": "AUDIAR Rennes",
-      "sourceId": "audiar-rennes",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Bretagne",
-      "url": "https://www.audiar.org/2026/11/03/presentation-des-resultats-de-letude-la-ville-a-hauteur-denfants-a-rennes-metropole/",
-      "image": null,
-      "date": "2026-11-03",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Rennes",
-        "Urbanisme",
-        "Habitat"
-      ],
-      "summary": "« Dans les années 1960-1970, les enfants passaient 5 à 6 heures en moyenne par jour dehors sans adulte, contre 5 minutes aujourd’hui. » Ce constat partagé par Anaïs Lemeur, chargée d’études urbanisme et planification à l’Audiar, illustre l’évolution profonde de la place des enfan…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "audiar-rennes-rss-5-1793715314000",
-      "title": "Rencontre 2026 de l’Observatoire des finances : un éclairage sur la situation financière des collectivités",
-      "source": "AUDIAR Rennes",
-      "sourceId": "audiar-rennes",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Bretagne",
-      "url": "https://www.audiar.org/2026/11/03/rencontre-2026-de-lobservatoire-des-finances-un-eclairage-sur-la-situation-financiere-des-collectivites/",
-      "image": null,
-      "date": "2026-11-03",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Rennes",
-        "Urbanisme",
-        "Habitat",
-        "Confort d’été"
-      ],
-      "summary": "Le 13 octobre 2026, une trentaine d’élus et de représentants des services des communes de Rennes Métropole se sont réunis à l’occasion de la rencontre annuelle de l’Observatoire des finances. Cette édition a permis de dresser un état des lieux de la situation financière des commu…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "scalen-nancy-sud-lorraine-rss-2-1793700678000",
       "title": "L’Agence Scalen au Festival International de Géographie",
       "source": "SCALEN Nancy Sud Lorraine",
@@ -19579,6 +19892,32 @@
         "Bâtiment"
       ],
       "summary": "Paris, le 27 octobre 2026 - Trésoreries fragilisées, marges en baisse, emplois détruits : derrière les premiers signes d’amélioration, la conjoncture du 3ème trimestre démontre que la crise perdure. Avec sa pétition « Laissez-nous travailler ! », la CAPEB porte la colère d’artisa…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "meteo-france-rss-3-1793092208000",
+      "title": "Pluie-inondation : quels dangers et comment se protéger ?",
+      "source": "Météo-France",
+      "sourceId": "meteo-france",
+      "sourceType": "Institution publique",
+      "region": "National",
+      "url": "https://meteofrance.com/vigilance-et-securite/pluie-inondation-quels-dangers-et-comment-se-proteger",
+      "image": "https://meteofrance.com/sites/default/files/inline-images/mobile-58x50.png",
+      "date": "2026-10-27",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Climat",
+        "Canicule",
+        "Données météo",
+        "Réglementation",
+        "RE2020",
+        "Eau"
+      ],
+      "summary": "Pluie-inondation : quels dangers et comment se protéger ? S'informer sur les phénomènes dangereux : Vigilance météorologique. Pour recevoir les notifications de Vigilance, activez-les dans l'application mobile de Météo-France dans les départements de votre choix. Suivre les pluie…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -20060,30 +20399,6 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "audiar-rennes-rss-6-1792677368000",
-      "title": "Intervention de l’Audiar à la 47e rencontre nationale des agences d’urbanisme",
-      "source": "AUDIAR Rennes",
-      "sourceId": "audiar-rennes",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Bretagne",
-      "url": "https://www.audiar.org/2026/10/22/intervention-de-laudiar-a-la-47e-rencontre-nationale-des-agences-durbanisme/",
-      "image": null,
-      "date": "2026-10-22",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Rennes",
-        "Urbanisme",
-        "Habitat",
-        "Réglementation"
-      ],
-      "summary": "Du 7 au 9 octobre, à Caen, l’Audiar a participé à la 47e rencontre nationale des agences d’urbanisme, organisée par la Fédération nationale des agences d’urbanisme (FNAU) autour du thème « Sous le foncier, des sols vivants ». À cette occasion, Emmanuel Bouriau, responsable du pôl…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "adulm-lille-metropole-rss-5-1792661185000",
       "title": "Journée de terrain aux bords de la Marque en Pévèle Carembault",
       "source": "ADULM Lille Métropole",
@@ -20431,6 +20746,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-44-1792153092000",
+      "title": "replay du webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces",
+      "image": null,
+      "date": "2026-10-16",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "atmo-france-sitemap-40-1792149522000",
       "title": "le fonctionnement datmo france",
       "source": "Atmo France",
@@ -20475,30 +20814,6 @@
       "summary": "Publication détectée dans le sitemap de Atmo France. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "audiar-rennes-rss-7-1792140490000",
-      "title": "Habitat, commerce dans le centre-ville de Rennes, tourisme… 3 études présentées en 10 minutes chacune",
-      "source": "AUDIAR Rennes",
-      "sourceId": "audiar-rennes",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Bretagne",
-      "url": "https://www.audiar.org/2026/10/16/habitat-commerce-dans-le-centre-ville-de-rennes-tourisme-3-etudes-presentees-en-10-minutes-chacune/",
-      "image": null,
-      "date": "2026-10-16",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Rennes",
-        "Urbanisme",
-        "Habitat",
-        "Économie du bâtiment"
-      ],
-      "summary": "Le mardi 6 octobre 2026, l’Audiar a consacré son webinaire à la présentation de trois études récentes. En seulement 10 minutes chacun, les intervenants ont partagé les principaux enseignements de leurs travaux avant d’échanger avec les participants lors de temps de questions-répo…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
     },
     {
       "id": "archistorm-rss-3-1792142074000",
@@ -20623,6 +20938,29 @@
         "Bâtiment"
       ],
       "summary": "Le 28 septembre dernier, l’OID et Construction 21 animaient un workshop dédié au poids de la transition dans le financement de l’immobilier et à son impact sur la valeur des […] L’article Financement immobilier & transition : quel impact sur la valeur ? est apparu en premier sur …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "meteo-france-rss-4-1791960482000",
+      "title": "Votre avis sur le bulletin nous intéresse",
+      "source": "Météo-France",
+      "sourceId": "meteo-france",
+      "sourceType": "Institution publique",
+      "region": "National",
+      "url": "https://meteofrance.com/la-fabrique-prototypes/bulletin-securite-montagne/votre-avis-sur-le-bulletin",
+      "image": null,
+      "date": "2026-10-14",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 82,
+      "tags": [
+        "Climat",
+        "Canicule",
+        "Données météo"
+      ],
+      "summary": "Votre avis sur le bulletin nous intéresse BANNIER THEO Mer 14/10/2026 - 06:48 1700 480 60 90 0 https://framaforms.org/bulletin-securite-montagne-1789572494 Votre avis sur le bulletin nous intéresse BANNIER THEO Mer 14/10/2026 - 06:48 1700 480 60 90 0 https://framaforms.org/bullet…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -20899,6 +21237,32 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "meteo-france-rss-5-1791819790000",
+      "title": "Bulletin Sécurité Montagne - Vosges",
+      "source": "Météo-France",
+      "sourceId": "meteo-france",
+      "sourceType": "Institution publique",
+      "region": "National",
+      "url": "https://meteofrance.com/la-fabrique-prototypes/bulletin-securite-montagne",
+      "image": null,
+      "date": "2026-10-12",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Climat",
+        "Canicule",
+        "Données météo",
+        "Réglementation",
+        "RE2020",
+        "Eau"
+      ],
+      "summary": "Bulletin Sécurité Montagne - Vosges BANNIER THEO Lun 12/10/2026 - 15:43 Météo-France joue un rôle essentiel dans la sécurité des activités en montagne en fournissant des prévisions météorologiques adaptées aux spécificités du relief. Afin de contribuer à l’anticipation des danger…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "atmo-france-sitemap-536-1791789992000",
       "title": "atmo reunion nouveau site et lindice atmo dans toutes les communes",
       "source": "Atmo France",
@@ -20994,6 +21358,32 @@
       "summary": "Publication détectée dans le sitemap de CEREMA. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "meteo-france-rss-6-1791537279000",
+      "title": "Anticyclone, dépression : à quels types de temps sont-ils associés ?",
+      "source": "Météo-France",
+      "sourceId": "meteo-france",
+      "sourceType": "Institution publique",
+      "region": "National",
+      "url": "https://meteofrance.com/meteo-a-z/anticyclone-depression-a-quels-types-de-temps-sont-ils-associes",
+      "image": "https://meteofrance.com/sites/default/files/styles/756_425/public/images/articles/maxresdefault.jpg?itok=GeqHcJgf",
+      "date": "2026-10-09",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 100,
+      "tags": [
+        "Climat",
+        "Canicule",
+        "Données météo",
+        "Eau",
+        "Confort d’été",
+        "Biosourcé"
+      ],
+      "summary": "Anticyclone, dépression : à quels types de temps sont-ils associés ? Qu'est-ce que plus généralement la pression atmosphérique et comment influe-t-elle le temps qu'il fait ? A la surface de la terre circulent des masses d'air froid et des masses d'air chaud. L'air froid, plus den…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "fncaue-rss-3-1791554990000",
@@ -21139,30 +21529,6 @@
         "RE2020"
       ],
       "summary": "À l’occasion de la première édition de la Journée régionale de la qualité de l’environnement sonore qui s’est tenue le 8 octobre 2026 au Conseil régional d’Île-de-France, le CRÉDOC a dévoilé les… À l’occasion de la première édition de la Journée régionale de la qualité de l’envir…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "audiar-rennes-rss-8-1791462560000",
-      "title": "Présentation des travaux de l’Audiar sur le numérique au Poool",
-      "source": "AUDIAR Rennes",
-      "sourceId": "audiar-rennes",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Bretagne",
-      "url": "https://www.audiar.org/2026/10/08/presentation-des-travaux-de-laudiar-sur-le-numerique-au-poool/",
-      "image": null,
-      "date": "2026-10-08",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Rennes",
-        "Urbanisme",
-        "Habitat",
-        "Réglementation"
-      ],
-      "summary": "Le 18 septembre, Kevin Morvan, chargé d’études à l’Audiar, est intervenu au Club Innovation « Territoire et Numérique » du Poool pour présenter les principaux enseignements de notre étude consacrée à l’emploi dans l’écosystème numérique. Face à une assemblée composée notamment de…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -21718,6 +22084,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-43-1790770265000",
+      "title": "artificialisation des sols decouvrez les premieres donnees du 3 millesime jeudi 5",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-decouvrez-les-premieres-donnees-du-3-millesime-jeudi-5",
+      "image": null,
+      "date": "2026-09-30",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "capeb-rss-19-1790726400000",
       "title": "LA CAPEB DÉVOILE SA NOUVELLE IDENTITÉ",
       "source": "CAPEB",
@@ -21739,6 +22129,58 @@
         "Bâtiment"
       ],
       "summary": "À l’occasion de ses 80 ans, la CAPEB fait évoluer son identité visuelle. Construite avec son réseau, cette nouvelle identité s’inscrit dans la continuité de son histoire et affirme clairement ce que la CAPEB représente et défend : les petites entreprises artisanales du bâtiment, …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "meteo-france-rss-7-1790791455000",
+      "title": "Ouragan, cyclone ou typhon : quelle différence ?",
+      "source": "Météo-France",
+      "sourceId": "meteo-france",
+      "sourceType": "Institution publique",
+      "region": "National",
+      "url": "https://meteofrance.com/meteo-a-z/ouragan-cyclone-ou-typhon-quelle-difference",
+      "image": "https://meteofrance.com/sites/default/files/styles/free_crop/public/images/editorial/zones-cycloniques-monde.png?itok=15lydu6i",
+      "date": "2026-09-30",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 100,
+      "tags": [
+        "Climat",
+        "Canicule",
+        "Données météo",
+        "Eau",
+        "Confort d’été",
+        "Réemploi"
+      ],
+      "summary": "Ouragan, cyclone ou typhon : quelle différence ? Ouragan, cyclone et typhon désignent donc le même phénomène météorologique : la terminologie adoptée dépend simplement de la région dans le monde où ce phénomène se forme. Où se forme un ouragan ? Un ouragan, terme employé par les …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "meteo-france-rss-8-1790760134000",
+      "title": "Qu’est-ce qu’un épisode méditerranéen ?",
+      "source": "Météo-France",
+      "sourceId": "meteo-france",
+      "sourceType": "Institution publique",
+      "region": "National",
+      "url": "https://meteofrance.com/meteo-a-z/quest-ce-quun-episode-mediterraneen",
+      "image": "https://meteofrance.com/sites/default/files/styles/free_crop/public/images/editorial/Episode-mediterraneen_version-23102024-1000px-2.jpg?itok=ip2hy_Uu",
+      "date": "2026-09-30",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Climat",
+        "Canicule",
+        "Données météo",
+        "Réglementation",
+        "Eau",
+        "Confort d’été"
+      ],
+      "summary": "Qu’est-ce qu’un épisode méditerranéen ? Les épisodes méditerranéens sont liés à des remontées d'air chaud, humide et instable en provenance de la Méditerranée qui peuvent générer des orages violents parfois stationnaires. Un épisode méditerranéen se produit de façon privilégiée e…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -21860,6 +22302,32 @@
         "Bâtiment"
       ],
       "summary": "Ce mardi 29 septembre 2026, plus de 3 000 artisans venus de toute la France se réunissent à BATIMAT pour faire entendre une même alerte : après quatre années de baisse d’activité, les entreprises artisanales du bâtiment ne peuvent plus continuer à absorber les crises et les hauss…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "meteo-france-rss-9-1790680525000",
+      "title": "Changement climatique : quel impact sur les vagues de chaleur ?",
+      "source": "Météo-France",
+      "sourceId": "meteo-france",
+      "sourceType": "Institution publique",
+      "region": "National",
+      "url": "https://meteofrance.com/changement-climatique/changement-climatique-quel-impact-sur-les-vagues-de-chaleur",
+      "image": "https://meteofrance.com/sites/default/files/inline-images/duree-vagues-de-chaleur.jpg",
+      "date": "2026-09-29",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Climat",
+        "Canicule",
+        "Données météo",
+        "RE2020",
+        "Eau",
+        "Confort d’été"
+      ],
+      "summary": "Changement climatique : quel impact sur les vagues de chaleur ? Une vague de chaleur correspond à un épisode où les températures sont anormalement élevées pendant plusieurs jours. Pour identifier une vague de chaleur, les météorologues s’appuient sur l’indicateur thermique nation…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -22108,31 +22576,6 @@
         "Bâtiment"
       ],
       "summary": "L’ADEME conduit actuellement une évaluation de son soutien aux centres de ressources régionaux du Réseau Bâtiment Durable, structures dont Batylab fait partie. L’article Réseau Bâtiment Durable : enquête auprès des acteurs du bâtiment est apparu en premier sur Batylab. L’ADEME co…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "audiar-rennes-rss-9-1790338850000",
-      "title": "L’Audiar partage sa démarche « Récits de vies en 2050 » auprès des étudiants",
-      "source": "AUDIAR Rennes",
-      "sourceId": "audiar-rennes",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Bretagne",
-      "url": "https://www.audiar.org/2026/09/25/laudiar-partage-sa-demarche-recits-de-vies-en-2050-aupres-des-etudiants/",
-      "image": null,
-      "date": "2026-09-25",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Rennes",
-        "Urbanisme",
-        "Habitat",
-        "Réglementation",
-        "Économie du bâtiment"
-      ],
-      "summary": "Hélène Rasneur est intervenue le 22 septembre devant une quarantaine d’étudiants en économie-gestion à la Faculté des Sciences Économiques de Rennes pour présenter la démarche menée par l’Audiar autour des Récits de vies en 2050. Cette séance a également permis d’aborder les tran…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -23396,30 +23839,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "cstb-sitemap-61-1788446713000",
-      "title": "renforcer securite eau potable",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/renforcer-securite-eau-potable",
-      "image": null,
-      "date": "2026-09-03",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction",
-        "Eau"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "oreo-bretagne-sitemap-59-1788341283000",
       "title": "cyanobacteries toxines baignade eau douce bretagne",
       "source": "OREO Bretagne",
@@ -24003,14 +24422,14 @@
       "collectMethod": "rss"
     },
     {
-      "id": "agence-qualite-construction-aqc-wp-21305-1786431600000",
-      "title": "Flop 10 Locaux d&rsquo;activité 2026 : les menuiseries extérieures toujours n°1",
+      "id": "agence-qualite-construction-aqc-sitemap-27-1786431600000",
+      "title": "desordres decennaux aqc 2026 flop 10 locaux activite menuiseries exterieures 06 2026",
       "source": "Agence Qualité Construction — AQC",
       "sourceId": "agence-qualite-construction-aqc",
       "sourceType": "Observatoire / organisme technique",
       "region": "National",
       "url": "https://qualiteconstruction.com/actualite/desordres-decennaux-aqc-2026-flop-10-locaux-activite-menuiseries-exterieures-06-2026/",
-      "image": "https://qualiteconstruction.com/wp-content/uploads/2026/07/desordres-decennaux-aqc-2026-flop-10-locaux-activite-menuiseries-toitures-terrasses-actualite-aqc-06-2026.jpg",
+      "image": null,
       "date": "2026-08-11",
       "access": "open",
       "official": false,
@@ -24023,9 +24442,9 @@
         "Observatoire",
         "Bâtiment"
       ],
-      "summary": "Le Rapport de l&rsquo;Observatoire de la Qualité de la Construction confirme la persistance des problèmes de menuiseries extérieures dans les locaux d&rsquo;activité, avec une sinistralité des toitures-terrasses à protection lourde jugée de plus en plus inquiétante. Locaux d&rsqu…",
+      "summary": "Publication détectée dans le sitemap de Agence Qualité Construction — AQC. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
-      "collectMethod": "wordpress_api"
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "promotelec-sitemap-49-1786029552000",
@@ -24124,14 +24543,14 @@
       "collectMethod": "rss"
     },
     {
-      "id": "agence-qualite-construction-aqc-wp-21296-1785826800000",
-      "title": "Flop 10 Logements collectifs 2026 : les équipements sanitaires en tête du classement",
+      "id": "agence-qualite-construction-aqc-sitemap-29-1785826800000",
+      "title": "desordres decennaux aqc 2026 flop 10 logements collectifs equipements sanitaires 06 2026",
       "source": "Agence Qualité Construction — AQC",
       "sourceId": "agence-qualite-construction-aqc",
       "sourceType": "Observatoire / organisme technique",
       "region": "National",
       "url": "https://qualiteconstruction.com/actualite/desordres-decennaux-aqc-2026-flop-10-logements-collectifs-equipements-sanitaires-06-2026/",
-      "image": "https://qualiteconstruction.com/wp-content/uploads/2026/07/desordres-decennaux-aqc-2025-flop-10-logements-collectifs-equipements-sanitaires-actualite-aqc-06-2026.jpg",
+      "image": null,
       "date": "2026-08-04",
       "access": "open",
       "official": false,
@@ -24144,9 +24563,9 @@
         "Observatoire",
         "Bâtiment"
       ],
-      "summary": "Le Rapport de l&rsquo;Observatoire de la Qualité de la Construction 2026 place pour la première fois les équipements sanitaires en tête du Flop 10 des logements collectifs, avec 10,7 % des désordres, devant les fenêtres et portes-fenêtres traditionnelles extérieures. Logements co…",
+      "summary": "Publication détectée dans le sitemap de Agence Qualité Construction — AQC. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
-      "collectMethod": "wordpress_api"
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "envirobat-grand-est-lqe-rss-18-1785853469000",
@@ -24427,6 +24846,31 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "bellastock-rss-1-1785339156000",
+      "title": "Le Festival des cannes à Marseille",
+      "source": "Bellastock",
+      "sourceId": "bellastock",
+      "sourceType": "Centre ressources",
+      "region": "National",
+      "url": "https://www.bellastock.com/festival-des-cannes-ville-ephemere/",
+      "image": null,
+      "date": "2026-07-29",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Réemploi",
+        "Urbanisme transitoire",
+        "Matériaux",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "La ville éphémère en canne de Provence et en tuile de réemploi de la Biennale Beaux Détours. The post Le Festival des cannes à Marseille appeared first on Bellastock. La ville éphémère en canne de Provence et en tuile de réemploi de la Biennale Beaux Détours. The post Le Festival…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "ekopolis-sitemap-16-1785316546000",
       "title": "site jagis pour la qualite de lair en ile de france",
       "source": "Ekopolis",
@@ -24635,14 +25079,14 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "agence-qualite-construction-aqc-wp-21276-1785222000000",
-      "title": "Flop 10 Maisons individuelles 2026 : la couverture en petits éléments toujours en tête",
+      "id": "agence-qualite-construction-aqc-sitemap-28-1785222000000",
+      "title": "desordres decennaux aqc 2026 flop 10 maisons individuelles couverture petits elements 06 2026",
       "source": "Agence Qualité Construction — AQC",
       "sourceId": "agence-qualite-construction-aqc",
       "sourceType": "Observatoire / organisme technique",
       "region": "National",
       "url": "https://qualiteconstruction.com/actualite/desordres-decennaux-aqc-2026-flop-10-maisons-individuelles-couverture-petits-elements-06-2026/",
-      "image": "https://qualiteconstruction.com/wp-content/uploads/2026/07/desordres-decennaux-aqc-2026-flop-10-maisons-individuelles-couvertures-petits-elements-actualite-aqc-06-2026.jpg",
+      "image": null,
       "date": "2026-07-28",
       "access": "open",
       "official": false,
@@ -24655,9 +25099,33 @@
         "Observatoire",
         "Bâtiment"
       ],
-      "summary": "Le Rapport de l&rsquo;Observatoire de la Qualité de la Construction confirme la première place de la couverture en petits éléments dans les maisons individuelles, tandis que la sinistralité des équipements sanitaires poursuit sa progression inquiétante. Maisons individuelles : qu…",
+      "summary": "Publication détectée dans le sitemap de Agence Qualité Construction — AQC. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
-      "collectMethod": "wordpress_api"
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-41-1785237848000",
+      "title": "webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces naturels",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces-naturels",
+      "image": null,
+      "date": "2026-07-28",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "capeb-rss-28-1785222916000",
@@ -24730,6 +25198,56 @@
         "Territoires"
       ],
       "summary": "Publication détectée dans le sitemap de CEREMA. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "agence-qualite-construction-aqc-sitemap-30-1784802826000",
+      "title": "concours photo 2026 desordres batiment palmares aqc 06 2026",
+      "source": "Agence Qualité Construction — AQC",
+      "sourceId": "agence-qualite-construction-aqc",
+      "sourceType": "Observatoire / organisme technique",
+      "region": "National",
+      "url": "https://qualiteconstruction.com/actualite/concours-photo-2026-desordres-batiment-palmares-aqc-06-2026/",
+      "image": null,
+      "date": "2026-07-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Qualité construction",
+        "Sinistralité",
+        "Pathologies",
+        "Observatoire",
+        "Bâtiment"
+      ],
+      "summary": "Publication détectée dans le sitemap de Agence Qualité Construction — AQC. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "agence-qualite-construction-aqc-sitemap-31-1784802905000",
+      "title": "desordres decennaux aqc 2026 flop 10 sinistralite francaise 06 2026",
+      "source": "Agence Qualité Construction — AQC",
+      "sourceId": "agence-qualite-construction-aqc",
+      "sourceType": "Observatoire / organisme technique",
+      "region": "National",
+      "url": "https://qualiteconstruction.com/actualite/desordres-decennaux-aqc-2026-flop-10-sinistralite-francaise-06-2026/",
+      "image": null,
+      "date": "2026-07-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Qualité construction",
+        "Sinistralité",
+        "Pathologies",
+        "Observatoire",
+        "Bâtiment"
+      ],
+      "summary": "Publication détectée dans le sitemap de Agence Qualité Construction — AQC. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -25678,6 +26196,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "agence-qualite-construction-aqc-sitemap-26-1783525860000",
+      "title": "concours photo 2025 desordres batiment palmares aqc 06 2025",
+      "source": "Agence Qualité Construction — AQC",
+      "sourceId": "agence-qualite-construction-aqc",
+      "sourceType": "Observatoire / organisme technique",
+      "region": "National",
+      "url": "https://qualiteconstruction.com/actualite/concours-photo-2025-desordres-batiment-palmares-aqc-06-2025/",
+      "image": null,
+      "date": "2026-07-08",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Qualité construction",
+        "Sinistralité",
+        "Pathologies",
+        "Observatoire",
+        "Bâtiment"
+      ],
+      "summary": "Publication détectée dans le sitemap de Agence Qualité Construction — AQC. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "atmo-france-sitemap-32-1783498288000",
       "title": "grand public",
       "source": "Atmo France",
@@ -26097,6 +26640,30 @@
       "summary": "Identifiez les leviers pertinents pour réduire l’empreinte eau de vos projets ! En partenariat avec L’eau : un enjeu encore trop peu intégré dans les choix de conception ! Face aux tensions croissantes sur la ressource, la question de l’eau devient un sujet de plus en plus struct…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-40-1782884876000",
+      "title": "parution des donnees consommation despaces naturels agricoles et forestiers 2011 2025",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/parution-des-donnees-consommation-despaces-naturels-agricoles-et-forestiers-2011-2025",
+      "image": null,
+      "date": "2026-07-01",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ademe-rss-5-1782924567000",
