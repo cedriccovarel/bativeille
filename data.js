@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-17T19:37:39.331Z",
+  "generatedAt": "2026-12-17T23:28:12.170Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -3889,7 +3889,58 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1797529914000",
+      "id": "lenergeek-rss-0-1797540560000",
+      "title": "Réseaux de chaleur : ce que changeraient les deux projets de fiches CEE pour la géothermie et l’eau de mer",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/17/reseaux-chaleur-geothermie-eau-mer-projet-cee-janvier-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/ec83ba72-reseau-chaleur-geothermique-southampton-illustrati-1600x1066-1.jpg",
+      "date": "2026-12-17",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Le ministère soumet deux projets de fiches de certificats d’économies d’énergie à consultation jusqu’au 7 janvier 2027. L’une vise des systèmes géothermiques avec pompe à chaleur, l’autre des pompes qui puisent la chaleur dans l’eau de mer. Elles ne concerneraient pas tous les ré…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1797537133000",
+      "title": "Solaire à Wallis-et-Futuna : la CRE veut relever les objectifs, mais le réseau doit suivre",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/17/wallis-futuna-solaire-stockage-objectif-2033-cre/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/6b8fb7e0-littoral-ile-wallis-ifremer-1600x1066-1.jpg",
+      "date": "2026-12-17",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau"
+      ],
+      "summary": "Dans son rapport publié le 17 décembre, la Commission de régulation de l’énergie recommande de viser 11 à 15 MW de solaire à Wallis et 2 à 3 MW à Futuna à l’horizon 2033. Elle demande de mieux chiffrer les besoins de stockage et les travaux sur les réseaux. L’article Solaire à Wa…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1797529914000",
       "title": "Golfe de Gascogne : le jugement est annulé en partie, pas l’autorisation de la liaison électrique",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3914,7 +3965,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1797529664000",
+      "id": "lenergeek-rss-3-1797529664000",
       "title": "Géothermie à Pau-Tarbes : le permis de recherche prolongé jusqu’en mars 2028",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3940,7 +3991,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1797526393000",
+      "id": "lenergeek-rss-4-1797526393000",
       "title": "Papua LNG : le feu vert de TotalEnergies ne signifie pas six millions de tonnes de capacité neuve",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3964,7 +4015,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1797519600000",
+      "id": "lenergeek-rss-5-1797519600000",
       "title": "Guerre en Iran : pourquoi la baisse du pétrole ne suffit plus à rassurer la BCE",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3988,7 +4039,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1797518700000",
+      "id": "lenergeek-rss-6-1797518700000",
       "title": "Sécheresse : l’Angleterre veut construire neuf grands réservoirs, mais à quel coût énergétique ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4014,7 +4065,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1797515961000",
+      "id": "lenergeek-rss-7-1797515961000",
       "title": "Prêt électrification au taux cible de 1,5 % : pour l’instant, l’ADEME attend les banques, pas les PME",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4039,7 +4090,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1797514200000",
+      "id": "lenergeek-rss-8-1797514200000",
       "title": "Le pétrole retombe à 85,6 euros le baril tandis que le gaz européen poursuit sa hausse",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4064,7 +4115,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1797504300000",
+      "id": "lenergeek-rss-9-1797504300000",
       "title": "Comment vos factures d’énergie contribuent au futur four d’ArcelorMittal",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4090,7 +4141,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1797498480000",
+      "id": "lenergeek-rss-10-1797498480000",
       "title": "Supraconductivité : les physiciens approchent enfin les 0 °C",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4115,7 +4166,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1797492000000",
+      "id": "lenergeek-rss-11-1797492000000",
       "title": "Doit-on fermer les volets en hiver pour garder la chaleur ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4140,7 +4191,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1797491116000",
+      "id": "lenergeek-rss-12-1797491116000",
       "title": "Pompe à chaleur air-air : quelle prime reste possible depuis le 11 décembre ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4165,7 +4216,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1797490200000",
+      "id": "lenergeek-rss-13-1797490200000",
       "title": "Les médecins affirment : voici pourquoi sécher son linge à l’intérieur présente des risques pour la santé",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4190,7 +4241,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1797488411000",
+      "id": "lenergeek-rss-14-1797488411000",
       "title": "Fenêtres qui laissent entrer l’air froid même fermées : une astuce scandinave utilise un rouleau déjà présent dans votre cuisine",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4215,7 +4266,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1797487080000",
+      "id": "lenergeek-rss-15-1797487080000",
       "title": "Taxer l’électricité des data centers fera-t-il baisser la facture des Américains ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4240,7 +4291,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1797486240000",
+      "id": "lenergeek-rss-16-1797486240000",
       "title": "Géothermie : Fervo obtient un engagement de prêt de 4,48 milliards d’euros pour changer d’échelle",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4264,7 +4315,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1797484500000",
+      "id": "lenergeek-rss-17-1797484500000",
       "title": "Passoires thermiques : les nouveaux délais de location vont-ils ralentir les économies d’énergie ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4290,7 +4341,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1797536246000",
+      "id": "le-commerce-du-bois-sitemap-0-1797550075000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -4316,7 +4367,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1797536246000",
+      "id": "le-commerce-du-bois-sitemap-1-1797550075000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -4342,7 +4393,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1797536246000",
+      "id": "le-commerce-du-bois-sitemap-2-1797550075000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -4368,7 +4419,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-0-1797527757000",
+      "id": "le-journal-du-grand-paris-rss-0-1797539881000",
+      "title": "Les marchés du Grand Paris – À Drancy, le quartier Gaston Roulaud repart de zéro, ou presque",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/les-marches-du-grand-paris-a-drancy-le-quartier-gaston-roulaud-repart-de-zero-ou-presque/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Économie du bâtiment"
+      ],
+      "summary": "Entre l'autoroute A86, la ligne de tramway T1 et la future gare du Grand Paris express, cet ensemble d'habitations sociales des années 1960 entre dans une phase opérationnelle de renouvellement urbain, qui vise à désenclaver le site et à diversifier l'offre résidentielle. Entre l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-1-1797527757000",
       "title": "L’essentiel de la semaine du 14 décembre 2026 en quelques clics",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -4393,7 +4469,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-1-1797527540000",
+      "id": "le-journal-du-grand-paris-rss-2-1797527540000",
       "title": "Stéphanie Soares : « Le budget vert doit devenir un véritable outil d’aide à la décision »",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -4418,7 +4494,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acteurs-publics-sitemap-1-1797517500000",
+      "id": "acteurs-publics-sitemap-1-1797537540000",
+      "title": "aws et outscale annoncent une collaboration pour elargi lacces aux services qualifies secnumcloud en france",
+      "source": "Acteurs Publics",
+      "sourceId": "acteurs-publics",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://acteurspublics.fr/articles/aws-et-outscale-annoncent-une-collaboration-pour-elargi-lacces-aux-services-qualifies-secnumcloud-en-france/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Politiques publiques",
+        "Collectivités",
+        "Transition",
+        "Réglementation"
+      ],
+      "summary": "Publication détectée dans le sitemap de Acteurs Publics. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "acteurs-publics-sitemap-2-1797517500000",
       "title": "le compte rendu du conseil des ministres du 17 decembre 2",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -4442,7 +4543,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-2-1797524100000",
+      "id": "acteurs-publics-sitemap-3-1797524100000",
       "title": "face a une critique persistante linsp tente de sortir de lombre de lena et de reprendre en main le recit",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -4466,7 +4567,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-3-1797514560000",
+      "id": "acteurs-publics-sitemap-4-1797514560000",
       "title": "missions des sous prefets les hauts fonctionnaires de linterieur plaident pour un recentrage",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -4490,7 +4591,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-4-1797514200000",
+      "id": "acteurs-publics-sitemap-5-1797514200000",
       "title": "ia dans les services publics le defi nest plus le deploiement mais la confiance",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -4515,7 +4616,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-5-1797518640000",
+      "id": "acteurs-publics-sitemap-6-1797518640000",
       "title": "fonction publique un vote aux elections professionnelles plus eclate plus categoriel et symptomatique dun besoin de protection",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -4539,7 +4640,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-6-1797506640000",
+      "id": "acteurs-publics-sitemap-7-1797506640000",
       "title": "disponibilite des fonctionnaires le silence de ladministration ne vaut pas toujours accord",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -4563,7 +4664,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-7-1797505080000",
+      "id": "acteurs-publics-sitemap-8-1797505080000",
       "title": "16 jours dabsence en moyenne dans la fonction publique territoriale en 2024",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -4587,7 +4688,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-8-1797504180000",
+      "id": "acteurs-publics-sitemap-9-1797504180000",
       "title": "sous prefectures retraites intelligence artificielle",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -4611,7 +4712,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-9-1797511440000",
+      "id": "acteurs-publics-sitemap-10-1797511440000",
       "title": "jean luc tavernier la contrainte budgetaire raccourcit lhorizon de decision",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -4635,7 +4736,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-10-1797495840000",
+      "id": "acteurs-publics-sitemap-11-1797495840000",
       "title": "ia et services publics teletravail gouvernance des donnees arrets maladie la revue de presse internationale",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -6508,7 +6609,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1797461680000",
+      "id": "lenergeek-rss-18-1797461680000",
       "title": "Nucléaire innovant : la France ouvre un appel à projets, avec un seuil supérieur à 50 millions d’euros",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6533,7 +6634,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1797443524000",
+      "id": "lenergeek-rss-19-1797443524000",
       "title": "Flexibilité électrique : pourquoi la CRE ne préconise pas de nouveau soutien pour l’instant",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6558,7 +6659,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1797436080000",
+      "id": "lenergeek-rss-20-1797436080000",
       "title": "Gaz en 2027 : la facture pourrait augmenter de 221 euros malgré les économies de chauffage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6583,7 +6684,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1797425460000",
+      "id": "lenergeek-rss-21-1797425460000",
       "title": "DPE : une décote estimée à 25 % pour les maisons classées G",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6608,7 +6709,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1797413520000",
+      "id": "lenergeek-rss-22-1797413520000",
       "title": "Voiture électrique : pourquoi le prix de la recharge change tout sur la route des vacances",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6633,7 +6734,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1797412003000",
+      "id": "lenergeek-rss-23-1797412003000",
       "title": "Chauffe-eau électriques : la CRE veut vérifier ce qu’on décale au moment d’un pic",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6659,56 +6760,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1797410400000",
-      "title": "Poids lourds électriques : près d’un camion sur deux aurait besoin de recharger hors de son dépôt",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/16/recharge-poids-lourds-electriques-hors-depot-reseau/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/98a11c6e-freightliner-ecascadia-recharge-station-1600x1066-1.jpg",
-      "date": "2026-12-16",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "L’étude C-Ways du 15 décembre 2026 estime que 48 % des camions du fret français auraient besoin d’une recharge complémentaire pour passer à l’électrique. Le prix du kilowattheure et l’ouverture de stations sur les plateformes logistiques deviennent déterminants. L’article Poids l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1797405600000",
-      "title": "Mauvaise nouvelle pour les 35 millions de foyers avec Linky, Enedis peut maintenant collecter vos données sans votre consentement",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/16/mauvaise-nouvelle-pour-les-35-millions-de-foyers-avec-linky-enedis-peut-maintenant-collecter-vos-donnees-sans-votre-consentement/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Mauvaise-nouvelle-pour-les-35-millions-de-foyers-avec-Linky-Enedis-peut-maintenant-collecter-vos-donnees-sans-votre-con.webp",
-      "date": "2026-12-16",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "Votre compteur Linky en sait désormais plus sur vous que vous ne l'imaginez. Lever, repas, absences : 35 millions de foyers concernés sans leur accord. Que dit vraiment la CNIL sur ce nouveau pouvoir d'Enedis ? L’article Mauvaise nouvelle pour les 35 millions de foyers avec Linky…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-2-1797433805000",
+      "id": "le-journal-du-grand-paris-rss-3-1797433805000",
       "title": "Data centers : Plaine Commune ferme la porte aux nouveaux venus",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6733,7 +6785,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-3-1797433474000",
+      "id": "le-journal-du-grand-paris-rss-4-1797433474000",
       "title": "La Défense : avec Synergies, Sogeprom affiche ses ambitions bas-carbone",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6759,7 +6811,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acteurs-publics-sitemap-11-1797426780000",
+      "id": "acteurs-publics-sitemap-12-1797426780000",
       "title": "haute fonction publique lexecutif met sur la table la fusion des ingenieurs des ponts et les inspecteurs veterinaires",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -6783,7 +6835,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-12-1797422400000",
+      "id": "acteurs-publics-sitemap-13-1797422400000",
       "title": "le nombre dagents en sous prefecture a chute de 23 entre 2015 et 2020",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -6807,7 +6859,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-13-1797421860000",
+      "id": "acteurs-publics-sitemap-14-1797421860000",
       "title": "cybersecurite planification territoriale fonction publique territoriale",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -6831,7 +6883,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-14-1797430260000",
+      "id": "acteurs-publics-sitemap-15-1797430260000",
       "title": "transformation publique quand linnovation peine a convaincre les administrations centrales",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -6855,7 +6907,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-15-1797419880000",
+      "id": "acteurs-publics-sitemap-16-1797419880000",
       "title": "identite numerique docaposte prepare les acteurs publics a larrivee du portefeuille europeen",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -6879,7 +6931,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-16-1797419220000",
+      "id": "acteurs-publics-sitemap-17-1797419220000",
       "title": "resilience numerique deloitte accompagne les organisations pour une meilleure maitrise de leurs dependances technologiques",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -6904,7 +6956,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-17-1797418920000",
+      "id": "acteurs-publics-sitemap-18-1797418920000",
       "title": "le conseil detat valide lexclusion de deux ans dun commissaire de police et lutilisation dun enregistrement conteste",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -6929,7 +6981,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-18-1797416580000",
+      "id": "acteurs-publics-sitemap-19-1797416580000",
       "title": "impots gouv la dgfip associe des usagers handicapes a lamelioration de ses services en ligne",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -6953,7 +7005,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-19-1797432180000",
+      "id": "acteurs-publics-sitemap-20-1797432180000",
       "title": "bruno retailleau je veux supprimer 400 000 postes dans la fonction publique sans aucun licenciement",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -6978,7 +7030,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-20-1797422640000",
+      "id": "acteurs-publics-sitemap-21-1797422640000",
       "title": "sous prefectures la cour des comptes presse letat de redessiner la carte des arrondissements",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -8226,7 +8278,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-4-1797362876000",
+      "id": "le-journal-du-grand-paris-rss-5-1797362876000",
       "title": "Insonorisation des logements à proximité des aéroports : les aides renforcées à partir du 1er janvier 2027",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -8252,7 +8304,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-5-1797357378000",
+      "id": "le-journal-du-grand-paris-rss-6-1797357378000",
       "title": "Romainville-Bobigny : le centre de traitement des déchets du Syctom se réinvente",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -8278,7 +8330,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-6-1797347090000",
+      "id": "le-journal-du-grand-paris-rss-7-1797347090000",
       "title": "La Ville de Paris espère collecter au moins 12 000 « boîtes de Noël solidaires »",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -8303,7 +8355,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-7-1797332895000",
+      "id": "le-journal-du-grand-paris-rss-8-1797332895000",
       "title": "Budget régional : l’opposition dénonce « 11 années de mauvaise gestion »",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -8327,7 +8379,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-8-1797298690000",
+      "id": "le-journal-du-grand-paris-rss-9-1797298690000",
       "title": "Paris Liberté ! préfère les baisses de dépenses aux hausses d’impôts",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -8351,7 +8403,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "acteurs-publics-sitemap-21-1797358440000",
+      "id": "acteurs-publics-sitemap-22-1797358440000",
       "title": "cybersecurite lia accelere la menace mais aussi la reponse des organisations",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -8375,7 +8427,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-22-1797345180000",
+      "id": "acteurs-publics-sitemap-23-1797345180000",
       "title": "ia dans les services publics en 2027 lexperimentation ne suffira plus",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -8399,7 +8451,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-23-1797343920000",
+      "id": "acteurs-publics-sitemap-24-1797343920000",
       "title": "bonus retraite pour les familles nombreuses lexecutif retire finalement la reforme sous la pression des militaires",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -8425,7 +8477,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-24-1797341100000",
+      "id": "acteurs-publics-sitemap-25-1797341100000",
       "title": "le gouvernement prevoit davantage de suppressions de postes dans la fonction publique sans baisse generale des effectifs",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -8449,7 +8501,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-25-1797339720000",
+      "id": "acteurs-publics-sitemap-26-1797339720000",
       "title": "harcelement sexuel entre fonctionnaires la commune condamnee a indemniser une agente pour lavoir mal protege malgre le contexte prive",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -8473,7 +8525,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-26-1797338580000",
+      "id": "acteurs-publics-sitemap-27-1797338580000",
       "title": "letat prepare un assistant ia medical souverain connecte au dossier medical partage",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -8497,7 +8549,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-27-1797336180000",
+      "id": "acteurs-publics-sitemap-28-1797336180000",
       "title": "contrats de territoire derriere la fin des crte le prefet consolide son role de chef dorchestre",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -8521,7 +8573,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-28-1797330300000",
+      "id": "acteurs-publics-sitemap-29-1797330300000",
       "title": "egalite professionnelle intelligence artificielle cybersecurite",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -8545,7 +8597,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "acteurs-publics-sitemap-29-1797327120000",
+      "id": "acteurs-publics-sitemap-30-1797327120000",
       "title": "26 dinscriptions en plus aux concours denseignants pour la session 2027",
       "source": "Acteurs Publics",
       "sourceId": "acteurs-publics",
@@ -9687,56 +9739,6 @@ window.BATIVEILLE_DATA = {
         "Biosourcé"
       ],
       "summary": "Publication détectée dans le sitemap de Bois.com. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-9-1797282587000",
-      "title": "Sur la ligne 7 bis, adieu les MF88, vive les MF19",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/sur-la-ligne-7-bis-adieux-les-mf88-vive-les-mf19/",
-      "image": null,
-      "date": "2026-12-14",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Eau",
-        "Confort d’été"
-      ],
-      "summary": "À 8 heures lundi 14 décembre, Valérie Pécresse et Xavier Piechaczyk ont inauguré la mise en service du métro MF19 sur la ligne 7 bis, première ligne du réseau entièrement équipée de ce matériel. Les rames MF88, en service depuis 1993, ont été remplacées en une seule bascule. À 8 …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "acteurs-publics-sitemap-30-1797250620000",
-      "title": "cybersecurite autorite environnementale carrieres europeennes",
-      "source": "Acteurs Publics",
-      "sourceId": "acteurs-publics",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://acteurspublics.fr/articles/cybersecurite-autorite-environnementale-carrieres-europeennes/",
-      "image": null,
-      "date": "2026-12-14",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Politiques publiques",
-        "Collectivités",
-        "Transition"
-      ],
-      "summary": "Publication détectée dans le sitemap de Acteurs Publics. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -17107,6 +17109,28 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "cite-de-l-architecture-et-du-patrimoine-sitemap-9-1795185840000",
+      "title": "jean marie duthilleul",
+      "source": "Cité de l’architecture et du patrimoine",
+      "sourceId": "cite-de-l-architecture-et-du-patrimoine",
+      "sourceType": "Institution culturelle",
+      "region": "National",
+      "url": "https://www.citedelarchitecture.fr/fr/publication/jean-marie-duthilleul",
+      "image": null,
+      "date": "2026-11-20",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 74,
+      "tags": [
+        "Architecture",
+        "Patrimoine"
+      ],
+      "summary": "Publication détectée dans le sitemap de Cité de l’architecture et du patrimoine. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "arb-nouvelle-aquitaine-rss-8-1795187073000",
       "title": "De nouvelles ressources à découvrir sur les espèces exotiques envahissantes",
       "source": "ARB Nouvelle-Aquitaine",
@@ -21592,7 +21616,7 @@ window.BATIVEILLE_DATA = {
       "sourceType": "Observatoire",
       "region": "National",
       "url": "https://www.oqei.fr/fr/campagnes-et-etudes/cnl2-multipollution",
-      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-12/illustration_section-multipollution-logement_coupe.jpg?h=c673cd1c&itok=wX04OPe9",
+      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-12/illustration_section-multipollution-logement_coupe.jpg?h=c673cd1c&itok=zxOjCp9a",
       "date": "2026-10-08",
       "access": "official",
       "official": true,
@@ -21860,7 +21884,7 @@ window.BATIVEILLE_DATA = {
       "sourceType": "Observatoire",
       "region": "National",
       "url": "https://www.oqei.fr/fr/campagnes-et-etudes/cnl2-budget-espace-temps-activites-menages",
-      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-10/illustration_section-bet-semainier.jpg?h=18f29379&itok=ocQ-e1c9",
+      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-10/illustration_section-bet-semainier.jpg?h=18f29379&itok=shzc47tE",
       "date": "2026-10-06",
       "access": "official",
       "official": true,
@@ -21962,7 +21986,7 @@ window.BATIVEILLE_DATA = {
       "sourceType": "Observatoire",
       "region": "National",
       "url": "https://www.oqei.fr/fr/actualites-et-publications/srqai-retours-usage-perspectives",
-      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-10/illustration-section-actualite-animation_srqai_03122026.png?h=c673cd1c&itok=rozImAeU",
+      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-10/illustration-section-actualite-animation_srqai_03122026.png?h=c673cd1c&itok=EhLyyvei",
       "date": "2026-10-05",
       "access": "official",
       "official": true,
@@ -21988,7 +22012,7 @@ window.BATIVEILLE_DATA = {
       "sourceType": "Observatoire",
       "region": "National",
       "url": "https://www.oqei.fr/fr/actualites-et-publications/srqai-rapports-annuels",
-      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-10/illustration-section-actualite-animation_srqai_15102026.png?h=c673cd1c&itok=AUQ5d_wD",
+      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-10/illustration-section-actualite-animation_srqai_15102026.png?h=c673cd1c&itok=b9qnIPYt",
       "date": "2026-10-05",
       "access": "official",
       "official": true,
@@ -22787,7 +22811,7 @@ window.BATIVEILLE_DATA = {
       "sourceType": "Observatoire",
       "region": "National",
       "url": "https://www.oqei.fr/fr/campagnes-et-etudes/cnl2-pollution-air-interieur-impacts-sanitaires-et-economiques",
-      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-09/illustrations-section-chiffres-cles.jpg?h=c673cd1c&itok=4NcVvC2K",
+      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-09/illustrations-section-chiffres-cles.jpg?h=c673cd1c&itok=9zbR3OFk",
       "date": "2026-09-24",
       "access": "official",
       "official": true,
@@ -23778,6 +23802,28 @@ window.BATIVEILLE_DATA = {
       "summary": "Du 10 au 19 septembre 2026, le réseau Fibois France donne rendez-vous au public dans la cour de la Bibliothèque historique de la Ville de Paris (BHVP) pour découvrir l'exposition Bois Français & Design 2026, temps fort de la Paris Design Week consacré à la création en bois frança…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "cite-de-l-architecture-et-du-patrimoine-sitemap-190-1788787260000",
+      "title": "ressources pedagogiques",
+      "source": "Cité de l’architecture et du patrimoine",
+      "sourceId": "cite-de-l-architecture-et-du-patrimoine",
+      "sourceType": "Institution culturelle",
+      "region": "National",
+      "url": "https://www.citedelarchitecture.fr/fr/article/ressources-pedagogiques",
+      "image": null,
+      "date": "2026-09-07",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 74,
+      "tags": [
+        "Architecture",
+        "Patrimoine"
+      ],
+      "summary": "Publication détectée dans le sitemap de Cité de l’architecture et du patrimoine. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "oreo-bretagne-sitemap-2-1788788073000",
@@ -25870,7 +25916,7 @@ window.BATIVEILLE_DATA = {
       "sourceType": "Observatoire",
       "region": "National",
       "url": "https://www.oqei.fr/fr/campagnes-et-etudes/cnl2-ventilation",
-      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-08/illustration_section-ventilation_mesures.jpg?h=f2ec0cf9&itok=tCyriGhU",
+      "image": "https://www.oqei.fr/sites/default/files/styles/16x9_layout_builder/public/2026-08/illustration_section-ventilation_mesures.jpg?h=f2ec0cf9&itok=WUXEuD13",
       "date": "2026-07-17",
       "access": "official",
       "official": true,
