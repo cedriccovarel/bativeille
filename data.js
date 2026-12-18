@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-18T19:36:09.743Z",
+  "generatedAt": "2026-12-18T23:28:48.683Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -4553,7 +4553,33 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1797604378000",
+      "id": "lenergeek-rss-0-1797626906000",
+      "title": "Rénovation énergétique : quand les économies de chauffage ne suffisent pas à payer les travaux",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/18/renovation-energetique-i4ce-economies-chauffage-mensualites-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/65253be9-renovation-energetique-enduit-isolation-facade-imm-1600x1066-1.jpg",
+      "date": "2026-12-18",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Économie du bâtiment",
+        "Rénovation"
+      ],
+      "summary": "L’étude I4CE du 18 décembre compare plusieurs logements types. Dans la maison classée G et chauffée au fioul, la baisse de la facture peut dépasser la mensualité du prêt. Dans le pavillon classé E, le calcul ne donne pas le même résultat. L’article Rénovation énergétique : quand …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1797604378000",
       "title": "Électricité industrielle : Sébastien Martin défend les aides, plus de 814 millions prévus en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4579,7 +4605,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1797599700000",
+      "id": "lenergeek-rss-2-1797599700000",
       "title": "En 2027, Zendure veut faire dialoguer la borne de recharge et la batterie de la maison",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4605,7 +4631,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1797596880000",
+      "id": "lenergeek-rss-3-1797596880000",
       "title": "À Dunkerque, le four électrique d’ArcelorMittal laissera une place au charbon",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4630,7 +4656,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1797588300000",
+      "id": "lenergeek-rss-4-1797588300000",
       "title": "TotalEnergies fait profiter ses salariés des bénéfices exceptionnels du raffinage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4655,7 +4681,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1797584028000",
+      "id": "lenergeek-rss-5-1797584028000",
       "title": "Les règles du portable au volant en Île-de-France : une mosaïque de régulations",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4679,7 +4705,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1797582900000",
+      "id": "lenergeek-rss-6-1797582900000",
       "title": "Énergies renouvelables : le monde devrait faire mieux que prévu… et rater son objectif",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4705,7 +4731,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1797582720000",
+      "id": "lenergeek-rss-7-1797582720000",
       "title": "Rolls-Royce vend aussi des moteurs qu’on espère utiliser le moins possible",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4729,7 +4755,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1797581585000",
+      "id": "lenergeek-rss-8-1797581585000",
       "title": "Le monde n’a jamais consommé autant de charbon, et c’est en partie la faute du gaz",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4755,7 +4781,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1797580087000",
+      "id": "lenergeek-rss-9-1797580087000",
       "title": "Réduction du tarif de réseau industriel : la CRE soutient de nouveaux justificatifs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4781,7 +4807,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1797577621000",
+      "id": "lenergeek-rss-10-1797577621000",
       "title": "DPE 2027 : quels chauffe-eau électriques auront droit au forfait de 7 % ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4807,7 +4833,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1797576651000",
+      "id": "lenergeek-rss-11-1797576651000",
       "title": "Verser de l’eau bouillante dans l’évier, utilité et conseils à suivre",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4833,7 +4859,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1797574820000",
+      "id": "lenergeek-rss-12-1797574820000",
       "title": "Pourquoi le lave-vaisselle s’efface doucement de nos foyers, ce qui va venir après",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4857,7 +4883,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1797565628000",
+      "id": "lenergeek-rss-13-1797565628000",
       "title": "Rénovation énergétique : ce que les enquêtes de la DGCCRF invitent à vérifier avant de signer",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4882,7 +4908,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1797558429000",
+      "id": "lenergeek-rss-14-1797558429000",
       "title": "Électricité en Guyane : ce que veut dire « 100 % renouvelable » sur le littoral et dans l’intérieur",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4907,7 +4933,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1797622551000",
+      "id": "le-commerce-du-bois-sitemap-0-1797636503000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -4933,7 +4959,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1797622551000",
+      "id": "le-commerce-du-bois-sitemap-1-1797636503000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -4959,7 +4985,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1797622551000",
+      "id": "le-commerce-du-bois-sitemap-2-1797636503000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -4985,7 +5011,33 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-0-1797611149000",
+      "id": "le-journal-du-grand-paris-rss-0-1797628760000",
+      "title": "Budget 2027 : le Grand Paris conserve son architecture financière pour deux années supplémentaires",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/budget-2027-le-grand-paris-conserve-son-architecture-financiere-pour-deux-annees-supplementaires/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "Le projet de loi de finances pour 2027, définitivement adopté vendredi 18 décembre, repousse une nouvelle fois, à 2029, le transfert de la cotisation foncière des entreprises (CFE) à la métropole du Grand Paris. Le texte réserve également plusieurs bonnes surprises aux collectivi…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-1-1797611149000",
       "title": "La métropole du Grand Paris prolonge en 2027 la période pédagogique de sa ZFE",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -5010,7 +5062,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-1-1797598606000",
+      "id": "le-journal-du-grand-paris-rss-2-1797609651000",
+      "title": "G. de Lasteyrie : « Cette recapitalisation est une étape historique pour l’Epaps »",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/g-de-lasteyrie-cette-recapitalisation-est-une-etape-historique-pour-lepaps/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Économie du bâtiment"
+      ],
+      "summary": "L'État recapitalise l'Établissement public d'aménagement (EPA) Paris-Saclay à hauteur de 30 millions d'euros, somme que la Région s'engage à doubler en subventions d'investissement. Le président de la communauté d'agglomération Paris-Saclay salue une étape historique, mais insuff…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-3-1797598606000",
       "title": "O. Grunberg (Unspic) : « Nous faisons le pari de la transparence entre régies et délégations de service public »",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -5034,8 +5111,8 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-2-1797594715000",
-      "title": "Exclusif : « Abstention bienveillance » des élus de Saclay sur un budget de l’Epaps recapitalisé par l’État",
+      "id": "le-journal-du-grand-paris-rss-4-1797594715000",
+      "title": "Exclusif : « Abstention bienveillante » des élus de Saclay sur un budget de l’Epaps recapitalisé par l’État",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
       "sourceType": "Presse professionnelle",
@@ -6679,7 +6756,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1797540560000",
+      "id": "lenergeek-rss-15-1797540560000",
       "title": "Réseaux de chaleur : ce que changeraient les deux projets de fiches CEE pour la géothermie et l’eau de mer",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6705,7 +6782,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1797537133000",
+      "id": "lenergeek-rss-16-1797537133000",
       "title": "Solaire à Wallis-et-Futuna : la CRE veut relever les objectifs, mais le réseau doit suivre",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6730,7 +6807,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1797529914000",
+      "id": "lenergeek-rss-17-1797529914000",
       "title": "Golfe de Gascogne : le jugement est annulé en partie, pas l’autorisation de la liaison électrique",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6755,7 +6832,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1797529664000",
+      "id": "lenergeek-rss-18-1797529664000",
       "title": "Géothermie à Pau-Tarbes : le permis de recherche prolongé jusqu’en mars 2028",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6781,7 +6858,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1797526393000",
+      "id": "lenergeek-rss-19-1797526393000",
       "title": "Papua LNG : le feu vert de TotalEnergies ne signifie pas six millions de tonnes de capacité neuve",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6805,7 +6882,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1797519600000",
+      "id": "lenergeek-rss-20-1797519600000",
       "title": "Guerre en Iran : pourquoi la baisse du pétrole ne suffit plus à rassurer la BCE",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6829,7 +6906,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1797518700000",
+      "id": "lenergeek-rss-21-1797518700000",
       "title": "Sécheresse : l’Angleterre veut construire neuf grands réservoirs, mais à quel coût énergétique ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6855,7 +6932,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1797515961000",
+      "id": "lenergeek-rss-22-1797515961000",
       "title": "Prêt électrification au taux cible de 1,5 % : pour l’instant, l’ADEME attend les banques, pas les PME",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6880,7 +6957,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1797514200000",
+      "id": "lenergeek-rss-23-1797514200000",
       "title": "Le pétrole retombe à 85,6 euros le baril tandis que le gaz européen poursuit sa hausse",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6905,33 +6982,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-23-1797504300000",
-      "title": "Comment vos factures d’énergie contribuent au futur four d’ArcelorMittal",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/17/qui-finance-les-650-millions-du-four-de-dunkerque/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/4ad482a4-entree-du-port-de-dunkerque-1600x1066-1.jpg",
-      "date": "2026-12-17",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Économie du bâtiment",
-        "Bâtiment"
-      ],
-      "summary": "Le même dispositif peut financer l’isolation des combles d’un pavillon et la construction d’un four capable de produire deux millions de tonnes d’acier. À Dunkerque, les certificats d’économies d’énergie doivent apporter 650 millions d’euros. L’article Comment vos factures d’éner…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-3-1797539881000",
+      "id": "le-journal-du-grand-paris-rss-5-1797539881000",
       "title": "Les marchés du Grand Paris – À Drancy, le quartier Gaston Roulaud repart de zéro, ou presque",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6956,7 +7007,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-4-1797527757000",
+      "id": "le-journal-du-grand-paris-rss-6-1797527757000",
       "title": "L’essentiel de la semaine du 14 décembre 2026 en quelques clics",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6981,7 +7032,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-5-1797527540000",
+      "id": "le-journal-du-grand-paris-rss-7-1797527540000",
       "title": "Stéphanie Soares : « Le budget vert doit devenir un véritable outil d’aide à la décision »",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -8600,7 +8651,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-6-1797433805000",
+      "id": "le-journal-du-grand-paris-rss-8-1797433805000",
       "title": "Data centers : Plaine Commune ferme la porte aux nouveaux venus",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -8625,7 +8676,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-7-1797433474000",
+      "id": "le-journal-du-grand-paris-rss-9-1797433474000",
       "title": "La Défense : avec Synergies, Sogeprom affiche ses ambitions bas-carbone",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -9889,58 +9940,6 @@ window.BATIVEILLE_DATA = {
         "Pédagogie"
       ],
       "summary": "L’Europe importe 99 % de l’hélium qu’elle utilise, un gaz indispensable à l’imagerie médicale, aux semi-conducteurs ou à l’aérospatiale. Wael Alessandro Nazha explique pourquoi cette dépendance au Qatar et aux États-Unis fragilise l’approvisionnement, et comment des gisements déc…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-8-1797362876000",
-      "title": "Insonorisation des logements à proximité des aéroports : les aides renforcées à partir du 1er janvier 2027",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/insonorisation-des-logements-a-proximite-des-aeroports-les-aides-renforcees-a-partir-du-1er-janvier-2027/",
-      "image": null,
-      "date": "2026-12-15",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Eau",
-        "Confort d’été"
-      ],
-      "summary": "Présenté le 15 décembre par le ministre des Transports Philippe Tabarot, le nouveau plan d'insonorisation des logements autour des grands aéroports va entrer en vigueur le 1er janvier prochain. Est notamment prévu le relèvement du taux de prise en charge à 100 % pendant trois ans…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-9-1797357378000",
-      "title": "Romainville-Bobigny : le centre de traitement des déchets du Syctom se réinvente",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/romainville-bobigny-le-centre-de-traitement-des-dechets-du-syctom-se-reinvente/",
-      "image": null,
-      "date": "2026-12-15",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Le centre de traitement des ordures ménagères et des emballages du Syctom, désormais à cheval entre Romainville et Bobigny (Seine-Saint-Denis), fait peau neuve. Il sera prochainement doté d'un accès au canal de l'Ourcq, équipé d'un centre distinct d'accueil des déchets alimentair…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
