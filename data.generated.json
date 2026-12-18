@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:28:12.170Z",
+  "generatedAt": "2026-12-18T04:38:31.299Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,135 @@
   ],
   "articles": [
     {
+      "id": "enerzine-rss-0-1797567000000",
+      "title": "Premières estimations de la consommation énergétique et les émissions de carbone des centres de données hyperscale aux USA",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/premieres-estimations-de-la-consommation-energetique-et-les-emissions-de-carbone-des-centres-de-donnees-hyperscale-aux-usa/202504-2026-12",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Réglementation",
+        "Carbone"
+      ],
+      "summary": "Sur une année, les centres de données hyperscale (HDC), la catégorie de centres de données la plus vaste et la plus puissante, prenant en charge des services tels que l’informatique en nuage, l’entraînement de grands modèles de langage et le déploiement mondial d’outils d’intelli…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-0-1797558429000",
+      "title": "Électricité en Guyane : ce que veut dire « 100 % renouvelable » sur le littoral et dans l’intérieur",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/18/guyane-electricite-ppe-renouvelables-littoral-interieur-2033/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/4e80e8c2-maripasoula-guyane-vue-aerienne-riviere-lawa-1600x1066-1.jpg",
+      "date": "2026-12-18",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Bâtiment"
+      ],
+      "summary": "Le projet de programmation énergétique vise un mix électrique 100 % renouvelable sur le littoral guyanais en 2033. Dans les communes de l’intérieur, un autre objectif s’y ajoute : donner accès à l’électricité à tous. L’avis publié par la CRE le 17 décembre 2026 montre pourquoi le…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1797568697000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1797568697000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1797568697000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "batiweb-rss-0-1797521700000",
       "title": "Rénovation énergétique : des manquements graves chez certains professionnels, selon la DGCCRF",
       "source": "Batiweb",
@@ -3690,7 +3819,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1797519421000",
+      "id": "enerzine-rss-1-1797519421000",
       "title": "Arke affole GitHub : l’explorateur de fichiers open source qui veut faire oublier celui de Windows",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3714,7 +3843,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1797515400000",
+      "id": "enerzine-rss-2-1797515400000",
       "title": "Voiture hybride : le relais électrique-thermique qui suit votre semaine",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3739,7 +3868,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1797498420000",
+      "id": "enerzine-rss-3-1797498420000",
       "title": "PHP : des correctifs critiques attendus le 17 décembre sur toutes les branches supportées",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3764,7 +3893,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1797491560000",
+      "id": "enerzine-rss-4-1797491560000",
       "title": "Schneider Electric inaugure Sense, son siège de Nanterre qui intégre panneaux solaires et bornes de recharge",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3790,7 +3919,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1797489000000",
+      "id": "enerzine-rss-5-1797489000000",
       "title": "Pologne : GlobalData prévoit 4,7 % de croissance annuelle de la capacité électrique",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3815,7 +3944,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1797487800000",
+      "id": "enerzine-rss-6-1797487800000",
       "title": "Combirail assurera la traction ferroviaire du Groupe Open Modal sur l’axe Atlantique",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3839,7 +3968,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1797484200000",
+      "id": "enerzine-rss-7-1797484200000",
       "title": "Cinq grues à tour équipées de batteries sur un chantier à Dietzenbach",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3865,7 +3994,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1797480600000",
+      "id": "enerzine-rss-8-1797480600000",
       "title": "Tracer l’avenir de l’optique plane",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3889,7 +4018,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1797540560000",
+      "id": "lenergeek-rss-1-1797540560000",
       "title": "Réseaux de chaleur : ce que changeraient les deux projets de fiches CEE pour la géothermie et l’eau de mer",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3915,7 +4044,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1797537133000",
+      "id": "lenergeek-rss-2-1797537133000",
       "title": "Solaire à Wallis-et-Futuna : la CRE veut relever les objectifs, mais le réseau doit suivre",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3940,7 +4069,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1797529914000",
+      "id": "lenergeek-rss-3-1797529914000",
       "title": "Golfe de Gascogne : le jugement est annulé en partie, pas l’autorisation de la liaison électrique",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3965,7 +4094,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1797529664000",
+      "id": "lenergeek-rss-4-1797529664000",
       "title": "Géothermie à Pau-Tarbes : le permis de recherche prolongé jusqu’en mars 2028",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3991,7 +4120,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1797526393000",
+      "id": "lenergeek-rss-5-1797526393000",
       "title": "Papua LNG : le feu vert de TotalEnergies ne signifie pas six millions de tonnes de capacité neuve",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4015,7 +4144,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1797519600000",
+      "id": "lenergeek-rss-6-1797519600000",
       "title": "Guerre en Iran : pourquoi la baisse du pétrole ne suffit plus à rassurer la BCE",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4039,7 +4168,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1797518700000",
+      "id": "lenergeek-rss-7-1797518700000",
       "title": "Sécheresse : l’Angleterre veut construire neuf grands réservoirs, mais à quel coût énergétique ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4065,7 +4194,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1797515961000",
+      "id": "lenergeek-rss-8-1797515961000",
       "title": "Prêt électrification au taux cible de 1,5 % : pour l’instant, l’ADEME attend les banques, pas les PME",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4090,7 +4219,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1797514200000",
+      "id": "lenergeek-rss-9-1797514200000",
       "title": "Le pétrole retombe à 85,6 euros le baril tandis que le gaz européen poursuit sa hausse",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4115,7 +4244,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1797504300000",
+      "id": "lenergeek-rss-10-1797504300000",
       "title": "Comment vos factures d’énergie contribuent au futur four d’ArcelorMittal",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4141,7 +4270,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1797498480000",
+      "id": "lenergeek-rss-11-1797498480000",
       "title": "Supraconductivité : les physiciens approchent enfin les 0 °C",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4166,7 +4295,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1797492000000",
+      "id": "lenergeek-rss-12-1797492000000",
       "title": "Doit-on fermer les volets en hiver pour garder la chaleur ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4191,7 +4320,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1797491116000",
+      "id": "lenergeek-rss-13-1797491116000",
       "title": "Pompe à chaleur air-air : quelle prime reste possible depuis le 11 décembre ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4216,7 +4345,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1797490200000",
+      "id": "lenergeek-rss-14-1797490200000",
       "title": "Les médecins affirment : voici pourquoi sécher son linge à l’intérieur présente des risques pour la santé",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4241,7 +4370,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1797488411000",
+      "id": "lenergeek-rss-15-1797488411000",
       "title": "Fenêtres qui laissent entrer l’air froid même fermées : une astuce scandinave utilise un rouleau déjà présent dans votre cuisine",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4266,7 +4395,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1797487080000",
+      "id": "lenergeek-rss-16-1797487080000",
       "title": "Taxer l’électricité des data centers fera-t-il baisser la facture des Américains ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4291,7 +4420,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1797486240000",
+      "id": "lenergeek-rss-17-1797486240000",
       "title": "Géothermie : Fervo obtient un engagement de prêt de 4,48 milliards d’euros pour changer d’échelle",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4315,7 +4444,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1797484500000",
+      "id": "lenergeek-rss-18-1797484500000",
       "title": "Passoires thermiques : les nouveaux délais de location vont-ils ralentir les économies d’énergie ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4339,84 +4468,6 @@
       "summary": "Les députés ont voté, mercredi 16 décembre 2026, de nouvelles dérogations aux restrictions à la location des logements énergivores. Alors que la France compte moins de passoires thermiques sur le papier, l’enjeu est de réduire réellement les besoins de chauffage des bâtiments. L’…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1797550075000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-17",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1797550075000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-17",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1797550075000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-17",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "le-journal-du-grand-paris-rss-0-1797539881000",
@@ -6559,7 +6610,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-8-1797416700000",
+      "id": "enerzine-rss-9-1797416700000",
       "title": "Cancer du pancréas : la course contre la montre pour accéder à un traitement déjà autorisé en Europe",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -6583,33 +6634,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-9-1797405000000",
-      "title": "Nucléaire : le Sénat adopte le projet de loi en première lecture",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/nucleaire-le-senat-adopte-le-projet-de-loi-en-premiere-lecture/202526-2026-12",
-      "image": null,
-      "date": "2026-12-16",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Réglementation",
-        "Bâtiment"
-      ],
-      "summary": "Lundi 14 décembre 2026, le Sénat a adopté en première lecture, avec modifications, le projet de loi portant diverses dispositions relatives au secteur nucléaire. Le texte vise notamment à appliquer aux futures installations de l’aval du cycle les mesures d’accélération prévues pa…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-18-1797461680000",
+      "id": "lenergeek-rss-19-1797461680000",
       "title": "Nucléaire innovant : la France ouvre un appel à projets, avec un seuil supérieur à 50 millions d’euros",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6634,7 +6659,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1797443524000",
+      "id": "lenergeek-rss-20-1797443524000",
       "title": "Flexibilité électrique : pourquoi la CRE ne préconise pas de nouveau soutien pour l’instant",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6659,7 +6684,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1797436080000",
+      "id": "lenergeek-rss-21-1797436080000",
       "title": "Gaz en 2027 : la facture pourrait augmenter de 221 euros malgré les économies de chauffage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6684,7 +6709,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1797425460000",
+      "id": "lenergeek-rss-22-1797425460000",
       "title": "DPE : une décote estimée à 25 % pour les maisons classées G",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6709,7 +6734,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1797413520000",
+      "id": "lenergeek-rss-23-1797413520000",
       "title": "Voiture électrique : pourquoi le prix de la recharge change tout sur la route des vacances",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6730,32 +6755,6 @@
         "Économie du bâtiment"
       ],
       "summary": "Pour les départs de Noël 2026, rouler en voiture électrique coûte sensiblement moins cher qu'en diesel ou en essence, selon les simulations publiées par Roole Data. Un avantage économique qui dépend toutefois de la possibilité de recharger sa batterie à domicile plutôt que sur l'…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1797412003000",
-      "title": "Chauffe-eau électriques : la CRE veut vérifier ce qu’on décale au moment d’un pic",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/16/chauffe-eau-effacement-elax-energie-cre-2026-246/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/e0fe7758-ballon-eau-chaude-electrique-residentiel-1600x1066-1.jpg",
-      "date": "2026-12-16",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau",
-        "Réemploi"
-      ],
-      "summary": "La Commission de régulation de l’énergie autorise Elax Energie à tester une autre façon de mesurer l’électricité dont la consommation est décalée. L’essai, plafonné à 5 000 sites et 100 MW, ne change pas les heures creuses des ménages. L’article Chauffe-eau électriques : la CRE v…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -8954,32 +8953,6 @@
         "Eau"
       ],
       "summary": "L’article Gestion de la ressource en eau : 15 actions prioritaires pour accélérer l’adaptation des territoires est apparu en premier sur AUAT. L’article Gestion de la ressource en eau : 15 actions prioritaires pour accélérer l&rsquo;adaptation des territoires est apparu en premie…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "envirobatbdm-rss-1-1797266978000",
-      "title": "Commission démarche BDM en session numérique",
-      "source": "EnvirobatBDM",
-      "sourceId": "envirobatbdm",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Provence-Alpes-Côte d’Azur",
-      "url": "https://envirobatbdm.eu/agenda-des-evenements/2026-12-17/commission-demarche-bdm-numerique",
-      "image": "https://envirobatbdm.eu/sites/default/files/styles/crop_image_style/public/Commission_miniatureWeb__1.jpg?itok=NYEtk4fn",
-      "date": "2026-12-14",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "BDM",
-        "Bâtiment durable",
-        "Méditerranée",
-        "Réglementation",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Commission démarche BDM en session numérique Aurore lun 14/12/2026 - 17:49 Découvrez les projets en démarche BDM ! jeu 17/12/2026 - 08:30 Participer à une commission en visio, c'est découvrir en quelques minutes des bâtiments de votre région en démarche BDM (bâtiments durables mé…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -12378,32 +12351,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "envirobatbdm-rss-2-1796718149000",
-      "title": "Pro Copro - 2e Rencontres professionnelles de la copro",
-      "source": "EnvirobatBDM",
-      "sourceId": "envirobatbdm",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Provence-Alpes-Côte d’Azur",
-      "url": "https://envirobatbdm.eu/agenda-des-evenements/2026-12-11/copro",
-      "image": "https://envirobatbdm.eu/sites/default/files/inline-images/pro-copro-2026-hd-2_Phrao_liseretG.jpg",
-      "date": "2026-12-08",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "BDM",
-        "Bâtiment durable",
-        "Méditerranée",
-        "Réglementation",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Pro Copro - 2e Rencontres professionnelles de la copro Aurore mar 08/12/2026 - 09:22 Journée dédiée à la rénovation Palais du Pharo 58 boulevard Charles Livon 13007 Marseille France ven 11/12/2026 - 09:00 ProCopro, 2e édition des Rencontres professionnelles de la copropriété orga…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "arb-nouvelle-aquitaine-rss-2-1796717099000",
       "title": "Écologie et agriculture : retour sur les journées de la SFE² à Poitiers",
       "source": "ARB Nouvelle-Aquitaine",
@@ -14660,136 +14607,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "envirobatbdm-rss-3-1796129852000",
-      "title": "Commission démarche QDM",
-      "source": "EnvirobatBDM",
-      "sourceId": "envirobatbdm",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Provence-Alpes-Côte d’Azur",
-      "url": "https://envirobatbdm.eu/agenda-des-evenements/2027-06-29/commissionQDM",
-      "image": "https://envirobatbdm.eu/sites/default/files/styles/crop_image_style/public/Miniature_commissionQDM.jpg?itok=KgGXujSB",
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "BDM",
-        "Bâtiment durable",
-        "Méditerranée",
-        "Réglementation",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Commission démarche QDM Aurore mar 01/12/2026 - 13:57 Découvrez les projets en démarche QDM ! mar 29/06/2027 - 14:00 La Commission Démarche Quartiers durables méditerranéens est PUBLIQUE et GRATUITE. C'est un lieu d'échanges entre tous les acteurs de l'aménagement durable en régi…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "envirobatbdm-rss-4-1796129742000",
-      "title": "Commission démarche QDM",
-      "source": "EnvirobatBDM",
-      "sourceId": "envirobatbdm",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Provence-Alpes-Côte d’Azur",
-      "url": "https://envirobatbdm.eu/agenda-des-evenements/2027-03-16/commisssionQDM",
-      "image": "https://envirobatbdm.eu/sites/default/files/styles/crop_image_style/public/Miniature_commissionQDM.jpg?itok=KgGXujSB",
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "BDM",
-        "Bâtiment durable",
-        "Méditerranée",
-        "Réglementation",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Commission démarche QDM Aurore mar 01/12/2026 - 13:55 Découvrez les projets en démarche QDM ! mar 16/03/2027 - 14:00 La Commission Démarche Quartiers durables méditerranéens est PUBLIQUE et GRATUITE. C'est un lieu d'échanges entre tous les acteurs de l'aménagement durable en régi…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "envirobatbdm-rss-5-1796129320000",
-      "title": "Commission démarche BDM dans les Bouches-du-Rhône",
-      "source": "EnvirobatBDM",
-      "sourceId": "envirobatbdm",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Provence-Alpes-Côte d’Azur",
-      "url": "https://envirobatbdm.eu/agenda-des-evenements/2027-07-13/commissionBDM-13",
-      "image": "https://envirobatbdm.eu/sites/default/files/styles/crop_image_style/public/Ecole-Ruffi_ext.jpg?itok=PoO5TmVM",
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "BDM",
-        "Bâtiment durable",
-        "Méditerranée",
-        "Réglementation",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Commission démarche BDM dans les Bouches-du-Rhône Aurore mar 01/12/2026 - 13:48 Découvrez les projets en démarche BDM ! mar 13/07/2027 - 09:00 La commission Démarche BDM est PUBLIQUE et GRATUITE. C'est un lieu d'échanges entre tous les acteurs du bâtiment sur des opérations de co…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "envirobatbdm-rss-6-1796129041000",
-      "title": "Commission démarche BDM dans les Hautes-Alpes",
-      "source": "EnvirobatBDM",
-      "sourceId": "envirobatbdm",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Provence-Alpes-Côte d’Azur",
-      "url": "https://envirobatbdm.eu/agenda-des-evenements/2027-06-17/commissionBDM-05",
-      "image": "https://envirobatbdm.eu/sites/default/files/2025-06/1734425479969_recadree.png",
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "BDM",
-        "Bâtiment durable",
-        "Méditerranée",
-        "Réglementation",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Commission démarche BDM dans les Hautes-Alpes Aurore mar 01/12/2026 - 13:44 Découvrez les projets en démarche BDM ! jeu 17/06/2027 - 08:30 La commission Démarche BDM est PUBLIQUE et GRATUITE, c'est un lieu d'échanges entre tous les acteurs du bâtiment sur des opérations de constr…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "envirobatbdm-rss-7-1796128468000",
-      "title": "Commission démarche BDM dans les Alpes-Maritimes",
-      "source": "EnvirobatBDM",
-      "sourceId": "envirobatbdm",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Provence-Alpes-Côte d’Azur",
-      "url": "https://envirobatbdm.eu/agenda-des-evenements/2027-05-13/commission-bdm-06",
-      "image": "https://envirobatbdm.eu/sites/default/files/2025-06/1734425479969_recadree.png",
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "BDM",
-        "Bâtiment durable",
-        "Méditerranée",
-        "Réglementation",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Commission démarche BDM dans les Alpes-Maritimes Aurore mar 01/12/2026 - 13:34 Découvrez les projets en démarche BDM ! jeu 13/05/2027 - 08:30 En phase Conception, Réalisation ou Usage, découvrez les projets développés en démarche Bâtiments durables méditerranéens ! Ils sont prése…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "arb-nouvelle-aquitaine-rss-5-1796111289000",
       "title": "Marraine ta mare !",
       "source": "ARB Nouvelle-Aquitaine",
@@ -16159,32 +15976,6 @@
         "Bâtiment"
       ],
       "summary": "À l’occasion de Movember, la CAPEB, l’Observatoire Santé PRO BTP et l’IRIS-ST invitent les hommes du bâtiment à prendre soin de leur santé. Faire régulièrement le point, être attentif aux changements inhabituels et connaître ses antécédents familiaux permettent de mieux cibler la…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "inc-institut-national-de-la-consommation-rss-0-1795647600000",
-      "title": "Cadeaux de Noël : gérer les erreurs du Père Noël",
-      "source": "INC — Institut National de la Consommation",
-      "sourceId": "inc-institut-national-de-la-consommation",
-      "sourceType": "Institution / information consommateur",
-      "region": "National",
-      "url": "https://www.inc-conso.fr/content/cadeaux-de-noel-gerer-les-erreurs-du-pere-noel",
-      "image": "https://www.inc-conso.fr/sites/default/files/achat-internet-noel-800.png",
-      "date": "2026-11-25",
-      "access": "official",
-      "official": true,
-      "highImpact": true,
-      "impactScore": 100,
-      "tags": [
-        "Consommation",
-        "Qualité",
-        "Produits",
-        "Réglementation",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Cette année, Noël ne s’est pas déroulé comme prévu ! Vous avez offert une voiture télécommandée qui ne fonctionne pas, vous avez reçu un roman en double exemplaire, le vêtement offert est trop petit. Pire, certains de vos cadeaux commandés sur Internet ne sont jamais arrivés sous…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -19874,32 +19665,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "inc-institut-national-de-la-consommation-rss-1-1793314800000",
-      "title": "Expulsion : trêve hivernale du 1er novembre 2026 au 31 mars 2027",
-      "source": "INC — Institut National de la Consommation",
-      "sourceId": "inc-institut-national-de-la-consommation",
-      "sourceType": "Institution / information consommateur",
-      "region": "National",
-      "url": "https://www.inc-conso.fr/content/expulsion-treve-hivernale-du-1er-novembre-2026-au-31-mars-2027",
-      "image": "https://www.inc-conso.fr/sites/default/files/expulsions-800.png",
-      "date": "2026-10-29",
-      "access": "official",
-      "official": true,
-      "highImpact": true,
-      "impactScore": 100,
-      "tags": [
-        "Consommation",
-        "Qualité",
-        "Produits",
-        "Réglementation",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "La trêve hivernale débutera le dimanche 1er novembre 2026. Elle s'achèvera le mercredi 31 mars 2027 (article L. 412-6 du code des procédures civiles d'exécution). Au cours de cette période de trêve hivernale de cinq mois, sauf exception, aucune expulsion ne peut être mise à exécu…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "auran-rss-8-1793269274000",
       "title": "Les lignes régénératives : Quelles synergies territoriales ? Quelles vocations pour ces fonciers ?",
       "source": "AURAN",
@@ -20216,32 +19981,6 @@
         "Réglementation"
       ],
       "summary": "Dans le cadre du projet GIROFLÉE, FIBOIS France recherche un prestataire pour cartographier les acteurs de la filière et identifier les leviers d’action mobilisables. Réponses attendues avant le 27 novembre 2026. L’article Appel d’offres : analyser la gouvernance de la filière fo…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "inc-institut-national-de-la-consommation-rss-2-1792969200000",
-      "title": "Le vêtement commandé à distance ne vous convient pas. Vous exercez votre droit de rétractation",
-      "source": "INC — Institut National de la Consommation",
-      "sourceId": "inc-institut-national-de-la-consommation",
-      "sourceType": "Institution / information consommateur",
-      "region": "National",
-      "url": "https://www.inc-conso.fr/content/le-vetement-commande-distance-ne-vous-convient-pas-vous-exercez-votre-droit-de-retractation",
-      "image": null,
-      "date": "2026-10-25",
-      "access": "official",
-      "official": true,
-      "highImpact": true,
-      "impactScore": 100,
-      "tags": [
-        "Consommation",
-        "Qualité",
-        "Produits",
-        "Réglementation",
-        "RE2020",
-        "Confort d’été"
-      ],
-      "summary": "Vous avez commandé un vêtement sur Internet ou au moyen d'un bon de commande que vous avez renvoyé. A la réception, vous vous apercevez qu’il est trop petit. Vous avez un délai de quatorze jours à compter du lendemain de la réception du colis pour exercer votre droit de rétractat…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -20847,7 +20586,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "a-urba-bordeaux-aquitaine-rss-0-1792397381000",
+      "id": "a-urba-bordeaux-aquitaine-wp-21773-1792397381000",
       "title": "Et vous, que pensez-vous des espaces de nature du campus ?",
       "source": "A’urba Bordeaux Aquitaine",
       "sourceId": "a-urba-bordeaux-aquitaine",
@@ -20869,7 +20608,7 @@
       ],
       "summary": "Le projet COMECO (« Communautés écologiques du Campus Peixotto, Bordes, Montesquieu, Rocquencourt») a pour objectif d’étudier les espaces de nature présents sur les campus situés à Talence, Pessac etGradignan (dont le plan est accessible ici) afin d’en définir les perspectives d’…",
       "premiumSummary": "",
-      "collectMethod": "rss"
+      "collectMethod": "wordpress_api"
     },
     {
       "id": "observatoire-de-l-immobilier-durable-oid-rss-10-1792151948000",
@@ -21136,32 +20875,6 @@
         "Données météo"
       ],
       "summary": "Votre avis sur le bulletin nous intéresse BANNIER THEO Mer 14/10/2026 - 06:48 1700 480 60 90 0 https://framaforms.org/bulletin-securite-montagne-1789572494 Votre avis sur le bulletin nous intéresse BANNIER THEO Mer 14/10/2026 - 06:48 1700 480 60 90 0 https://framaforms.org/bullet…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "inc-institut-national-de-la-consommation-rss-3-1792015200000",
-      "title": "Calculez l'augmentation de votre loyer",
-      "source": "INC — Institut National de la Consommation",
-      "sourceId": "inc-institut-national-de-la-consommation",
-      "sourceType": "Institution / information consommateur",
-      "region": "National",
-      "url": "https://www.inc-conso.fr/content/calculez-laugmentation-de-votre-loyer-0",
-      "image": "https://www.inc-conso.fr/sites/default/files/simulateur-augmentation-loyers-252-2021.png",
-      "date": "2026-10-14",
-      "access": "official",
-      "official": true,
-      "highImpact": true,
-      "impactScore": 100,
-      "tags": [
-        "Consommation",
-        "Qualité",
-        "Produits",
-        "Réglementation",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Lorsque le contrat prévoit la révision du loyer, celle-ci intervient chaque année à la date convenue entre les parties ou, à défaut, au terme de chaque année du contrat. Le montant varie en fonction de la variation annuelle de l'indice de référence des loyers (IRL) publié par l'I…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -22626,110 +22339,6 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "inc-institut-national-de-la-consommation-rss-4-1790460000000",
-      "title": "Vous souhaitez obtenir des précisions sur une offre de prêt immobilier",
-      "source": "INC — Institut National de la Consommation",
-      "sourceId": "inc-institut-national-de-la-consommation",
-      "sourceType": "Institution / information consommateur",
-      "region": "National",
-      "url": "https://www.inc-conso.fr/content/vous-souhaitez-obtenir-des-precisions-sur-une-offre-de-pret-immobilier",
-      "image": null,
-      "date": "2026-09-26",
-      "access": "official",
-      "official": true,
-      "highImpact": true,
-      "impactScore": 100,
-      "tags": [
-        "Consommation",
-        "Qualité",
-        "Produits",
-        "Réglementation",
-        "Eau",
-        "Économie du bâtiment"
-      ],
-      "summary": "L’offre d’un prêt immobilier doit être claire et exhaustive. Elle doit notamment indiquer son coût total, le taux annuel effectif global (TAEG), le montant de la mensualité, éventuellement les modalités d’indexation, le coût des garanties et assurances exigées. Pour les prêts à t…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "inc-institut-national-de-la-consommation-rss-5-1790460000000",
-      "title": "Vous résiliez le contrat de réservation d’un appartement vendu sur plan",
-      "source": "INC — Institut National de la Consommation",
-      "sourceId": "inc-institut-national-de-la-consommation",
-      "sourceType": "Institution / information consommateur",
-      "region": "National",
-      "url": "https://www.inc-conso.fr/content/vous-resiliez-le-contrat-de-reservation-dun-appartement-vendu-sur-plan",
-      "image": null,
-      "date": "2026-09-26",
-      "access": "official",
-      "official": true,
-      "highImpact": true,
-      "impactScore": 100,
-      "tags": [
-        "Consommation",
-        "Qualité",
-        "Produits",
-        "Réglementation",
-        "RE2020",
-        "Confort d’été"
-      ],
-      "summary": "Vous achetez un appar­tement sur plan. A la réception du projet de contrat définitif envoyé par le notaire, vous constatez que des modifications techniques ont été apportées avant la livraison du bien. Vous pouvez obtenir l’annulation du contrat et la restitution du dépôt de gara…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "inc-institut-national-de-la-consommation-rss-6-1790460000000",
-      "title": "Vous vous rétractez dans le délai de dix jours après la signature d’un compromis de vente",
-      "source": "INC — Institut National de la Consommation",
-      "sourceId": "inc-institut-national-de-la-consommation",
-      "sourceType": "Institution / information consommateur",
-      "region": "National",
-      "url": "https://www.inc-conso.fr/content/vous-vous-retractez-dans-le-delai-de-dix-jours-apres-la-signature-dun-compromis-de-vente",
-      "image": null,
-      "date": "2026-09-26",
-      "access": "official",
-      "official": true,
-      "highImpact": true,
-      "impactScore": 100,
-      "tags": [
-        "Consommation",
-        "Qualité",
-        "Produits",
-        "Réglementation",
-        "RE2020",
-        "Bâtiment"
-      ],
-      "summary": "Vous avez signé un compromis de vente pour l’achat d’une maison. À la réflexion, celle-ci ne correspond plus à vos attentes. Par exemple, elle est trop éloignée de l’école de vos enfants. Écrivez au vendeur pour résilier votre contrat par lettre recommandée avec avis de réception…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "inc-institut-national-de-la-consommation-rss-7-1790460000000",
-      "title": "Vous refusez de verser les honoraires que vous réclame une agence immobilière",
-      "source": "INC — Institut National de la Consommation",
-      "sourceId": "inc-institut-national-de-la-consommation",
-      "sourceType": "Institution / information consommateur",
-      "region": "National",
-      "url": "https://www.inc-conso.fr/content/vous-refusez-de-verser-les-honoraires-que-vous-reclame-une-agence-immobiliere",
-      "image": null,
-      "date": "2026-09-26",
-      "access": "official",
-      "official": true,
-      "highImpact": true,
-      "impactScore": 100,
-      "tags": [
-        "Consommation",
-        "Qualité",
-        "Produits",
-        "Réglementation",
-        "RE2020",
-        "Bâtiment"
-      ],
-      "summary": "Vous recherchez un appartement et avez contacté plusieurs agences. Vous avez signé un mandat de recherche sans exclusivité avec l’une d’entre elles. Celle-ci vous fait visiter un appartement. Continuant les recherches, vous tombez par hasard sur le même appartement proposé par un…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "capeb-rss-22-1790352105000",
       "title": "BATIMAT 2026 : la CAPEB porte la voix des artisans au cœur des grands enjeux du bâtiment dans un contexte inédit",
       "source": "CAPEB",
@@ -23679,32 +23288,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "envirobatbdm-rss-0-1789029308000",
-      "title": "Colloque BâtiREHAB 2026 à Marseille",
-      "source": "EnvirobatBDM",
-      "sourceId": "envirobatbdm",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Provence-Alpes-Côte d’Azur",
-      "url": "https://envirobatbdm.eu/agenda-des-evenements/2026-10-02t063000/colloque-batirehab-2026-marseille",
-      "image": "https://envirobatbdm.eu/sites/default/files/inline-images/BatiRehab-2026-Ldin.png",
-      "date": "2026-09-10",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "BDM",
-        "Bâtiment durable",
-        "Méditerranée",
-        "Réglementation",
-        "Carbone",
-        "Eau"
-      ],
-      "summary": "Colloque BâtiREHAB 2026 à Marseille Virginie jeu 10/09/2026 - 10:35 Les acteurs de la réhabilitation durable en Provence-Alpes-Côte d'Azur 12 rue Urbain V La Plateforme 13002 Marseille France ven 02/10/2026 - 08:30 Le Colloque BâtiREHAB revient pour sa 4ème édition, à Marseille. …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "oreo-bretagne-sitemap-53-1789044893000",
       "title": "animer reseau observatoires photographiques paysage bretagne",
       "source": "OREO Bretagne",
@@ -24470,32 +24053,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "inc-institut-national-de-la-consommation-rss-8-1787522400000",
-      "title": "Travaux : les démarches à réaliser pour choisir un professionnel du bâtiment",
-      "source": "INC — Institut National de la Consommation",
-      "sourceId": "inc-institut-national-de-la-consommation",
-      "sourceType": "Institution / information consommateur",
-      "region": "National",
-      "url": "https://www.inc-conso.fr/content/travaux-les-demarches-realiser-pour-choisir-un-professionnel-du-batiment",
-      "image": "https://www.inc-conso.fr/sites/default/files/travaux-amenagement-800.png",
-      "date": "2026-08-23",
-      "access": "official",
-      "official": true,
-      "highImpact": true,
-      "impactScore": 100,
-      "tags": [
-        "Consommation",
-        "Qualité",
-        "Produits",
-        "Réglementation",
-        "Confort d’été",
-        "Économie du bâtiment"
-      ],
-      "summary": "Repeindre les murs de son salon, changer une douche, rénover une ancienne ferme, moderniser une salle de bain... Ces travaux nécessitent souvent de faire appel à un professionnel. Une question récurrente se pose : comment choisir un professionnel sérieux, compétent et assuré ? Bi…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "arec-nouvelle-aquitaine-rss-5-1787479634000",
       "title": "3ème Stratégie Nationale Bas Carbone (SNBC 3) : impact sur le transport routier",
       "source": "AREC Nouvelle-Aquitaine",
@@ -24593,32 +24150,6 @@
         "Biosourcé"
       ],
       "summary": "Ensemble, mobilisons-nous pour valoriser les métiers de l’artisanat du bâtiment et attirer de nouveaux talents ! Ensemble, mobilisons-nous pour valoriser les métiers de l’artisanat du bâtiment et attirer de nouveaux talents ! RELANCE : Journées Portes Ouvertes « Very Wood Métiers…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "inc-institut-national-de-la-consommation-rss-9-1786658400000",
-      "title": "Commission d’évaluation et de contrôle de la médiation : nouvelles nominations",
-      "source": "INC — Institut National de la Consommation",
-      "sourceId": "inc-institut-national-de-la-consommation",
-      "sourceType": "Institution / information consommateur",
-      "region": "National",
-      "url": "https://www.inc-conso.fr/content/commission-devaluation-et-de-controle-de-la-mediation-nouvelles-nominations",
-      "image": "https://www.inc-conso.fr/sites/default/files/cmc-nominations-2025-800.png",
-      "date": "2026-08-13",
-      "access": "official",
-      "official": true,
-      "highImpact": true,
-      "impactScore": 100,
-      "tags": [
-        "Consommation",
-        "Qualité",
-        "Produits",
-        "Réglementation",
-        "Eau",
-        "Confort d’été"
-      ],
-      "summary": "La Commission d’évaluation et de contrôle de la médiation de la consommation (CECMC) a été créée par l’ordonnance n° 2015-1033 du 20 août 2015 relative au règlement extrajudiciaire des litiges de consommation. Elle vient de voir sa composition renouvelée. Ses membres ont été nomm…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
