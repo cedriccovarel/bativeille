@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-19T10:33:10.289Z",
+  "generatedAt": "2026-12-19T19:03:37.877Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2363,7 +2363,79 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1797666859000",
+      "id": "lenergeek-rss-0-1797692400000",
+      "title": "Serbie : à Pančevo, une ancienne usine d’engrais va accueillir un campus géant dédié à l’IA",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/19/serbie-pancevo-usine-engrais-campus-ia/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/578f7bf1-serbie-pancevo-usine-engrais-campus-ia.jpg",
+      "date": "2026-12-19",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Le drame de Barič, près de Belgrade, rappelle le poids d’une industrie serbe héritée de la Yougoslavie et méconnue en France. De l’autre côté de la capitale, à Pančevo, le projet Mileva prévoit de transformer un complexe chimique classé parmi les points noirs environnementaux d’E…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1797688501000",
+      "title": "Éolien en mer : pourquoi la France et le Danemark comparent leurs appels d’offres",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/19/eolien-en-mer-cre-danemark-accord-appels-offres-raccordement-decembre-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/8187112a-eoliennes-middelgrunden-danemark-copenhague-1600x1066-1.jpg",
+      "date": "2026-12-19",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "La Commission de régulation de l’énergie et l’Agence danoise de l’énergie prolongent leur coopération sur l’éolien en mer. Les échanges portent sur la façon de choisir les projets et de les raccorder, sans annoncer de parc commun. L’article Éolien en mer : pourquoi la France et l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1797673380000",
+      "title": "Maison : l’efficacité énergétique au cœur des achats",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/19/energie-achat-equipements-maison/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/equipements-maison.jpg",
+      "date": "2026-12-19",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Les Français privilégient désormais l'efficacité énergétique dans leurs achats pour la maison, comme le révèle une étude Dealabs. Les préoccupations liées aux factures d'énergie poussent à choisir des équipements économes, et le Black Friday 2026 a amplifié cette tendance. L’arti…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-3-1797666859000",
       "title": "Carburants d’aviation durables : Bruxelles consulte sans revoir les quotas à ce stade",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2388,7 +2460,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1797666420000",
+      "id": "lenergeek-rss-4-1797666420000",
       "title": "Pourquoi le captage du CO₂ absorbe une telle part des aides à l’industrie",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2414,7 +2486,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1797664802000",
+      "id": "lenergeek-rss-5-1797664802000",
       "title": "La police californienne récupère 200 millions de dollars de puces Nvidia volées après une course-poursuite sur autoroute",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2439,7 +2511,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1797663987000",
+      "id": "lenergeek-rss-6-1797663987000",
       "title": "Pompe à chaleur : ce qui changera le 1er mars 2027 pour le pilotage du chauffage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2463,7 +2535,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1797663023000",
+      "id": "lenergeek-rss-7-1797663023000",
       "title": "La cheminée en briques dans le jardin est dépassée : découvrez l’alternative tendance 2027 pour son élégance et ses 4 fonctions barbecue",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2488,7 +2560,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1797661244000",
+      "id": "lenergeek-rss-8-1797661244000",
       "title": "36 tubes de 4 500 tonnes coulés sous le fleuve Paraná, avec 20 plongeurs à 30 mètres et près de 8 ans de travail : ce lien unit toujours deux provinces argentines",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2514,7 +2586,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1797659365000",
+      "id": "lenergeek-rss-9-1797659365000",
       "title": "Prix négatifs de l’électricité : la CRE revoit le calcul des charges d’EDF Obligation d’Achat",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2538,7 +2610,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1797656018000",
+      "id": "lenergeek-rss-10-1797656018000",
       "title": "Biométhane : quels anciens contrats pourraient basculer vers les certificats sans indemnité ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2563,7 +2635,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1797652233000",
+      "id": "lenergeek-rss-11-1797652233000",
       "title": "L’UE a payé 36 % de plus pour ses importations d’énergie, malgré un tonnage en baisse",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2587,7 +2659,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1797676365000",
+      "id": "le-commerce-du-bois-sitemap-0-1797706992000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2613,7 +2685,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1797676365000",
+      "id": "le-commerce-du-bois-sitemap-1-1797706992000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2639,7 +2711,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1797676365000",
+      "id": "le-commerce-du-bois-sitemap-2-1797706992000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -4376,236 +4448,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-0-1797614364000",
-      "title": "Contrats S6 et S10 : le point sur le possible remboursement des aides perçues",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/contrats-s6-et-s10-le-point-sur-le-possible-remboursement-des-aides-percues-442320/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "Le sujet fait rage : la Commission européenne peut-elle réclamer le remboursement des fonds perçus par les bénéficiaires des contrats photovoltaïques dits « S6 » et « S10 » ? Théoriquement oui, mais en pratique non, puisqu’il y a un délai de prescription de dix ans, confirme une …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-1-1797612213000",
-      "title": "Acciona va reprendre et sortir de la Bourse sa filiale dédiée à l’énergie",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/acciona-va-reprendre-et-sortir-de-la-bourse-sa-filiale-dediee-a-lenergie-442302/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "C’est la fin d’une longue histoire. Acciona Energia, filiale du groupe d’infrastructures espagnol éponyme dédiée aux EnR et aux services énergétiques, sera finalement absorbée L’article Acciona va reprendre et sortir de la Bourse sa filiale dédiée à l’énergie est apparu en premie…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-2-1797605362000",
-      "title": "Les documents de la semaine",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou en consultation, documents de régulation…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-3-1797604397000",
-      "title": "L’agenda de la transition énergétique",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-288-442278/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Réemploi"
-      ],
-      "summary": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovation ou encore de la mobilité électrique. J…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-4-1797588000000",
-      "title": "Décarbonation de l’industrie et du grand tertiaire : master class [Compte rendu]",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/decarbonation-de-lindustrie-et-du-grand-tertiaire-master-class-compte-rendu-442032/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Carbone"
-      ],
-      "summary": "Lors de la conférence « Décarbonation de l’industrie et du grand tertiaire » de GreenUnivers le 3 décembre à Paris, deux master class ont été organisées. Nous vous proposons de retrouver les présentations des intervenants ci-dessous. Master class 1 : L’article Décarbonation de l’…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-5-1797584400000",
-      "title": "Comment solaire et stockage décarbonent l’industrie [Compte rendu]",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/comment-solaire-et-stockage-decarbonent-lindustrie-compte-rendu-442061/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Carbone"
-      ],
-      "summary": "Comment réduire l’empreinte carbone d’un site alors que les aides publiques aux renouvelables sont remises en cause ? Comment solariser une toiture a priori inadaptée ? Faut-il porter l’investissement ? Comment se positionner face à la volatilité des marchés de l’électricité ? Un…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-6-1797582600000",
-      "title": "Hydrogène : le Royaume-Uni prône le pragmatisme",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/hydrogene-le-royaume-uni-prone-le-pragmatisme-442106/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie"
-      ],
-      "summary": "« Nous devons abandonner des objectifs de production obsolètes, qui ne tenaient pas compte de la manière dont l’hydrogène est L’article Hydrogène : le Royaume-Uni prône le pragmatisme est apparu en premier sur GreenUnivers. «&#160;Nous devons abandonner des objectifs de productio…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-7-1797579120000",
-      "title": "Contrats solaires : la bataille juridique a déjà commencé",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/contrats-solaires-la-bataille-juridique-a-deja-commence-442233/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Le gouvernement met les bouchées doubles pour défendre la suppression des contrats solaires S6 et S10. Sébastien Lecornu a publié jeudi sur les réseaux sociaux l’avis rendu par le Conseil d’Etat mi-novembre sur la mesure, reconstitué ci-dessous. Mercredi soir, les ministères de l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-8-1797579000000",
-      "title": "La filière des gaz renouvelables lorgne sur l’Europe",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/la-filiere-des-gaz-renouvelables-lorgne-sur-leurope-442000/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie"
-      ],
-      "summary": "« L’export prend une place plus importante dans les perspectives de croissance. » C’est le constat dressé par Jérémy Robiolle, directeur du développement de Xerfi. L’institut d’études économiques a réalisé pour l’association France Gaz avec le cabinet Blunomy la deuxième édition …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "pv-magazine-france-rss-0-1797602400000",
       "title": "Chint mise sur les disjoncteurs intelligents et prépare les architectures photovoltaïques en 2 000 V",
       "source": "PV Magazine France",
@@ -5031,7 +4873,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1797638175000",
+      "id": "lenergeek-rss-12-1797638175000",
       "title": "RTE garde sa certification après l’entrée de CNP Assurances dans un portefeuille éolien",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5056,7 +4898,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1797630921000",
+      "id": "lenergeek-rss-13-1797630921000",
       "title": "Réseaux électriques européens : d’où viendraient les économies attendues par ENTSO-E ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5082,7 +4924,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1797626906000",
+      "id": "lenergeek-rss-14-1797626906000",
       "title": "Rénovation énergétique : quand les économies de chauffage ne suffisent pas à payer les travaux",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5108,7 +4950,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1797604378000",
+      "id": "lenergeek-rss-15-1797604378000",
       "title": "Électricité industrielle : Sébastien Martin défend les aides, plus de 814 millions prévus en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5134,7 +4976,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1797599700000",
+      "id": "lenergeek-rss-16-1797599700000",
       "title": "En 2027, Zendure veut faire dialoguer la borne de recharge et la batterie de la maison",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5160,7 +5002,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1797596880000",
+      "id": "lenergeek-rss-17-1797596880000",
       "title": "À Dunkerque, le four électrique d’ArcelorMittal laissera une place au charbon",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5185,7 +5027,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1797588300000",
+      "id": "lenergeek-rss-18-1797588300000",
       "title": "TotalEnergies fait profiter ses salariés des bénéfices exceptionnels du raffinage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5210,7 +5052,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1797584028000",
+      "id": "lenergeek-rss-19-1797584028000",
       "title": "Les règles du portable au volant en Île-de-France : une mosaïque de régulations",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5234,7 +5076,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1797582900000",
+      "id": "lenergeek-rss-20-1797582900000",
       "title": "Énergies renouvelables : le monde devrait faire mieux que prévu… et rater son objectif",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5260,7 +5102,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1797582720000",
+      "id": "lenergeek-rss-21-1797582720000",
       "title": "Rolls-Royce vend aussi des moteurs qu’on espère utiliser le moins possible",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5284,7 +5126,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1797581585000",
+      "id": "lenergeek-rss-22-1797581585000",
       "title": "Le monde n’a jamais consommé autant de charbon, et c’est en partie la faute du gaz",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5310,7 +5152,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1797580087000",
+      "id": "lenergeek-rss-23-1797580087000",
       "title": "Réduction du tarif de réseau industriel : la CRE soutient de nouveaux justificatifs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5332,82 +5174,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "Un avis rendu public le 17 décembre détaille un projet de décret sur l’abattement accordé à certains sites industriels en haute tension. Il changerait les justificatifs d’efficacité énergétique, pas le périmètre de la réduction. L’article Réduction du tarif de réseau industriel :…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-21-1797577621000",
-      "title": "DPE 2027 : quels chauffe-eau électriques auront droit au forfait de 7 % ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/18/dpe-chauffe-eau-commande-intelligente/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Pommeau-de-douche-en-acier-dans-une-salle-de-bains-%E2%80%94-kevin-Baquerizo-Unsplash.jpg",
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau",
-        "Réemploi"
-      ],
-      "summary": "Dès le 1er janvier 2027, le DPE réduira de 7 % la consommation calculée de certains ballons électriques. Un réglage en heures creuses suffit-il ? L’article DPE 2027 : quels chauffe-eau électriques auront droit au forfait de 7 % ? est apparu en premier sur L'EnerGeek. Dès le 1er j…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1797576651000",
-      "title": "Verser de l’eau bouillante dans l’évier, utilité et conseils à suivre",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/18/verser-de-leau-bouillante-dans-levier-utilite-et-conseils-a-suivre/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Verser-de-leau-bouillante-dans-levier-utilite-et-conseils-a-suivre.webp",
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Un geste du quotidien peut sauver vos canalisations... ou les abîmer en silence. Cuivre, PVC, siphon : la température de l'eau ne pardonne pas les mêmes erreurs partout. Le détail qui change tout. L’article Verser de l’eau bouillante dans l’évier, utilité et conseils à suivre est…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1797574820000",
-      "title": "Pourquoi le lave-vaisselle s’efface doucement de nos foyers, ce qui va venir après",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/18/pourquoi-le-lave-vaisselle-sefface-doucement-de-nos-foyers-ce-qui-va-venir-apres/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Pourquoi-le-lave-vaisselle-sefface-doucement-de-nos-foyers-ce-qui-va-venir-apres.webp",
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "16 millions de foyers américains n'ont pas touché leur lave-vaisselle en un an. Cycles à rallonge, cuisines minuscules, plats livrés : les raisons de cette désaffection surprennent, tout comme le vrai bilan économique de l'appareil. L’article Pourquoi le lave-vaisselle s’efface d…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6903,31 +6669,6 @@ window.BATIVEILLE_DATA = {
         "Énergie"
       ],
       "summary": "En cas de victoire du Rassemblement national, l’application de ses idées en matière d’écologie entraverait la sortie des énergies fossiles, la lutte contre la précarité énergétique et l’artificialisation des sols, tout en nuisant à la biodiversité. Tour d’horizon. En cas de victo…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-9-1797526819000",
-      "title": "Marine Le Pen en visite sur le site de Lithium de France (Arverne) en Alsace",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/marine-le-pen-en-visite-sur-le-site-de-lithium-de-france-arverne-en-alsace-442177/",
-      "image": null,
-      "date": "2026-12-17",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Énergie"
-      ],
-      "summary": "Marine Le Pen se rendra demain sur le site géothermal d’Arverne à Schwabwiller (Bas-Rhin). L’occasion pour la candidate à l’élection présidentielle de marquer son soutien à la géothermie, une énergie qui fait consensus dans l’arc politique français. Le site opéré par la filiale d…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
