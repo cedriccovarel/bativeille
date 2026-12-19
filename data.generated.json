@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:03:37.877Z",
+  "generatedAt": "2026-12-19T22:53:39.740Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2363,7 +2363,32 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1797692400000",
+      "id": "lenergeek-rss-0-1797710018000",
+      "title": "Gaz : pourquoi la CRE encadre les achats de NaTran auprès d’Engie",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/19/cre-natran-engie-achats-gaz-reseau-2026-238/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/3c154a1f-gaz-station-compression-morelmaison-vosges-1600x1066-1.jpg",
+      "date": "2026-12-19",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau"
+      ],
+      "summary": "La Commission de régulation de l’énergie a approuvé les nouvelles conditions d’achat de gaz de NaTran. Engie peut répondre aux consultations comme les autres fournisseurs qualifiés. La décision concerne le gaz dont le transporteur a besoin pour son propre réseau, pas les contrats…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1797692400000",
       "title": "Serbie : à Pančevo, une ancienne usine d’engrais va accueillir un campus géant dédié à l’IA",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2387,7 +2412,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1797688501000",
+      "id": "lenergeek-rss-2-1797688501000",
       "title": "Éolien en mer : pourquoi la France et le Danemark comparent leurs appels d’offres",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2411,7 +2436,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1797673380000",
+      "id": "lenergeek-rss-3-1797673380000",
       "title": "Maison : l’efficacité énergétique au cœur des achats",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2435,7 +2460,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1797666859000",
+      "id": "lenergeek-rss-4-1797666859000",
       "title": "Carburants d’aviation durables : Bruxelles consulte sans revoir les quotas à ce stade",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2460,7 +2485,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1797666420000",
+      "id": "lenergeek-rss-5-1797666420000",
       "title": "Pourquoi le captage du CO₂ absorbe une telle part des aides à l’industrie",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2486,7 +2511,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1797664802000",
+      "id": "lenergeek-rss-6-1797664802000",
       "title": "La police californienne récupère 200 millions de dollars de puces Nvidia volées après une course-poursuite sur autoroute",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2511,7 +2536,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1797663987000",
+      "id": "lenergeek-rss-7-1797663987000",
       "title": "Pompe à chaleur : ce qui changera le 1er mars 2027 pour le pilotage du chauffage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2535,7 +2560,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1797663023000",
+      "id": "lenergeek-rss-8-1797663023000",
       "title": "La cheminée en briques dans le jardin est dépassée : découvrez l’alternative tendance 2027 pour son élégance et ses 4 fonctions barbecue",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2560,7 +2585,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1797661244000",
+      "id": "lenergeek-rss-9-1797661244000",
       "title": "36 tubes de 4 500 tonnes coulés sous le fleuve Paraná, avec 20 plongeurs à 30 mètres et près de 8 ans de travail : ce lien unit toujours deux provinces argentines",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2586,7 +2611,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1797659365000",
+      "id": "lenergeek-rss-10-1797659365000",
       "title": "Prix négatifs de l’électricité : la CRE revoit le calcul des charges d’EDF Obligation d’Achat",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2610,7 +2635,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1797656018000",
+      "id": "lenergeek-rss-11-1797656018000",
       "title": "Biométhane : quels anciens contrats pourraient basculer vers les certificats sans indemnité ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2635,7 +2660,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1797652233000",
+      "id": "lenergeek-rss-12-1797652233000",
       "title": "L’UE a payé 36 % de plus pour ses importations d’énergie, malgré un tonnage en baisse",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2659,7 +2684,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1797706992000",
+      "id": "le-commerce-du-bois-sitemap-0-1797720795000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2685,7 +2710,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1797706992000",
+      "id": "le-commerce-du-bois-sitemap-1-1797720795000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2711,7 +2736,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1797706992000",
+      "id": "le-commerce-du-bois-sitemap-2-1797720795000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -4168,6 +4193,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-0-1797613200000",
+      "title": "L’ESS, c’est aussi de l’industrie : la Demi-Lune investit 4 millions d’euros dans le tri de piles",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/less-cest-aussi-de-lindustrie-la-demi-lune-investit-4-millions-deuros-dans-le-tri-de-piles/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale"
+      ],
+      "summary": "Un temps menacée de fermeture par la préfecture, l’association la Demi-Lune a choisi d'investir 4 millions d'euros dans un centre de tri de piles de 5 000 tonnes par an, le plus grand de l’Hexagone. Elle montre qu'une association peut porter un véritable projet industriel. À cond…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-3-1797613047000",
       "title": "Les 7 coups fourrés du budget 2027 qui vont plomber l'écologie",
       "source": "Reporterre",
@@ -4444,6 +4493,236 @@
         "Politiques publiques"
       ],
       "summary": "De l’Ardèche à la Haute-Vienne en passant par l’Orne, l’ensemble des syndicats agricoles n’en finit plus d’alerter sur la prolifération de sangliers, qui peuvent causer de lourds dégâts dans les cultures. Dans leur viseur : les fédérations de chasse, dépassées par l’expansion de …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-0-1797614364000",
+      "title": "Contrats S6 et S10 : le point sur le possible remboursement des aides perçues",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/contrats-s6-et-s10-le-point-sur-le-possible-remboursement-des-aides-percues-442320/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Énergie"
+      ],
+      "summary": "Le sujet fait rage : la Commission européenne peut-elle réclamer le remboursement des fonds perçus par les bénéficiaires des contrats photovoltaïques dits « S6 » et « S10 » ? Théoriquement oui, mais en pratique non, puisqu’il y a un délai de prescription de dix ans, confirme une …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-1-1797612213000",
+      "title": "Acciona va reprendre et sortir de la Bourse sa filiale dédiée à l’énergie",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/acciona-va-reprendre-et-sortir-de-la-bourse-sa-filiale-dediee-a-lenergie-442302/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Énergie"
+      ],
+      "summary": "C’est la fin d’une longue histoire. Acciona Energia, filiale du groupe d’infrastructures espagnol éponyme dédiée aux EnR et aux services énergétiques, sera finalement absorbée L’article Acciona va reprendre et sortir de la Bourse sa filiale dédiée à l’énergie est apparu en premie…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-2-1797605362000",
+      "title": "Les documents de la semaine",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou en consultation, documents de régulation…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-3-1797604397000",
+      "title": "L’agenda de la transition énergétique",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-288-442278/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Réemploi"
+      ],
+      "summary": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovation ou encore de la mobilité électrique. J…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-4-1797588000000",
+      "title": "Décarbonation de l’industrie et du grand tertiaire : master class [Compte rendu]",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/decarbonation-de-lindustrie-et-du-grand-tertiaire-master-class-compte-rendu-442032/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Carbone"
+      ],
+      "summary": "Lors de la conférence « Décarbonation de l’industrie et du grand tertiaire » de GreenUnivers le 3 décembre à Paris, deux master class ont été organisées. Nous vous proposons de retrouver les présentations des intervenants ci-dessous. Master class 1 : L’article Décarbonation de l’…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-5-1797584400000",
+      "title": "Comment solaire et stockage décarbonent l’industrie [Compte rendu]",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/comment-solaire-et-stockage-decarbonent-lindustrie-compte-rendu-442061/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Carbone"
+      ],
+      "summary": "Comment réduire l’empreinte carbone d’un site alors que les aides publiques aux renouvelables sont remises en cause ? Comment solariser une toiture a priori inadaptée ? Faut-il porter l’investissement ? Comment se positionner face à la volatilité des marchés de l’électricité ? Un…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-6-1797582600000",
+      "title": "Hydrogène : le Royaume-Uni prône le pragmatisme",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/hydrogene-le-royaume-uni-prone-le-pragmatisme-442106/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie"
+      ],
+      "summary": "« Nous devons abandonner des objectifs de production obsolètes, qui ne tenaient pas compte de la manière dont l’hydrogène est L’article Hydrogène : le Royaume-Uni prône le pragmatisme est apparu en premier sur GreenUnivers. «&#160;Nous devons abandonner des objectifs de productio…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-7-1797579120000",
+      "title": "Contrats solaires : la bataille juridique a déjà commencé",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/contrats-solaires-la-bataille-juridique-a-deja-commence-442233/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Le gouvernement met les bouchées doubles pour défendre la suppression des contrats solaires S6 et S10. Sébastien Lecornu a publié jeudi sur les réseaux sociaux l’avis rendu par le Conseil d’Etat mi-novembre sur la mesure, reconstitué ci-dessous. Mercredi soir, les ministères de l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-8-1797579000000",
+      "title": "La filière des gaz renouvelables lorgne sur l’Europe",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/la-filiere-des-gaz-renouvelables-lorgne-sur-leurope-442000/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie"
+      ],
+      "summary": "« L’export prend une place plus importante dans les perspectives de croissance. » C’est le constat dressé par Jérémy Robiolle, directeur du développement de Xerfi. L’institut d’études économiques a réalisé pour l’association France Gaz avec le cabinet Blunomy la deuxième édition …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4873,7 +5152,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1797638175000",
+      "id": "lenergeek-rss-13-1797638175000",
       "title": "RTE garde sa certification après l’entrée de CNP Assurances dans un portefeuille éolien",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4898,7 +5177,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1797630921000",
+      "id": "lenergeek-rss-14-1797630921000",
       "title": "Réseaux électriques européens : d’où viendraient les économies attendues par ENTSO-E ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4924,7 +5203,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1797626906000",
+      "id": "lenergeek-rss-15-1797626906000",
       "title": "Rénovation énergétique : quand les économies de chauffage ne suffisent pas à payer les travaux",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4950,7 +5229,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1797604378000",
+      "id": "lenergeek-rss-16-1797604378000",
       "title": "Électricité industrielle : Sébastien Martin défend les aides, plus de 814 millions prévus en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4976,7 +5255,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1797599700000",
+      "id": "lenergeek-rss-17-1797599700000",
       "title": "En 2027, Zendure veut faire dialoguer la borne de recharge et la batterie de la maison",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5002,7 +5281,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1797596880000",
+      "id": "lenergeek-rss-18-1797596880000",
       "title": "À Dunkerque, le four électrique d’ArcelorMittal laissera une place au charbon",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5027,7 +5306,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1797588300000",
+      "id": "lenergeek-rss-19-1797588300000",
       "title": "TotalEnergies fait profiter ses salariés des bénéfices exceptionnels du raffinage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5052,7 +5331,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1797584028000",
+      "id": "lenergeek-rss-20-1797584028000",
       "title": "Les règles du portable au volant en Île-de-France : une mosaïque de régulations",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5076,7 +5355,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1797582900000",
+      "id": "lenergeek-rss-21-1797582900000",
       "title": "Énergies renouvelables : le monde devrait faire mieux que prévu… et rater son objectif",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5102,7 +5381,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1797582720000",
+      "id": "lenergeek-rss-22-1797582720000",
       "title": "Rolls-Royce vend aussi des moteurs qu’on espère utiliser le moins possible",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5126,7 +5405,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1797581585000",
+      "id": "lenergeek-rss-23-1797581585000",
       "title": "Le monde n’a jamais consommé autant de charbon, et c’est en partie la faute du gaz",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5148,32 +5427,6 @@
         "Eau"
       ],
       "summary": "La consommation mondiale de charbon devrait atteindre 8,9 milliards de tonnes en 2026. Un nouveau record que l’Agence internationale de l’énergie ne prévoyait pas avant la crise du détroit d’Ormuz. Et pourtant, le charbon ne passe quasiment pas par ce détroit. L’article Le monde …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1797580087000",
-      "title": "Réduction du tarif de réseau industriel : la CRE soutient de nouveaux justificatifs",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/18/cre-turpe-haute-tension-industrie-plan-action-2026-236/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/16b6d0fa-lignes-haute-tension-reseau-charente-collines-1600x1066-1.jpg",
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Un avis rendu public le 17 décembre détaille un projet de décret sur l’abattement accordé à certains sites industriels en haute tension. Il changerait les justificatifs d’efficacité énergétique, pas le périmètre de la réduction. L’article Réduction du tarif de réseau industriel :…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6366,6 +6619,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-1-1797494400000",
+      "title": "Noël : l’ESS veut sa part du marché des cadeaux",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/noel-less-veut-sa-part-du-marche-des-cadeaux/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "À l'approche des fêtes, les acteurs de l'économie sociale et solidaire investissent le marché des cadeaux. Marchés de Noël engagés, communication sur les jouets de seconde main, créations artisanales locales : derrière les propositions alternatives à la consommation classique, un…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-11-1797525706000",
       "title": "Face aux 82 data centers imposés par Macron, la résistance prend de l'ampleur",
       "source": "Reporterre",
@@ -6669,6 +6948,31 @@
         "Énergie"
       ],
       "summary": "En cas de victoire du Rassemblement national, l’application de ses idées en matière d’écologie entraverait la sortie des énergies fossiles, la lutte contre la précarité énergétique et l’artificialisation des sols, tout en nuisant à la biodiversité. Tour d’horizon. En cas de victo…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-9-1797526819000",
+      "title": "Marine Le Pen en visite sur le site de Lithium de France (Arverne) en Alsace",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/marine-le-pen-en-visite-sur-le-site-de-lithium-de-france-arverne-en-alsace-442177/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Énergie"
+      ],
+      "summary": "Marine Le Pen se rendra demain sur le site géothermal d’Arverne à Schwabwiller (Bas-Rhin). L’occasion pour la candidate à l’élection présidentielle de marquer son soutien à la géothermie, une énergie qui fait consensus dans l’arc politique français. Le site opéré par la filiale d…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7961,6 +8265,31 @@
         "Confort d’été"
       ],
       "summary": "C’est encore trop souvent l’angle mort des politiques environnementales des entreprises. Mais la multiplication des crises et la fragmentation du monde viennent les rappeler à l’ordre sur les risques liés aux ressources et aux matières premières. C’est dans ce contexte que la coa…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-2-1797408000000",
+      "title": "Appels à projets : le coût caché que personne n’a encore compté",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/appels-a-projets-le-cout-cache-que-personne-na-encore-compte/",
+      "image": null,
+      "date": "2026-12-16",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Économie du bâtiment"
+      ],
+      "summary": "Dossiers qui s'accumulent, équipes qui s'épuisent, jurys qui croulent : les appels à projets coûtent du temps à ceux qui les lancent comme à ceux qui y répondent. Une étude inédite veut enfin le chiffrer, en commençant par interpeler les fondations. L’article Appels à projets : l…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -9382,6 +9711,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-3-1797321300000",
+      "title": "Et si l’on instaurait trois règles d’or : budgétaire, sociale et fiscale ?",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/budget-2027-et-si-lon-instaurait-trois-regles-dor-budgetaire-sociale-et-fiscale/",
+      "image": null,
+      "date": "2026-12-15",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Au moment où se décide l’avenir de l’Agence nationale du sport, celui de l’ADEME, de l’Agence BIO et des agences de l’eau, sommées de contribuer au redressement des comptes publics, je me pose une question : que cherche-t-on exactement à préserver lorsque l’on fait des économies …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-32-1797367105000",
       "title": "Les émissions de carbone des 50 sites industriels les plus polluants de France diminuent... à cause d'une baisse d'activité",
       "source": "Reporterre",
@@ -10132,6 +10487,32 @@
         "Climat"
       ],
       "summary": "L’article Derrière la magie des parcs d'attractions, des territoires sous pression est apparu en premier sur Novethic. L’article Derrière la magie des parcs d&#039;attractions, des territoires sous pression est apparu en premier sur Novethic . Derrière la magie des parcs d'attrac…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-4-1797235200000",
+      "title": "Face aux difficultés urgentes de l’ESS, les dispositifs d’accompagnement se coordonnent",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/face-aux-difficultes-urgentes-de-less-les-dispositifs-daccompagnement-se-coordonnent/",
+      "image": null,
+      "date": "2026-12-14",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Alors que les défaillances d’associations et d’entreprises de l’économie sociale et solidaire se multiplient, les réseaux représentatifs du secteur organisent une réponse collective pour colmater les brèches, accompagner les structures fragilisées et préserver les emplois. Dans l…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -11441,6 +11822,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-5-1796976000000",
+      "title": "Gazcoop, bientôt premier fournisseur de gaz coopératif en France",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/gazcoop-bientot-premier-fournisseur-de-gaz-cooperatif-en-france/",
+      "image": null,
+      "date": "2026-12-11",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Confort d’été"
+      ],
+      "summary": "Et si votre fournisseur de gaz appartenait à ses clients plutôt qu'à des multinationales ou à des milliardaires ? C'est le pari de Gazcoop, une société coopérative d'intérêt collectif (SCIC) en cours de lancement. Son ambition : développer un modèle énergétique citoyen, fondé sur…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-58-1797011647000",
       "title": "Création d'un traité fiscal international : « Les pays européens font tout pour réduire la portée du texte »",
       "source": "Reporterre",
@@ -12053,6 +12459,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-6-1796889600000",
+      "title": "Présidentielle 2027 : comment les dirigeants de l’ESS peuvent anticiper l’incertitude",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/presidentielle-2027-comment-les-dirigeants-de-less-peuvent-anticiper-lincertitude/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Économie du bâtiment"
+      ],
+      "summary": "Trésoreries fragilisées, financements publics incertains, besoins sociaux croissants : les dirigeants de l’économie sociale et solidaire doivent apprendre à piloter leurs structures dans un environnement de plus en plus imprévisible. À HEC Paris, l’Accélérateur ESS les accompagne…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "revolution-energetique-rss-10-1796915470000",
       "title": "Les contrats solaires de la discorde vont-ils être résiliés ?",
       "source": "Révolution Énergétique",
@@ -12475,6 +12906,32 @@
         "Réglementation"
       ],
       "summary": "Distinguée dans le palmarès Capital « Meilleures enseignes 2027 » dans la catégorie « Cheminées et poêles à bois », l'enseigne Aäsgard mise sur le conseil, la visite technique à domicile et une installation réalisée par des techniciens certifiés RGE Qualibois. Distinguée dans le …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-7-1796803200000",
+      "title": "En Pays de la Loire, la Région supprime les financements des réseaux de l’ESS : Les Ecossolies en première ligne",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/en-pays-de-la-loire-la-region-supprime-les-financements-des-reseaux-de-less-les-ecossolies-en-premiere-ligne/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Après la culture et le monde associatif, la Région Pays de la Loire s’attaque aux structures qui accompagnent et représentent l’économie sociale et solidaire. À Nantes, le réseau des Ecossolies dénonce la suppression de son financement régional à partir de 2027. La Chambre région…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -12947,6 +13404,55 @@
         "Énergie"
       ],
       "summary": "Les trois lauréats bénéficieront chacun d’un financement pouvant atteindre 35 000 dollars américains pour développer leur solution et explorer les possibilités d’un partenariat commercial à long terme avec Hitachi Energy. Hitachi Energy annonce le lancement d’un défi mondial de l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-8-1796729400000",
+      "title": "Özlem Kaya, Nexem : plus de 1 000 jeunes donnent leur avis sur l’impact de leur accompagnement en protection de l’enfance",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/protection-de-lenfance-1-009-jeunes-donnent-leur-avis-sur-limpact-de-leur-accompagnement/",
+      "image": null,
+      "date": "2026-12-08",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale"
+      ],
+      "summary": "Comment mesurer concrètement les effets de l’accompagnement en protection de l’enfance ? Nexem a conduit une expérimentation collective auprès de 23 structures, en donnant notamment la parole à 1 009 jeunes. Objectif : mieux comprendre ce que cet accompagnement change dans leur v…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-9-1796716800000",
+      "title": "Protection de l’enfance : un nouveau référentiel de mesure d’impact pour les associations et les financeurs",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/protection-de-lenfance-un-nouveau-referentiel-de-mesure-dimpact-pour-les-associations-et-les-financeurs/",
+      "image": null,
+      "date": "2026-12-08",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Eau"
+      ],
+      "summary": "Comment savoir ce que produit réellement l'accompagnement éducatif ? Nexem, avec l'appui d'Impact Track et le soutien de Caisse d'Epargne et d'Aésio Mutuelle, a testé un référentiel commun de mesure d'impact auprès de plus de 1 000 jeunes accueillis dans 23 structures. Les résult…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -16805,28 +17311,6 @@
         "Rénovation"
       ],
       "summary": "Publication détectée dans le sitemap de Promotelec. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "cite-de-l-architecture-et-du-patrimoine-sitemap-9-1795185840000",
-      "title": "jean marie duthilleul",
-      "source": "Cité de l’architecture et du patrimoine",
-      "sourceId": "cite-de-l-architecture-et-du-patrimoine",
-      "sourceType": "Institution culturelle",
-      "region": "National",
-      "url": "https://www.citedelarchitecture.fr/fr/publication/jean-marie-duthilleul",
-      "image": null,
-      "date": "2026-11-20",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 74,
-      "tags": [
-        "Architecture",
-        "Patrimoine"
-      ],
-      "summary": "Publication détectée dans le sitemap de Cité de l’architecture et du patrimoine. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -23080,28 +23564,6 @@
       "summary": "Du 10 au 19 septembre 2026, le réseau Fibois France donne rendez-vous au public dans la cour de la Bibliothèque historique de la Ville de Paris (BHVP) pour découvrir l'exposition Bois Français & Design 2026, temps fort de la Paris Design Week consacré à la création en bois frança…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "cite-de-l-architecture-et-du-patrimoine-sitemap-190-1788787260000",
-      "title": "ressources pedagogiques",
-      "source": "Cité de l’architecture et du patrimoine",
-      "sourceId": "cite-de-l-architecture-et-du-patrimoine",
-      "sourceType": "Institution culturelle",
-      "region": "National",
-      "url": "https://www.citedelarchitecture.fr/fr/article/ressources-pedagogiques",
-      "image": null,
-      "date": "2026-09-07",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 74,
-      "tags": [
-        "Architecture",
-        "Patrimoine"
-      ],
-      "summary": "Publication détectée dans le sitemap de Cité de l’architecture et du patrimoine. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "oreo-bretagne-sitemap-2-1788788073000",
