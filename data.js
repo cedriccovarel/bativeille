@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-18T23:28:48.683Z",
+  "generatedAt": "2026-12-19T04:31:48.200Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2160,6 +2160,110 @@ window.BATIVEILLE_DATA = {
     }
   ],
   "articles": [
+    {
+      "id": "enerzine-rss-0-1797653400000",
+      "title": "Des capsules « PAC-MAN » engloutissent des particules dans l’eau turbulente",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/des-capsules-pac-man-engloutissent-des-particules-dans-leau-turbulente/202647-2026-12",
+      "image": null,
+      "date": "2026-12-19",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Eau",
+        "Réemploi"
+      ],
+      "summary": "Des scientifiques ont créé des capsules creuses à ouverture unique capables de filtrer sélectivement des particules grâce à la turbulence des eaux environnantes avalant parfois des particules comme PAC-MAN dévorant des points. Ces capsules qui reposent sur la géométrie et la turb…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1797654684000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-19",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1797654684000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-19",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1797654684000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-19",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
     {
       "id": "sdes-donnees-et-etudes-statistiques-rss-0-1797598800000",
       "title": "Avis de parution",
@@ -4330,7 +4434,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1797613620000",
+      "id": "enerzine-rss-1-1797613620000",
       "title": "Windows 11 : la mise à jour de décembre 2026 bloque sur l’erreur 0x800f081f, voici comment s’en sortir",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4354,7 +4458,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1797601800000",
+      "id": "enerzine-rss-2-1797601800000",
       "title": "Biologie moléculaire : Anthropic offre jusqu’à 100 millions de dollars pour passer ses conjectures d’IA à la paillasse",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4378,7 +4482,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1797582758000",
+      "id": "enerzine-rss-3-1797582758000",
       "title": "Comment l’agroécologie favorise-t-elle l’autonomie alimentaire des populations ?",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4403,7 +4507,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1797577800000",
+      "id": "enerzine-rss-4-1797577800000",
       "title": "De 40 kW à1 MW, EVBox mise sur les véhicules lourds et l’Europe pour 2027",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4428,7 +4532,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1797575400000",
+      "id": "enerzine-rss-5-1797575400000",
       "title": "L’Hôtel logistique urbain de 75 000 m², lauréat du Grand Prix SIMI 2026",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4453,7 +4557,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1797574200000",
+      "id": "enerzine-rss-6-1797574200000",
       "title": "Gares en Île-de-France : un investissement majeur à 1,2 milliard d’euros sur 6 axes",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4478,7 +4582,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1797570600000",
+      "id": "enerzine-rss-7-1797570600000",
       "title": "Système agile de transfert d’énergie sans fil activé par une métasurface numérique intégrée",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4502,7 +4606,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1797567000000",
+      "id": "enerzine-rss-8-1797567000000",
       "title": "Premières estimations de la consommation énergétique et les émissions de carbone des centres de données hyperscale aux USA",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4553,7 +4657,58 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1797626906000",
+      "id": "lenergeek-rss-0-1797638175000",
+      "title": "RTE garde sa certification après l’entrée de CNP Assurances dans un portefeuille éolien",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/19/rte-certification-cre-cnp-assurances-hexagon-eolien-2026-242/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/e6e3b757-pylone-reseau-transport-electricite-rte-1600x1066-1.jpg",
+      "date": "2026-12-18",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Confort d’été"
+      ],
+      "summary": "Dans une décision rendue publique le 18 décembre, la CRE estime que la participation de CNP Assurances dans Hexagon ne suffit pas à lui donner le contrôle de cette société. L’article RTE garde sa certification après l’entrée de CNP Assurances dans un portefeuille éolien est appar…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1797630921000",
+      "title": "Réseaux électriques européens : d’où viendraient les économies attendues par ENTSO-E ?",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/18/entsoe-plan-decennal-reseaux-electriques-2040-couts-consultation/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/6fa573b8-fessenheim-pylone-reseau-electrique-europe-entsoe-1600x1066-1.jpg",
+      "date": "2026-12-18",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Les gestionnaires européens de réseaux mettent en consultation leur projet de plan décennal. À l’horizon 2040, ils estiment que jusqu’à 4 milliards d’euros par an d’investissements supplémentaires pourraient réduire les coûts du système électrique jusqu’à 8 milliards par an. Ce n…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1797626906000",
       "title": "Rénovation énergétique : quand les économies de chauffage ne suffisent pas à payer les travaux",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4579,7 +4734,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1797604378000",
+      "id": "lenergeek-rss-3-1797604378000",
       "title": "Électricité industrielle : Sébastien Martin défend les aides, plus de 814 millions prévus en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4605,7 +4760,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1797599700000",
+      "id": "lenergeek-rss-4-1797599700000",
       "title": "En 2027, Zendure veut faire dialoguer la borne de recharge et la batterie de la maison",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4631,7 +4786,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1797596880000",
+      "id": "lenergeek-rss-5-1797596880000",
       "title": "À Dunkerque, le four électrique d’ArcelorMittal laissera une place au charbon",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4656,7 +4811,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1797588300000",
+      "id": "lenergeek-rss-6-1797588300000",
       "title": "TotalEnergies fait profiter ses salariés des bénéfices exceptionnels du raffinage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4681,7 +4836,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1797584028000",
+      "id": "lenergeek-rss-7-1797584028000",
       "title": "Les règles du portable au volant en Île-de-France : une mosaïque de régulations",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4705,7 +4860,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1797582900000",
+      "id": "lenergeek-rss-8-1797582900000",
       "title": "Énergies renouvelables : le monde devrait faire mieux que prévu… et rater son objectif",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4731,7 +4886,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1797582720000",
+      "id": "lenergeek-rss-9-1797582720000",
       "title": "Rolls-Royce vend aussi des moteurs qu’on espère utiliser le moins possible",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4755,7 +4910,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1797581585000",
+      "id": "lenergeek-rss-10-1797581585000",
       "title": "Le monde n’a jamais consommé autant de charbon, et c’est en partie la faute du gaz",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4781,7 +4936,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1797580087000",
+      "id": "lenergeek-rss-11-1797580087000",
       "title": "Réduction du tarif de réseau industriel : la CRE soutient de nouveaux justificatifs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4807,7 +4962,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1797577621000",
+      "id": "lenergeek-rss-12-1797577621000",
       "title": "DPE 2027 : quels chauffe-eau électriques auront droit au forfait de 7 % ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4833,7 +4988,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1797576651000",
+      "id": "lenergeek-rss-13-1797576651000",
       "title": "Verser de l’eau bouillante dans l’évier, utilité et conseils à suivre",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4859,7 +5014,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1797574820000",
+      "id": "lenergeek-rss-14-1797574820000",
       "title": "Pourquoi le lave-vaisselle s’efface doucement de nos foyers, ce qui va venir après",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4883,7 +5038,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1797565628000",
+      "id": "lenergeek-rss-15-1797565628000",
       "title": "Rénovation énergétique : ce que les enquêtes de la DGCCRF invitent à vérifier avant de signer",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4908,7 +5063,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1797558429000",
+      "id": "lenergeek-rss-16-1797558429000",
       "title": "Électricité en Guyane : ce que veut dire « 100 % renouvelable » sur le littoral et dans l’intérieur",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4931,84 +5086,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Le projet de programmation énergétique vise un mix électrique 100 % renouvelable sur le littoral guyanais en 2033. Dans les communes de l’intérieur, un autre objectif s’y ajoute : donner accès à l’électricité à tous. L’avis publié par la CRE le 17 décembre 2026 montre pourquoi le…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1797636503000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1797636503000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1797636503000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "le-journal-du-grand-paris-rss-0-1797628760000",
@@ -6707,7 +6784,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-8-1797519421000",
+      "id": "enerzine-rss-9-1797519421000",
       "title": "Arke affole GitHub : l’explorateur de fichiers open source qui veut faire oublier celui de Windows",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -6731,32 +6808,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-9-1797515400000",
-      "title": "Voiture hybride : le relais électrique-thermique qui suit votre semaine",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/voiture-hybride-le-relais-electrique-thermique-qui-suit-votre-semaine/202662-2026-12",
-      "image": null,
-      "date": "2026-12-17",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "Lundi, le trajet vers le bureau. Mercredi, les courses en fin de journée. Samedi, la route vers la maison de famille, coffre chargé. Une même semaine aligne des usages très différents, et vous attendez de votre voiture qu’elle les assume tous sans réglage particulier. L’hybride r…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-15-1797540560000",
+      "id": "lenergeek-rss-17-1797540560000",
       "title": "Réseaux de chaleur : ce que changeraient les deux projets de fiches CEE pour la géothermie et l’eau de mer",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6782,7 +6834,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1797537133000",
+      "id": "lenergeek-rss-18-1797537133000",
       "title": "Solaire à Wallis-et-Futuna : la CRE veut relever les objectifs, mais le réseau doit suivre",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6807,7 +6859,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1797529914000",
+      "id": "lenergeek-rss-19-1797529914000",
       "title": "Golfe de Gascogne : le jugement est annulé en partie, pas l’autorisation de la liaison électrique",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6832,7 +6884,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1797529664000",
+      "id": "lenergeek-rss-20-1797529664000",
       "title": "Géothermie à Pau-Tarbes : le permis de recherche prolongé jusqu’en mars 2028",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6858,7 +6910,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1797526393000",
+      "id": "lenergeek-rss-21-1797526393000",
       "title": "Papua LNG : le feu vert de TotalEnergies ne signifie pas six millions de tonnes de capacité neuve",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6882,7 +6934,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1797519600000",
+      "id": "lenergeek-rss-22-1797519600000",
       "title": "Guerre en Iran : pourquoi la baisse du pétrole ne suffit plus à rassurer la BCE",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6906,7 +6958,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1797518700000",
+      "id": "lenergeek-rss-23-1797518700000",
       "title": "Sécheresse : l’Angleterre veut construire neuf grands réservoirs, mais à quel coût énergétique ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -6928,56 +6980,6 @@ window.BATIVEILLE_DATA = {
         "Économie du bâtiment"
       ],
       "summary": "Après plus de trente ans sans construction d’un nouveau grand réservoir, le gouvernement britannique veut accélérer simultanément neuf projets. Ces infrastructures doivent sécuriser l’approvisionnement en eau et limiter les prélèvements dans les rivières. Leur fonctionnement néce…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1797515961000",
-      "title": "Prêt électrification au taux cible de 1,5 % : pour l’instant, l’ADEME attend les banques, pas les PME",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/17/pret-electrification-tpe-pme-ademe-selection-banques/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/ba385eac-chariot-elevateur-electrique-site-industriel-1600x1066-1.jpg",
-      "date": "2026-12-17",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation"
-      ],
-      "summary": "L’ADEME cherche les banques qui proposeront un prêt bonifié aux petites entreprises pour remplacer des équipements fonctionnant aux énergies fossiles. L’appel se termine le 22 janvier 2027 à midi. Cette date concerne les banques : ce n’est pas celle à laquelle un artisan peut dép…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1797514200000",
-      "title": "Le pétrole retombe à 85,6 euros le baril tandis que le gaz européen poursuit sa hausse",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/17/prix-petrole-gaz-novembre-2026-insee/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/3c154a1f-gaz-station-compression-morelmaison-vosges-1600x1066-1.jpg",
-      "date": "2026-12-17",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Économie du bâtiment"
-      ],
-      "summary": "Le Brent a perdu 11,4 % en euros en novembre. Sur le marché européen du gaz, en revanche, le mégawattheure vaut près de trois fois son prix d’il y a un an. Les cotations de novembre pèseront déjà sur le prix repère du gaz de janvier 2027. L’article Le pétrole retombe à 85,6 euros…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7589,29 +7591,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "À Versailles (Yvelines), AREP signe pour SNCF Réseau un bâtiment de 2 000 m² associant construction bois, matériaux biosourcés et conception bioclimatique. À Versailles (Yvelines), AREP signe pour SNCF Réseau un bâtiment de 2 000 m² associant construction bois, matériaux biosourc…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "addrn-rss-0-1797432164000",
-      "title": "populations légales 2025",
-      "source": "ADDRN",
-      "sourceId": "addrn",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://addrn.fr/populations-legales-2025/",
-      "image": null,
-      "date": "2026-12-16",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Saint-Nazaire",
-        "Urbanisme",
-        "Habitat"
-      ],
-      "summary": "Évolution des populations de référence du territoire ELLO, 2014-2025 Population 2014 447 802 habitants Population 2019 467 313 +19 511 depuis 2014 Population 2025 498 695 +31 382 depuis 2019 TVAM 2014-2019 +0,86 % par an TVAM 2019-2025 +1,09 % par an Une dynamique démographique q…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -15269,29 +15248,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "addrn-rss-1-1796112845000",
-      "title": "Calendrier de l’avent de l’addrn",
-      "source": "ADDRN",
-      "sourceId": "addrn",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://addrn.fr/calendrier-de-lavent-de-laddrn/",
-      "image": null,
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Saint-Nazaire",
-        "Urbanisme",
-        "Habitat"
-      ],
-      "summary": "L’article Calendrier de l’avent de l’addrn est apparu en premier sur ADDRN - Agence d'urbanisme de Saint-Nazaire. L’article Calendrier de l&rsquo;avent de l&rsquo;addrn est apparu en premier sur ADDRN - Agence d&#039;urbanisme de Saint-Nazaire . Calendrier de l’avent de l’addrn",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "arb-nouvelle-aquitaine-rss-5-1796111289000",
       "title": "Marraine ta mare !",
       "source": "ARB Nouvelle-Aquitaine",
@@ -15487,29 +15443,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "Webinaire de présentation - Elections 2027 Délia lun 30/11/2026 - 10:03 POUR EN SAVOIR PLUS : Un webinaire d’information sera organisé le Vendredi 11 décembre 2026 de 12h00 à 13h00 Les conseillers de l’Ordre seront là pour vous aider à comprendre votre institution et le rôle de c…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "addrn-rss-2-1796037847000",
-      "title": "Ce que racontent nos rues : petite promenade odonymique dans le territoire ELLO",
-      "source": "ADDRN",
-      "sourceId": "addrn",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://addrn.fr/ce-que-racontent-nos-rues-petite-promenade-odonymique-dans-le-territoire-ello/",
-      "image": null,
-      "date": "2026-11-30",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Saint-Nazaire",
-        "Urbanisme",
-        "Habitat"
-      ],
-      "summary": "Ce que racontent nos rues : petite promenade odonymique dans le territoire ELLO Sur les 20 797 noms de voies des 109 communes du territoire ELLO, le chêne bat Charles de Gaulle, les korrigans tiennent tête aux maréchaux et à peine plus d’une voie sur cent porte un nom de femme. P…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -19253,31 +19186,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "addrn-rss-3-1794233742000",
-      "title": "Rester chez soi pour vieillir : le défi de l’adaptation du parc de logements sur le territoire ELLO",
-      "source": "ADDRN",
-      "sourceId": "addrn",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://addrn.fr/rester-chez-soi-pour-vieillir/",
-      "image": null,
-      "date": "2026-11-09",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Saint-Nazaire",
-        "Urbanisme",
-        "Habitat",
-        "Réglementation",
-        "Bâtiment"
-      ],
-      "summary": "Rester chez soi pour vieillir : le défi de l’adaptation du parc de logements sur le territoire Estuaires et Littoral Loire Océan Le vieillissement de la population est trop souvent réduit à la seule augmentation du nombre de personnes âgées. Le vieillissement traduit avant tout u…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "audiar-rennes-rss-5-1794214216000",
       "title": "La newsletter de l’Audiar est en ligne : découvrez les dernières publications et actualités de l’agence",
       "source": "AUDIAR Rennes",
@@ -20416,30 +20324,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "Pluie-inondation : quels dangers et comment se protéger ? S'informer sur les phénomènes dangereux : Vigilance météorologique. Pour recevoir les notifications de Vigilance, activez-les dans l'application mobile de Météo-France dans les départements de votre choix. Suivre les pluie…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "addrn-rss-4-1793108250000",
-      "title": "Territoires en mouvement, un podcast de l’addrn",
-      "source": "ADDRN",
-      "sourceId": "addrn",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://addrn.fr/territoires-en-mouvement-un-podcast-de-laddrn/",
-      "image": null,
-      "date": "2026-10-27",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Saint-Nazaire",
-        "Urbanisme",
-        "Habitat",
-        "Réglementation"
-      ],
-      "summary": "Territoires en mouvement, c’est le podcast de l’addrn Environnement, habitat, démographie, mobilités, littoral… notre territoire est en constante évolution, mais les notions qui l’accompagnent ne sont pas toujours faciles à comprendre. Dans chaque épisode, nous décryptons simplem…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
