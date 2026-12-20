@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-20T19:10:14.942Z",
+  "generatedAt": "2026-12-20T23:13:16.192Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2462,7 +2462,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1797793797000",
+      "id": "le-commerce-du-bois-sitemap-0-1797808371000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2488,7 +2488,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1797793797000",
+      "id": "le-commerce-du-bois-sitemap-1-1797808371000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2514,7 +2514,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1797793797000",
+      "id": "le-commerce-du-bois-sitemap-2-1797808371000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2538,32 +2538,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-0-1797783921000",
-      "title": "À Versailles, un écoquartier pensé comme une cité jardin du XXIe siècle",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/a-versailles-un-ecoquartier-pense-comme-une-cite-jardin-du-xxie-siecle/",
-      "image": null,
-      "date": "2026-12-20",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Inauguré le 14 octobre, le quartier Gally, à Versailles, à quelques encablures du château, s’étend sur un site de 20 hectares qui abritait une ancienne caserne, préempté par la Ville en 2009 via un portage par l’Établissement public foncier d’Île-de-France. Aménagé par Icade, le …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
     },
     {
       "id": "verre-protections-magazine-rss-0-1797722613000",
@@ -4545,6 +4519,30 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-0-1797613200000",
+      "title": "L’ESS, c’est aussi de l’industrie : la Demi-Lune investit 4 millions d’euros dans le tri de piles",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/less-cest-aussi-de-lindustrie-la-demi-lune-investit-4-millions-deuros-dans-le-tri-de-piles/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale"
+      ],
+      "summary": "Un temps menacée de fermeture par la préfecture, l’association la Demi-Lune a choisi d'investir 4 millions d'euros dans un centre de tri de piles de 5 000 tonnes par an, le plus grand de l’Hexagone. Elle montre qu'une association peut porter un véritable projet industriel. À cond…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-4-1797613047000",
       "title": "Les 7 coups fourrés du budget 2027 qui vont plomber l'écologie",
       "source": "Reporterre",
@@ -4821,6 +4819,236 @@ window.BATIVEILLE_DATA = {
         "Politiques publiques"
       ],
       "summary": "De l’Ardèche à la Haute-Vienne en passant par l’Orne, l’ensemble des syndicats agricoles n’en finit plus d’alerter sur la prolifération de sangliers, qui peuvent causer de lourds dégâts dans les cultures. Dans leur viseur : les fédérations de chasse, dépassées par l’expansion de …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-0-1797614364000",
+      "title": "Contrats S6 et S10 : le point sur le possible remboursement des aides perçues",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/contrats-s6-et-s10-le-point-sur-le-possible-remboursement-des-aides-percues-442320/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Énergie"
+      ],
+      "summary": "Le sujet fait rage : la Commission européenne peut-elle réclamer le remboursement des fonds perçus par les bénéficiaires des contrats photovoltaïques dits « S6 » et « S10 » ? Théoriquement oui, mais en pratique non, puisqu’il y a un délai de prescription de dix ans, confirme une …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-1-1797612213000",
+      "title": "Acciona va reprendre et sortir de la Bourse sa filiale dédiée à l’énergie",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/acciona-va-reprendre-et-sortir-de-la-bourse-sa-filiale-dediee-a-lenergie-442302/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Énergie"
+      ],
+      "summary": "C’est la fin d’une longue histoire. Acciona Energia, filiale du groupe d’infrastructures espagnol éponyme dédiée aux EnR et aux services énergétiques, sera finalement absorbée L’article Acciona va reprendre et sortir de la Bourse sa filiale dédiée à l’énergie est apparu en premie…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-2-1797605362000",
+      "title": "Les documents de la semaine",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou en consultation, documents de régulation…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-3-1797604397000",
+      "title": "L’agenda de la transition énergétique",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-288-442278/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Réemploi"
+      ],
+      "summary": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovation ou encore de la mobilité électrique. J…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-4-1797588000000",
+      "title": "Décarbonation de l’industrie et du grand tertiaire : master class [Compte rendu]",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/decarbonation-de-lindustrie-et-du-grand-tertiaire-master-class-compte-rendu-442032/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Carbone"
+      ],
+      "summary": "Lors de la conférence « Décarbonation de l’industrie et du grand tertiaire » de GreenUnivers le 3 décembre à Paris, deux master class ont été organisées. Nous vous proposons de retrouver les présentations des intervenants ci-dessous. Master class 1 : L’article Décarbonation de l’…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-5-1797584400000",
+      "title": "Comment solaire et stockage décarbonent l’industrie [Compte rendu]",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/comment-solaire-et-stockage-decarbonent-lindustrie-compte-rendu-442061/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Carbone"
+      ],
+      "summary": "Comment réduire l’empreinte carbone d’un site alors que les aides publiques aux renouvelables sont remises en cause ? Comment solariser une toiture a priori inadaptée ? Faut-il porter l’investissement ? Comment se positionner face à la volatilité des marchés de l’électricité ? Un…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-6-1797582600000",
+      "title": "Hydrogène : le Royaume-Uni prône le pragmatisme",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/hydrogene-le-royaume-uni-prone-le-pragmatisme-442106/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie"
+      ],
+      "summary": "« Nous devons abandonner des objectifs de production obsolètes, qui ne tenaient pas compte de la manière dont l’hydrogène est L’article Hydrogène : le Royaume-Uni prône le pragmatisme est apparu en premier sur GreenUnivers. «&#160;Nous devons abandonner des objectifs de productio…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-7-1797579120000",
+      "title": "Contrats solaires : la bataille juridique a déjà commencé",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/contrats-solaires-la-bataille-juridique-a-deja-commence-442233/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Le gouvernement met les bouchées doubles pour défendre la suppression des contrats solaires S6 et S10. Sébastien Lecornu a publié jeudi sur les réseaux sociaux l’avis rendu par le Conseil d’Etat mi-novembre sur la mesure, reconstitué ci-dessous. Mercredi soir, les ministères de l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "greenunivers-rss-8-1797579000000",
+      "title": "La filière des gaz renouvelables lorgne sur l’Europe",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/la-filiere-des-gaz-renouvelables-lorgne-sur-leurope-442000/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie"
+      ],
+      "summary": "« L’export prend une place plus importante dans les perspectives de croissance. » C’est le constat dressé par Jérémy Robiolle, directeur du développement de Xerfi. L’institut d’études économiques a réalisé pour l’association France Gaz avec le cabinet Blunomy la deuxième édition …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5301,132 +5529,6 @@ window.BATIVEILLE_DATA = {
         "Réglementation"
       ],
       "summary": "ArcelorMittal promet de diviser par trois les émissions par tonne d’acier de sa nouvelle filière. Pour l’ensemble de l’usine, le sidérurgiste prévoit une baisse de 27 % en 2030. La composition de ce qui entrera dans le four explique une partie de l’écart. L’article À Dunkerque, l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-1-1797628760000",
-      "title": "Budget 2027 : le Grand Paris conserve son architecture financière pour deux années supplémentaires",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/budget-2027-le-grand-paris-conserve-son-architecture-financiere-pour-deux-annees-supplementaires/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Réglementation",
-        "Confort d’été"
-      ],
-      "summary": "Le projet de loi de finances pour 2027, définitivement adopté vendredi 18 décembre, repousse une nouvelle fois, à 2029, le transfert de la cotisation foncière des entreprises (CFE) à la métropole du Grand Paris. Le texte réserve également plusieurs bonnes surprises aux collectivi…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-2-1797611149000",
-      "title": "La métropole du Grand Paris prolonge en 2027 la période pédagogique de sa ZFE",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/la-metropole-du-grand-paris-prolonge-en-2027-la-periode-pedagogique-de-sa-zfe/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Réglementation"
-      ],
-      "summary": "Patrick Ollier, président de la métropole du Grand Paris, a annoncé vendredi 18 décembre, avec son vice-président à la transition écologique Daniel Guiraud, la prolongation de l’arrêté ZFE pour 2027, en application de l’article 119 de la loi Climat et résilience. Patrick Ollier, …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-3-1797609651000",
-      "title": "G. de Lasteyrie : « Cette recapitalisation est une étape historique pour l’Epaps »",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/g-de-lasteyrie-cette-recapitalisation-est-une-etape-historique-pour-lepaps/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Économie du bâtiment"
-      ],
-      "summary": "L'État recapitalise l'Établissement public d'aménagement (EPA) Paris-Saclay à hauteur de 30 millions d'euros, somme que la Région s'engage à doubler en subventions d'investissement. Le président de la communauté d'agglomération Paris-Saclay salue une étape historique, mais insuff…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-4-1797598606000",
-      "title": "O. Grunberg (Unspic) : « Nous faisons le pari de la transparence entre régies et délégations de service public »",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/o-grunberg-unspic-nous-faisons-le-pari-de-la-transparence-entre-regies-et-delegations-de-service-public/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier"
-      ],
-      "summary": "Président de l’Union nationale des services publics industriels et commerciaux (Unspic), Olivier Grunberg défend la place des entreprises délégataires dans la gestion des services publics locaux. Sa proposition : faire en sorte que les régies publiques aient des rendez-vous de ge…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-5-1797594715000",
-      "title": "Exclusif : « Abstention bienveillante » des élus de Saclay sur un budget de l’Epaps recapitalisé par l’État",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/exclusif-les-elus-de-paris-saclay-jugent-insuffisants-les-30-millions-deuros-de-recapitalisation-de-lepaps/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Eau",
-        "Économie du bâtiment"
-      ],
-      "summary": "S’ils saluent la recapitalisation de l’Établissement public d’aménagement de Paris-Saclay (Epaps), à hauteur de 30 millions d’euros, auxquels doivent s'ajouter 30 millions d'euros d'investissement de la Région, les élus du plateau de Saclay ont choisi \"une abstention bienveillant…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6493,6 +6595,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-1-1797494400000",
+      "title": "Noël : l’ESS veut sa part du marché des cadeaux",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/noel-less-veut-sa-part-du-marche-des-cadeaux/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "À l'approche des fêtes, les acteurs de l'économie sociale et solidaire investissent le marché des cadeaux. Marchés de Noël engagés, communication sur les jouets de seconde main, créations artisanales locales : derrière les propositions alternatives à la consommation classique, un…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-12-1797525706000",
       "title": "Face aux 82 data centers imposés par Macron, la résistance prend de l'ampleur",
       "source": "Reporterre",
@@ -6800,6 +6928,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "greenunivers-rss-9-1797526819000",
+      "title": "Marine Le Pen en visite sur le site de Lithium de France (Arverne) en Alsace",
+      "source": "GreenUnivers",
+      "sourceId": "greenunivers",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.greenunivers.com/2026/12/marine-le-pen-en-visite-sur-le-site-de-lithium-de-france-arverne-en-alsace-442177/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Accès mixte",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "ENR",
+        "Financement",
+        "Marché énergie",
+        "Énergie"
+      ],
+      "summary": "Marine Le Pen se rendra demain sur le site géothermal d’Arverne à Schwabwiller (Bas-Rhin). L’occasion pour la candidate à l’élection présidentielle de marquer son soutien à la géothermie, une énergie qui fait consensus dans l’arc politique français. Le site opéré par la filiale d…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "pv-magazine-france-rss-7-1797521400000",
       "title": "Fin des contrats S06 et S10 : la contre-attaque judiciaire est lancée",
       "source": "PV Magazine France",
@@ -6922,81 +7075,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "En 2026, la consommation mondiale de charbon pourrait « légèrement dépasser » le niveau de 2025 et atteindre un nouveau sommet, selon un rapport publié ce 17 décembre par l’Agence internationale de l’énergie (AIE). Cette mauvaise nouvelle pour le climat est liée au conflit au Moy…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-6-1797539881000",
-      "title": "Les marchés du Grand Paris – À Drancy, le quartier Gaston Roulaud repart de zéro, ou presque",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/les-marches-du-grand-paris-a-drancy-le-quartier-gaston-roulaud-repart-de-zero-ou-presque/",
-      "image": null,
-      "date": "2026-12-17",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Économie du bâtiment"
-      ],
-      "summary": "Entre l'autoroute A86, la ligne de tramway T1 et la future gare du Grand Paris express, cet ensemble d'habitations sociales des années 1960 entre dans une phase opérationnelle de renouvellement urbain, qui vise à désenclaver le site et à diversifier l'offre résidentielle. Entre l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-7-1797527757000",
-      "title": "L’essentiel de la semaine du 14 décembre 2026 en quelques clics",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/lessentiel-de-la-semaine-du-14-decembre-2026-en-quelques-clics/",
-      "image": null,
-      "date": "2026-12-17",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Eau"
-      ],
-      "summary": "Retrouvez chaque vendredi dans Le journal du Grand Paris l'essentiel de l'actualité de la semaine écoulée. Les finances parisiennes et régionales ont beaucoup fait parler cette semaine, au moment où les deux collectivités votaient leur budget 2027. Retrouvez chaque vendredi dans …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-8-1797527540000",
-      "title": "Stéphanie Soares : « Le budget vert doit devenir un véritable outil d’aide à la décision »",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/stephanie-soares-le-budget-vert-doit-devenir-un-veritable-outil-daide-a-la-decision/",
-      "image": null,
-      "date": "2026-12-17",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Économie du bâtiment"
-      ],
-      "summary": "Adjointe (UDI) au maire de Courbevoie (Hauts-de-Seine), Stéphanie Soares a présenté mardi 15 décembre en conseil municipal le premier budget vert de la commune. Les dépenses d'investissement y sont évaluées selon trois axes, les émissions de gaz à effet de serre, la préservation …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7242,30 +7320,6 @@ window.BATIVEILLE_DATA = {
       "summary": "La base INIES franchit de nouveaux seuils ! Avec plus de 6 000 FDES, plus […] L’article La base INIES franchit de nouveaux seuils ! est apparu en premier sur Inies. La base INIES franchit de nouveaux seuils ! Avec plus de 6 000 FDES, plus [&#8230;] L’article La base INIES franchi…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-52-1797432507000",
-      "title": "ressources et outils",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/les-observatoires-lhabitat-et-du-foncier-ohf/ressources-et-outils",
-      "image": null,
-      "date": "2026-12-16",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ffb-federation-francaise-du-batiment-sitemap-390-1797379200000",
@@ -8116,6 +8170,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-2-1797408000000",
+      "title": "Appels à projets : le coût caché que personne n’a encore compté",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/appels-a-projets-le-cout-cache-que-personne-na-encore-compte/",
+      "image": null,
+      "date": "2026-12-16",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Économie du bâtiment"
+      ],
+      "summary": "Dossiers qui s'accumulent, équipes qui s'épuisent, jurys qui croulent : les appels à projets coûtent du temps à ceux qui les lancent comme à ceux qui y répondent. Une étude inédite veut enfin le chiffrer, en commençant par interpeler les fondations. L’article Appels à projets : l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-21-1797441700000",
       "title": "Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau",
       "source": "Reporterre",
@@ -8516,31 +8595,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "En 2026, la production solaire dans l’Union européenne pourrait atteindre « un volume record de 416 TWh d’électricité, couvrant plus de 15 % de la consommation électrique de l’UE et multipliant presque par trois sa part depuis 2020 », selon le dernier rapport annuel de SolarPower…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-9-1797433805000",
-      "title": "Data centers : Plaine Commune ferme la porte aux nouveaux venus",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/data-centers-plaine-commune-ferme-la-porte-aux-nouveaux-venus/",
-      "image": null,
-      "date": "2026-12-16",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Eau"
-      ],
-      "summary": "Réunis en Conseil de territoire mardi 15 décembre, les élus de Plaine Commune (Seine-Saint-Denis) ont voté à l’unanimité un moratoire sur l’implantation de nouveaux data centers. L’établissement public territorial, qui en accueille déjà 17, entend modifier son plan local d’urbani…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -9483,6 +9537,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-3-1797321300000",
+      "title": "Et si l’on instaurait trois règles d’or : budgétaire, sociale et fiscale ?",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/budget-2027-et-si-lon-instaurait-trois-regles-dor-budgetaire-sociale-et-fiscale/",
+      "image": null,
+      "date": "2026-12-15",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Au moment où se décide l’avenir de l’Agence nationale du sport, celui de l’ADEME, de l’Agence BIO et des agences de l’eau, sommées de contribuer au redressement des comptes publics, je me pose une question : que cherche-t-on exactement à préserver lorsque l’on fait des économies …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-33-1797367105000",
       "title": "Les émissions de carbone des 50 sites industriels les plus polluants de France diminuent... à cause d'une baisse d'activité",
       "source": "Reporterre",
@@ -10237,6 +10317,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-4-1797235200000",
+      "title": "Face aux difficultés urgentes de l’ESS, les dispositifs d’accompagnement se coordonnent",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/face-aux-difficultes-urgentes-de-less-les-dispositifs-daccompagnement-se-coordonnent/",
+      "image": null,
+      "date": "2026-12-14",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Alors que les défaillances d’associations et d’entreprises de l’économie sociale et solidaire se multiplient, les réseaux représentatifs du secteur organisent une réponse collective pour colmater les brèches, accompagner les structures fragilisées et préserver les emplois. Dans l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-42-1797274650000",
       "title": "Raoni Metuktire, voix de l'Amazonie, est mort",
       "source": "Reporterre",
@@ -10873,30 +10979,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Lundi 7 décembre, un brouillard que les modèles météo n’avaient pas vu venir a fait grimper la consommation française de plus de 7 GW au-dessus […] L’article Comment la France a frôlé le blackout le 7 décembre à cause d’une mauvaise prévision météo est apparu en premier sur Révol…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-50-1797003134000",
-      "title": "fiches ressources pour les observatoires lhabitat et du foncier",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/fiches-ressources-pour-les-observatoires-lhabitat-et-du-foncier",
-      "image": null,
-      "date": "2026-12-11",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "booster-du-reemploi-rss-0-1796976754000",
@@ -11541,6 +11623,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-5-1796976000000",
+      "title": "Gazcoop, bientôt premier fournisseur de gaz coopératif en France",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/gazcoop-bientot-premier-fournisseur-de-gaz-cooperatif-en-france/",
+      "image": null,
+      "date": "2026-12-11",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Confort d’été"
+      ],
+      "summary": "Et si votre fournisseur de gaz appartenait à ses clients plutôt qu'à des multinationales ou à des milliardaires ? C'est le pari de Gazcoop, une société coopérative d'intérêt collectif (SCIC) en cours de lancement. Son ambition : développer un modèle énergétique citoyen, fondé sur…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-59-1797011647000",
       "title": "Création d'un traité fiscal international : « Les pays européens font tout pour réduire la portée du texte »",
       "source": "Reporterre",
@@ -12151,6 +12258,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-6-1796889600000",
+      "title": "Présidentielle 2027 : comment les dirigeants de l’ESS peuvent anticiper l’incertitude",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/presidentielle-2027-comment-les-dirigeants-de-less-peuvent-anticiper-lincertitude/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Économie du bâtiment"
+      ],
+      "summary": "Trésoreries fragilisées, financements publics incertains, besoins sociaux croissants : les dirigeants de l’économie sociale et solidaire doivent apprendre à piloter leurs structures dans un environnement de plus en plus imprévisible. À HEC Paris, l’Accélérateur ESS les accompagne…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "revolution-energetique-rss-11-1796915470000",
       "title": "Les contrats solaires de la discorde vont-ils être résiliés ?",
       "source": "Révolution Énergétique",
@@ -12573,6 +12705,32 @@ window.BATIVEILLE_DATA = {
         "Réglementation"
       ],
       "summary": "Distinguée dans le palmarès Capital « Meilleures enseignes 2027 » dans la catégorie « Cheminées et poêles à bois », l'enseigne Aäsgard mise sur le conseil, la visite technique à domicile et une installation réalisée par des techniciens certifiés RGE Qualibois. Distinguée dans le …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-7-1796803200000",
+      "title": "En Pays de la Loire, la Région supprime les financements des réseaux de l’ESS : Les Ecossolies en première ligne",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/en-pays-de-la-loire-la-region-supprime-les-financements-des-reseaux-de-less-les-ecossolies-en-premiere-ligne/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Après la culture et le monde associatif, la Région Pays de la Loire s’attaque aux structures qui accompagnent et représentent l’économie sociale et solidaire. À Nantes, le réseau des Ecossolies dénonce la suppression de son financement régional à partir de 2027. La Chambre région…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -13068,6 +13226,55 @@ window.BATIVEILLE_DATA = {
         "Énergie"
       ],
       "summary": "Les trois lauréats bénéficieront chacun d’un financement pouvant atteindre 35 000 dollars américains pour développer leur solution et explorer les possibilités d’un partenariat commercial à long terme avec Hitachi Energy. Hitachi Energy annonce le lancement d’un défi mondial de l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-8-1796729400000",
+      "title": "Özlem Kaya, Nexem : plus de 1 000 jeunes donnent leur avis sur l’impact de leur accompagnement en protection de l’enfance",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/protection-de-lenfance-1-009-jeunes-donnent-leur-avis-sur-limpact-de-leur-accompagnement/",
+      "image": null,
+      "date": "2026-12-08",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale"
+      ],
+      "summary": "Comment mesurer concrètement les effets de l’accompagnement en protection de l’enfance ? Nexem a conduit une expérimentation collective auprès de 23 structures, en donnant notamment la parole à 1 009 jeunes. Objectif : mieux comprendre ce que cet accompagnement change dans leur v…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-9-1796716800000",
+      "title": "Protection de l’enfance : un nouveau référentiel de mesure d’impact pour les associations et les financeurs",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/protection-de-lenfance-un-nouveau-referentiel-de-mesure-dimpact-pour-les-associations-et-les-financeurs/",
+      "image": null,
+      "date": "2026-12-08",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Eau"
+      ],
+      "summary": "Comment savoir ce que produit réellement l'accompagnement éducatif ? Nexem, avec l'appui d'Impact Track et le soutien de Caisse d'Epargne et d'Aésio Mutuelle, a testé un référentiel commun de mesure d'impact auprès de plus de 1 000 jeunes accueillis dans 23 structures. Les résult…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -13988,78 +14195,6 @@ window.BATIVEILLE_DATA = {
       "summary": "À quelques jours d’intervalle, RTE, l’opérateur de transport d’électricité sur l’Hexagone, et l’association négaWatt viennent d’actualiser leurs scénarios énergétiques à l’horizon 2050. Dans les deux cas, il faut saluer la qualité de ce travail prospectif qui tombe à point nommé …",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-42-1796294720000",
-      "title": "webinaire 9 novembre 2026 10h 11h30 demarrer et structurer observatoire friches en 6",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-9-novembre-2026-10h-11h30-demarrer-et-structurer-observatoire-friches-en-6",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-47-1796294643000",
-      "title": "webinaire national des observatoires lhabitat et du foncier ohf mardi 1er decembre 14h",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-national-des-observatoires-lhabitat-et-du-foncier-ohf-mardi-1er-decembre-14h",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-49-1796288361000",
-      "title": "replay du webinaire 01 decembre 2026 des observatoires lhabitat et du foncier",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-01-decembre-2026-des-observatoires-lhabitat-et-du-foncier",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ademe-rss-0-1796304738000",
@@ -16976,30 +17111,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-48-1795167990000",
-      "title": "publication des espaces urbanises issues locs ge",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/publication-des-espaces-urbanises-issues-locs-ge",
-      "image": null,
-      "date": "2026-11-20",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "capeb-rss-7-1795187224000",
       "title": "COP31 : les entreprises artisanales du bâtiment, actrices incontournables de la transition climatique",
       "source": "CAPEB",
@@ -18521,30 +18632,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-46-1794323711000",
-      "title": "replay du webinaire 09 novembre 2026 demarrer et structurer observatoire friches en 6",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-09-novembre-2026-demarrer-et-structurer-observatoire-friches-en-6",
-      "image": null,
-      "date": "2026-11-10",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "bellastock-rss-0-1794319851000",
       "title": "Sans titre",
       "source": "Bellastock",
@@ -18691,30 +18778,6 @@ window.BATIVEILLE_DATA = {
         "Biosourcé"
       ],
       "summary": "Publication détectée dans le sitemap de Bois.com. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-45-1794215211000",
-      "title": "artificialisation des sols replay du webinaire decouvrez les premieres donnees du 3",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-replay-du-webinaire-decouvrez-les-premieres-donnees-du-3",
-      "image": null,
-      "date": "2026-11-09",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -20680,30 +20743,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-44-1792153092000",
-      "title": "replay du webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces",
-      "image": null,
-      "date": "2026-10-16",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "atmo-france-sitemap-40-1792149522000",
       "title": "le fonctionnement datmo france",
       "source": "Atmo France",
@@ -22063,30 +22102,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Visite de chantier, webinaires, rencontres avec d'autres professionnels, échange sur les innovations ...Découvrez les temps forts qui ont eu lieu dans votre région ! L’article Actualités régionales : les temps forts du mois de septembre est apparu en premier sur Fibois France. Vi…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-43-1790770265000",
-      "title": "artificialisation des sols decouvrez les premieres donnees du 3 millesime jeudi 5",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-decouvrez-les-premieres-donnees-du-3-millesime-jeudi-5",
-      "image": null,
-      "date": "2026-09-30",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "capeb-rss-19-1790726400000",
@@ -24985,30 +25000,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "wordpress_api"
     },
     {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-41-1785237848000",
-      "title": "webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces naturels",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces-naturels",
-      "image": null,
-      "date": "2026-07-28",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "capeb-rss-28-1785222916000",
       "title": "Incendies : les dispositifs de soutien mobilisés pour les entreprises du bâtiment",
       "source": "CAPEB",
@@ -26422,30 +26413,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Identifiez les leviers pertinents pour réduire l’empreinte eau de vos projets ! En partenariat avec L’eau : un enjeu encore trop peu intégré dans les choix de conception ! Face aux tensions croissantes sur la ressource, la question de l’eau devient un sujet de plus en plus struct…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-40-1782884876000",
-      "title": "parution des donnees consommation despaces naturels agricoles et forestiers 2011 2025",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/parution-des-donnees-consommation-despaces-naturels-agricoles-et-forestiers-2011-2025",
-      "image": null,
-      "date": "2026-07-01",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ademe-rss-5-1782924567000",
