@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-19T22:53:39.740Z",
+  "generatedAt": "2026-12-20T04:15:21.039Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,134 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "enerzine-rss-0-1797739800000",
+      "title": "Des chercheurs récoltent de l’électricité à partir de figuiers de Barbarie",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/des-chercheurs-recoltent-de-lelectricite-a-partir-de-figuiers-de-barbarie/202615-2026-12",
+      "image": null,
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Eau"
+      ],
+      "summary": "Dans une serre de l’université de Californie à Santa Cruz, l’électricité crépite doucement, mais elle ne provient ni d’une ampoule ni d’une prise. Le voltage est en réalité produit par les tiges de figuiers de Barbarie, que les chercheurs ont transformées en panneaux solaires viv…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1797740095000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1797740095000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1797740095000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "verre-protections-magazine-rss-0-1797722613000",
+      "title": "“ Lumière et Chaleur pour Kharkiv à Noël ” : rejoignez les 45 entreprises qui ont déjà doté l’opération des Menuisiers Français pour l’Ukraine",
+      "source": "Verre & Protections Magazine",
+      "sourceId": "verre-protections-magazine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.verreetprotections.com/lumiere-et-chaleur-pour-kharkiv-a-noel-rejoignez-les-45-entreprises-qui-ont-deja-dote-loperation-des-menuisiers-francais-pour-lukraine/",
+      "image": null,
+      "date": "2026-12-19",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Menuiseries",
+        "Façades",
+        "Vitrage",
+        "Protection solaire"
+      ],
+      "summary": "DERNIÈRE LIGNE DROITE POUR L'EXPÉDITION DE VOS STATIONS ÉLÉCTRIQUES ! Il est encore temps de rejoindre les 45 entreprises* qui, à date du 19 décembre, ont déjà offert des stations électriques : Akena, Alu Glass, Atulam, Axalys, Bugal, Cetih, Coveris,... L’article “ Lumière et Cha…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reporterre-rss-0-1797660600000",
       "title": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
       "source": "Reporterre",
@@ -2286,7 +2414,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1797660600000",
+      "id": "enerzine-rss-1-1797660600000",
       "title": "De minuscules puces peuvent analyser les réactions chimiques de l’intérieur",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2311,7 +2439,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1797657000000",
+      "id": "enerzine-rss-2-1797657000000",
       "title": "Un remarquable système stellaire triple à seulement 28 années-lumière de la Terre",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2337,7 +2465,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1797653400000",
+      "id": "enerzine-rss-3-1797653400000",
       "title": "Des capsules « PAC-MAN » engloutissent des particules dans l’eau turbulente",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2682,84 +2810,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Au troisième trimestre 2026, le poids des importations d’énergie de l’Union européenne a reculé de 2,5 % sur un an. Le pétrole brut et le gaz à l’état gazeux ont pris plus de place dans la valeur de ses achats à l’étranger. L’article L’UE a payé 36 % de plus pour ses importations…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1797720795000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-19",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1797720795000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-19",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1797720795000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-19",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "acteurs-publics-sitemap-2-1797671340000",
@@ -4955,7 +5005,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1797613620000",
+      "id": "enerzine-rss-4-1797613620000",
       "title": "Windows 11 : la mise à jour de décembre 2026 bloque sur l’erreur 0x800f081f, voici comment s’en sortir",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4979,7 +5029,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1797601800000",
+      "id": "enerzine-rss-5-1797601800000",
       "title": "Biologie moléculaire : Anthropic offre jusqu’à 100 millions de dollars pour passer ses conjectures d’IA à la paillasse",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -5003,7 +5053,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1797582758000",
+      "id": "enerzine-rss-6-1797582758000",
       "title": "Comment l’agroécologie favorise-t-elle l’autonomie alimentaire des populations ?",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -5028,7 +5078,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1797577800000",
+      "id": "enerzine-rss-7-1797577800000",
       "title": "De 40 kW à1 MW, EVBox mise sur les véhicules lourds et l’Europe pour 2027",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -5053,7 +5103,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1797575400000",
+      "id": "enerzine-rss-8-1797575400000",
       "title": "L’Hôtel logistique urbain de 75 000 m², lauréat du Grand Prix SIMI 2026",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -5078,7 +5128,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-8-1797574200000",
+      "id": "enerzine-rss-9-1797574200000",
       "title": "Gares en Île-de-France : un investissement majeur à 1,2 milliard d’euros sur 6 axes",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -5099,30 +5149,6 @@ window.BATIVEILLE_DATA = {
         "Économie du bâtiment"
       ],
       "summary": "Une convention prévoit de poursuivre la mise en accessibilité des gares et de renforcer la sûreté, les services et l’intermodalité en Île-de-France, avec notamment un volet vidéoprotection pour 2027-2030. Une ambition qui se traduit par un investissement majeur de 1,2 milliard d’…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1797570600000",
-      "title": "Système agile de transfert d’énergie sans fil activé par une métasurface numérique intégrée",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/systeme-agile-de-transfert-denergie-sans-fil-active-par-une-metasurface-numerique-integree/202453-2026-12",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR"
-      ],
-      "summary": "La croissance explosive des objets connectés (IoT) à l’ère de la 5G/6G a créé un besoin urgent de solutions d’alimentation flexibles et efficaces. Les systèmes traditionnels de transfert d’énergie sans fil (WPT) sont toutefois confrontés à un « triple défi ». La bande passante re…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6541,7 +6567,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-0-1797514947000",
+      "id": "verre-protections-magazine-rss-1-1797514947000",
       "title": "Menuiserie extérieure : le Groupe Burgermeister place ses sociétés opérationnelles en sauvegarde et restructure sa dette dans le cadre d’un redressement judiciaire de sa holding",
       "source": "Verre & Protections Magazine",
       "sourceId": "verre-protections-magazine",
@@ -8166,7 +8192,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-1-1797436365000",
+      "id": "verre-protections-magazine-rss-2-1797436365000",
       "title": "Compensation des coûts indirects du carbone : la filière verrière salue “une avancée majeure”",
       "source": "Verre & Protections Magazine",
       "sourceId": "verre-protections-magazine",
@@ -9582,7 +9608,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-2-1797333572000",
+      "id": "verre-protections-magazine-rss-3-1797333572000",
       "title": "Riou Glass engage une procédure de sauvegarde pour préparer son avenir",
       "source": "Verre & Protections Magazine",
       "sourceId": "verre-protections-magazine",
@@ -10414,7 +10440,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-3-1797247052000",
+      "id": "verre-protections-magazine-rss-4-1797247052000",
       "title": "Philippe Savajols élu président de CESAME",
       "source": "Verre & Protections Magazine",
       "sourceId": "verre-protections-magazine",
@@ -10899,7 +10925,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "verre-protections-magazine-rss-4-1797170999000",
+      "id": "verre-protections-magazine-rss-5-1797170999000",
       "title": "Les Nocturnes du Square : concevoir aujourd’hui des bâtiments capables d’affronter le climat de 2050",
       "source": "Verre & Protections Magazine",
       "sourceId": "verre-protections-magazine",
@@ -10925,7 +10951,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-5-1797148999000",
+      "id": "verre-protections-magazine-rss-6-1797148999000",
       "title": "Lancement de Roto Connect en 2027 pour reconquérir le négoce",
       "source": "Verre & Protections Magazine",
       "sourceId": "verre-protections-magazine",
@@ -11028,7 +11054,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-6-1797062351000",
+      "id": "verre-protections-magazine-rss-7-1797062351000",
       "title": "Veteco 2026 : le marché espagnol attire les industriels européens",
       "source": "Verre & Protections Magazine",
       "sourceId": "verre-protections-magazine",
@@ -11745,7 +11771,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-7-1797000654000",
+      "id": "verre-protections-magazine-rss-8-1797000654000",
       "title": "Enquête : vitrines sous pression, repenser leur protection",
       "source": "Verre & Protections Magazine",
       "sourceId": "verre-protections-magazine",
@@ -11771,7 +11797,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-8-1796997906000",
+      "id": "verre-protections-magazine-rss-9-1796997906000",
       "title": "Macocco Vitrages cherche un repreneur",
       "source": "Verre & Protections Magazine",
       "sourceId": "verre-protections-magazine",
@@ -11793,31 +11819,6 @@ window.BATIVEILLE_DATA = {
         "Réglementation"
       ],
       "summary": "Macocco Vitrages est engagé dans une procédure de redressement judiciaire depuis le 26 novembre dernier (jugement du Tribunal de Commerce de Bobigny). Une annonce de recherche de repreneur, a été publiée à cet effet le 1er décembre 2026 par le... L’article Macocco Vitrages cherch…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "verre-protections-magazine-rss-9-1796996784000",
-      "title": "PRV Composites industrialise le volet composite",
-      "source": "Verre & Protections Magazine",
-      "sourceId": "verre-protections-magazine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.verreetprotections.com/prv-composites-industrialise-le-volet-composite/",
-      "image": null,
-      "date": "2026-12-11",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Menuiseries",
-        "Façades",
-        "Vitrage",
-        "Protection solaire"
-      ],
-      "summary": "Après vingt-cinq ans d’évolution dans la transformation des matériaux composites, PRV Composites, dont le siège est à Surgères (17) entend désormais changer d’échelle. L’entreprise développe sur son autre site de Forges (17), un nouvel outil industriel destiné à accroître ses... …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -12411,6 +12412,30 @@ window.BATIVEILLE_DATA = {
       "summary": "Publication détectée dans le sitemap de OREO Bretagne. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "adeus-strasbourg-rss-0-1796893205000",
+      "title": "Aux racines du sol : mieux comprendre pour changer nos pratiques",
+      "source": "ADEUS Strasbourg",
+      "sourceId": "adeus-strasbourg",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Grand Est",
+      "url": "https://www.adeus.org/evenements/aux-racines-du-sol-mieux-comprendre-pour-changer-nos-pratiques/",
+      "image": "https://www.adeus.org/wp-content/uploads/visuel_conf-MA-Selosse_Site-web-1.jpg",
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Strasbourg",
+        "Urbanisme",
+        "Habitat",
+        "Réglementation"
+      ],
+      "summary": "CONFÉRENCE suivie d’une table ronde MARC-ANDRÉ SELOSSEBotaniste, mycologue et professeur au Muséum national d’histoire naturelle Le sol porte toute vie humaine, et pourtant il reste largement méconnu. Depuis l’après-guerre, aménageurs et urbanistes... L’article Aux racines du sol…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "aguram-metz-rss-2-1796910418000",
@@ -13175,6 +13200,29 @@ window.BATIVEILLE_DATA = {
         "Énergie"
       ],
       "summary": "15 °C de température moyenne annuelle estimé, 2026 deviendrait l’année la plus chaude jamais enregistrée… L’article Journée mondiale du climat : en Hauts-de-France, accélérer l’action pour des territoires plus résilients est apparu en premier sur CD2E. 15 °C de température moyenn…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "adeus-strasbourg-rss-1-1796721468000",
+      "title": "Trajectoire vers le zéro artificialisation nette : l’apport de l’approche intercommunale",
+      "source": "ADEUS Strasbourg",
+      "sourceId": "adeus-strasbourg",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Grand Est",
+      "url": "https://www.adeus.org/publications/trajectoire-vers-le-zero-artificialisation-nette-lapport-de-lapproche-intercommunale/",
+      "image": "https://www.adeus.org/wp-content/uploads/Note-368_Trajectoire_ZAN_JI-2.jpg",
+      "date": "2026-12-08",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Strasbourg",
+        "Urbanisme",
+        "Habitat"
+      ],
+      "summary": "L’étalement urbain, caractérisé par une consommation croissante d’espaces naturels, agricoles et forestiers (ENAF), n’est plus soutenable, ni sur le plan écologique, ni sur le plan climatique. Pour autant, l’objectif de réduction progressive... L’article Trajectoire vers le zéro …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -16119,6 +16167,29 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "adeus-strasbourg-rss-2-1795692524000",
+      "title": "L’Adeus votre partenaire pour éclairer vos décisions stratégiques, la planification et les projets de vos territoires.",
+      "source": "ADEUS Strasbourg",
+      "sourceId": "adeus-strasbourg",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Grand Est",
+      "url": "https://www.adeus.org/publications/ladeus-votre-partenaire-pour-eclairer-vos-decisions-strategiques-la-planification-et-les-projets-de-vos-territoires/",
+      "image": "https://www.adeus.org/wp-content/uploads/Plaquette-Adeus-02.jpg",
+      "date": "2026-11-26",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Strasbourg",
+        "Urbanisme",
+        "Habitat"
+      ],
+      "summary": "L’Adeus est au service de nos collectivités depuis plus de 60 ans. Elle bénéficie de la compétence d’une cinquantaine d’experts, en capacité de vous proposer des réponses adaptées à vos besoins et... L’article L’Adeus votre partenaire pour éclairer vos décisions stratégiques, la …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "aguram-metz-rss-6-1795690461000",
       "title": "Enquête Mobilité nord lorrain EMC² / Découvrez les résultats",
       "source": "AGURAM Metz",
@@ -17311,6 +17382,28 @@ window.BATIVEILLE_DATA = {
         "Rénovation"
       ],
       "summary": "Publication détectée dans le sitemap de Promotelec. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "cite-de-l-architecture-et-du-patrimoine-sitemap-9-1795185840000",
+      "title": "jean marie duthilleul",
+      "source": "Cité de l’architecture et du patrimoine",
+      "sourceId": "cite-de-l-architecture-et-du-patrimoine",
+      "sourceType": "Institution culturelle",
+      "region": "National",
+      "url": "https://www.citedelarchitecture.fr/fr/publication/jean-marie-duthilleul",
+      "image": null,
+      "date": "2026-11-20",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 74,
+      "tags": [
+        "Architecture",
+        "Patrimoine"
+      ],
+      "summary": "Publication détectée dans le sitemap de Cité de l’architecture et du patrimoine. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -18810,6 +18903,29 @@ window.BATIVEILLE_DATA = {
         "Matériaux"
       ],
       "summary": "The post appeared first on Bellastock. The post appeared first on Bellastock .",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "adeus-strasbourg-rss-3-1794303836000",
+      "title": "Modernisation des Zones d’activités : ZAE Weyersheim / Parc d’activités du Ried",
+      "source": "ADEUS Strasbourg",
+      "sourceId": "adeus-strasbourg",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Grand Est",
+      "url": "https://www.adeus.org/publications/modernisation-des-zones-dactivites-zae-weyersheim-parc-dactivites-du-ried/",
+      "image": "https://www.adeus.org/wp-content/uploads/ZA-Parc-du-Ried-2.jpg",
+      "date": "2026-11-10",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Strasbourg",
+        "Urbanisme",
+        "Habitat"
+      ],
+      "summary": "Dans un contexte marqué par le zéro artificialisation nette (ZAN) et la raréfaction du foncier économique, les zones d’activités économiques (ZAE) alsaciennes, souvent héritées des années 1970, doivent être repensées pour concilier... L’article Modernisation des Zones d’activités…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -21172,6 +21288,30 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "adeus-strasbourg-rss-4-1791963877000",
+      "title": "Paysages vivants : des villes aux espaces agropastoraux",
+      "source": "ADEUS Strasbourg",
+      "sourceId": "adeus-strasbourg",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Grand Est",
+      "url": "https://www.adeus.org/lagence/actualites/paysages-vivants-des-villes-aux-espaces-agropastoraux/",
+      "image": "https://www.adeus.org/wp-content/uploads/Panneau-de-presentation-scaled.jpg",
+      "date": "2026-10-14",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Strasbourg",
+        "Urbanisme",
+        "Habitat",
+        "Réglementation"
+      ],
+      "summary": "Une exposition mettant en valeur le contrat de réciprocité entre l’Eurométropole de Strasbourg, la Vallée de la Bruche et l’agglomération de Saint-Dié-des-Vosges Les 2, 3 et 4 octobre 2026 se tenait la... L’article Paysages vivants : des villes aux espaces agropastoraux est appar…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "adulm-lille-metropole-rss-8-1791878167000",
       "title": "Matinée du Réseau de la politique de la ville de la MEL",
       "source": "ADULM Lille Métropole",
@@ -21715,6 +21855,78 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "adeus-strasbourg-rss-5-1791363854000",
+      "title": "Deux cartes pour les 100 ans du Port de Strasbourg",
+      "source": "ADEUS Strasbourg",
+      "sourceId": "adeus-strasbourg",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Grand Est",
+      "url": "https://www.adeus.org/lagence/actualites/deux-cartes-pour-les-100-ans-du-port-de-strasbourg/",
+      "image": "https://www.adeus.org/wp-content/uploads/100-ans-du-PAS-Rhin-Superieur-web-scaled.jpg",
+      "date": "2026-10-07",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Strasbourg",
+        "Urbanisme",
+        "Habitat",
+        "Réglementation"
+      ],
+      "summary": "Dans le cadre des 100 ans du Port de Strasbourg, l’Adeus a réalisé deux cartes pour l’exposition lancée par le Port. Ces cartes ont pour vocation d’aider à mieux éclairer le rôle... L’article Deux cartes pour les 100 ans du Port de Strasbourg est apparu en premier sur Adeus. Dans…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "adeus-strasbourg-rss-6-1791363479000",
+      "title": "Le Port comme élément central du métabolisme métropolitain",
+      "source": "ADEUS Strasbourg",
+      "sourceId": "adeus-strasbourg",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Grand Est",
+      "url": "https://www.adeus.org/publications/le-port-comme-element-central-du-metabolisme-metropolitain/",
+      "image": "https://www.adeus.org/wp-content/uploads/100ans-du-PAS_Port-metabolisme-metropolitain_web-scaled.jpg",
+      "date": "2026-10-07",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Strasbourg",
+        "Urbanisme",
+        "Habitat",
+        "Réglementation"
+      ],
+      "summary": "Au-delà de sa vocation centrale de plateforme multimodale, le Port de Strasbourg joue un rôle central pour acheminer les ressources et les co-produits des ménages, équipements et entreprises de la métropole. La... L’article Le Port comme élément central du métabolisme métropolita…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "adeus-strasbourg-rss-7-1791363099000",
+      "title": "L’ancrage multisite du Port de Strasbourg sur 100 km au fil du Rhin",
+      "source": "ADEUS Strasbourg",
+      "sourceId": "adeus-strasbourg",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Grand Est",
+      "url": "https://www.adeus.org/publications/lancrage-multisite-du-port-de-strasbourg-sur-100-km-au-fil-du-rhin/",
+      "image": "https://www.adeus.org/wp-content/uploads/100-ans-du-PAS-Rhin-Superieur-web-scaled.jpg",
+      "date": "2026-10-07",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Strasbourg",
+        "Urbanisme",
+        "Habitat",
+        "Réglementation"
+      ],
+      "summary": "Une carte qui place le Port de Strasbourg multisite au sein de la région trinationale du Rhin supérieur. Cette carte illustre la vocation de porte d’entrée fluviale et indirectement maritime des installations... L’article L’ancrage multisite du Port de Strasbourg sur 100 km au fi…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "observatoire-de-la-qualite-de-l-air-interieur-oqai-rss-1-1791292075000",
       "title": "CNL2 Budget Espace Temps Activités Ménages",
       "source": "Observatoire de la Qualité de l’Air Intérieur — OQAI",
@@ -21737,6 +21949,30 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "CNL2 Budget Espace Temps Activités Ménages pierre.bonnet@… mar 06/10/2026 - 15:07 Entre 2020 et 2023, la deuxième Campagne nationale logements a recueilli des informations sur les activités domestiques réalisées dans 571 logements. Nettoyage, cuisson, utilisation de produits, tab…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "adeus-strasbourg-rss-8-1791273755000",
+      "title": "Le vélo en alsace : une croissance à deux vitesses ?",
+      "source": "ADEUS Strasbourg",
+      "sourceId": "adeus-strasbourg",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Grand Est",
+      "url": "https://www.adeus.org/publications/le-velo-en-alsace-une-croissance-a-deux-vitesses/",
+      "image": "https://www.adeus.org/wp-content/uploads/Note-367_Velo_en_Alsace_JI-2.jpg",
+      "date": "2026-10-06",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Strasbourg",
+        "Urbanisme",
+        "Habitat",
+        "Confort d’été"
+      ],
+      "summary": "Le vélo est le mode dont la progression a été la plus remarquable en nombre de déplacements quotidiens, sur le territoire bas-rhinois, entre 2009 et 2024. Cette progression est visible en ville... L’article Le vélo en alsace : une croissance à deux vitesses ? est apparu en premie…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -22862,6 +23098,29 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "adeus-strasbourg-rss-9-1790243345000",
+      "title": "🎬 Retour en images sur nos portes ouvertes !",
+      "source": "ADEUS Strasbourg",
+      "sourceId": "adeus-strasbourg",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Grand Est",
+      "url": "https://www.adeus.org/lagence/actualites/%f0%9f%8e%ac-retour-en-images-sur-nos-portes-ouvertes/",
+      "image": "https://www.adeus.org/wp-content/uploads/Une-video-After-movie-video.jpg",
+      "date": "2026-09-24",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Strasbourg",
+        "Urbanisme",
+        "Habitat"
+      ],
+      "summary": "Vous étiez nombreux à venir découvrir les travaux et les projets de l’Adeus lors de cette matinée de présentation. Un grand merci à tous les participants et partenaires pour leur présence et... L’article 🎬 Retour en images sur nos portes ouvertes ! est apparu en premier sur Adeu…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "cerema-sitemap-837-1790167724000",
       "title": "performances proprietes",
       "source": "CEREMA",
@@ -23564,6 +23823,28 @@ window.BATIVEILLE_DATA = {
       "summary": "Du 10 au 19 septembre 2026, le réseau Fibois France donne rendez-vous au public dans la cour de la Bibliothèque historique de la Ville de Paris (BHVP) pour découvrir l'exposition Bois Français & Design 2026, temps fort de la Paris Design Week consacré à la création en bois frança…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "cite-de-l-architecture-et-du-patrimoine-sitemap-190-1788787260000",
+      "title": "ressources pedagogiques",
+      "source": "Cité de l’architecture et du patrimoine",
+      "sourceId": "cite-de-l-architecture-et-du-patrimoine",
+      "sourceType": "Institution culturelle",
+      "region": "National",
+      "url": "https://www.citedelarchitecture.fr/fr/article/ressources-pedagogiques",
+      "image": null,
+      "date": "2026-09-07",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 74,
+      "tags": [
+        "Architecture",
+        "Patrimoine"
+      ],
+      "summary": "Publication détectée dans le sitemap de Cité de l’architecture et du patrimoine. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "oreo-bretagne-sitemap-2-1788788073000",
