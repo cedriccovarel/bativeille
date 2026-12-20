@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-20T04:15:21.039Z",
+  "generatedAt": "2026-12-20T10:41:00.308Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,7 +2161,158 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
-      "id": "enerzine-rss-0-1797739800000",
+      "id": "reporterre-rss-0-1797746400000",
+      "title": "Fini le « made in China » : ils se lancent dans les jeux de société écolos et français",
+      "source": "Reporterre",
+      "sourceId": "reporterre",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais",
+      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/261210-19-0866c.jpg?1797746401",
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Écologie",
+        "Environnement",
+        "Climat",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "En France, 70 jeux de société sont vendus par minute. Un succès, qui cache une réalité moins reluisante : l'immense majorité de ces boîtes sont fabriquées en Chine. Les éditeurs français et vraiment écolos font encore figure de pionniers. Je te défie sur la longévité ! » Sur la c…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "vert-rss-0-1797746400000",
+      "title": "«Il y aura de moins en moins de bonnes années litchis» : à Madagascar, le fruit de Noël à l’épreuve de la sécheresse",
+      "source": "Vert",
+      "sourceId": "vert",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://vert.eco/climat/il-y-aura-de-moins-en-moins-de-bonnes-annees-litchis-a-madagascar-le-fruit-de-noel-a-lepreuve-de-la-secheresse/",
+      "image": "https://r2.vert.eco/2026/12/17152243/image-4af26cde-a248-83c1-89c2-012f832a88bd-1024x683.jpg",
+      "date": "2026-12-20",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Écologie",
+        "Climat",
+        "Politiques publiques",
+        "Réglementation"
+      ],
+      "summary": "Les litchis malgaches représentent 35% environ des exportations mondiales. La récolte, lancée en novembre, finit en grande partie en France sur les tables de fête. Mais sur la côte est, les pluies sont capricieuses. Les agriculteur·ices subissent le dérèglement climatique sans le…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "revolution-energetique-rss-0-1797752853000",
+      "title": "Que reste-t-il pour l’énergie après le passage en force du budget 2027 ?",
+      "source": "Révolution Énergétique",
+      "sourceId": "revolution-energetique",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.revolution-energetique.com/actus/que-reste-t-il-pour-lenergie-apres-le-passage-en-force-du-budget-2027/",
+      "image": "https://cdn.revolution-energetique.com/uploads/2026/12/hemicycle-assemblee-nationale.jpg",
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "ENR",
+        "Stockage",
+        "Réseaux"
+      ],
+      "summary": "Dans les grandes lignes, et à la suite du 49.3, le budget 2027 du gouvernement acte plusieurs changements majeurs : résiliation des ruineux contrats solaires […] L’article Que reste-t-il pour l’énergie après le passage en force du budget 2027 ? est apparu en premier sur Révolutio…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-0-1797756300000",
+      "title": "Rachat de SFR à 20,35 milliards : ce qui attend vraiment votre forfait",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/rachat-de-sfr-a-2035-milliards-ce-qui-attend-vraiment-votre-forfait/202971-2026-12",
+      "image": null,
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Bouygues Telecom, Free-Iliad et Orange ont signé un accord engageant pour racheter la majeure partie de SFR avant de se la répartir. Pour les abonnés, la vraie question porte moins sur le changement d’enseigne que sur les effets concrets d’un tel démantèlement, s’il aboutit, sur …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-1-1797747000000",
+      "title": "Des recherches au-delà des courants dominants : impression 3D par la lumière, stockage de données dans l’ADN",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/des-recherches-au-dela-des-courants-dominants-impression-3d-par-la-lumiere-stockage-de-donnees-dans-ladn/202629-2026-12",
+      "image": null,
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR"
+      ],
+      "summary": "Avec son programme de financement « CZS Wildcard », la Fondation Carl Zeiss soutient des projets de recherche qui ouvrent de nouvelles voies et s’aventurent délibérément dans des territoires scientifiques inexplorés. En mars 2027, deux projets du KIT recevront au total environ 1,…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-2-1797743400000",
+      "title": "Les minuscules trous noirs primordiaux ont peut-être été les chauffages de l’Univers",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/les-minuscules-trous-noirs-primordiaux-ont-peut-etre-ete-les-chauffages-de-lunivers/202653-2026-12",
+      "image": null,
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Confort d’été"
+      ],
+      "summary": "La question de ce qui s’est passé dans les toutes premières secondes de l’Univers est une question centrale de la recherche en cosmologie. Une théorie met en lumière les trous noirs primordiaux : puisque les trous noirs s’évaporent progressivement pour finir par « exploser », ils…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-3-1797739800000",
       "title": "Des chercheurs récoltent de l’électricité à partir de figuiers de Barbarie",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2186,7 +2337,132 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1797740095000",
+      "id": "lenergeek-rss-0-1797753367000",
+      "title": "ADEME : Clément Beaune met le Fonds chaleur au cœur du débat sur les économies",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/20/ademe-fonds-chaleur-clement-beaune-economies-agences-etat/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Clement-Beaune-a-la-Commission-europeenne-28-octobre-2026-photographie-darchive-recadree.jpg",
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Le 20 décembre 2026 sur France Inter, Clément Beaune a interrogé les économies attendues d’une suppression d’agences publiques en citant l’ADEME et le Fonds chaleur. Les aides aux investissements énergétiques représentent un enjeu distinct des frais de fonctionnement. L’article A…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1797751220000",
+      "title": "Une société alimente un ordinateur Nvidia avec un réacteur nucléaire pour faire tourner une intelligence artificielle sans connexion au réseau électrique",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/20/une-societe-alimente-un-ordinateur-nvidia-avec-un-reacteur-nucleaire-pour-faire-tourner-une-intelligence-artificielle-sans-connexion-au-reseau-electrique/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Une-societe-alimente-un-ordinateur-Nvidia-avec-un-reacteur-nucleaire-pour-faire-tourner-une-intelligence-artificielle-sa.webp",
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau",
+        "Confort d’été"
+      ],
+      "summary": "En 15 mois à peine, un terrain désertique s'est transformé en site nucléaire opérationnel. Ce réacteur fonctionne sans eau et alimente déjà une IA en toute autonomie. Comment ça marche concrètement ? L’article Une société alimente un ordinateur Nvidia avec un réacteur nucléaire p…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1797750289000",
+      "title": "Prime CEE : peut-on garder l’ancien isolant d’un toit-terrasse ?",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/20/prime-cee-isolation-toit-terrasse/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Toit-terrasse-donnant-sur-un-batiment-a-toiture-vegetalisee-%E2%80%94-Omar-Hakeem-Unsplash.jpg",
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Sur un toit-terrasse, le nouvel isolant doit atteindre à lui seul une résistance thermique de 4,5 m²·K/W. Deux exemples pour vérifier le devis. L’article Prime CEE : peut-on garder l’ancien isolant d’un toit-terrasse ? est apparu en premier sur L'EnerGeek. Sur un toit-terrasse, l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-3-1797749421000",
+      "title": "Budget 2027, 155 000 propriétaires de panneaux solaires impactés par la fin des contrats avec l’État",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/20/budget-2027-155-000-proprietaires-de-panneaux-solaires-impactes-par-la-fin-des-contrats-avec-letat/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Budget-2027-155-000-proprietaires-de-panneaux-solaires-impactes-par-la-fin-des-contrats-avec-lEtat.webp",
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau"
+      ],
+      "summary": "155 000 foyers solaires perdent soudain un revenu garanti depuis 2006. Agriculteurs, pharmaciens, écoles : tous touchés par une résiliation qui rapporte un milliard à l'État. Que cache vraiment cette décision ? L’article Budget 2027, 155 000 propriétaires de panneaux solaires imp…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-4-1797747636000",
+      "title": "Des hydroliennes vont-elles être installées dans le courant marin le plus puissant d’Europe",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/20/des-hydroliennes-vont-elles-etre-installees-dans-le-courant-marin-le-plus-puissant-deurope/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Des-hydroliennes-vont-elles-etre-installees-dans-le-courant-marin-le-plus-puissant-dEurope.webp",
+      "date": "2026-12-20",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Un million de foyers alimentés grâce aux courants marins les plus puissants du monde : après des années de blocage, l'État débloque enfin les financements. Les premières turbines plongeront dans le Raz Blanchard dès fin 2027. L’article Des hydroliennes vont-elles être installées …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1797763236000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2212,7 +2488,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1797740095000",
+      "id": "le-commerce-du-bois-sitemap-1-1797763236000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2238,7 +2514,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1797740095000",
+      "id": "le-commerce-du-bois-sitemap-2-1797763236000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2289,7 +2565,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-0-1797660600000",
+      "id": "reporterre-rss-1-1797660600000",
       "title": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -2314,7 +2590,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-1-1797660300000",
+      "id": "reporterre-rss-2-1797660300000",
       "title": "Aider les ours en plantant des arbres fruitiers ? Un défi dans les Pyrénées",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -2339,8 +2615,8 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-2-1797660000000",
-      "title": "16 000 gardes à vue depuis octobre : le mouvement lycéen bravera-t-il la répression ce samedi ?",
+      "id": "reporterre-rss-3-1797660000000",
+      "title": "« Près de 9 jeunes sur 10 n'iront plus manifester » : la répression aura-t-elle raison du mouvement lycéen ?",
       "source": "Reporterre",
       "sourceId": "reporterre",
       "sourceType": "Presse professionnelle",
@@ -2364,7 +2640,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-0-1797660000000",
+      "id": "vert-rss-1-1797660000000",
       "title": "Notre poster pour répondre aux climatosceptiques avec science et style",
       "source": "Vert",
       "sourceId": "vert",
@@ -2389,7 +2665,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-0-1797663845000",
+      "id": "revolution-energetique-rss-1-1797663845000",
       "title": "Mini réacteurs nucléaires : Newcleo abandonne son projet de SMR à Chinon",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -2414,7 +2690,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1797660600000",
+      "id": "enerzine-rss-4-1797660600000",
       "title": "De minuscules puces peuvent analyser les réactions chimiques de l’intérieur",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2439,7 +2715,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1797657000000",
+      "id": "enerzine-rss-5-1797657000000",
       "title": "Un remarquable système stellaire triple à seulement 28 années-lumière de la Terre",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2465,7 +2741,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1797653400000",
+      "id": "enerzine-rss-6-1797653400000",
       "title": "Des capsules « PAC-MAN » engloutissent des particules dans l’eau turbulente",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2491,7 +2767,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1797710018000",
+      "id": "lenergeek-rss-5-1797710018000",
       "title": "Gaz : pourquoi la CRE encadre les achats de NaTran auprès d’Engie",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2516,7 +2792,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1797692400000",
+      "id": "lenergeek-rss-6-1797692400000",
       "title": "Serbie : à Pančevo, une ancienne usine d’engrais va accueillir un campus géant dédié à l’IA",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2540,7 +2816,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1797688501000",
+      "id": "lenergeek-rss-7-1797688501000",
       "title": "Éolien en mer : pourquoi la France et le Danemark comparent leurs appels d’offres",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2564,7 +2840,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1797673380000",
+      "id": "lenergeek-rss-8-1797673380000",
       "title": "Maison : l’efficacité énergétique au cœur des achats",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2588,7 +2864,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1797666859000",
+      "id": "lenergeek-rss-9-1797666859000",
       "title": "Carburants d’aviation durables : Bruxelles consulte sans revoir les quotas à ce stade",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2613,7 +2889,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1797666420000",
+      "id": "lenergeek-rss-10-1797666420000",
       "title": "Pourquoi le captage du CO₂ absorbe une telle part des aides à l’industrie",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2639,7 +2915,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1797664802000",
+      "id": "lenergeek-rss-11-1797664802000",
       "title": "La police californienne récupère 200 millions de dollars de puces Nvidia volées après une course-poursuite sur autoroute",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2664,7 +2940,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1797663987000",
+      "id": "lenergeek-rss-12-1797663987000",
       "title": "Pompe à chaleur : ce qui changera le 1er mars 2027 pour le pilotage du chauffage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2688,7 +2964,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1797663023000",
+      "id": "lenergeek-rss-13-1797663023000",
       "title": "La cheminée en briques dans le jardin est dépassée : découvrez l’alternative tendance 2027 pour son élégance et ses 4 fonctions barbecue",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2713,7 +2989,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1797661244000",
+      "id": "lenergeek-rss-14-1797661244000",
       "title": "36 tubes de 4 500 tonnes coulés sous le fleuve Paraná, avec 20 plongeurs à 30 mètres et près de 8 ans de travail : ce lien unit toujours deux provinces argentines",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2739,7 +3015,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1797659365000",
+      "id": "lenergeek-rss-15-1797659365000",
       "title": "Prix négatifs de l’électricité : la CRE revoit le calcul des charges d’EDF Obligation d’Achat",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2763,7 +3039,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1797656018000",
+      "id": "lenergeek-rss-16-1797656018000",
       "title": "Biométhane : quels anciens contrats pourraient basculer vers les certificats sans indemnité ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2788,7 +3064,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1797652233000",
+      "id": "lenergeek-rss-17-1797652233000",
       "title": "L’UE a payé 36 % de plus pour ses importations d’énergie, malgré un tonnage en baisse",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4267,7 +4543,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-3-1797613047000",
+      "id": "reporterre-rss-4-1797613047000",
       "title": "Les 7 coups fourrés du budget 2027 qui vont plomber l'écologie",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -4293,7 +4569,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-4-1797611653000",
+      "id": "reporterre-rss-5-1797611653000",
       "title": "La consommation mondiale de charbon atteint un record en 2026",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -4319,7 +4595,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-5-1797608254000",
+      "id": "reporterre-rss-6-1797608254000",
       "title": "« Il a tenté » : le départ d'António Guterres laisse l'ONU sans boussole pour le climat",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -4345,7 +4621,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-6-1797595908000",
+      "id": "reporterre-rss-7-1797595908000",
       "title": "Le Conseil constitutionnel valide la loi d'usage d'armes par les forces de l'État",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -4371,7 +4647,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-7-1797591298000",
+      "id": "reporterre-rss-8-1797591298000",
       "title": "Les députés autorisent la location de passoires thermiques en cas de rénovation",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -4397,7 +4673,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-8-1797573900000",
+      "id": "reporterre-rss-9-1797573900000",
       "title": "Parrainage de flamant rose, revues naturalistes et jeu militant : notre sélection de cadeaux de Noël",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -4423,7 +4699,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-9-1797573600000",
+      "id": "reporterre-rss-10-1797573600000",
       "title": "« Un coup de massue pour l'équipe » : la fédération de défense du vélo en liquidation judiciaire",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -4448,7 +4724,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-10-1797571800000",
+      "id": "reporterre-rss-11-1797571800000",
       "title": "Derrière les sacs Louis Vuitton, des usines françaises aux rejets toxiques et à l'odeur d'œuf pourri",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -4473,7 +4749,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-1-1797588180000",
+      "id": "vert-rss-2-1797588180000",
       "title": "Incendies en Indonésie, sécheresse au Brésil, inondations au Pérou… Tout savoir sur El Niño, l’«enfant terrible» du climat",
       "source": "Vert",
       "sourceId": "vert",
@@ -4497,7 +4773,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-2-1797587611000",
+      "id": "vert-rss-3-1797587611000",
       "title": "Rénovations en berne, plan vélo sacrifié, emplois supprimés : l’écologie à la peine dans le dernier budget de l’ère Macron",
       "source": "Vert",
       "sourceId": "vert",
@@ -4523,7 +4799,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-3-1797570000000",
+      "id": "vert-rss-4-1797570000000",
       "title": "Prairies retournées, coups de pioches et lettres ouvertes : le ton monte entre agriculteurs et chasseurs face aux dégâts de sangliers",
       "source": "Vert",
       "sourceId": "vert",
@@ -4954,7 +5230,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-1-1797574693000",
+      "id": "revolution-energetique-rss-2-1797574693000",
       "title": "Pourquoi l’hyper électrification de la France inquiète le Médiateur de l’énergie",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -5005,7 +5281,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1797613620000",
+      "id": "enerzine-rss-7-1797613620000",
       "title": "Windows 11 : la mise à jour de décembre 2026 bloque sur l’erreur 0x800f081f, voici comment s’en sortir",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -5029,7 +5305,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1797601800000",
+      "id": "enerzine-rss-8-1797601800000",
       "title": "Biologie moléculaire : Anthropic offre jusqu’à 100 millions de dollars pour passer ses conjectures d’IA à la paillasse",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -5053,7 +5329,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1797582758000",
+      "id": "enerzine-rss-9-1797582758000",
       "title": "Comment l’agroécologie favorise-t-elle l’autonomie alimentaire des populations ?",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -5074,81 +5350,6 @@ window.BATIVEILLE_DATA = {
         "Réemploi"
       ],
       "summary": "Dans de nombreuses régions du monde, des familles dépendent entièrement de leur propre production pour se nourrir. Face aux crises climatiques et économiques, leur situation reste fragile. Comment un modèle agricole peut-il les rendre plus autonomes et plus résistantes aux chocs …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-7-1797577800000",
-      "title": "De 40 kW à1 MW, EVBox mise sur les véhicules lourds et l’Europe pour 2027",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/de-40-kw-a1-mw-evbox-mise-sur-les-vehicules-lourds-et-leurope-pour-2027/202535-2026-12",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Réglementation"
-      ],
-      "summary": "Le fabricant de bornes de recharge EVBox, basé à Léognan (Gironde), présente dans un communiqué une gamme de 40 kW à 1 MW et veut poursuivre son développement commercial en Europe, notamment en Allemagne, avec un axe prioritaire sur les flottes de bus et de camions. Fondée en 200…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-8-1797575400000",
-      "title": "L’Hôtel logistique urbain de 75 000 m², lauréat du Grand Prix SIMI 2026",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/lhotel-logistique-urbain-de-75-000-m%c2%b2-laureat-du-grand-prix-simi-2026/202538-2026-12",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Réglementation"
-      ],
-      "summary": "Le SEGRO Centre Paris Les Gobelins, hôtel logistique urbain implanté dans le 13e arrondissement de Paris, a remporté le Grand Prix SIMI 2026 dans la catégorie Actifs logistiques. Le jury a notamment salué cette réalisation et ce projet qualifié de hors norme, qui témoigne du pote…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1797574200000",
-      "title": "Gares en Île-de-France : un investissement majeur à 1,2 milliard d’euros sur 6 axes",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/gares-en-ile-de-france-un-investissement-majeur-a-12-milliard-deuros-sur-6-axes/202551-2026-12",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Économie du bâtiment"
-      ],
-      "summary": "Une convention prévoit de poursuivre la mise en accessibilité des gares et de renforcer la sûreté, les services et l’intermodalité en Île-de-France, avec notamment un volet vidéoprotection pour 2027-2030. Une ambition qui se traduit par un investissement majeur de 1,2 milliard d’…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5178,7 +5379,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1797638175000",
+      "id": "lenergeek-rss-18-1797638175000",
       "title": "RTE garde sa certification après l’entrée de CNP Assurances dans un portefeuille éolien",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5203,7 +5404,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1797630921000",
+      "id": "lenergeek-rss-19-1797630921000",
       "title": "Réseaux électriques européens : d’où viendraient les économies attendues par ENTSO-E ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5229,7 +5430,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1797626906000",
+      "id": "lenergeek-rss-20-1797626906000",
       "title": "Rénovation énergétique : quand les économies de chauffage ne suffisent pas à payer les travaux",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5255,7 +5456,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1797604378000",
+      "id": "lenergeek-rss-21-1797604378000",
       "title": "Électricité industrielle : Sébastien Martin défend les aides, plus de 814 millions prévus en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5281,7 +5482,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1797599700000",
+      "id": "lenergeek-rss-22-1797599700000",
       "title": "En 2027, Zendure veut faire dialoguer la borne de recharge et la batterie de la maison",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5307,7 +5508,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1797596880000",
+      "id": "lenergeek-rss-23-1797596880000",
       "title": "À Dunkerque, le four électrique d’ArcelorMittal laissera une place au charbon",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5328,131 +5529,6 @@ window.BATIVEILLE_DATA = {
         "Réglementation"
       ],
       "summary": "ArcelorMittal promet de diviser par trois les émissions par tonne d’acier de sa nouvelle filière. Pour l’ensemble de l’usine, le sidérurgiste prévoit une baisse de 27 % en 2030. La composition de ce qui entrera dans le four explique une partie de l’écart. L’article À Dunkerque, l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-19-1797588300000",
-      "title": "TotalEnergies fait profiter ses salariés des bénéfices exceptionnels du raffinage",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/18/totalenergies-salaires-prime-benefices-raffinage-2027/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/0f02058c-raffinerie-donges-totalenergies-raffinage-1600x1066-1.jpg",
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "RE2020"
-      ],
-      "summary": "Après avoir engrangé plus de 20 milliards de dollars de bénéfices en neuf mois, TotalEnergies va augmenter les salaires de 2 400 euros brut par an. Les salariés français du groupe pétrogazier bénéficieront également d’une prime pouvant atteindre 5 000 euros. Une décision qui inte…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-20-1797584028000",
-      "title": "Les règles du portable au volant en Île-de-France : une mosaïque de régulations",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/18/portable-volant-france-cet-regles-ile-regulations-mosaique/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/09/WhatsApp-coupe-lacces-a-des-millions-de-telephones-des-aujourdhui-verifiez-si-le-votre-est-sur-la-liste-avant-quil-so.webp",
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "L'Île-de-France montre des variations dans l'application des règles sur l'utilisation du téléphone au volant. Cet article explore les raisons de ces disparités et propose des pistes pour une harmonisation nécessaire. L’article Les règles du portable au volant en Île-de-France : u…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-21-1797582900000",
-      "title": "Énergies renouvelables : le monde devrait faire mieux que prévu… et rater son objectif",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/18/energies-renouvelables-triplement-2032-aie-cop28/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/1f513cfb-energies-renouvelables-solaire-anzing-1600x1066-1.jpg",
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Les capacités mondiales de production d’électricité renouvelable devraient dépasser de 17 % les ambitions affichées par les gouvernements en 2030. Une bonne nouvelle qui cache un retard sur les engagements pris à Dubaï en 2023, selon le nouveau rapport de l’Agence internationale …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1797582720000",
-      "title": "Rolls-Royce vend aussi des moteurs qu’on espère utiliser le moins possible",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/18/rolls-royce-et-les-centres-de-donnees-2026/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/bcaa5c51-rolls-royce-et-les-centres-de-donnees-2026-1600x1066-1.jpg",
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "Le motoriste britannique figure parmi les groupes européens de défense les plus rentables du classement de Mediobanca. Une partie de ses clients achètent pourtant des moteurs en espérant bien avoir à s’en servir le moins souvent possible. L’article Rolls-Royce vend aussi des mote…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1797581585000",
-      "title": "Le monde n’a jamais consommé autant de charbon, et c’est en partie la faute du gaz",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/18/consommation-mondiale-charbon-record-2026-gaz-aie/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/b513df43-centrale-charbon-neurath-allemagne-1600x1066-1.jpg",
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "La consommation mondiale de charbon devrait atteindre 8,9 milliards de tonnes en 2026. Un nouveau record que l’Agence internationale de l’énergie ne prévoyait pas avant la crise du détroit d’Ormuz. Et pourtant, le charbon ne passe quasiment pas par ce détroit. L’article Le monde …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6671,7 +6747,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-11-1797525706000",
+      "id": "reporterre-rss-12-1797525706000",
       "title": "Face aux 82 data centers imposés par Macron, la résistance prend de l'ampleur",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6697,7 +6773,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-12-1797524470000",
+      "id": "reporterre-rss-13-1797524470000",
       "title": "Des méduses géantes devant une centrale nucléaire : la justice désavoue EDF face à Greenpeace",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6723,7 +6799,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-13-1797519498000",
+      "id": "reporterre-rss-14-1797519498000",
       "title": "Entassés dans des cages et blessés : une ONG réclame l'interdiction de la vente de saumon norvégien",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6749,7 +6825,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-14-1797515728000",
+      "id": "reporterre-rss-15-1797515728000",
       "title": "Le RN fait semblant d'être écolo pour séduire les électeurs guadeloupéens",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6774,7 +6850,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-15-1797515212000",
+      "id": "reporterre-rss-16-1797515212000",
       "title": "« Une profanation » : David Lisnard baptise un engin de chantier sous le nom de la militante écolo Rachel Carson",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6800,7 +6876,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-16-1797511391000",
+      "id": "reporterre-rss-17-1797511391000",
       "title": "Le glyphosate réautorisé pour les sept prochaines années",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6824,7 +6900,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-17-1797499721000",
+      "id": "reporterre-rss-18-1797499721000",
       "title": "« L'eau est marron » : une nouvelle crise éprouve une population déjà privée d'eau à Mayotte",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6850,7 +6926,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-18-1797496593000",
+      "id": "reporterre-rss-19-1797496593000",
       "title": "David Lisnard, le candidat de la droite qui fustige « l'écototalitarisme, le wokisme et tous ces délires »",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6876,7 +6952,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-19-1797487200000",
+      "id": "reporterre-rss-20-1797487200000",
       "title": "Toujours pressé ? Reprenez le contrôle de votre temps avec ce calendrier écologiste et révolutionnaire",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -6902,7 +6978,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-4-1797515097000",
+      "id": "vert-rss-5-1797515097000",
       "title": "Pas une seule question sur le climat : avec le «phénomène Lisnard», les télés et radios font disparaître l’écologie de la campagne",
       "source": "Vert",
       "sourceId": "vert",
@@ -6928,7 +7004,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-5-1797509273000",
+      "id": "vert-rss-6-1797509273000",
       "title": "Pollution record aux PFAS dans l’Indre : des pêcheurs attaquent en justice l’industriel qui a contaminé une rivière",
       "source": "Vert",
       "sourceId": "vert",
@@ -6953,7 +7029,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-6-1797483600000",
+      "id": "vert-rss-7-1797483600000",
       "title": "Marine Le Pen à l’Élysée en 2027, un désastre pour l’écologie, le climat et la santé des Français",
       "source": "Vert",
       "sourceId": "vert",
@@ -7077,7 +7153,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-2-1797487155000",
+      "id": "revolution-energetique-rss-3-1797487155000",
       "title": "Cocorico : le CEA bat un nouveau record dans la poursuite de la fusion nucléaire",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -8320,7 +8396,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-20-1797441700000",
+      "id": "reporterre-rss-21-1797441700000",
       "title": "Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8346,7 +8422,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-21-1797437583000",
+      "id": "reporterre-rss-22-1797437583000",
       "title": "Un commissaire-enquêteur non renouvelé après un avis défavorable sur un projet éolien d'EDF",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8371,7 +8447,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-22-1797433672000",
+      "id": "reporterre-rss-23-1797433672000",
       "title": "Enfouir les déchets nucléaires et accueillir un data center : le sacrifice d'un territoire",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8396,7 +8472,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-23-1797430230000",
+      "id": "reporterre-rss-24-1797430230000",
       "title": "Sardines, maquereaux et merlans : l'UE s'accorde sur de nouveaux quotas de pêche",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8421,7 +8497,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-24-1797427983000",
+      "id": "reporterre-rss-25-1797427983000",
       "title": "La filière foie gras gavée d'aides publiques en Nouvelle-Aquitaine",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8446,7 +8522,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-25-1797423873000",
+      "id": "reporterre-rss-26-1797423873000",
       "title": "Le G20 présidé par Trump, silencieux sur le climat : Lula refuse de signer la déclaration finale",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8471,7 +8547,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-26-1797416933000",
+      "id": "reporterre-rss-27-1797416933000",
       "title": "« On nous a dit : “C'est la Bretagne, c'est comme ça” » : sidération après la découverte d'un gaz radioactif dans une école primaire",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8496,7 +8572,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-27-1797416407000",
+      "id": "reporterre-rss-28-1797416407000",
       "title": "Un village soufflé par l'explosion d'une usine d'explosifs : en Serbie, les habitants s'inquiètent de la pollution",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8522,7 +8598,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-28-1797410977000",
+      "id": "reporterre-rss-29-1797410977000",
       "title": "« L'État est impuissant face aux intérêts agricoles » : pourquoi l'eau du robinet est toujours polluée",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8547,7 +8623,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-29-1797409409000",
+      "id": "reporterre-rss-30-1797409409000",
       "title": "« Un acharnement incroyable » : Valérie Murat condamnée en appel pour avoir alerté sur les pesticides dans le vin",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8573,7 +8649,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-30-1797400860000",
+      "id": "reporterre-rss-31-1797400860000",
       "title": "Exploitation et pollution : la face cachée de l'empire du luxe LVMH",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8599,7 +8675,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-31-1797400800000",
+      "id": "reporterre-rss-32-1797400800000",
       "title": "Sacs Dior, vestes à 3 000 euros... Des ouvriers exploités pour remplir les poches de LVMH",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -8625,7 +8701,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-7-1797441438000",
+      "id": "vert-rss-8-1797441438000",
       "title": "Aubervilliers, La Courneuve, Saint-Denis… Huit communes de Seine-Saint-Denis suspendent l’installation de data centers",
       "source": "Vert",
       "sourceId": "vert",
@@ -8650,7 +8726,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-8-1797422589000",
+      "id": "vert-rss-9-1797422589000",
       "title": "Un pavé de saumon sans poisson ? La recette du trompe-l’œil de Mélanie en véganie",
       "source": "Vert",
       "sourceId": "vert",
@@ -8674,31 +8750,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-9-1797418827000",
-      "title": "L’association Banlieues climat contrainte par la mairie de quitter ses locaux à Saint-Ouen : «Si tu n’es pas manipulable, on te coupe la tête»",
-      "source": "Vert",
-      "sourceId": "vert",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://vert.eco/rapports-de-force/lassociation-banlieues-climat-contrainte-par-la-mairie-de-quitter-ses-locaux-a-saint-ouen-si-tu-nes-pas-manipulable-on-te-coupe-la-tete/",
-      "image": "https://r2.vert.eco/2026/12/16104747/image-43826cde-a248-80f5-8eac-c8b6656a0338-1024x683.jpg",
-      "date": "2026-12-16",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Écologie",
-        "Climat",
-        "Politiques publiques"
-      ],
-      "summary": "Dans cette ville du nord de Paris, l'association d'écologie populaire a dû quitter les locaux qu'elle occupait depuis 2024. Elle dénonce un désaccord avec la municipalité socialiste au sujet du renouvellement de sa convention d'occupation, dans un contexte de tensions politiques.…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "revolution-energetique-rss-3-1797402523000",
+      "id": "revolution-energetique-rss-4-1797402523000",
       "title": "Bilan 2026 : l’année où l’énergie est devenue ultrapolitique",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -9763,7 +9815,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-32-1797367105000",
+      "id": "reporterre-rss-33-1797367105000",
       "title": "Les émissions de carbone des 50 sites industriels les plus polluants de France diminuent... à cause d'une baisse d'activité",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9789,7 +9841,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-33-1797359873000",
+      "id": "reporterre-rss-34-1797359873000",
       "title": "« C'est un scandale absolu » : l'Europe pourrait subventionner la surpêche et les méganavires",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9814,7 +9866,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-34-1797355762000",
+      "id": "reporterre-rss-35-1797355762000",
       "title": "JO 2030 : une association écartée du groupe de travail pour ses positions critiques",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9839,7 +9891,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-35-1797348382000",
+      "id": "reporterre-rss-36-1797348382000",
       "title": "« On a eu raison de douter » : ces femmes enceintes et nourrissons affectés par une pollution de l'eau du robinet",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9865,7 +9917,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-36-1797341024000",
+      "id": "reporterre-rss-37-1797341024000",
       "title": "69 millions d'euros de coupes dans les agences de l'environnement",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9891,7 +9943,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-37-1797333847000",
+      "id": "reporterre-rss-38-1797333847000",
       "title": "Le Sénat adopte le projet de loi de simplification du nucléaire",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9916,7 +9968,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-38-1797324542000",
+      "id": "reporterre-rss-39-1797324542000",
       "title": "1 000 avions par an : Airbus veut artificialiser des terres agricoles pour construire sa nouvelle usine",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9941,7 +9993,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-39-1797322669000",
+      "id": "reporterre-rss-40-1797322669000",
       "title": "« Ils cherchent à l'abattre » : Valérie Murat, celle que les lobbies du vin veulent faire taire",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9966,7 +10018,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-40-1797314400000",
+      "id": "reporterre-rss-41-1797314400000",
       "title": "« C'est ma bouée de sauvetage » : des groupes de parole pour faire face à l'écoanxiété",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -9992,7 +10044,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-4-1797325758000",
+      "id": "revolution-energetique-rss-5-1797325758000",
       "title": "Un village entier privé d’électricité à cause… d’un castor !",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -10543,7 +10595,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-41-1797274650000",
+      "id": "reporterre-rss-42-1797274650000",
       "title": "Raoni Metuktire, voix de l'Amazonie, est mort",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10567,7 +10619,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-42-1797268231000",
+      "id": "reporterre-rss-43-1797268231000",
       "title": "Un site rassemble désormais l'ensemble des luttes pour l'eau",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10593,7 +10645,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-43-1797267178000",
+      "id": "reporterre-rss-44-1797267178000",
       "title": "Le Premier ministre retarde l'indemnisation des victimes d'essais nucléaires en saisissant le Conseil constitutionnel",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10618,7 +10670,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-44-1797266276000",
+      "id": "reporterre-rss-45-1797266276000",
       "title": "« On ne mange pas que du sucre ! » : le plan du RN fait grincer des dents à La Réunion",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10643,7 +10695,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-45-1797265961000",
+      "id": "reporterre-rss-46-1797265961000",
       "title": "Une école à 500 mètres d'une usine d'explosifs : derrière le désastre industriel en Serbie, des alertes ignorées",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10668,7 +10720,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-46-1797265325000",
+      "id": "reporterre-rss-47-1797265325000",
       "title": "Catastrophes naturelles : la loi introduisant la « réparation résiliente » a été promulguée",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10694,7 +10746,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-47-1797258793000",
+      "id": "reporterre-rss-48-1797258793000",
       "title": "15 ans de dissimulation : une étude révèle les dangers d'un pesticide pour le développement du cerveau",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10720,7 +10772,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-48-1797254392000",
+      "id": "reporterre-rss-49-1797254392000",
       "title": "« Ils ont fait changer les serrures » : une association d'écologie populaire évincée par une ville de gauche",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10746,7 +10798,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-49-1797248280000",
+      "id": "reporterre-rss-50-1797248280000",
       "title": "David Lisnard, des relents trumpistes sans un mot sur l'écologie",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10771,7 +10823,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-50-1797238222000",
+      "id": "reporterre-rss-51-1797238222000",
       "title": "Manifestation contre CNews : « Pourquoi la chaîne est-elle toujours sur une fréquence publique ? »",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10797,7 +10849,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-51-1797236302000",
+      "id": "reporterre-rss-52-1797236302000",
       "title": "Un « choix historique » : pourquoi Les Écologistes rallient Jean-Luc Mélenchon",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10822,7 +10874,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-52-1797228000000",
+      "id": "reporterre-rss-53-1797228000000",
       "title": "Chez Sephora, un label dit « clean » mais des produits aux substances controversées",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -10848,7 +10900,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-5-1797260538000",
+      "id": "revolution-energetique-rss-6-1797260538000",
       "title": "Consommation d’une guirlande LED de Noël : ce que ça coûte vraiment",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -10874,7 +10926,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-6-1797246752000",
+      "id": "revolution-energetique-rss-7-1797246752000",
       "title": "Un forfait de chauffage électrique fixe à 35 € par mois : que cache l’étonnante offre d’Octopus Energy ?",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -10977,7 +11029,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-53-1797204600000",
+      "id": "reporterre-rss-54-1797204600000",
       "title": "Cidre, comté, champagne... Les produits d'origine protégée sont affectés par le dérèglement climatique",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11002,7 +11054,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-54-1797141600000",
+      "id": "reporterre-rss-55-1797141600000",
       "title": "Intelligence artificielle : tout comprendre à cette bombe écologique",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11028,7 +11080,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-7-1797145698000",
+      "id": "revolution-energetique-rss-8-1797145698000",
       "title": "Voici l’emplacement des 8 nouveaux réacteurs nucléaires EPR2 annoncés par Macron",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -11080,7 +11132,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-55-1797055800000",
+      "id": "reporterre-rss-56-1797055800000",
       "title": "S'émouvoir, c'est déjà résister",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11105,7 +11157,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-56-1797055500000",
+      "id": "reporterre-rss-57-1797055500000",
       "title": "Cueillir des olives gratis et prendre soin d'une parcelle : une solution gagnant-gagnant",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11130,7 +11182,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-57-1797055200000",
+      "id": "reporterre-rss-58-1797055200000",
       "title": "Cyclistes et piétons : pourquoi tant de tensions ?",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11155,7 +11207,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-8-1797055711000",
+      "id": "revolution-energetique-rss-9-1797055711000",
       "title": "Comment la France a frôlé le blackout le 7 décembre à cause d’une mauvaise prévision météo",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -11848,7 +11900,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-58-1797011647000",
+      "id": "reporterre-rss-59-1797011647000",
       "title": "Création d'un traité fiscal international : « Les pays européens font tout pour réduire la portée du texte »",
       "source": "Reporterre",
       "sourceId": "reporterre",
@@ -11873,33 +11925,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "reporterre-rss-59-1797010866000",
-      "title": "Le Sénat va examiner un texte pour accélérer le mégaprojet nucléaire à La Hague",
-      "source": "Reporterre",
-      "sourceId": "reporterre",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://reporterre.net/Le-Senat-va-examiner-un-texte-pour-accelerer-le-megaprojet-nucleaire-a-La-Hague",
-      "image": "https://reporterre.net/local/cache-vignettes/L700xH467/afp__20240830__36ey6zy__v3__highres__franceindustryenergynuclearenvironment_1_-359fd.jpg?1797010867",
-      "date": "2026-12-11",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Écologie",
-        "Environnement",
-        "Climat",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Le Sénat prépare son cadeau de Noël à l'usine de retraitement de La Hague (Manche). La chambre haute examinera, le 14 décembre, le projet de loi portant diverses dispositions relatives au secteur nucléaire. Adopté en commission des affaires économiques le 2 décembre, ce texte vis…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "revolution-energetique-rss-9-1796970999000",
+      "id": "revolution-energetique-rss-10-1796970999000",
       "title": "Pompes à chaleur hybrides : pourquoi elles n’ont plus droit aux aides",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -12509,7 +12535,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-10-1796915470000",
+      "id": "revolution-energetique-rss-11-1796915470000",
       "title": "Les contrats solaires de la discorde vont-ils être résiliés ?",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -12961,7 +12987,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-11-1796801428000",
+      "id": "revolution-energetique-rss-12-1796801428000",
       "title": "Four à arc, sous-station : on a visité des chantiers d’hyper-électrification de l’industrie française",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -13505,7 +13531,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-12-1796714503000",
+      "id": "revolution-energetique-rss-13-1796714503000",
       "title": "Hyper-électrification : la France a toutes les cartes en main pour y parvenir",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -14005,7 +14031,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "revolution-energetique-rss-13-1796451303000",
+      "id": "revolution-energetique-rss-14-1796451303000",
       "title": "Enedis contraint de déployer 20 groupes électrogènes après un incendie criminel",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -14348,7 +14374,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-14-1796378431000",
+      "id": "revolution-energetique-rss-15-1796378431000",
       "title": "Tout sur le contrat de gaz naturel en 2027 : sécurité tarifaire, biométhane et transition énergétique",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -14374,7 +14400,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-15-1796364142000",
+      "id": "revolution-energetique-rss-16-1796364142000",
       "title": "La dernière turbine du parc éolien Dieppe-Le Tréport vient enfin d’être installée",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -14702,7 +14728,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-16-1796291495000",
+      "id": "revolution-energetique-rss-17-1796291495000",
       "title": "Nucléaire : Macron s’apprête à officialiser la construction de 8 EPR2 supplémentaires",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -14974,7 +15000,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-17-1796193477000",
+      "id": "revolution-energetique-rss-18-1796193477000",
       "title": "Comment l’éolien secoue le marché de l’électricité en France",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15316,7 +15342,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-18-1796129404000",
+      "id": "revolution-energetique-rss-19-1796129404000",
       "title": "Le mix électrique allemand à la merci des conditions météo hivernales",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15668,7 +15694,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-19-1796019432000",
+      "id": "revolution-energetique-rss-20-1796019432000",
       "title": "La Corse va-t-elle devenir autonome en énergie grâce à l’hydrogène vert ?",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15746,7 +15772,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-20-1795936080000",
+      "id": "revolution-energetique-rss-21-1795936080000",
       "title": "Ces essais de barrage peuvent faire brusquement varier le niveau du Rhône",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15772,7 +15798,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-21-1795846139000",
+      "id": "revolution-energetique-rss-22-1795846139000",
       "title": "Encerclé par les éoliennes, ce village breton produit de l’électricité pour 100 000 habitants",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15895,7 +15921,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-22-1795786994000",
+      "id": "revolution-energetique-rss-23-1795786994000",
       "title": "Framatome va construire la plus grande forge du monde au Creusot",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -15921,7 +15947,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-23-1795761252000",
+      "id": "revolution-energetique-rss-24-1795761252000",
       "title": "Le monde ne se décarbone pas assez vite selon le dernier rapport de l’Agence internationale de l’énergie",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16312,7 +16338,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-24-1795673262000",
+      "id": "revolution-energetique-rss-25-1795673262000",
       "title": "Fusion nucléaire : la France a un plan jusqu’en 2035… mais pas d’argent",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16664,7 +16690,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-25-1795613938000",
+      "id": "revolution-energetique-rss-26-1795613938000",
       "title": "Vague de froid : le premier jour rouge Tempo de l’hiver sera activé le 26 novembre",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16690,7 +16716,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-26-1795610885000",
+      "id": "revolution-energetique-rss-27-1795610885000",
       "title": "Ces 3 batteries domestiques prêtes à brancher cassent leurs prix pour le Black Friday",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16715,7 +16741,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-27-1795604370000",
+      "id": "revolution-energetique-rss-28-1795604370000",
       "title": "Ce tunnel de 17 km qu’EDF veut creuser pour transformer un barrage en système de stockage d’électricité géant",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16741,7 +16767,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-28-1795600101000",
+      "id": "revolution-energetique-rss-29-1795600101000",
       "title": "Black Friday : la batterie solaire Anker Solarbank 2 Plus chute à 579 € sur Amazon",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16766,7 +16792,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-29-1795599032000",
+      "id": "revolution-energetique-rss-30-1795599032000",
       "title": "Black Friday : le pack de 4 têtes thermostatiques Netatmo tombe à 190,99 € sur Amazon",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -16791,7 +16817,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-30-1795586851000",
+      "id": "revolution-energetique-rss-31-1795586851000",
       "title": "La France va s’équiper pour résister à un black-out",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17062,7 +17088,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-31-1795514147000",
+      "id": "revolution-energetique-rss-32-1795514147000",
       "title": "Cette future raffinerie d’e-méthanol sera électrifiée par les réacteurs nucléaires d’EDF",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17087,7 +17113,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-32-1795499820000",
+      "id": "revolution-energetique-rss-33-1795499820000",
       "title": "Voici comment les drones pourraient réduire l’impact environnemental des éoliennes",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17211,7 +17237,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-33-1795445524000",
+      "id": "revolution-energetique-rss-34-1795445524000",
       "title": "Black week : wifi offert sur ce climatiseur réversible à installer soi-même",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17237,7 +17263,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-34-1795413554000",
+      "id": "revolution-energetique-rss-35-1795413554000",
       "title": "Ce parc éolien va produire 40 % d’électricité en plus avec 10 fois moins de turbines",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17287,7 +17313,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-35-1795335382000",
+      "id": "revolution-energetique-rss-36-1795335382000",
       "title": "Cette nouvelle technologie de batterie va-t-elle rendre possible l’aviation électrique ?",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17312,7 +17338,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-36-1795244660000",
+      "id": "revolution-energetique-rss-37-1795244660000",
       "title": "Du pneu aux hydroliennes : Michelin veut fabriquer des pales en caoutchouc",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17503,7 +17529,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-37-1795187136000",
+      "id": "revolution-energetique-rss-38-1795187136000",
       "title": "Cette entreprise veut remplacer l’eau des STEP pour produire plus d’électricité",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17529,7 +17555,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-38-1795156159000",
+      "id": "revolution-energetique-rss-39-1795156159000",
       "title": "Des petites centrales hydroélectriques françaises victimes de cyberattaques attribuées à l’Iran",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17703,7 +17729,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-39-1795094350000",
+      "id": "revolution-energetique-rss-40-1795094350000",
       "title": "Ces aides à la transition énergétique supprimées par le gouvernement après en avoir fait la promotion",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -17999,7 +18025,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-40-1795020641000",
+      "id": "revolution-energetique-rss-41-1795020641000",
       "title": "Le réseau électrique français aborde l’hiver sans craintes, même en cas de vague de froid",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -18025,7 +18051,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-41-1795007755000",
+      "id": "revolution-energetique-rss-42-1795007755000",
       "title": "Heures creuses : il y en aura moins la nuit pour 10 millions d’abonnés à l’électricité",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -18051,7 +18077,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-42-1794992459000",
+      "id": "revolution-energetique-rss-43-1794992459000",
       "title": "Comment calculer son taux d’autoconsommation avant d’installer une batterie solaire ?",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -18147,7 +18173,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-43-1794906011000",
+      "id": "revolution-energetique-rss-44-1794906011000",
       "title": "Courtier en énergie : comment réduire sa facture grâce à un expert du marché",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -18365,7 +18391,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-44-1794846971000",
+      "id": "revolution-energetique-rss-45-1794846971000",
       "title": "Black Friday 2026 : Zendure offre des accessoires indispensables avec ses batteries",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -18390,7 +18416,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-45-1794809816000",
+      "id": "revolution-energetique-rss-46-1794809816000",
       "title": "Les data centers représenteront 10 % de la consommation électrique française en 2035",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -18490,7 +18516,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-46-1794731228000",
+      "id": "revolution-energetique-rss-47-1794731228000",
       "title": "Cette centrale géothermique française va bientôt redémarrer malgré les séismes",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -18516,7 +18542,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-47-1794643926000",
+      "id": "revolution-energetique-rss-48-1794643926000",
       "title": "Un million d’euros de préjudice : les vols de câbles se multiplient sur les centrales photovoltaïques",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -18686,7 +18712,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "revolution-energetique-rss-48-1794583505000",
+      "id": "revolution-energetique-rss-49-1794583505000",
       "title": "Les Français, trop fauchés pour s’hyper-électrifier ?",
       "source": "Révolution Énergétique",
       "sourceId": "revolution-energetique",
@@ -18707,32 +18733,6 @@ window.BATIVEILLE_DATA = {
         "Réseaux"
       ],
       "summary": "Un foyer sur trois a eu du mal à payer ses factures d’électricité ou de gaz, selon le baromètre 2026 du médiateur national de l’énergie. […] L’article Les Français, trop fauchés pour s’hyper-électrifier ? est apparu en premier sur Révolution Énergétique. Un foyer sur trois a eu d…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "revolution-energetique-rss-49-1794578456000",
-      "title": "Quel budget prévoir pour le prix d’une PAC air-eau en rénovation thermique ?",
-      "source": "Révolution Énergétique",
-      "sourceId": "revolution-energetique",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.revolution-energetique.com/actus/quel-budget-prevoir-pour-le-prix-dune-pac-air-eau-en-renovation-thermique/",
-      "image": "https://cdn.revolution-energetique.com/uploads/2026/11/pac-air-eau.jpeg",
-      "date": "2026-11-13",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "ENR",
-        "Stockage",
-        "Réseaux",
-        "Réglementation"
-      ],
-      "summary": "S’engager dans la décarbonation de son habitat exige de bien anticiper son budget de chauffage. Pour ne plus dépendre des énergies fossiles sereinement, déterminer avec […] L’article Quel budget prévoir pour le prix d’une PAC air-eau en rénovation thermique ? est apparu en premie…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -23538,7 +23538,7 @@ window.BATIVEILLE_DATA = {
       "sourceId": "apur",
       "sourceType": "Agence urbanisme / observatoire",
       "region": "Île-de-France",
-      "url": "https://www.apur.org/fr/rapport-activites-2012-2013",
+      "url": "https://www.apur.org/index.php/fr/rapport-activites-2012-2013",
       "image": null,
       "date": "2026-09-15",
       "access": "open",
@@ -25001,7 +25001,7 @@ window.BATIVEILLE_DATA = {
       "sourceId": "apur",
       "sourceType": "Agence urbanisme / observatoire",
       "region": "Île-de-France",
-      "url": "https://www.apur.org/fr/mobilites-espace-public/boulevard-peripherique-autoroute/etude-reconquete-autoroute-a4-donnees",
+      "url": "https://www.apur.org/index.php/fr/mobilites-espace-public/boulevard-peripherique-autoroute/etude-reconquete-autoroute-a4-donnees",
       "image": null,
       "date": "2026-07-31",
       "access": "open",
@@ -25049,7 +25049,7 @@ window.BATIVEILLE_DATA = {
       "sourceId": "apur",
       "sourceType": "Agence urbanisme / observatoire",
       "region": "Île-de-France",
-      "url": "https://www.apur.org/fr/climat-environnement/nature/etude-devenir-reseau-eau-non-potable-partie-1-analyse-diagnostic",
+      "url": "https://www.apur.org/index.php/fr/climat-environnement/nature/etude-devenir-reseau-eau-non-potable-partie-1-analyse-diagnostic",
       "image": null,
       "date": "2026-07-30",
       "access": "open",
@@ -25358,7 +25358,7 @@ window.BATIVEILLE_DATA = {
       "sourceId": "apur",
       "sourceType": "Agence urbanisme / observatoire",
       "region": "Île-de-France",
-      "url": "https://www.apur.org/fr/climat-environnement/vegetalisation/etude-potentiel-vegetalisation-toitures-terrasses-paris",
+      "url": "https://www.apur.org/index.php/fr/climat-environnement/vegetalisation/etude-potentiel-vegetalisation-toitures-terrasses-paris",
       "image": null,
       "date": "2026-07-28",
       "access": "open",
