@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-20T23:13:16.192Z",
+  "generatedAt": "2026-12-21T04:46:05.433Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,133 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "enerzine-rss-0-1797826200000",
+      "title": "La sécurité énergétique pourrait se construire à partir de sable, d’argile et de rouille",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/la-securite-energetique-pourrait-se-construire-a-partir-de-sable-dargile-et-de-rouille/202422-2026-12",
+      "image": null,
+      "date": "2026-12-21",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR"
+      ],
+      "summary": "Le Forum économique mondial et Frontiers publient aujourd’hui conjointement le rapport Top 10 des technologies émergentes pour la santé planétaire : édition énergie. S’appuyant sur le rapport inaugural de l’année dernière, cette édition consacrée à l’énergie met en lumière dix te…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-0-1797819318000",
+      "title": "Chauffage : avez-vous vraiment économisé de l’énergie ou a-t-il fait moins froid ?",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/21/chauffage-comparer-consommation-hiver-degres-jours-dju/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Reglage-dun-robinet-thermostatique-de-radiateur-Jeuwre.jpg",
+      "date": "2026-12-21",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Bâtiment"
+      ],
+      "summary": "Une baisse de la consommation de chauffage ne suffit pas à prouver qu’un logement est devenu plus économe. Avec les degrés-jours de chauffage, il est possible de comparer deux hivers à partir de ses relevés. L’article Chauffage : avez-vous vraiment économisé de l’énergie ou a-t-i…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1797828339000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-21",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1797828339000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-21",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1797828339000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-21",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "reporterre-rss-0-1797746400000",
       "title": "Fini le « made in China » : ils se lancent dans les jeux de société écolos et français",
       "source": "Reporterre",
@@ -2237,7 +2364,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1797756300000",
+      "id": "enerzine-rss-1-1797756300000",
       "title": "Rachat de SFR à 20,35 milliards : ce qui attend vraiment votre forfait",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2263,7 +2390,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1797747000000",
+      "id": "enerzine-rss-2-1797747000000",
       "title": "Des recherches au-delà des courants dominants : impression 3D par la lumière, stockage de données dans l’ADN",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2287,7 +2414,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1797743400000",
+      "id": "enerzine-rss-3-1797743400000",
       "title": "Les minuscules trous noirs primordiaux ont peut-être été les chauffages de l’Univers",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2312,7 +2439,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1797739800000",
+      "id": "enerzine-rss-4-1797739800000",
       "title": "Des chercheurs récoltent de l’électricité à partir de figuiers de Barbarie",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2337,7 +2464,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1797753367000",
+      "id": "lenergeek-rss-1-1797753367000",
       "title": "ADEME : Clément Beaune met le Fonds chaleur au cœur du débat sur les économies",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2363,7 +2490,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1797751220000",
+      "id": "lenergeek-rss-2-1797751220000",
       "title": "Une société alimente un ordinateur Nvidia avec un réacteur nucléaire pour faire tourner une intelligence artificielle sans connexion au réseau électrique",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2389,7 +2516,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1797750289000",
+      "id": "lenergeek-rss-3-1797750289000",
       "title": "Prime CEE : peut-on garder l’ancien isolant d’un toit-terrasse ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2413,7 +2540,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1797749421000",
+      "id": "lenergeek-rss-4-1797749421000",
       "title": "Budget 2027, 155 000 propriétaires de panneaux solaires impactés par la fin des contrats avec l’État",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2438,7 +2565,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1797747636000",
+      "id": "lenergeek-rss-5-1797747636000",
       "title": "Des hydroliennes vont-elles être installées dans le courant marin le plus puissant d’Europe",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2462,82 +2589,54 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1797808371000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
+      "id": "le-journal-du-grand-paris-rss-0-1797783921000",
+      "title": "À Versailles, un écoquartier pensé comme une cité jardin du XXIe siècle",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
       "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/a-versailles-un-ecoquartier-pense-comme-une-cite-jardin-du-xxie-siecle/",
       "image": null,
       "date": "2026-12-20",
-      "access": "Gratuit",
+      "access": "Accès gratuit partiel",
       "official": false,
       "highImpact": true,
       "impactScore": 96,
       "tags": [
         "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "RE2020",
+        "Eau"
       ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "summary": "Inauguré le 14 octobre, le quartier Gally, à Versailles, à quelques encablures du château, s’étend sur un site de 20 hectares qui abritait une ancienne caserne, préempté par la Ville en 2009 via un portage par l’Établissement public foncier d’Île-de-France. Aménagé par Icade, le …",
       "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
+      "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1797808371000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
+      "id": "le-journal-du-grand-paris-rss-1-1797780934000",
+      "title": "A. Rugy et D. Belliard (Les Écologistes) : « La Métropole n’aura de sens que si elle devient un outil d’égalité territoriale »",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
       "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/a-rugy-et-d-belliard-les-ecologistes-la-metropole-naura-de-sens-que-si-elle-devient-un-outil-degalite-territoriale/",
       "image": null,
       "date": "2026-12-20",
-      "access": "Gratuit",
+      "access": "Accès gratuit partiel",
       "official": false,
-      "highImpact": true,
-      "impactScore": 96,
+      "highImpact": false,
+      "impactScore": 80,
       "tags": [
         "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier"
       ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "summary": "David Belliard, maire (Les Écologistes) du 11e arrondissement de Paris, et Anne de Rugy, conseillère municipale (Les Écologistes) de Bagnolet, coprésident le groupe écologiste de la métropole du Grand Paris. Ils plaident pour une métropole recentrée sur trois missions, régulation…",
       "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1797808371000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-20",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
+      "collectMethod": "rss"
     },
     {
       "id": "verre-protections-magazine-rss-0-1797722613000",
@@ -2690,7 +2789,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1797660600000",
+      "id": "enerzine-rss-5-1797660600000",
       "title": "De minuscules puces peuvent analyser les réactions chimiques de l’intérieur",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2715,7 +2814,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1797657000000",
+      "id": "enerzine-rss-6-1797657000000",
       "title": "Un remarquable système stellaire triple à seulement 28 années-lumière de la Terre",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2741,7 +2840,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1797653400000",
+      "id": "enerzine-rss-7-1797653400000",
       "title": "Des capsules « PAC-MAN » engloutissent des particules dans l’eau turbulente",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2767,7 +2866,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1797710018000",
+      "id": "lenergeek-rss-6-1797710018000",
       "title": "Gaz : pourquoi la CRE encadre les achats de NaTran auprès d’Engie",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2792,7 +2891,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1797692400000",
+      "id": "lenergeek-rss-7-1797692400000",
       "title": "Serbie : à Pančevo, une ancienne usine d’engrais va accueillir un campus géant dédié à l’IA",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2816,7 +2915,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1797688501000",
+      "id": "lenergeek-rss-8-1797688501000",
       "title": "Éolien en mer : pourquoi la France et le Danemark comparent leurs appels d’offres",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2840,7 +2939,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1797673380000",
+      "id": "lenergeek-rss-9-1797673380000",
       "title": "Maison : l’efficacité énergétique au cœur des achats",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2864,7 +2963,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1797666859000",
+      "id": "lenergeek-rss-10-1797666859000",
       "title": "Carburants d’aviation durables : Bruxelles consulte sans revoir les quotas à ce stade",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2889,7 +2988,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1797666420000",
+      "id": "lenergeek-rss-11-1797666420000",
       "title": "Pourquoi le captage du CO₂ absorbe une telle part des aides à l’industrie",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2915,7 +3014,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1797664802000",
+      "id": "lenergeek-rss-12-1797664802000",
       "title": "La police californienne récupère 200 millions de dollars de puces Nvidia volées après une course-poursuite sur autoroute",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2940,7 +3039,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1797663987000",
+      "id": "lenergeek-rss-13-1797663987000",
       "title": "Pompe à chaleur : ce qui changera le 1er mars 2027 pour le pilotage du chauffage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2964,7 +3063,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1797663023000",
+      "id": "lenergeek-rss-14-1797663023000",
       "title": "La cheminée en briques dans le jardin est dépassée : découvrez l’alternative tendance 2027 pour son élégance et ses 4 fonctions barbecue",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2989,7 +3088,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1797661244000",
+      "id": "lenergeek-rss-15-1797661244000",
       "title": "36 tubes de 4 500 tonnes coulés sous le fleuve Paraná, avec 20 plongeurs à 30 mètres et près de 8 ans de travail : ce lien unit toujours deux provinces argentines",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3015,7 +3114,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1797659365000",
+      "id": "lenergeek-rss-16-1797659365000",
       "title": "Prix négatifs de l’électricité : la CRE revoit le calcul des charges d’EDF Obligation d’Achat",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3039,7 +3138,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1797656018000",
+      "id": "lenergeek-rss-17-1797656018000",
       "title": "Biométhane : quels anciens contrats pourraient basculer vers les certificats sans indemnité ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3064,7 +3163,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1797652233000",
+      "id": "lenergeek-rss-18-1797652233000",
       "title": "L’UE a payé 36 % de plus pour ses importations d’énergie, malgré un tonnage en baisse",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5281,7 +5380,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1797613620000",
+      "id": "enerzine-rss-8-1797613620000",
       "title": "Windows 11 : la mise à jour de décembre 2026 bloque sur l’erreur 0x800f081f, voici comment s’en sortir",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -5305,7 +5404,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-8-1797601800000",
+      "id": "enerzine-rss-9-1797601800000",
       "title": "Biologie moléculaire : Anthropic offre jusqu’à 100 millions de dollars pour passer ses conjectures d’IA à la paillasse",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -5325,31 +5424,6 @@ window.BATIVEILLE_DATA = {
         "ENR"
       ],
       "summary": "Pendant deux mois, des milliers d’agents IA ont travaillé avec les biologistes d’Anthropic pour passer au crible des génomes et des structures de protéines. L’entreprise publie aujourd’hui le résultat de cette campagne avec quelques centaines de conjectures biologiques, et ouvre …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1797582758000",
-      "title": "Comment l’agroécologie favorise-t-elle l’autonomie alimentaire des populations ?",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/comment-lagroecologie-favorise-t-elle-lautonomie-alimentaire-des-populations/202566-2026-12",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Réemploi"
-      ],
-      "summary": "Dans de nombreuses régions du monde, des familles dépendent entièrement de leur propre production pour se nourrir. Face aux crises climatiques et économiques, leur situation reste fragile. Comment un modèle agricole peut-il les rendre plus autonomes et plus résistantes aux chocs …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5379,7 +5453,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1797638175000",
+      "id": "lenergeek-rss-19-1797638175000",
       "title": "RTE garde sa certification après l’entrée de CNP Assurances dans un portefeuille éolien",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5404,7 +5478,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1797630921000",
+      "id": "lenergeek-rss-20-1797630921000",
       "title": "Réseaux électriques européens : d’où viendraient les économies attendues par ENTSO-E ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5430,7 +5504,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1797626906000",
+      "id": "lenergeek-rss-21-1797626906000",
       "title": "Rénovation énergétique : quand les économies de chauffage ne suffisent pas à payer les travaux",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5456,7 +5530,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1797604378000",
+      "id": "lenergeek-rss-22-1797604378000",
       "title": "Électricité industrielle : Sébastien Martin défend les aides, plus de 814 millions prévus en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5482,7 +5556,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1797599700000",
+      "id": "lenergeek-rss-23-1797599700000",
       "title": "En 2027, Zendure veut faire dialoguer la borne de recharge et la batterie de la maison",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -5508,27 +5582,128 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-23-1797596880000",
-      "title": "À Dunkerque, le four électrique d’ArcelorMittal laissera une place au charbon",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
+      "id": "le-journal-du-grand-paris-rss-2-1797628760000",
+      "title": "Budget 2027 : le Grand Paris conserve son architecture financière pour deux années supplémentaires",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
       "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/18/acier-vert-a-dunkerque-que-reste-t-il-du-projet-initial/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/7b343500-un-four-electrique-a-arc-1600x1066-1.jpg",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/budget-2027-le-grand-paris-conserve-son-architecture-financiere-pour-deux-annees-supplementaires/",
+      "image": null,
       "date": "2026-12-18",
-      "access": "Gratuit",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "Le projet de loi de finances pour 2027, définitivement adopté vendredi 18 décembre, repousse une nouvelle fois, à 2029, le transfert de la cotisation foncière des entreprises (CFE) à la métropole du Grand Paris. Le texte réserve également plusieurs bonnes surprises aux collectivi…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-3-1797611149000",
+      "title": "La métropole du Grand Paris prolonge en 2027 la période pédagogique de sa ZFE",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/la-metropole-du-grand-paris-prolonge-en-2027-la-periode-pedagogique-de-sa-zfe/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès gratuit partiel",
       "official": false,
       "highImpact": true,
       "impactScore": 88,
       "tags": [
         "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
         "Réglementation"
       ],
-      "summary": "ArcelorMittal promet de diviser par trois les émissions par tonne d’acier de sa nouvelle filière. Pour l’ensemble de l’usine, le sidérurgiste prévoit une baisse de 27 % en 2030. La composition de ce qui entrera dans le four explique une partie de l’écart. L’article À Dunkerque, l…",
+      "summary": "Patrick Ollier, président de la métropole du Grand Paris, a annoncé vendredi 18 décembre, avec son vice-président à la transition écologique Daniel Guiraud, la prolongation de l’arrêté ZFE pour 2027, en application de l’article 119 de la loi Climat et résilience. Patrick Ollier, …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-4-1797609651000",
+      "title": "G. de Lasteyrie : « Cette recapitalisation est une étape historique pour l’Epaps »",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/g-de-lasteyrie-cette-recapitalisation-est-une-etape-historique-pour-lepaps/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Économie du bâtiment"
+      ],
+      "summary": "L'État recapitalise l'Établissement public d'aménagement (EPA) Paris-Saclay à hauteur de 30 millions d'euros, somme que la Région s'engage à doubler en subventions d'investissement. Le président de la communauté d'agglomération Paris-Saclay salue une étape historique, mais insuff…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-5-1797598606000",
+      "title": "O. Grunberg (Unspic) : « Nous faisons le pari de la transparence entre régies et délégations de service public »",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/o-grunberg-unspic-nous-faisons-le-pari-de-la-transparence-entre-regies-et-delegations-de-service-public/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier"
+      ],
+      "summary": "Président de l’Union nationale des services publics industriels et commerciaux (Unspic), Olivier Grunberg défend la place des entreprises délégataires dans la gestion des services publics locaux. Sa proposition : faire en sorte que les régies publiques aient des rendez-vous de ge…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-6-1797594715000",
+      "title": "Exclusif : « Abstention bienveillante » des élus de Saclay sur un budget de l’Epaps recapitalisé par l’État",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/exclusif-les-elus-de-paris-saclay-jugent-insuffisants-les-30-millions-deuros-de-recapitalisation-de-lepaps/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "S’ils saluent la recapitalisation de l’Établissement public d’aménagement de Paris-Saclay (Epaps), à hauteur de 30 millions d’euros, auxquels doivent s'ajouter 30 millions d'euros d'investissement de la Région, les élus du plateau de Saclay ont choisi \"une abstention bienveillant…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7075,6 +7250,81 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "En 2026, la consommation mondiale de charbon pourrait « légèrement dépasser » le niveau de 2025 et atteindre un nouveau sommet, selon un rapport publié ce 17 décembre par l’Agence internationale de l’énergie (AIE). Cette mauvaise nouvelle pour le climat est liée au conflit au Moy…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-7-1797539881000",
+      "title": "Les marchés du Grand Paris – À Drancy, le quartier Gaston Roulaud repart de zéro, ou presque",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/les-marches-du-grand-paris-a-drancy-le-quartier-gaston-roulaud-repart-de-zero-ou-presque/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Économie du bâtiment"
+      ],
+      "summary": "Entre l'autoroute A86, la ligne de tramway T1 et la future gare du Grand Paris express, cet ensemble d'habitations sociales des années 1960 entre dans une phase opérationnelle de renouvellement urbain, qui vise à désenclaver le site et à diversifier l'offre résidentielle. Entre l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-8-1797527757000",
+      "title": "L’essentiel de la semaine du 14 décembre 2026 en quelques clics",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/lessentiel-de-la-semaine-du-14-decembre-2026-en-quelques-clics/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Eau"
+      ],
+      "summary": "Retrouvez chaque vendredi dans Le journal du Grand Paris l'essentiel de l'actualité de la semaine écoulée. Les finances parisiennes et régionales ont beaucoup fait parler cette semaine, au moment où les deux collectivités votaient leur budget 2027. Retrouvez chaque vendredi dans …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-9-1797527540000",
+      "title": "Stéphanie Soares : « Le budget vert doit devenir un véritable outil d’aide à la décision »",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/stephanie-soares-le-budget-vert-doit-devenir-un-veritable-outil-daide-a-la-decision/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Économie du bâtiment"
+      ],
+      "summary": "Adjointe (UDI) au maire de Courbevoie (Hauts-de-Seine), Stéphanie Soares a présenté mardi 15 décembre en conseil municipal le premier budget vert de la commune. Les dépenses d'investissement y sont évaluées selon trois axes, les émissions de gaz à effet de serre, la préservation …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -23280,6 +23530,30 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "apur-sitemap-2-1789469061000",
+      "title": "rapport activites 2012 2013",
+      "source": "APUR",
+      "sourceId": "apur",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Île-de-France",
+      "url": "https://www.apur.org/fr/rapport-activites-2012-2013",
+      "image": null,
+      "date": "2026-09-15",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Paris",
+        "Grand Paris",
+        "Urbanisme",
+        "Logement"
+      ],
+      "summary": "Publication détectée dans le sitemap de APUR. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "bruitparif-rss-2-1789430400000",
       "title": "Une consultation du public en cours pour évaluer le réglement relatif à l'approche équilibrée en matière de gestion des nuisances sonores aéroportuaires",
       "source": "Bruitparif",
@@ -24719,6 +24993,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "apur-sitemap-20-1785485817000",
+      "title": "etude reconquete autoroute a4 donnees",
+      "source": "APUR",
+      "sourceId": "apur",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Île-de-France",
+      "url": "https://www.apur.org/fr/mobilites-espace-public/boulevard-peripherique-autoroute/etude-reconquete-autoroute-a4-donnees",
+      "image": null,
+      "date": "2026-07-31",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Paris",
+        "Grand Paris",
+        "Urbanisme",
+        "Logement",
+        "Réglementation"
+      ],
+      "summary": "Publication détectée dans le sitemap de APUR. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "qualitel-cerqual-rss-8-1785398684000",
       "title": "La Cuisine de l’Arc : un tiers-lieu solidaire prend vie au cœur de Marseille grâce au soutien du Fonds de dotation QUALITEL",
       "source": "Qualitel / Cerqual",
@@ -24740,6 +25039,31 @@ window.BATIVEILLE_DATA = {
       "summary": "The post La Cuisine de l’Arc : un tiers-lieu solidaire prend vie au cœur de Marseille grâce au soutien du Fonds de dotation QUALITEL appeared first on Association Qualitel. The post La Cuisine de l&rsquo;Arc&#160;: un tiers-lieu solidaire prend vie au cœur de Marseille grâce au s…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "apur-sitemap-23-1785408404000",
+      "title": "etude devenir reseau eau non potable partie 1 analyse diagnostic",
+      "source": "APUR",
+      "sourceId": "apur",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Île-de-France",
+      "url": "https://www.apur.org/fr/climat-environnement/nature/etude-devenir-reseau-eau-non-potable-partie-1-analyse-diagnostic",
+      "image": null,
+      "date": "2026-07-30",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Paris",
+        "Grand Paris",
+        "Urbanisme",
+        "Logement",
+        "Eau"
+      ],
+      "summary": "Publication détectée dans le sitemap de APUR. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "bellastock-rss-1-1785339156000",
@@ -25024,6 +25348,30 @@ window.BATIVEILLE_DATA = {
       "summary": "Face aux incendies qui touchent notamment la Gironde, les Landes et le Var, de nombreuses entreprises artisanales du bâtiment voient leur activité fortement perturbée, voire interrompue. Afin d'accompagner les professionnels concernés, plusieurs dispositifs de soutien ont été act…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "apur-sitemap-16-1785245666000",
+      "title": "etude potentiel vegetalisation toitures terrasses paris",
+      "source": "APUR",
+      "sourceId": "apur",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Île-de-France",
+      "url": "https://www.apur.org/fr/climat-environnement/vegetalisation/etude-potentiel-vegetalisation-toitures-terrasses-paris",
+      "image": null,
+      "date": "2026-07-28",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Paris",
+        "Grand Paris",
+        "Urbanisme",
+        "Logement"
+      ],
+      "summary": "Publication détectée dans le sitemap de APUR. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "cerema-sitemap-792-1784897333000",
