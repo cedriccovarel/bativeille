@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:27:55.331Z",
+  "generatedAt": "2026-12-22T06:00:57.336Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,13 +2161,190 @@
   ],
   "articles": [
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-305-1797811200000",
+      "id": "novethic-rss-0-1797918300000",
+      "title": "2026 : 10 chiffres pour comprendre l'économie française au-delà du PIB",
+      "source": "Novethic",
+      "sourceId": "novethic",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/2026-10-chiffres-bilan-economique-france",
+      "image": null,
+      "date": "2026-12-22",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "ESG",
+        "Finance durable",
+        "Climat",
+        "Économie du bâtiment"
+      ],
+      "summary": "1 - 15,4% de pauvreté, un record depuis 1996 C'est l'un des phénomènes économiques les plus marquants de ces dernières années dans le pays : la pauvreté repart à la hausse. Selon les données publiées en 2026 par l'Insee, environ 9,8 millions de personnes vivent sous le seuil de p…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-0-1797916200000",
+      "title": "Un peu de manganèse fait une grande différence pour les batteries de nouvelle génération",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/un-peu-de-manganese-fait-une-grande-difference-pour-les-batteries-de-nouvelle-generation/202609-2026-12",
+      "image": null,
+      "date": "2026-12-22",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Économie du bâtiment"
+      ],
+      "summary": "À mesure que les véhicules électriques se généralisent, les chercheurs cherchent des moyens de permettre aux batteries rechargeables de stocker davantage d’énergie tout en réduisant leur coût et leur impact environnemental. L’aluminium est un candidat prometteur. Il peut stocker …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-1-1797912600000",
+      "title": "L’IA aide les chercheurs à suivre les bélugas à partir d’images aériennes prises par drone",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/lia-aide-les-chercheurs-a-suivre-les-belugas-a-partir-dimages-aeriennes-prises-par-drone/202612-2026-12",
+      "image": null,
+      "date": "2026-12-22",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Eau"
+      ],
+      "summary": "Pour les chercheurs de l’Arctique, compter les bélugas depuis les airs peut signifier examiner minutieusement des milliers d’images aériennes – à la recherche d’animaux parfois difficiles à apercevoir et encore plus difficiles à distinguer les uns des autres. Le défi est particul…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1797919234000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-22",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1797919234000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-22",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1797919234000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-22",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-279-1797811200000",
       "title": "accompagnement urssaf 1",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
       "sourceType": "Fédération professionnelle",
       "region": "National",
       "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/accompagnement-urssaf-1",
+      "image": null,
+      "date": "2026-12-21",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-398-1797811200000",
+      "title": "arret maladie absences injustifiees",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/arret-maladie-absences-injustifiees",
       "image": null,
       "date": "2026-12-21",
       "access": "open",
@@ -2563,7 +2740,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "novethic-rss-0-1797857100000",
+      "id": "novethic-rss-1-1797857100000",
       "title": "Aux Etats-Unis, les investisseurs responsables organisent la résistance au backlash",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -2589,7 +2766,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-1-1797832800000",
+      "id": "novethic-rss-2-1797832800000",
       "title": "2026 dans le rétro : L’Union européenne, à la recherche de la souveraineté perdue",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -2611,6 +2788,32 @@
         "Réglementation"
       ],
       "summary": "Le 28 février 2026, le monde s'est - une nouvelle fois - réveillé avec une terrible gueule de bois. Les Etats-Unis et Israël ont frappé l’Iran. En représailles, Téhéran a décidé de bloquer le détroit d’Ormuz, l’une des principales artères énergétiques du monde, transformée soudai…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-0-1797840000000",
+      "title": "Le Noël de l’ESS : des cadeaux plus solidaires, mais sans dépenser plus",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/le-noel-de-less-des-cadeaux-plus-solidaires-mais-sans-depenser-plus/",
+      "image": null,
+      "date": "2026-12-21",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Chaque année, les achats de Noël représentent plusieurs centaines d’euros par Français. Et si une partie de ce budget pouvait aussi soutenir des associations, encourager l’économie circulaire ou contribuer à des projets d’intérêt général ? Alors que les associations font face à l…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -2972,7 +3175,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1797868200000",
+      "id": "enerzine-rss-2-1797868200000",
       "title": "Les industries extractives et énergétiques, priorité du développement économique ivoirien",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2997,7 +3200,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1797849900000",
+      "id": "enerzine-rss-3-1797849900000",
       "title": "Piratage chez E.Leclerc : vos données de fidélité sont-elles déjà dans la nature ?",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3021,7 +3224,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1797834600000",
+      "id": "enerzine-rss-4-1797834600000",
       "title": "Anodes en silicium : une peau mince qui s’auto-répare pour dompter un gonflement de 400 %",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3046,7 +3249,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1797833400000",
+      "id": "enerzine-rss-5-1797833400000",
       "title": "L’industrie nordique des batteries ne peut pas compter sur la seule technologie. Le secteur public joue un rôle déterminant, mais limité",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3070,7 +3273,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1797829800000",
+      "id": "enerzine-rss-6-1797829800000",
       "title": "Une simulation de la Voie lactée repousse les limites techniques",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3095,7 +3298,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1797826200000",
+      "id": "enerzine-rss-7-1797826200000",
       "title": "La sécurité énergétique pourrait se construire à partir de sable, d’argile et de rouille",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3665,132 +3868,6 @@
         "Bâtiment"
       ],
       "summary": "Une baisse de la consommation de chauffage ne suffit pas à prouver qu’un logement est devenu plus économe. Avec les degrés-jours de chauffage, il est possible de comparer deux hivers à partir de ses relevés. L’article Chauffage : avez-vous vraiment économisé de l’énergie ou a-t-i…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1797892054000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1797892054000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1797892054000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-0-1797852579000",
-      "title": "À Argenteuil, Elior ouvre une cuisine centrale de 30 000 couverts par jour",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/a-argenteuil-elior-ouvre-une-cuisine-centrale-de-30-000-couverts-par-jour/",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier"
-      ],
-      "summary": "Le groupe de restauration collective a inauguré, mercredi 16 décembre, un site de 3 200 m² rue Jean-Pierre-Timbaud à Argenteuil (Val d'Oise). L'équipement doit employer 80 personnes à terme et compte parmi ses fournisseurs un fabricant de yaourts installé dans la commune. Le grou…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-1-1797850835000",
-      "title": "Budget 2027 : les Hauts-de-Seine dénoncent un manquement de l’État à sa parole",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/budget-2027-les-hauts-de-seine-denoncent-un-manquement-de-letat-a-sa-parole/",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier"
-      ],
-      "summary": "Les élus des Hauts-de-Seine ont adopté, vendredi 18 décembre, un vœu interpellant les candidats à la présidentielle sur l’avenir des départements. Les élus des Hauts-de-Seine ont adopté, vendredi 18 décembre, un vœu interpellant les candidats à la présidentielle sur l’avenir des …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4543,7 +4620,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1797756300000",
+      "id": "enerzine-rss-8-1797756300000",
       "title": "Rachat de SFR à 20,35 milliards : ce qui attend vraiment votre forfait",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4569,7 +4646,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1797747000000",
+      "id": "enerzine-rss-9-1797747000000",
       "title": "Des recherches au-delà des courants dominants : impression 3D par la lumière, stockage de données dans l’ADN",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4589,56 +4666,6 @@
         "ENR"
       ],
       "summary": "Avec son programme de financement « CZS Wildcard », la Fondation Carl Zeiss soutient des projets de recherche qui ouvrent de nouvelles voies et s’aventurent délibérément dans des territoires scientifiques inexplorés. En mars 2027, deux projets du KIT recevront au total environ 1,…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-8-1797743400000",
-      "title": "Les minuscules trous noirs primordiaux ont peut-être été les chauffages de l’Univers",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/les-minuscules-trous-noirs-primordiaux-ont-peut-etre-ete-les-chauffages-de-lunivers/202653-2026-12",
-      "image": null,
-      "date": "2026-12-20",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Confort d’été"
-      ],
-      "summary": "La question de ce qui s’est passé dans les toutes premières secondes de l’Univers est une question centrale de la recherche en cosmologie. Une théorie met en lumière les trous noirs primordiaux : puisque les trous noirs s’évaporent progressivement pour finir par « exploser », ils…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1797739800000",
-      "title": "Des chercheurs récoltent de l’électricité à partir de figuiers de Barbarie",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/des-chercheurs-recoltent-de-lelectricite-a-partir-de-figuiers-de-barbarie/202615-2026-12",
-      "image": null,
-      "date": "2026-12-20",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "Dans une serre de l’université de Californie à Santa Cruz, l’électricité crépite doucement, mais elle ne provient ni d’une ampoule ni d’une prise. Le voltage est en réalité produit par les tiges de figuiers de Barbarie, que les chercheurs ont transformées en panneaux solaires viv…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4691,56 +4718,6 @@
         "Confort d’été"
       ],
       "summary": "En 15 mois à peine, un terrain désertique s'est transformé en site nucléaire opérationnel. Ce réacteur fonctionne sans eau et alimente déjà une IA en toute autonomie. Comment ça marche concrètement ? L’article Une société alimente un ordinateur Nvidia avec un réacteur nucléaire p…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-2-1797783921000",
-      "title": "À Versailles, un écoquartier pensé comme une cité jardin du XXIe siècle",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/a-versailles-un-ecoquartier-pense-comme-une-cite-jardin-du-xxie-siecle/",
-      "image": null,
-      "date": "2026-12-20",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "RE2020",
-        "Eau"
-      ],
-      "summary": "Inauguré le 14 octobre, le quartier Gally, à Versailles, à quelques encablures du château, s’étend sur un site de 20 hectares qui abritait une ancienne caserne, préempté par la Ville en 2009 via un portage par l’Établissement public foncier d’Île-de-France. Aménagé par Icade, le …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-3-1797780934000",
-      "title": "A. Rugy et D. Belliard (Les Écologistes) : « La Métropole n’aura de sens que si elle devient un outil d’égalité territoriale »",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/a-rugy-et-d-belliard-les-ecologistes-la-metropole-naura-de-sens-que-si-elle-devient-un-outil-degalite-territoriale/",
-      "image": null,
-      "date": "2026-12-20",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier"
-      ],
-      "summary": "David Belliard, maire (Les Écologistes) du 11e arrondissement de Paris, et Anne de Rugy, conseillère municipale (Les Écologistes) de Bagnolet, coprésident le groupe écologiste de la métropole du Grand Paris. Ils plaident pour une métropole recentrée sur trois missions, régulation…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5180,6 +5157,31 @@
         "Eau"
       ],
       "summary": "Nous vous proposons d’écouter à nouveau nos points d’écoute initialement réalisés en Flash. Désormais, plus besoin de cette extension. Votre navigateur web moderne devrait suffire. Plus de détails, sur notre page « applications« , en bas de page. Nous vous proposons d&#8217;écout…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "novabuild-rss-0-1797578100000",
+      "title": "Le concours d'innovation Spécifik en Vendée dévoile ses lauréats !",
+      "source": "Novabuild",
+      "sourceId": "novabuild",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Pays de la Loire",
+      "url": "https://www.novabuild.fr/le-concours-dinnovation-specifik-en-vendee-devoile-ses-laureats/",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Bâtiment durable",
+        "Innovation",
+        "Régional",
+        "Confort d’été",
+        "Réemploi"
+      ],
+      "summary": "Novabuild a été partenaire de cette édition et félicite chaleureusement les deux candidats des catégories : \"Produire et construire durablement\" et \"Transition écologique et énergétique\". Depuis 2020, SPECIFIK dynamise l’innovation sur le territoire vendéen. Créé par le Centre de…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5790,7 +5792,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-2-1797598800000",
+      "id": "novethic-rss-3-1797598800000",
       "title": "\"Refonder la RSE\" : les propositions se multiplient après le backlash",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -5816,7 +5818,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-3-1797572700000",
+      "id": "novethic-rss-4-1797572700000",
       "title": "90% de recrutements en moins : les énergies renouvelables en chute libre",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -6195,132 +6197,6 @@
         "Confort d’été"
       ],
       "summary": "En 2025, le fret ferroviaire a atteint 34,4 milliards de tonnes.kilomètres en France1. Malgré cela, la part du rail dans le transport intérieur de marchandises reste faible (9,6 % contre 16,9 % pour la moyenne européenne2). Or, le fret par train présente de nombreux avantages par…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-4-1797628760000",
-      "title": "Budget 2027 : le Grand Paris conserve son architecture financière pour deux années supplémentaires",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/budget-2027-le-grand-paris-conserve-son-architecture-financiere-pour-deux-annees-supplementaires/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Réglementation",
-        "Confort d’été"
-      ],
-      "summary": "Le projet de loi de finances pour 2027, définitivement adopté vendredi 18 décembre, repousse une nouvelle fois, à 2029, le transfert de la cotisation foncière des entreprises (CFE) à la métropole du Grand Paris. Le texte réserve également plusieurs bonnes surprises aux collectivi…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-5-1797611149000",
-      "title": "La métropole du Grand Paris prolonge en 2027 la période pédagogique de sa ZFE",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/la-metropole-du-grand-paris-prolonge-en-2027-la-periode-pedagogique-de-sa-zfe/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Réglementation"
-      ],
-      "summary": "Patrick Ollier, président de la métropole du Grand Paris, a annoncé vendredi 18 décembre, avec son vice-président à la transition écologique Daniel Guiraud, la prolongation de l’arrêté ZFE pour 2027, en application de l’article 119 de la loi Climat et résilience. Patrick Ollier, …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-6-1797609651000",
-      "title": "G. de Lasteyrie : « Cette recapitalisation est une étape historique pour l’Epaps »",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/g-de-lasteyrie-cette-recapitalisation-est-une-etape-historique-pour-lepaps/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Économie du bâtiment"
-      ],
-      "summary": "L'État recapitalise l'Établissement public d'aménagement (EPA) Paris-Saclay à hauteur de 30 millions d'euros, somme que la Région s'engage à doubler en subventions d'investissement. Le président de la communauté d'agglomération Paris-Saclay salue une étape historique, mais insuff…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-7-1797598606000",
-      "title": "O. Grunberg (Unspic) : « Nous faisons le pari de la transparence entre régies et délégations de service public »",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/o-grunberg-unspic-nous-faisons-le-pari-de-la-transparence-entre-regies-et-delegations-de-service-public/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier"
-      ],
-      "summary": "Président de l’Union nationale des services publics industriels et commerciaux (Unspic), Olivier Grunberg défend la place des entreprises délégataires dans la gestion des services publics locaux. Sa proposition : faire en sorte que les régies publiques aient des rendez-vous de ge…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-8-1797594715000",
-      "title": "Exclusif : « Abstention bienveillante » des élus de Saclay sur un budget de l’Epaps recapitalisé par l’État",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/exclusif-les-elus-de-paris-saclay-jugent-insuffisants-les-30-millions-deuros-de-recapitalisation-de-lepaps/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Eau",
-        "Économie du bâtiment"
-      ],
-      "summary": "S’ils saluent la recapitalisation de l’Établissement public d’aménagement de Paris-Saclay (Epaps), à hauteur de 30 millions d’euros, auxquels doivent s'ajouter 30 millions d'euros d'investissement de la Région, les élus du plateau de Saclay ont choisi \"une abstention bienveillant…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6995,7 +6871,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-4-1797505906000",
+      "id": "novethic-rss-5-1797505906000",
       "title": "Dominique de Villepin : \"Le capitalisme européen doit être humaniste\"",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -7021,7 +6897,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-5-1797486300000",
+      "id": "novethic-rss-6-1797486300000",
       "title": "Industrie verte : le difficile chemin vers la décarbonation",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -7043,6 +6919,32 @@
         "Réglementation"
       ],
       "summary": "Bilan en demi-teinte. Le Réseau action climat et France nature environnement (FNE) ont passé en revue les émissions des 50 sites industriels français les plus émetteurs de gaz à effet de serre pour la quatrième année consécutive. Ils constatent bien une baisse des émissions cette…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-1-1797494400000",
+      "title": "Noël : l’ESS veut sa part du marché des cadeaux",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/noel-less-veut-sa-part-du-marche-des-cadeaux/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "À l'approche des fêtes, les acteurs de l'économie sociale et solidaire investissent le marché des cadeaux. Marchés de Noël engagés, communication sur les jouets de seconde main, créations artisanales locales : derrière les propositions alternatives à la consommation classique, un…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7171,31 +7073,6 @@
         "Eau"
       ],
       "summary": "En 2026, la consommation mondiale de charbon pourrait « légèrement dépasser » le niveau de 2025 et atteindre un nouveau sommet, selon un rapport publié ce 17 décembre par l’Agence internationale de l’énergie (AIE). Cette mauvaise nouvelle pour le climat est liée au conflit au Moy…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-9-1797539881000",
-      "title": "Les marchés du Grand Paris – À Drancy, le quartier Gaston Roulaud repart de zéro, ou presque",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/les-marches-du-grand-paris-a-drancy-le-quartier-gaston-roulaud-repart-de-zero-ou-presque/",
-      "image": null,
-      "date": "2026-12-17",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier",
-        "Économie du bâtiment"
-      ],
-      "summary": "Entre l'autoroute A86, la ligne de tramway T1 et la future gare du Grand Paris express, cet ensemble d'habitations sociales des années 1960 entre dans une phase opérationnelle de renouvellement urbain, qui vise à désenclaver le site et à diversifier l'offre résidentielle. Entre l…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7393,6 +7270,29 @@
       "summary": "La base INIES franchit de nouveaux seuils ! Avec plus de 6 000 FDES, plus […] L’article La base INIES franchit de nouveaux seuils ! est apparu en premier sur Inies. La base INIES franchit de nouveaux seuils ! Avec plus de 6 000 FDES, plus [&#8230;] L’article La base INIES franchi…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-391-1797379200000",
+      "title": "apprentis mise a jour des salaires au 1er decembre 2026",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/apprentis-mise-a-jour-des-salaires-au-1er-decembre-2026",
+      "image": null,
+      "date": "2026-12-16",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "capeb-rss-3-1797417779000",
@@ -7970,7 +7870,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "novethic-rss-6-1797425100000",
+      "id": "novethic-rss-7-1797425100000",
       "title": "Circular Economy Act : l'Europe veut faire de l'économie circulaire un levier de souveraineté",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -7996,7 +7896,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-7-1797399900000",
+      "id": "novethic-rss-8-1797399900000",
       "title": "La Poste, Schneider Electric, GRDF… : une coalition d’entreprises s'attaque à l'empreinte matière",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -8018,6 +7918,31 @@
         "Confort d’été"
       ],
       "summary": "C’est encore trop souvent l’angle mort des politiques environnementales des entreprises. Mais la multiplication des crises et la fragmentation du monde viennent les rappeler à l’ordre sur les risques liés aux ressources et aux matières premières. C’est dans ce contexte que la coa…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-2-1797408000000",
+      "title": "Appels à projets : le coût caché que personne n’a encore compté",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/appels-a-projets-le-cout-cache-que-personne-na-encore-compte/",
+      "image": null,
+      "date": "2026-12-16",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Économie du bâtiment"
+      ],
+      "summary": "Dossiers qui s'accumulent, équipes qui s'épuisent, jurys qui croulent : les appels à projets coûtent du temps à ceux qui les lancent comme à ceux qui y répondent. Une étude inédite veut enfin le chiffrer, en commençant par interpeler les fondations. L’article Appels à projets : l…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -8288,6 +8213,32 @@
       "summary": "Publication détectée dans le sitemap de ORCAE Auvergne-Rhône-Alpes. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "novabuild-rss-1-1797325200000",
+      "title": "La construction en terre crue reconnue au Patrimoine culturel immatériel de France !",
+      "source": "Novabuild",
+      "sourceId": "novabuild",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Pays de la Loire",
+      "url": "https://www.novabuild.fr/la-construction-en-terre-crue-reconnue-au-patrimoine-culturel-immateriel-de-france/",
+      "image": null,
+      "date": "2026-12-15",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Bâtiment durable",
+        "Innovation",
+        "Régional",
+        "Confort d’été",
+        "Biosourcé",
+        "Bâtiment"
+      ],
+      "summary": "Le 14 avril 2026, l'inscription des \"savoir-faire de la construction en terre crue en France\" a été validé par le Comité national du patrimoine culturel immatériel. Le 3 décembre, une délégation de la communauté de la construction en terre crue a reçu ce label au Ministère de la …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "auat-toulouse-rss-2-1797323088000",
@@ -8711,7 +8662,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-8-1797338700000",
+      "id": "novethic-rss-9-1797338700000",
       "title": "Bonnes pratiques CSRD : chez Carrefour, la rémunération dépend de la progression de la transition alimentaire (3/3)",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -8737,28 +8688,52 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-9-1797317100000",
-      "title": "[EXCLU] Métiers RSE : des salaires en berne et un marché de l'emploi en pleine recomposition",
-      "source": "Novethic",
-      "sourceId": "novethic",
+      "id": "mediatico-rss-3-1797354000000",
+      "title": "L’ESS, c’est aussi de l’industrie : la Demi-Lune investit 4 millions d’euros dans le tri de piles",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
       "sourceType": "Presse professionnelle",
       "region": "National",
-      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/metiers-rse-salaires-evolutions-2026-marche-emploi",
+      "url": "https://mediatico.fr/less-cest-aussi-de-lindustrie-la-demi-lune-investit-4-millions-deuros-dans-le-tri-de-piles/",
       "image": null,
       "date": "2026-12-15",
       "access": "Accès gratuit partiel",
       "official": false,
-      "highImpact": true,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale"
+      ],
+      "summary": "Un temps menacée de fermeture par la préfecture, l’association la Demi-Lune a choisi d'investir 4 millions d'euros dans un centre de tri de piles de 5 000 tonnes par an, le plus grand de l’Hexagone. Elle montre qu'une association peut porter un véritable projet industriel. À cond…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-4-1797321300000",
+      "title": "Et si l’on instaurait trois règles d’or : budgétaire, sociale et fiscale ?",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/budget-2027-et-si-lon-instaurait-trois-regles-dor-budgetaire-sociale-et-fiscale/",
+      "image": null,
+      "date": "2026-12-15",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
       "impactScore": 96,
       "tags": [
         "Presse professionnelle",
         "RSE",
-        "ESG",
-        "Finance durable",
-        "Climat",
-        "Réglementation"
+        "Transition écologique",
+        "Économie sociale",
+        "Eau",
+        "Économie du bâtiment"
       ],
-      "summary": "Le marché de l'emploi dans les métiers de la Responsabilité sociétale des entreprises (RSE) marque encore le pas. C'est ce que montre l'étude annuelle sur les métiers et salaires du secteur, publiée par le cabinet de recrutement spécialisé Birdeo et dévoilée en exclusivité par No…",
+      "summary": "Au moment où se décide l’avenir de l’Agence nationale du sport, celui de l’ADEME, de l’Agence BIO et des agences de l’eau, sommées de contribuer au redressement des comptes publics, je me pose une question : que cherche-t-on exactement à préserver lorsque l’on fait des économies …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -9189,6 +9164,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-5-1797235200000",
+      "title": "Face aux difficultés urgentes de l’ESS, les dispositifs d’accompagnement se coordonnent",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/face-aux-difficultes-urgentes-de-less-les-dispositifs-daccompagnement-se-coordonnent/",
+      "image": null,
+      "date": "2026-12-14",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Alors que les défaillances d’associations et d’entreprises de l’économie sociale et solidaire se multiplient, les réseaux représentatifs du secteur organisent une réponse collective pour colmater les brèches, accompagner les structures fragilisées et préserver les emplois. Dans l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "revolution-energetique-rss-7-1797260538000",
       "title": "Consommation d’une guirlande LED de Noël : ce que ça coûte vraiment",
       "source": "Révolution Énergétique",
@@ -9533,6 +9534,32 @@
         "Confort d’été"
       ],
       "summary": "Formation « Architecte gestionnaire » Maxence NORMANDIE ven 11/12/2026 - 14:14 Comprendre le rôle et les missions de l’architecte gestionnaire Cette formation a permis aux participants d'approfondir leurs connaissances sur les missions de l'architecte gestionnaire, notamment lors…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "novabuild-rss-2-1796987766000",
+      "title": "MAESTRO : Acte 2 de la massification de la rénovation avec 2000 logements sociaux",
+      "source": "Novabuild",
+      "sourceId": "novabuild",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Pays de la Loire",
+      "url": "https://www.novabuild.fr/maestro-acte-2-de-la-massification-de-la-renovation-avec-2000-logements-sociaux/",
+      "image": null,
+      "date": "2026-12-11",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Bâtiment durable",
+        "Innovation",
+        "Régional",
+        "Réglementation",
+        "Économie du bâtiment",
+        "Rénovation"
+      ],
+      "summary": "Porté par l’USH des Pays de la Loire et 11 bailleurs sociaux, MAESTRO ouvre un nouvel acte de la massification de la rénovation énergétique. Dans la continuité d’EnergieSprong, ce programme fédère les besoins autour de près de 2 000 logements et 100 millions d’euros d’investissem…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -9934,6 +9961,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-6-1796976000000",
+      "title": "Gazcoop, bientôt premier fournisseur de gaz coopératif en France",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/gazcoop-bientot-premier-fournisseur-de-gaz-cooperatif-en-france/",
+      "image": null,
+      "date": "2026-12-11",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Confort d’été"
+      ],
+      "summary": "Et si votre fournisseur de gaz appartenait à ses clients plutôt qu'à des multinationales ou à des milliardaires ? C'est le pari de Gazcoop, une société coopérative d'intérêt collectif (SCIC) en cours de lancement. Son ambition : développer un modèle énergétique citoyen, fondé sur…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "revolution-energetique-rss-11-1796970999000",
       "title": "Pompes à chaleur hybrides : pourquoi elles n’ont plus droit aux aides",
       "source": "Révolution Énergétique",
@@ -10183,52 +10235,6 @@
       "summary": "Le 6 novembre dernier, des membres de l’Association BBCA et des journalistes ont eu le plaisir de découvrir Seine Parisii, lauréat du Grand Prix BBCA 2026 dans la catégorie Quartier, à Cormeilles-en-Parisis (Val-d’Oise). Labellisé BBCA Standard sur 104 100 m², ce quartier a pris …",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-6-1796860800000",
-      "title": "lancement de la campagne de sensibilisation",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/en/actualites-batiment/actualite/lancement-de-la-campagne-de-sensibilisation",
-      "image": null,
-      "date": "2026-12-10",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-7-1796860800000",
-      "title": "lancement de la campagne de sensibilisation",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/lancement-de-la-campagne-de-sensibilisation",
-      "image": null,
-      "date": "2026-12-10",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "cequami-rss-1-1796920658000",
@@ -10585,6 +10591,31 @@
         "Habitat"
       ],
       "summary": "Révéler les chemins ruraux, réactiver le maillage oublié - le projet ARTPENTER Marion Vandaele jeu, 10 Déc 2026 - 16:00 Révéler les chemins ruraux, réactiver le maillage oublié - le projet ARTPENTER Marion Vandaele jeu, 10 Déc 2026 - 16:00 Révéler les chemins ruraux, réactiver le…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-7-1796889600000",
+      "title": "Présidentielle 2027 : comment les dirigeants de l’ESS peuvent anticiper l’incertitude",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/presidentielle-2027-comment-les-dirigeants-de-less-peuvent-anticiper-lincertitude/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Économie du bâtiment"
+      ],
+      "summary": "Trésoreries fragilisées, financements publics incertains, besoins sociaux croissants : les dirigeants de l’économie sociale et solidaire doivent apprendre à piloter leurs structures dans un environnement de plus en plus imprévisible. À HEC Paris, l’Accélérateur ESS les accompagne…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -11038,6 +11069,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-8-1796803200000",
+      "title": "En Pays de la Loire, la Région supprime les financements des réseaux de l’ESS : Les Ecossolies en première ligne",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/en-pays-de-la-loire-la-region-supprime-les-financements-des-reseaux-de-less-les-ecossolies-en-premiere-ligne/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Après la culture et le monde associatif, la Région Pays de la Loire s’attaque aux structures qui accompagnent et représentent l’économie sociale et solidaire. À Nantes, le réseau des Ecossolies dénonce la suppression de son financement régional à partir de 2027. La Chambre région…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "revolution-energetique-rss-13-1796801428000",
       "title": "Four à arc, sous-station : on a visité des chantiers d’hyper-électrification de l’industrie française",
       "source": "Révolution Énergétique",
@@ -11132,6 +11189,31 @@
         "Qualité"
       ],
       "summary": "The post QUALITEL Formation : découvrez le catalogue de formations 2027 appeared first on Qualitel | Professionnels. The post QUALITEL Formation&#160;: découvrez le catalogue de formations 2027 appeared first on Qualitel | Professionnels . QUALITEL Formation : découvrez le catalo…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "novabuild-rss-3-1796714100000",
+      "title": "Participez à la dynamique régionale pour la robustesse de nos territoires et la prise en compte des usagers",
+      "source": "Novabuild",
+      "sourceId": "novabuild",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Pays de la Loire",
+      "url": "https://www.novabuild.fr/pour-la-robustesse-de-nos-territoires-prenons-en-compte-ses-usagers/",
+      "image": null,
+      "date": "2026-12-08",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Bâtiment durable",
+        "Innovation",
+        "Régional",
+        "Rénovation",
+        "Bâtiment"
+      ],
+      "summary": "Urgence climatique, transition énergétique, raréfaction des ressources, vieillissement de la population, cohésion sociale, etc. L'adaptation de nos bâtiments et villes ne passera pas uniquement par des solutions techniques ou technologiques. La prise en compte des habitants et de…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -11504,6 +11586,30 @@
         "Énergie"
       ],
       "summary": "Les trois lauréats bénéficieront chacun d’un financement pouvant atteindre 35 000 dollars américains pour développer leur solution et explorer les possibilités d’un partenariat commercial à long terme avec Hitachi Energy. Hitachi Energy annonce le lancement d’un défi mondial de l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-9-1796729400000",
+      "title": "Özlem Kaya, Nexem : plus de 1 000 jeunes donnent leur avis sur l’impact de leur accompagnement en protection de l’enfance",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/protection-de-lenfance-1-009-jeunes-donnent-leur-avis-sur-limpact-de-leur-accompagnement/",
+      "image": null,
+      "date": "2026-12-08",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale"
+      ],
+      "summary": "Comment mesurer concrètement les effets de l’accompagnement en protection de l’enfance ? Nexem a conduit une expérimentation collective auprès de 23 structures, en donnant notamment la parole à 1 009 jeunes. Objectif : mieux comprendre ce que cet accompagnement change dans leur v…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -12059,6 +12165,29 @@
       "collectMethod": "rss"
     },
     {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-362-1796342400000",
+      "title": "alerte fraude sur le doeth attention aux faux courriers de lurssaf",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/alerte-fraude-sur-le-doeth-attention-aux-faux-courriers-de-lurssaf",
+      "image": null,
+      "date": "2026-12-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "capeb-rss-1-1796381435000",
       "title": "Échec de la CMP sur le projet de loi logement : des avancées à rapidement préserver mais une relance de la rénovation à réellement engager !",
       "source": "CAPEB",
@@ -12128,6 +12257,29 @@
         "Eau"
       ],
       "summary": "La FNCAUE a participé, le 27 novembre, à la Journée nationale Villes et Pays d’art et d’histoire, organisée par le ministère de la Culture à la Cité de l’architecture et du patrimoine. Cet évènement a mis en lumière le rôle du label comme levier de transformation durable des terr…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "novabuild-rss-4-1796393430000",
+      "title": "Appel à projets Mission Nature : financer la restauration des écosystèmes",
+      "source": "Novabuild",
+      "sourceId": "novabuild",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Pays de la Loire",
+      "url": "https://www.novabuild.fr/60012-2/",
+      "image": null,
+      "date": "2026-12-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Bâtiment durable",
+        "Innovation",
+        "Régional"
+      ],
+      "summary": "Ouvert jusqu'au 29 janvier 2027, l'Appel à projets Mission Nature vise à financer des projets concrets et ambitieux en matière de restauration des écosytèmes. Cette année marque la cinquième édition du dispositif. Fruit d’un partenariat entre l’Office français de la biodiversité …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -12856,6 +13008,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "novabuild-rss-5-1796210366000",
+      "title": "L’Ordre des architectes Pays de la Loire s’engage dans la promotion du Manifeste pour la réhabilitation",
+      "source": "Novabuild",
+      "sourceId": "novabuild",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Pays de la Loire",
+      "url": "https://www.novabuild.fr/lordre-des-architectes-pays-de-la-loire-sengage-dans-la-promotion-du-manifeste-pour-la-rehabilitation/",
+      "image": null,
+      "date": "2026-12-02",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Bâtiment durable",
+        "Innovation",
+        "Régional",
+        "Réglementation"
+      ],
+      "summary": "Face aux urgences écologiques, sociales et sociétales, la réhabilitation du patrimoine bâti et urbain ne peut plus être une option : c’est une nécessité impérieuse. Détruire pour reconstruire est un non- sens écologique et patrimonial. Il est temps de changer nos pratiques et d’a…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "adulm-lille-metropole-rss-2-1796209763000",
       "title": "Rencontre URBA8 – Région Hauts-de-France",
       "source": "ADULM Lille Métropole",
@@ -13100,6 +13276,30 @@
         "Bâtiment"
       ],
       "summary": "ARCHINORMAND #2 : l’itinérance débute au Pavillon de Caen Maxence NORMANDIE mar 01/12/2026 - 10:38 Après une première édition lancée en 2023, ARCHINORMAND revient avec un deuxième volet consacré à l’architecture contemporaine en Normandie. Cette nouvelle édition débute son parcou…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "novabuild-rss-6-1796104920000",
+      "title": "Soutenons BATIMUSIC en 2027 pour Bâtir en musique !",
+      "source": "Novabuild",
+      "sourceId": "novabuild",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Pays de la Loire",
+      "url": "https://www.novabuild.fr/soutenons-batimusic-en-2027-pour-batir-en-musique/",
+      "image": null,
+      "date": "2026-12-01",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Bâtiment durable",
+        "Innovation",
+        "Régional",
+        "RE2020"
+      ],
+      "summary": "Le 7 octobre 2026, plus de 200 ont participé au premier événement de BATIMUSIC au STEREOLUX de Nantes. BATIMUSIC, c'est un concept imaginé par l'association \"BATIR EN MUSIQUE\" qui a pour but le développement et la promotion de projets associatifs culturels, notamment par l'organi…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -13722,6 +13922,31 @@
         "Bâtiment"
       ],
       "summary": "Le 27 novembre 2026 s’est tenu le webinaire de présentation du projet « Un chantier pour demain », porté par l’Alliance HQE-GBC en partenariat avec la Mission Risques Naturels (MRN) et avec le soutien de l’ADEME. Ce webinaire, marquant le lancement officiel du projet, a permis d’…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "novabuild-rss-7-1795792206000",
+      "title": "Bénéfriches : Un outil pour calculer les impacts socio-économiques de votre projet d'aménagement",
+      "source": "Novabuild",
+      "sourceId": "novabuild",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Pays de la Loire",
+      "url": "https://www.novabuild.fr/benefriches-un-outil-pour-calculer-les-impacts-socio-economiques-de-votre-projet-damenagement/",
+      "image": null,
+      "date": "2026-11-27",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Bâtiment durable",
+        "Innovation",
+        "Régional",
+        "Eau",
+        "Confort d’été"
+      ],
+      "summary": "Un outil qui s'inscrit pleinement dans les visions portés par Novabuild et une réponse concrète aux enjeux A²BCS Ce service numérique mis à disposition gratuitement permet d'évaluer et de valoriser les bénéfices de la reconversion de friches. Sobriété foncière, revalorisation éco…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -14394,6 +14619,32 @@
       "summary": "Publication détectée dans le sitemap de Ekopolis. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "novabuild-rss-8-1795593600000",
+      "title": "La réhabilitation biosourcée de la Maison du Département à Angers",
+      "source": "Novabuild",
+      "sourceId": "novabuild",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Pays de la Loire",
+      "url": "https://www.novabuild.fr/la-rehabilitation-biosourcee-de-la-maison-du-departement-a-angers/",
+      "image": null,
+      "date": "2026-11-25",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Bâtiment durable",
+        "Innovation",
+        "Régional",
+        "Réglementation",
+        "Confort d’été",
+        "Biosourcé"
+      ],
+      "summary": "Ce projet a été présenté dans le cadre des Universités de rentrée du Collectif Biosourcé Pays de la Loire organisées par Novabuild le 2 octobre 2026. En savoir plus © Scheubel + Genty Architectes - Paul Hamelin La Maison du Département du Maine et Loire est située dans un quartie…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "auran-rss-4-1795601757000",
@@ -15411,6 +15662,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "novabuild-rss-9-1795072200000",
+      "title": "OSETEAM, un projet industriel résilient",
+      "source": "Novabuild",
+      "sourceId": "novabuild",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Pays de la Loire",
+      "url": "https://www.novabuild.fr/oseteam-un-projet-industriel-resilient/",
+      "image": null,
+      "date": "2026-11-19",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Bâtiment durable",
+        "Innovation",
+        "Régional",
+        "RE2020",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "Ce projet a fait l'objet d'une visite de chantier organisée le 4 juin 2026. En savoir plus et retrouver toutes les ressources de la visite. crédit photo USAJ Bâtiment L'entreprise OSETEAM, experte dans les domaines de la conception mécanique, de la réalisation en chaudronnerie, d…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "arb-nouvelle-aquitaine-rss-9-1795083549000",
       "title": "La synthèse des Rencontres de l’Observatoire Régional de la Biodiversité et de l’Eau est disponible !",
       "source": "ARB Nouvelle-Aquitaine",
@@ -16026,7 +16303,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-259-1794787200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-233-1794787200000",
       "title": "158 btpcom recteur btp77",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -16398,7 +16675,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-199-1794528000000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-173-1794528000000",
       "title": "parlement senat frederic carre appelle sursaut",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17199,99 +17476,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-13-1793750400000",
-      "title": "prevenir et guerir les difficultes des entreprises",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/en/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-14-1793750400000",
-      "title": "prevenir et guerir les difficultes des entreprises",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "ffb-federation-francaise-du-batiment-sitemap-22-1793750400000",
-      "title": "budget 2027",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/en/actualites-batiment/presse/budget-2027",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-23-1793750400000",
-      "title": "budget 2027",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/presse/budget-2027",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-43-1793750400000",
       "title": "avancees ffb 2026",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17314,7 +17499,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-91-1793750400000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-70-1793750400000",
       "title": "ffb 2026 2027 combats en cours",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18215,7 +18400,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-154-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-134-1792713600000",
       "title": "legislatives prios 1 2",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18238,7 +18423,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-155-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-135-1792713600000",
       "title": "legislatives prios 3 4",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18261,7 +18446,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-156-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-136-1792713600000",
       "title": "legislatives prios 5 6",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18284,7 +18469,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-157-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-137-1792713600000",
       "title": "legislatives prios 7 8",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18307,7 +18492,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-158-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-138-1792713600000",
       "title": "legislatives prios 9 10",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18330,7 +18515,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-159-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-139-1792713600000",
       "title": "legislatives prios 11 12",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18353,7 +18538,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-160-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-140-1792713600000",
       "title": "legislatives prios 13 14",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18376,7 +18561,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-161-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-141-1792713600000",
       "title": "legislatives prios 15 16",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -21182,7 +21367,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-99-1789603200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-79-1789603200000",
       "title": "gouvernement frederic carre rencontre vincent jeanbrun",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -21275,6 +21460,30 @@
         "Biosourcé"
       ],
       "summary": "Publication détectée dans le sitemap de Bois.com. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "apur-sitemap-2-1789469061000",
+      "title": "rapport activites 2012 2013",
+      "source": "APUR",
+      "sourceId": "apur",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Île-de-France",
+      "url": "https://www.apur.org/fr/rapport-activites-2012-2013",
+      "image": null,
+      "date": "2026-09-15",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Paris",
+        "Grand Paris",
+        "Urbanisme",
+        "Logement"
+      ],
+      "summary": "Publication détectée dans le sitemap de APUR. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -21832,7 +22041,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-349-1788220800000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-323-1788220800000",
       "title": "actu simple 31",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -22718,6 +22927,31 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "apur-sitemap-20-1785485817000",
+      "title": "etude reconquete autoroute a4 donnees",
+      "source": "APUR",
+      "sourceId": "apur",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Île-de-France",
+      "url": "https://www.apur.org/fr/mobilites-espace-public/boulevard-peripherique-autoroute/etude-reconquete-autoroute-a4-donnees",
+      "image": null,
+      "date": "2026-07-31",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Paris",
+        "Grand Paris",
+        "Urbanisme",
+        "Logement",
+        "Réglementation"
+      ],
+      "summary": "Publication détectée dans le sitemap de APUR. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "qualitel-cerqual-rss-8-1785398684000",
       "title": "La Cuisine de l’Arc : un tiers-lieu solidaire prend vie au cœur de Marseille grâce au soutien du Fonds de dotation QUALITEL",
       "source": "Qualitel / Cerqual",
@@ -22739,6 +22973,31 @@
       "summary": "The post La Cuisine de l’Arc : un tiers-lieu solidaire prend vie au cœur de Marseille grâce au soutien du Fonds de dotation QUALITEL appeared first on Association Qualitel. The post La Cuisine de l&rsquo;Arc&#160;: un tiers-lieu solidaire prend vie au cœur de Marseille grâce au s…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "apur-sitemap-23-1785408404000",
+      "title": "etude devenir reseau eau non potable partie 1 analyse diagnostic",
+      "source": "APUR",
+      "sourceId": "apur",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Île-de-France",
+      "url": "https://www.apur.org/fr/climat-environnement/nature/etude-devenir-reseau-eau-non-potable-partie-1-analyse-diagnostic",
+      "image": null,
+      "date": "2026-07-30",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Paris",
+        "Grand Paris",
+        "Urbanisme",
+        "Logement",
+        "Eau"
+      ],
+      "summary": "Publication détectée dans le sitemap de APUR. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "bellastock-rss-1-1785339156000",
@@ -23023,6 +23282,30 @@
       "summary": "Face aux incendies qui touchent notamment la Gironde, les Landes et le Var, de nombreuses entreprises artisanales du bâtiment voient leur activité fortement perturbée, voire interrompue. Afin d'accompagner les professionnels concernés, plusieurs dispositifs de soutien ont été act…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "apur-sitemap-16-1785245666000",
+      "title": "etude potentiel vegetalisation toitures terrasses paris",
+      "source": "APUR",
+      "sourceId": "apur",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Île-de-France",
+      "url": "https://www.apur.org/fr/climat-environnement/vegetalisation/etude-potentiel-vegetalisation-toitures-terrasses-paris",
+      "image": null,
+      "date": "2026-07-28",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Paris",
+        "Grand Paris",
+        "Urbanisme",
+        "Logement"
+      ],
+      "summary": "Publication détectée dans le sitemap de APUR. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "cerema-sitemap-792-1784897333000",
