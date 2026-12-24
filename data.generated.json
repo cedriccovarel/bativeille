@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:31:23.383Z",
+  "generatedAt": "2026-12-24T05:29:09.725Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,159 @@
   ],
   "articles": [
     {
+      "id": "enerzine-rss-0-1798089000000",
+      "title": "Une percée ouvre de nouvelles possibilités pour des batteries à base d’eau plus sûres",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/une-percee-ouvre-de-nouvelles-possibilites-pour-des-batteries-a-base-deau-plus-sures/202420-2026-12",
+      "image": null,
+      "date": "2026-12-24",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Eau"
+      ],
+      "summary": "Une nouvelle chimie développée par une équipe dirigée par l’UCL pourrait accroître la capacité énergétique des batteries aqueuses (à base d’eau) – un pas en avant vers une alternative plus sûre et plus durable aux batteries lithium-ion. Le stockage d’énergie à grande échelle, ou …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-1-1798085400000",
+      "title": "Le premier instrument d’imagerie à rayons X sur une autre planète dévoile sa première image depuis son lancement",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/le-premier-instrument-dimagerie-a-rayons-x-sur-une-autre-planete-devoile-sa-premiere-image-depuis-son-lancement/202635-2026-12",
+      "image": null,
+      "date": "2026-12-24",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Les premières données d’un instrument construit au Royaume-Uni en route vers Mercure ont permis d’observer l’une des sources de rayons X les plus brillantes du ciel, depuis le vaisseau spatial BepiColombo de l’ESA/JAXA dans le système solaire interne. Une équipe dirigée par l’Uni…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-0-1798076946000",
+      "title": "Hydrogène : Bruxelles propose de repousser les exigences sur l’électricité renouvelable",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/24/hydrogene-renouvelable-regles-europeennes-consultation-fevrier-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/7a81c49e-electrolyseur-hydrogene-prenzlau-1600x1066-1.jpg",
+      "date": "2026-12-24",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "La Commission européenne a soumis à consultation deux projets de règlements sur l’hydrogène le 22 décembre 2026. Certaines exigences seraient repoussées de deux à cinq ans et le nucléaire serait pris en compte sous conditions. L’article Hydrogène : Bruxelles propose de repousser …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1798090137000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-24",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1798090137000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-24",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1798090137000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-24",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "cycle-up-rss-0-1798023496000",
       "title": "Cycle Up élargit ses missions à toute l’économie circulaire du bâtiment",
       "source": "Cycle Up",
@@ -2307,6 +2460,52 @@
         "Eau"
       ],
       "summary": "Faux planchers, sanitaires et bâtis reconditionnés : retour d'expérience sur le réemploi dans la réhabilitation de l'immeuble Equilis. Faux planchers, sanitaires et bâtis reconditionnés : retour d'expérience sur le réemploi dans la réhabilitation de l'immeuble Equilis. Equilis à …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "actu-environnement-rss-0-1798044567000",
+      "title": "Les pistes du CGAAER pour améliorer les chartes de \"bon voisinage\"",
+      "source": "Actu-Environnement",
+      "sourceId": "actu-environnement",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.actu-environnement.com/ae/news/cgaaer-chartes-pesticides-bon-voisinage-48965.php4#xtor=RSS-6",
+      "image": "https://www.actu-environnement.com/images/illustrations/news/48965_large.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 72,
+      "tags": [
+        "Environnement",
+        "Réglementation",
+        "Énergie"
+      ],
+      "summary": "Les chartes départementales d'engagement doivent être révisées d'urgence pour mieux prévenir les riverains des épandages, estime le CGAAER. Les pistes proposées ne sont pas assez ambitieuses pour Générations futures, qui demande un encadrement par... Les chartes départementales d…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "actu-environnement-rss-1-1798033043000",
+      "title": "Entent convertit la chaleur fatale basse température en électricité grâce à un cycle breveté",
+      "source": "Actu-Environnement",
+      "sourceId": "actu-environnement",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.actu-environnement.com/ae/news/entent-valorise-la-chaleur-fatale-basse-temperature-en-electricite-48963.php4#xtor=RSS-6",
+      "image": "https://www.actu-environnement.com/images/illustrations/news/48963_large.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 72,
+      "tags": [
+        "Environnement",
+        "Réglementation",
+        "Énergie"
+      ],
+      "summary": "Avec son Pulse, la jeune pousse d'Aix-en-Provence (Bouches-du-Rhône) transforme en électricité la chaleur fatale industrielle entre 60 et 150 °C. Car il y a toujours des excédents à utiliser, une fois épuisées les voies habituelles de valorisation. Avec son Pulse, la jeune pousse…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -2616,7 +2815,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1798007400000",
+      "id": "enerzine-rss-2-1798007400000",
       "title": "Tokyo : les fuites de gaz naturel, première source cachée de méthane urbain",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2642,7 +2841,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1798006200000",
+      "id": "enerzine-rss-3-1798006200000",
       "title": "Déchets de biogaz : des scientifiques développent un acide humique artificiel enrichi en azote",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2668,7 +2867,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1798002600000",
+      "id": "enerzine-rss-4-1798002600000",
       "title": "Que se passe-t-il sous la glace fondante de l’Antarctique occidental ?",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2693,7 +2892,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1797999000000",
+      "id": "enerzine-rss-5-1797999000000",
       "title": "Des réseaux de lithium imprimés par sérigraphie ouvrent la voie à des batteries plus énergétiques et plus durables",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2719,7 +2918,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1798037424000",
+      "id": "lenergeek-rss-1-1798037424000",
       "title": "Électricité : les renouvelables dépassent les 50 % en Europe, le solaire en tête",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2743,7 +2942,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1798030255000",
+      "id": "lenergeek-rss-2-1798030255000",
       "title": "Électricité renouvelable : pourquoi EDF Obligation d’Achat va diversifier ses ventes à terme en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2769,7 +2968,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1798027200000",
+      "id": "lenergeek-rss-3-1798027200000",
       "title": "La planète pourrait battre son record de chaleur alors qu’El Niño sera en train de faiblir",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2794,7 +2993,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1798020000000",
+      "id": "lenergeek-rss-4-1798020000000",
       "title": "Gaz naturel : pourquoi le détroit d’Ormuz restera incontournable malgré les nouveaux oléoducs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2819,7 +3018,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1798019390000",
+      "id": "lenergeek-rss-5-1798019390000",
       "title": "Biométhane : quels projets restent éligibles à l’appel d’offres du 28 décembre ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2843,7 +3042,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1798017000000",
+      "id": "lenergeek-rss-6-1798017000000",
       "title": "Pourquoi la NASA doit éteindre des appareils à bord de l’ISS pour éviter qu’elle ne surchauffe",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2869,7 +3068,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1798015532000",
+      "id": "lenergeek-rss-7-1798015532000",
       "title": "Quand un choc énergétique se propage à toute l’économie : Le Grand Effondrement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2894,7 +3093,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1798012445000",
+      "id": "lenergeek-rss-8-1798012445000",
       "title": "LGV Bordeaux-Toulouse : pourquoi la CRE encadre le budget des travaux de Teréga",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2920,7 +3119,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1798010400000",
+      "id": "lenergeek-rss-9-1798010400000",
       "title": "À chaque fois que vous refusez un appel, vous confirmez que votre numéro est bien actif, et voici ce qui se passe",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2944,7 +3143,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1798009357000",
+      "id": "lenergeek-rss-10-1798009357000",
       "title": "Chaudière au gaz ou au fioul : quelle prime pour raccorder sa maison au réseau de chaleur ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2969,7 +3168,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1798008639000",
+      "id": "lenergeek-rss-11-1798008639000",
       "title": "On ne souhaite pas subir ce que font les Américains ou les Chinois, à 19 ans deux étudiants de Nice développent un robot humanoïde",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2994,7 +3193,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1798006810000",
+      "id": "lenergeek-rss-12-1798006810000",
       "title": "EDF promet une production nucléaire stable jusqu’en 2028 alors que ses réacteurs vieillissants tombent en panne à chaque canicule : les ingénieurs sont divisés",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3019,7 +3218,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1798005373000",
+      "id": "lenergeek-rss-13-1798005373000",
       "title": "Fonds chaleur : le guichet rouvrira en janvier, mais les projets ne seront plus tous instruits de la même façon",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3044,7 +3243,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1798004700000",
+      "id": "lenergeek-rss-14-1798004700000",
       "title": "Shell quitte le capital de Silicon Ranch alors que le producteur solaire pourrait presque doubler ses capacités",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3070,7 +3269,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1798003800000",
+      "id": "lenergeek-rss-15-1798003800000",
       "title": "Électricité : la Grande-Bretagne dépense 4,2 milliards de livres pour équilibrer son réseau",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3096,7 +3295,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1797994536000",
+      "id": "lenergeek-rss-16-1797994536000",
       "title": "Biométhane à Colmar : pourquoi la CRE pourrait laisser 120 000 euros à la charge de GRDF",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3144,84 +3343,6 @@
         "Biosourcé"
       ],
       "summary": "Publication détectée dans le sitemap de Bois.com. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1798057870000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-23",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1798057870000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-23",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1798057870000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-23",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -3465,6 +3586,271 @@
         "Bâtiment"
       ],
       "summary": "La CAPEB salue l’adoption définitive du budget 2027. Dans un contexte économique et politique incertain, l’adoption d’un budget est une étape importante : elle permet au pays de disposer d’un cadre budgétaire et donne aux entreprises une visibilité indispensable pour poursuivre l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-0-1797980400000",
+      "title": "Prime naissance PRO BTP : montant et calcul en 2027",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/legislation/prime-naissance-pro-btp-comment-faire-le-calcul-40645",
+      "image": "https://img.batiweb.com/repo-images/article/40645/naissance.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché"
+      ],
+      "summary": "Les salariés du BTP qui deviennent parents peuvent toucher une prime de naissance versée par PRO BTP, sans condition de ressources. Elle s’ajoute à la prime de naissance de la CAF. Montants 2026 et 2027, mode de calcul, conditions et démarche : le point complet. Les salariés du B…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-1-1797980400000",
+      "title": "Fenêtre sur ancien dormant PVC : pourquoi la dépose totale s’impose",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/renovation-de-fenetres-sur-un-chassis-pvc-existant-une-solution-a-proscrire-33285",
+      "image": "https://img.batiweb.com/repo-images/article/33285/fenetrePVC.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Bâtiment"
+      ],
+      "summary": "Poser une fenêtre neuve sur un ancien dormant en PVC fait gagner du temps sur le chantier, mais aucune règle de l’art ne l’encadre. L’Union des fabricants de menuiseries (UFME) demande aux poseurs de proscrire cette technique et de privilégier la dépose totale. Les aides de 2027 …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-2-1797980400000",
+      "title": "Carport solaire : fonctionnement, autorisations et règles en 2027",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/developpement-durable/panneaux-photovoltaiques-qu-est-ce-qu-un-carport-solaire-42231",
+      "image": "https://img.batiweb.com/repo-images/article/42231/carport_solaire_panneau_photovoilta%C3%AFque.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Énergie"
+      ],
+      "summary": "Abri pour la voiture et petite centrale électrique à la fois, le carport solaire séduit les particuliers comme les entreprises. Mais les règles ont changé : tarif de rachat du surplus, TVA, obligation de solariser les grands parkings. Le point sur ce qu’il faut savoir avant de se…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-3-1797980400000",
+      "title": "Chauffage d’appoint dans une salle de bain : comment choisir le bon équipement en 2027",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/chauffage-d-appoint-dans-une-salle-de-bain-comment-choisir-le-meilleur-equipement-41712",
+      "image": "https://img.batiweb.com/repo-images/article/41712/chauffage_salle_de_bains_economique.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation",
+        "Énergie"
+      ],
+      "summary": "Dans une salle de bain, le chauffage d’appoint doit monter vite en température sans faire exploser la facture, et surtout respecter les règles de sécurité électrique d’une pièce humide. Sèche-serviettes, soufflant, radiateur mobile : ce qu’il faut savoir avant de choisir. Dans un…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-4-1797980400000",
+      "title": "Épargne logement : le taux des PEL ouverts en 2027 attendu à 2,5 %, contre 2 % en 2026",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/immobilier/epargne-logement-le-taux-des-pel-ouverts-en-2026-passe-a-2-47980",
+      "image": "https://img.batiweb.com/repo-images/article/47980/pel.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Selon la formule réglementaire, le taux des plans d’épargne logement (PEL) ouverts à partir du 1er janvier 2027 devrait passer de 2 % à 2,5 % brut. Au 22 décembre 2026, l’avis officiel n’était pas encore paru au Journal officiel. Un PEL ouvert d’ici le 31 décembre 2026 conserve 2…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-5-1797980400000",
+      "title": "Isolation intérieure de la salle de bain : règles, isolants et aides 2027",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/isolation-interieure-de-la-salle-de-bain-tout-ce-qu-il-faut-savoir-40775",
+      "image": "https://img.batiweb.com/repo-images/article/40775/bain.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Bâtiment"
+      ],
+      "summary": "Pièce la plus humide du logement, la salle de bain supporte mal une isolation approximative. Plaques hydrofuges, pare-vapeur, épaisseur d’isolant et ventilation : voici les règles à respecter pour isoler par l’intérieur sans créer de condensation, et les aides encore ouvertes en …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-6-1797980400000",
+      "title": "Les 10 nouveaux matériaux qui transforment la construction en 2027",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/nouveaux-produits-du-btp/les-10-nouveaux-materiaux-qui-transforment-la-construction-44971",
+      "image": "https://img.batiweb.com/repo-images/article/44971/materiauxinnovants-une.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation",
+        "RE2020",
+        "Carbone"
+      ],
+      "summary": "Sous la pression de la RE2020 et des objectifs bas carbone, les chantiers adoptent des matériaux qui restaient marginaux il y a dix ans. Certains sont déjà encadrés par des normes ou des règles professionnelles, d’autres sortent à peine des laboratoires. Voici dix matériaux à con…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "actu-environnement-rss-2-1797950693000",
+      "title": "Le guichet du Fonds chaleur rouvrira d'ici fin janvier 2027",
+      "source": "Actu-Environnement",
+      "sourceId": "actu-environnement",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.actu-environnement.com/ae/news/fonds-chaleur-reouverture-guichet-2027-ministere-transition-ecologique-ademe-48962.php4#xtor=RSS-6",
+      "image": "https://www.actu-environnement.com/images/illustrations/breve/48962_large.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 72,
+      "tags": [
+        "Environnement",
+        "Réglementation",
+        "Énergie"
+      ],
+      "summary": "Ce 22 décembre, le ministère de la Transition écologique annonce, dans un communiqué, la réouverture du dépôt et de l'instruction des dossiers du Fonds chaleur d'ici fin janvier, avec deux relèves de dossiers prévues sur l'année 2027. Pour rappel,... Ce 22 décembre, le ministère …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "actu-environnement-rss-3-1797948756000",
+      "title": "L'été 2026 appelle à construire une véritable politique de sobriété",
+      "source": "Actu-Environnement",
+      "sourceId": "actu-environnement",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.actu-environnement.com/ae/news/stress-hydrique-secheresse-etiage-rupture-eau-potable-48953.php4#xtor=RSS-6",
+      "image": "https://www.actu-environnement.com/images/illustrations/decryptage/48953_large.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Environnement",
+        "Réglementation",
+        "Énergie",
+        "Confort d’été"
+      ],
+      "summary": "L'été 2026, comme 2022 avant lui, a marqué les esprits. Des travaux sont lancés pour analyser la gestion de la crise. Dans le même temps, une nouvelle priorisation des actions à mettre en oeuvre pour anticiper vient d'être réalisée. Détails des me... L'été 2026, comme 2022 avant …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "actu-environnement-rss-4-1797939951000",
+      "title": "Incendies de forêts de l'été : la France va recevoir près de 70 millions d'euros d'aide européenne",
+      "source": "Actu-Environnement",
+      "sourceId": "actu-environnement",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.actu-environnement.com/ae/news/incendies-forets-aide-europeenne-fsue-ministere-francoise-gatel-48960.php4#xtor=RSS-6",
+      "image": "https://www.actu-environnement.com/images/illustrations/breve/48960_large.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Environnement",
+        "Réglementation",
+        "Énergie",
+        "Confort d’été"
+      ],
+      "summary": "La Commission européenne a décidé d'accorder à la France une avance de 69,4 millions d'euros au titre du Fonds de solidarité de l'Union européenne (FSUE), à la suite des vagues de chaleur et des incendies de forêts dévastateurs de l'été 2026. Dans... La Commission européenne a dé…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "actu-environnement-rss-5-1797939000000",
+      "title": "Autorités environnementales : lancement de la première phase de la réforme",
+      "source": "Actu-Environnement",
+      "sourceId": "actu-environnement",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.actu-environnement.com/ae/news/reforme-autorites-environnementales-ae-mrae-decret-48958.php4#xtor=RSS-6",
+      "image": "https://www.actu-environnement.com/images/interface/common/logo_standard_carre.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 72,
+      "tags": [
+        "Environnement",
+        "Réglementation",
+        "Énergie"
+      ],
+      "summary": "Ce n'est pas un texte, mais deux, qui concrétisent la première étape de la réforme des autorités environnementales. Publiés au Journal officiel du 13 décembre, un décret et un arrêté entament la réforme portée par Mathieu Lefèvre, ministre délégué... Ce n'est pas un texte, mais d…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4005,7 +4391,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1797938100000",
+      "id": "enerzine-rss-6-1797938100000",
       "title": "Immobilier : comparer les fournisseurs d’énergie avant de s’installer",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4031,7 +4417,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1797923400000",
+      "id": "enerzine-rss-7-1797923400000",
       "title": "Barres creuses inox et tubes inox réfractaires dans l’énergie industrielle",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4056,7 +4442,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1797921000000",
+      "id": "enerzine-rss-8-1797921000000",
       "title": "Le European XFEL bat son propre record mondial de longueur d’onde pour rayons X laser",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4080,7 +4466,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1797919800000",
+      "id": "enerzine-rss-9-1797919800000",
       "title": "Des ingénieurs développent une bague intelligente propulsée par l’IA qui détecte le stress grâce à la lumière",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4101,56 +4487,6 @@
         "Confort d’été"
       ],
       "summary": "De la dépression et de l’anxiété aux maladies cardiovasculaires, le stress touche des millions de personnes à travers le monde. Pourtant, les scientifiques peinent encore à le mesurer de manière fiable et continue. Les moniteurs de stress portables actuels, tels que la Fitbit Sen…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-8-1797916200000",
-      "title": "Un peu de manganèse fait une grande différence pour les batteries de nouvelle génération",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/un-peu-de-manganese-fait-une-grande-difference-pour-les-batteries-de-nouvelle-generation/202609-2026-12",
-      "image": null,
-      "date": "2026-12-22",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Économie du bâtiment"
-      ],
-      "summary": "À mesure que les véhicules électriques se généralisent, les chercheurs cherchent des moyens de permettre aux batteries rechargeables de stocker davantage d’énergie tout en réduisant leur coût et leur impact environnemental. L’aluminium est un candidat prometteur. Il peut stocker …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1797912600000",
-      "title": "L’IA aide les chercheurs à suivre les bélugas à partir d’images aériennes prises par drone",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/lia-aide-les-chercheurs-a-suivre-les-belugas-a-partir-dimages-aeriennes-prises-par-drone/202612-2026-12",
-      "image": null,
-      "date": "2026-12-22",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "Pour les chercheurs de l’Arctique, compter les bélugas depuis les airs peut signifier examiner minutieusement des milliers d’images aériennes – à la recherche d’animaux parfois difficiles à apercevoir et encore plus difficiles à distinguer les uns des autres. Le défi est particul…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4181,7 +4517,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1797973161000",
+      "id": "lenergeek-rss-17-1797973161000",
       "title": "Électricité : ce qui va changer dans les échanges entre la France et l’Italie en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4205,7 +4541,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1797965634000",
+      "id": "lenergeek-rss-18-1797965634000",
       "title": "RTE : neuf accords pour stabiliser la tension même sans produire d’électricité",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4229,7 +4565,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1797961923000",
+      "id": "lenergeek-rss-19-1797961923000",
       "title": "Biométhane ukrainien : ce qui manque encore pour livrer davantage de gaz à l’Europe",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4255,7 +4591,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1797952500000",
+      "id": "lenergeek-rss-20-1797952500000",
       "title": "L’Italie produit davantage d’électricité solaire et éolienne… et brûle davantage de gaz",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4280,7 +4616,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1797951904000",
+      "id": "lenergeek-rss-21-1797951904000",
       "title": "Réseaux de chaleur : sous la chaussée, les tuyaux doivent pouvoir bouger",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4306,7 +4642,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1797948900000",
+      "id": "lenergeek-rss-22-1797948900000",
       "title": "Énergies renouvelables : l’Europe doit plus que doubler le rythme d’ici à 2030",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4330,7 +4666,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1797947340000",
+      "id": "lenergeek-rss-23-1797947340000",
       "title": "Stocks stratégiques de gazole : pourquoi la baisse des prix peut survivre au déstockage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4351,30 +4687,6 @@
         "Réglementation"
       ],
       "summary": "Le gouvernement souhaite prolonger jusqu'à fin février 2027 les effets de la mobilisation des stocks stratégiques de gazole, alors même que la vente de ce carburant aux distributeurs doit s'achever fin janvier. Le mécanisme prévu par le décret du 23 octobre permet justement de di…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1797946200000",
-      "title": "Nucléaire : EDF prévoit de produire jusqu’à 375 TWh en 2029 malgré un lourd programme de maintenance",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/22/edf-production-nucleaire-2029-maintenance/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/11/8f65d241-centrale-nucleaire-flamanville-epr-1600x1066-1.jpg",
-      "date": "2026-12-22",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "EDF a dévoilé le 21 décembre 2026 ses premières prévisions de production nucléaire pour 2029. L'électricien devra notamment engager les premières visites décennales des réacteurs qui approchent de leurs cinquante ans de fonctionnement. L’article Nucléaire : EDF prévoit de produir…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4597,36 +4909,13 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-279-1797811200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-305-1797811200000",
       "title": "accompagnement urssaf 1",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
       "sourceType": "Fédération professionnelle",
       "region": "National",
       "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/accompagnement-urssaf-1",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-398-1797811200000",
-      "title": "arret maladie absences injustifiees",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/arret-maladie-absences-injustifiees",
       "image": null,
       "date": "2026-12-21",
       "access": "open",
@@ -4948,6 +5237,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-0-1797840000000",
+      "title": "Le Noël de l’ESS : des cadeaux plus solidaires, mais sans dépenser plus",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/le-noel-de-less-des-cadeaux-plus-solidaires-mais-sans-depenser-plus/",
+      "image": null,
+      "date": "2026-12-21",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Chaque année, les achats de Noël représentent plusieurs centaines d’euros par Français. Et si une partie de ce budget pouvait aussi soutenir des associations, encourager l’économie circulaire ou contribuer à des projets d’intérêt général ? Alors que les associations font face à l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "vert-rss-2-1797832800000",
       "title": "«Ils seront vraiment dehors tout l’hiver ?» : à Lyon, la première crèche municipale en plein air intégral",
       "source": "Vert",
@@ -5167,178 +5482,31 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "batiweb-rss-0-1797807600000",
-      "title": "Isoler une porte de garage : quand ça vaut le coup, quelles solutions selon la porte",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/isoler-une-porte-de-garage-quand-ca-vaut-le-coup-quelles-solutions-selon-la-porte-42242",
-      "image": "https://img.batiweb.com/repo-images/article/42242/isolation_thermique_porte_garage.jpg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Bâtiment"
-      ],
-      "summary": "Tôle fine, grande surface, joints fatigués : une porte de garage laisse filer la chaleur et l’air froid. Avant de la doubler d’isolant, encore faut-il savoir si le garage est chauffé ou non. Dans bien des maisons, c’est la paroi entre le garage et le logement qui compte le plus. …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-1-1797807600000",
-      "title": "Chauffage d’appoint économique 2027 : le comparatif des coûts au kWh",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/quel-chauffage-d-appoint-economique-41558",
-      "image": "https://img.batiweb.com/repo-images/article/41558/chauffage_appoint_economique.jpg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation",
-        "Économie du bâtiment",
-        "Biosourcé"
-      ],
-      "summary": "Bois, granulés, électricité, gaz ou pétrole : quel chauffage d’appoint coûte le moins cher en 2027 ? Prix au kWh sourcés et règles de sécurité. Bois, granulés, électricité, gaz ou pétrole : quel chauffage d’appoint coûte le moins cher en 2027 ? Prix au kWh sourcés et règles de sé…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-2-1797807600000",
-      "title": "Polystyrène expansé (PSE) ou extrudé (XPS) : quelles différences et lequel choisir pour isoler",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/polystyrene-expanse-pse-ou-extrude-xps-quelles-differences-et-lequel-choisir-pour-isoler-42796",
-      "image": "https://img.batiweb.com/repo-images/article/42796/Polystyr%C3%A8ne_expans%C3%A9_extrud%C3%A9.jpg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Eau",
-        "Bâtiment"
-      ],
-      "summary": "Même matière première, même famille d’isolants, mais pas le même produit. Le polystyrène expansé (PSE) et le polystyrène extrudé (XPS) se distinguent par leur fabrication, leur densité et surtout leur comportement face à l’eau. De là découlent des usages bien différents sur un ch…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-3-1797807600000",
-      "title": "Indemnité de départ à la retraite dans le BTP : combien pour les ouvriers, ETAM et cadres",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/indemnite-de-depart-a-la-retraite-dans-le-btp-combien-pour-les-ouvriers-etam-et-cadres-40590",
-      "image": "https://img.batiweb.com/repo-images/article/40590/d%C3%A9part.jpg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Économie du bâtiment",
-        "Bâtiment"
-      ],
-      "summary": "Dans le bâtiment, l'indemnité de fin de carrière obéit à des règles propres. Pour les ouvriers, elle est versée par PRO BTP et tient compte de toute la carrière dans la branche. Pour les ETAM et les cadres, elle est payée par l'employeur selon un barème conventionnel. Voici comme…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-4-1797807600000",
-      "title": "Salaire de carreleur 2027 : grille BTP, formation et évolution",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/salaire-carreleur-missions-formation-remuneration-46311",
-      "image": "https://img.batiweb.com/repo-images/article/46311/salairebtp-carreleur-une.jpg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Bâtiment"
-      ],
-      "summary": "Carreleur-mosaïste : salaire minimum 2027 selon la grille du bâtiment, CAP et BP carreleur mosaïste, perspectives d’évolution. Carreleur-mosaïste : salaire minimum 2027 selon la grille du bâtiment, CAP et BP carreleur mosaïste, perspectives d’évolution. Salaire de carreleur 2027 …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-5-1797807600000",
-      "title": "Maison connectée : les équipements vraiment utiles, et le thermostat qui devient obligatoire",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/smart-home/maison-connectee-les-equipements-domotiques-incontournables-46073",
-      "image": "https://img.batiweb.com/repo-images/article/46073/maisonconnectee-equipementsdomotiques-une.jpg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché"
-      ],
-      "summary": "Thermostat, volets motorisés, caméras, prises pilotables : la maison connectée a quitté le registre du gadget. Mais tous les équipements ne se valent pas, certains obéissent à des règles précises, et l’un d’eux devient obligatoire. Le point sur ce qui sert vraiment. Thermostat, v…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-6-1797807600000",
-      "title": "Quelle épaisseur d’isolant pour un mur intérieur ? Le calcul selon le matériau et la résistance visée",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/quelle-epaisseur-d-isolant-pour-un-mur-interieur-le-calcul-selon-le-materiau-et-la-resistance-visee-40742",
-      "image": "https://img.batiweb.com/repo-images/article/40742/%C3%A9paisseur.jpg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation"
-      ],
-      "summary": "Une épaisseur d’isolant ne se choisit pas au jugé. Elle découle de deux chiffres : la résistance thermique à atteindre, fixée par la réglementation ou par les aides, et la conductivité du matériau. Le calcul tient en une ligne, et il explique pourquoi deux isolants n’occupent pas…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "batiweb-rss-7-1797807600000",
+      "title": "Logiciel de menuiserie : conception 3D, devis, factures, comment choisir",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/numerique-bim/logiciel-de-menuiserie-conception-3d-devis-factures-comment-choisir-40594",
+      "image": "https://img.batiweb.com/repo-images/article/40594/menuiserie.jpg",
+      "date": "2026-12-20",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "RE2020"
+      ],
+      "summary": "Plans en 3D, calcul de débit, devis, factures : le logiciel est devenu un outil d'atelier comme un autre. Pour une entreprise de menuiserie, le choix dépend de son métier et de sa taille. Et depuis septembre 2026, la réforme de la facturation électronique ajoute un critère à ne p…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-8-1797807600000",
       "title": "Isoler un mur par l’intérieur avec du polystyrène : épaisseur, pose, précautions et aides",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5363,125 +5531,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-8-1797807600000",
-      "title": "Peinture résine pour salle de bain : époxy ou polyuréthane, sur quels supports et comment l’appliquer",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/peinture-resine-pour-salle-de-bain-epoxy-ou-polyurethane-sur-quels-supports-et-comment-l-appliquer-40675",
-      "image": "https://img.batiweb.com/repo-images/article/40675/r%C3%A9sine.jpg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Rénovation"
-      ],
-      "summary": "Carrelage, faïence, baignoire, murs : la peinture résine permet de rénover une salle de bain sans tout casser. Époxy ou polyuréthane, préparation du support, étiquette A+, précautions : ce qu’il faut savoir avant de se lancer. Carrelage, faïence, baignoire, murs : la peinture rés…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "batiweb-rss-9-1797807600000",
-      "title": "Ardoise naturelle ou en fibres-ciment : caractéristiques, pose, usages et précautions",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/nouveaux-produits-du-btp/ardoise-naturelle-ou-en-fibres-ciment-caracteristiques-pose-usages-et-precautions-40720",
-      "image": "https://img.batiweb.com/repo-images/article/40720/toiture.jpg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché"
-      ],
-      "summary": "Matériau de couverture emblématique de l’Anjou, de la Bretagne ou des Ardennes, l’ardoise se pose aussi en bardage, en sol ou en plan de travail. Naturelle ou en fibres-ciment, elle obéit à des règles de pose précises. Et une idée reçue tenace mérite d’être corrigée : l’ardoise n…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-10-1797807600000",
-      "title": "Toit en fibrociment et amiante : diagnostic, travaux, déchets, ce que dit la réglementation",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/toit-en-fibrociment-et-amiante-diagnostic-travaux-dechets-ce-que-dit-la-reglementation-40483",
-      "image": "https://img.batiweb.com/repo-images/article/40483/amiante.jpg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation"
-      ],
-      "summary": "Interdit depuis le 1er janvier 1997, l’amiante coiffe encore de nombreux garages, hangars et maisons. Tant que la couverture en fibrociment est en bon état, rien n’oblige à la déposer. Tout se joue au moment des travaux : repérage, choix de l’entreprise, déchets. Interdit depuis …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-11-1797807600000",
-      "title": "ERP : définition, catégories, types et obligations de l’exploitant",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/erp-definition-categories-obligations-37608",
-      "image": "https://img.batiweb.com/repo-images/article/37608/Image%20Accessibilite%20ERP.jpeg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation"
-      ],
-      "summary": "Commerce, restaurant, cabinet médical, hôtel, salle des fêtes : un local qui accueille du public relève du régime des établissements recevant du public. Ce classement entraîne des obligations précises en sécurité incendie, en accessibilité, pour les travaux et pour l’ouverture. V…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-12-1797807600000",
-      "title": "Mousse polyuréthane projetée : comment ça marche et quelles règles en 2027",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-des-societes/mousse-polyurethane-projetee-comment-ca-marche-34972",
-      "image": "https://img.batiweb.com/repo-images/article/34972/MousseIcynene.jpg",
-      "date": "2026-12-20",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché"
-      ],
-      "summary": "Projetée sur place, la mousse polyuréthane isole sols et murs sans joints. Avis technique, formation, désordres connus et aides : le point en 2027. Projetée sur place, la mousse polyuréthane isole sols et murs sans joints. Avis technique, formation, désordres connus et aides : le…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-13-1797807600000",
       "title": "Comment isoler un mur intérieur sans perdre trop de place ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5505,62 +5555,83 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-14-1797807600000",
-      "title": "Grille des salaires BTP 2027 : les minima officiels par région et par catégorie",
+      "id": "batiweb-rss-10-1797807600000",
+      "title": "Ardoise naturelle ou en fibres-ciment : caractéristiques, pose, usages et précautions",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/grille-salaires-btp-2027-44812",
-      "image": "https://img.batiweb.com/repo-images/article/44812/grille-salairebtp2025-une.jpg",
+      "url": "https://www.batiweb.com/actualites/nouveaux-produits-du-btp/ardoise-naturelle-ou-en-fibres-ciment-caracteristiques-pose-usages-et-precautions-40720",
+      "image": "https://img.batiweb.com/repo-images/article/40720/toiture.jpg",
       "date": "2026-12-20",
       "access": "open",
       "official": false,
       "highImpact": false,
-      "impactScore": 80,
+      "impactScore": 72,
       "tags": [
         "Construction",
         "Produits",
-        "Marché",
-        "Bâtiment"
+        "Marché"
       ],
-      "summary": "Minima 2027 du bâtiment : ouvriers, ETAM et cadres, région par région. SMIC à 1 897,35 €, avenant n°78, accords signés et sources officielles. Minima 2027 du bâtiment : ouvriers, ETAM et cadres, région par région. SMIC à 1 897,35 €, avenant n°78, accords signés et sources officie…",
+      "summary": "Matériau de couverture emblématique de l’Anjou, de la Bretagne ou des Ardennes, l’ardoise se pose aussi en bardage, en sol ou en plan de travail. Naturelle ou en fibres-ciment, elle obéit à des règles de pose précises. Et une idée reçue tenace mérite d’être corrigée : l’ardoise n…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-15-1797807600000",
-      "title": "Logiciel de menuiserie : conception 3D, devis, factures, comment choisir",
+      "id": "batiweb-rss-11-1797807600000",
+      "title": "Mousse polyuréthane projetée : comment ça marche et quelles règles en 2027",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/numerique-bim/logiciel-de-menuiserie-conception-3d-devis-factures-comment-choisir-40594",
-      "image": "https://img.batiweb.com/repo-images/article/40594/menuiserie.jpg",
+      "url": "https://www.batiweb.com/actualites/vie-des-societes/mousse-polyurethane-projetee-comment-ca-marche-34972",
+      "image": "https://img.batiweb.com/repo-images/article/34972/MousseIcynene.jpg",
       "date": "2026-12-20",
       "access": "open",
       "official": false,
-      "highImpact": true,
-      "impactScore": 80,
+      "highImpact": false,
+      "impactScore": 72,
       "tags": [
         "Construction",
         "Produits",
-        "Marché",
-        "RE2020"
+        "Marché"
       ],
-      "summary": "Plans en 3D, calcul de débit, devis, factures : le logiciel est devenu un outil d'atelier comme un autre. Pour une entreprise de menuiserie, le choix dépend de son métier et de sa taille. Et depuis septembre 2026, la réforme de la facturation électronique ajoute un critère à ne p…",
+      "summary": "Projetée sur place, la mousse polyuréthane isole sols et murs sans joints. Avis technique, formation, désordres connus et aides : le point en 2027. Projetée sur place, la mousse polyuréthane isole sols et murs sans joints. Avis technique, formation, désordres connus et aides : le…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-16-1797807600000",
-      "title": "Entretien d'une pompe à chaleur : obligatoire une année sur deux, ce qu'il comprend, ce qu'on peut faire soi-même",
+      "id": "batiweb-rss-12-1797807600000",
+      "title": "Salaire de constructeur d’ouvrages d’art 2027 : grille des travaux publics et formation",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/developpement-durable/entretien-d-une-pompe-a-chaleur-obligatoire-une-annee-sur-deux-ce-qu-il-comprend-ce-qu-on-peut-faire-soi-meme-42440",
-      "image": "https://img.batiweb.com/repo-images/article/42440/pac_entretien.png",
+      "url": "https://www.batiweb.com/actualites/legislation/salaire-constructeur-ouvrages-art-missions-formation-remuneration-46351",
+      "image": "https://img.batiweb.com/repo-images/article/46351/salairebtp-constructeurouvragedart-une.jpg",
+      "date": "2026-12-20",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché"
+      ],
+      "summary": "Constructeur d’ouvrages d’art : salaire minimum selon la grille des ouvriers des travaux publics, salaire de débutant, CAP béton armé et évolution. Constructeur d’ouvrages d’art : salaire minimum selon la grille des ouvriers des travaux publics, salaire de débutant, CAP béton arm…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-13-1797807600000",
+      "title": "Quelle épaisseur d’isolant pour un mur intérieur ? Le calcul selon le matériau et la résistance visée",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/quelle-epaisseur-d-isolant-pour-un-mur-interieur-le-calcul-selon-le-materiau-et-la-resistance-visee-40742",
+      "image": "https://img.batiweb.com/repo-images/article/40742/%C3%A9paisseur.jpg",
       "date": "2026-12-20",
       "access": "open",
       "official": false,
@@ -5572,12 +5643,59 @@
         "Marché",
         "Réglementation"
       ],
-      "summary": "Une pompe à chaleur qui n'est pas entretenue perd en efficacité et s'use plus vite. La loi impose un entretien régulier par un professionnel, et le fluide frigorigène fait l'objet de règles strictes. Le point sur les obligations, le contenu de la visite et ce que l'on peut faire …",
+      "summary": "Une épaisseur d’isolant ne se choisit pas au jugé. Elle découle de deux chiffres : la résistance thermique à atteindre, fixée par la réglementation ou par les aides, et la conductivité du matériau. Le calcul tient en une ligne, et il explique pourquoi deux isolants n’occupent pas…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-17-1797807600000",
+      "id": "batiweb-rss-14-1797807600000",
+      "title": "Isoler un plafond par l'intérieur : quelle technique, quel isolant, quelle épaisseur",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/isoler-un-plafond-par-l-interieur-quelle-technique-quel-isolant-quelle-epaisseur-40779",
+      "image": "https://img.batiweb.com/repo-images/article/40779/plafond.jpg",
+      "date": "2026-12-20",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché"
+      ],
+      "summary": "Isoler un plafond n'a pas le même intérêt partout. Sous des combles ou au-dessus d'un garage froid, c'est l'un des travaux les plus rentables d'une maison. Entre deux étages chauffés, c'est surtout une affaire de bruit. Voici comment choisir la technique, l'isolant et l'épaisseur…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-15-1797807600000",
+      "title": "Peinture résine pour salle de bain : époxy ou polyuréthane, sur quels supports et comment l’appliquer",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/peinture-resine-pour-salle-de-bain-epoxy-ou-polyurethane-sur-quels-supports-et-comment-l-appliquer-40675",
+      "image": "https://img.batiweb.com/repo-images/article/40675/r%C3%A9sine.jpg",
+      "date": "2026-12-20",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Rénovation"
+      ],
+      "summary": "Carrelage, faïence, baignoire, murs : la peinture résine permet de rénover une salle de bain sans tout casser. Époxy ou polyuréthane, préparation du support, étiquette A+, précautions : ce qu’il faut savoir avant de se lancer. Carrelage, faïence, baignoire, murs : la peinture rés…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-16-1797807600000",
       "title": "TVA travaux 2027 : 5,5 %, 10 % ou 20 %, le tableau pour appliquer le bon taux",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5603,48 +5721,75 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-18-1797807600000",
-      "title": "Peinture isolante thermique : ce qu’elle peut apporter, et pourquoi elle ne remplace pas un isolant",
+      "id": "batiweb-rss-17-1797807600000",
+      "title": "ERP : définition, catégories, types et obligations de l’exploitant",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/peinture-isolante-thermique-ce-qu-elle-peut-apporter-et-pourquoi-elle-ne-remplace-pas-un-isolant-41386",
-      "image": "https://img.batiweb.com/repo-images/article/41386/peinture_isolante_thermique.jpg",
+      "url": "https://www.batiweb.com/actualites/architecture/erp-definition-categories-obligations-37608",
+      "image": "https://img.batiweb.com/repo-images/article/37608/Image%20Accessibilite%20ERP.jpeg",
+      "date": "2026-12-20",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation"
+      ],
+      "summary": "Commerce, restaurant, cabinet médical, hôtel, salle des fêtes : un local qui accueille du public relève du régime des établissements recevant du public. Ce classement entraîne des obligations précises en sécurité incendie, en accessibilité, pour les travaux et pour l’ouverture. V…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-18-1797807600000",
+      "title": "Indemnité de départ à la retraite dans le BTP : combien pour les ouvriers, ETAM et cadres",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/indemnite-de-depart-a-la-retraite-dans-le-btp-combien-pour-les-ouvriers-etam-et-cadres-40590",
+      "image": "https://img.batiweb.com/repo-images/article/40590/d%C3%A9part.jpg",
       "date": "2026-12-20",
       "access": "open",
       "official": false,
       "highImpact": false,
-      "impactScore": 72,
+      "impactScore": 88,
       "tags": [
         "Construction",
         "Produits",
-        "Marché"
+        "Marché",
+        "Économie du bâtiment",
+        "Bâtiment"
       ],
-      "summary": "Une couche de peinture pour isoler sa maison : la promesse séduit. Les peintures dites isolantes peuvent améliorer la sensation de confort ou limiter l’échauffement d’un toit au soleil. Mais leur épaisseur se compte en dixièmes de millimètre, et aucune ne remplace un véritable is…",
+      "summary": "Dans le bâtiment, l'indemnité de fin de carrière obéit à des règles propres. Pour les ouvriers, elle est versée par PRO BTP et tient compte de toute la carrière dans la branche. Pour les ETAM et les cadres, elle est payée par l'employeur selon un barème conventionnel. Voici comme…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
       "id": "batiweb-rss-19-1797807600000",
-      "title": "Isoler un plafond par l'intérieur : quelle technique, quel isolant, quelle épaisseur",
+      "title": "Toit en fibrociment et amiante : diagnostic, travaux, déchets, ce que dit la réglementation",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/isoler-un-plafond-par-l-interieur-quelle-technique-quel-isolant-quelle-epaisseur-40779",
-      "image": "https://img.batiweb.com/repo-images/article/40779/plafond.jpg",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/toit-en-fibrociment-et-amiante-diagnostic-travaux-dechets-ce-que-dit-la-reglementation-40483",
+      "image": "https://img.batiweb.com/repo-images/article/40483/amiante.jpg",
       "date": "2026-12-20",
       "access": "open",
       "official": false,
-      "highImpact": false,
-      "impactScore": 72,
+      "highImpact": true,
+      "impactScore": 80,
       "tags": [
         "Construction",
         "Produits",
-        "Marché"
+        "Marché",
+        "Réglementation"
       ],
-      "summary": "Isoler un plafond n'a pas le même intérêt partout. Sous des combles ou au-dessus d'un garage froid, c'est l'un des travaux les plus rentables d'une maison. Entre deux étages chauffés, c'est surtout une affaire de bruit. Voici comment choisir la technique, l'isolant et l'épaisseur…",
+      "summary": "Interdit depuis le 1er janvier 1997, l’amiante coiffe encore de nombreux garages, hangars et maisons. Tant que la couverture en fibrociment est en bon état, rien n’oblige à la déposer. Tout se joue au moment des travaux : repérage, choix de l’entreprise, déchets. Interdit depuis …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6237,6 +6382,168 @@
       "summary": "Webinaire CREBA : la démarche Enerpat à Cahors eponsribot@env… ven, 18 Déc 2026 - 15:33 Comment concilier réhabilitation énergétique et préservation du patrimoine à l'échelle d'un territoire ? Le Centre de ressources pour la réhabilitation responsable du bâti ancien (CREBA) lance…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "ordeco-occitanie-sitemap-1-1797552000000",
+      "title": "newsletters",
+      "source": "ORDECO Occitanie",
+      "sourceId": "ordeco-occitanie",
+      "sourceType": "Observatoire déchets",
+      "region": "Occitanie",
+      "url": "https://www.ordeco.org/newsletters",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Déchets",
+        "Économie circulaire",
+        "BTP"
+      ],
+      "summary": "Publication détectée dans le sitemap de ORDECO Occitanie. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ordeco-occitanie-sitemap-2-1797552000000",
+      "title": "rapport dactivites",
+      "source": "ORDECO Occitanie",
+      "sourceId": "ordeco-occitanie",
+      "sourceType": "Observatoire déchets",
+      "region": "Occitanie",
+      "url": "https://www.ordeco.org/rapport-dactivites",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Déchets",
+        "Économie circulaire",
+        "BTP"
+      ],
+      "summary": "Publication détectée dans le sitemap de ORDECO Occitanie. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ordeco-occitanie-sitemap-3-1797552000000",
+      "title": "etude de la methode ordimip",
+      "source": "ORDECO Occitanie",
+      "sourceId": "ordeco-occitanie",
+      "sourceType": "Observatoire déchets",
+      "region": "Occitanie",
+      "url": "https://www.ordeco.org/etude-de-la-methode-ordimip",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Déchets",
+        "Économie circulaire",
+        "BTP"
+      ],
+      "summary": "Publication détectée dans le sitemap de ORDECO Occitanie. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ordeco-occitanie-sitemap-4-1797552000000",
+      "title": "etude la methode ordimip par laboratoire certop",
+      "source": "ORDECO Occitanie",
+      "sourceId": "ordeco-occitanie",
+      "sourceType": "Observatoire déchets",
+      "region": "Occitanie",
+      "url": "https://www.ordeco.org/etude-la-methode-ordimip-par-laboratoire-certop",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Déchets",
+        "Économie circulaire",
+        "BTP",
+        "Réglementation"
+      ],
+      "summary": "Publication détectée dans le sitemap de ORDECO Occitanie. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ordeco-occitanie-sitemap-5-1797552000000",
+      "title": "actualites prochaines reunions actions en cours",
+      "source": "ORDECO Occitanie",
+      "sourceId": "ordeco-occitanie",
+      "sourceType": "Observatoire déchets",
+      "region": "Occitanie",
+      "url": "https://www.ordeco.org/actualites-prochaines-reunions-actions-en-cours",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Déchets",
+        "Économie circulaire",
+        "BTP"
+      ],
+      "summary": "Publication détectée dans le sitemap de ORDECO Occitanie. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ordeco-occitanie-sitemap-6-1797552000000",
+      "title": "actualites partenaires",
+      "source": "ORDECO Occitanie",
+      "sourceId": "ordeco-occitanie",
+      "sourceType": "Observatoire déchets",
+      "region": "Occitanie",
+      "url": "https://www.ordeco.org/actualites-partenaires",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Déchets",
+        "Économie circulaire",
+        "BTP"
+      ],
+      "summary": "Publication détectée dans le sitemap de ORDECO Occitanie. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ordeco-occitanie-sitemap-7-1797552000000",
+      "title": "newsletter",
+      "source": "ORDECO Occitanie",
+      "sourceId": "ordeco-occitanie",
+      "sourceType": "Observatoire déchets",
+      "region": "Occitanie",
+      "url": "https://www.ordeco.org/newsletter",
+      "image": null,
+      "date": "2026-12-18",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Déchets",
+        "Économie circulaire",
+        "BTP"
+      ],
+      "summary": "Publication détectée dans le sitemap de ORDECO Occitanie. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "audiar-rennes-rss-1-1797589855000",
@@ -7376,6 +7683,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "arb-nouvelle-aquitaine-rss-0-1797495363000",
+      "title": "Présentation publique du cahier thématique « La biodiversité à l’épreuve de climat en Nouvelle-Aquitaine » d’AcclimaTerra",
+      "source": "ARB Nouvelle-Aquitaine",
+      "sourceId": "arb-nouvelle-aquitaine",
+      "sourceType": "Agence biodiversité",
+      "region": "Nouvelle-Aquitaine",
+      "url": "https://biodiversite-nouvelle-aquitaine.fr/presentation-publique-du-cahier-thematique-la-biodiversite-a-lepreuve-de-climat-en-nouvelle-aquitaine-dacclimaterra/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Biodiversité",
+        "Nature",
+        "Données",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Le 16 décembre 2026, à l’Hôtel de Région à Bordeaux, AcclimaTerra a présenté son cahier thématique n° 5, « La […] The post Présentation publique du cahier thématique « La biodiversité à l’épreuve de climat en Nouvelle-Aquitaine » d’AcclimaTerra appeared first on Agence Régionale …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "adulm-lille-metropole-rss-0-1797504208000",
       "title": "Ateliers fonciers du PLUi en Pévèle Carembault",
       "source": "ADULM Lille Métropole",
@@ -7607,6 +7939,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-1-1797494400000",
+      "title": "Noël : l’ESS veut sa part du marché des cadeaux",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/noel-less-veut-sa-part-du-marche-des-cadeaux/",
+      "image": null,
+      "date": "2026-12-17",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "À l'approche des fêtes, les acteurs de l'économie sociale et solidaire investissent le marché des cadeaux. Marchés de Noël engagés, communication sur les jouets de seconde main, créations artisanales locales : derrière les propositions alternatives à la consommation classique, un…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "vert-rss-8-1797515097000",
       "title": "Pas une seule question sur le climat : avec le «phénomène Lisnard», les télés et radios font disparaître l’écologie de la campagne",
       "source": "Vert",
@@ -7736,25 +8094,26 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-391-1797379200000",
-      "title": "apprentis mise a jour des salaires au 1er decembre 2026",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-52-1797432507000",
+      "title": "ressources et outils",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
       "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/apprentis-mise-a-jour-des-salaires-au-1er-decembre-2026",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/les-observatoires-lhabitat-et-du-foncier-ohf/ressources-et-outils",
       "image": null,
       "date": "2026-12-16",
-      "access": "open",
-      "official": false,
+      "access": "official",
+      "official": true,
       "highImpact": false,
-      "impactScore": 72,
+      "impactScore": 90,
       "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
       ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -8335,6 +8694,57 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-2-1797408000000",
+      "title": "Appels à projets : le coût caché que personne n’a encore compté",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/appels-a-projets-le-cout-cache-que-personne-na-encore-compte/",
+      "image": null,
+      "date": "2026-12-16",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Économie du bâtiment"
+      ],
+      "summary": "Dossiers qui s'accumulent, équipes qui s'épuisent, jurys qui croulent : les appels à projets coûtent du temps à ceux qui les lancent comme à ceux qui y répondent. Une étude inédite veut enfin le chiffrer, en commençant par interpeler les fondations. L’article Appels à projets : l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-3-1797408000000",
+      "title": "Très bonnes fêtes, et rendez-vous en 2027 !",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/tres-bonnes-fetes-et-rendez-vous-en-2027/",
+      "image": null,
+      "date": "2026-12-16",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Économie du bâtiment"
+      ],
+      "summary": "Chères lectrices, chers lecteurs, chers ami.e.s, Eh non, pas d’édito cette semaine ! À quelques jours de Noël, je préfère prendre le temps de vous remercier. Merci de nous lire, de nous écouter, de nous regarder, de nous faire part de vos avis, de vos actualités et de vos combats…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "revolution-energetique-rss-8-1797402523000",
       "title": "Bilan 2026 : l’année où l’énergie est devenue ultrapolitique",
       "source": "Révolution Énergétique",
@@ -8828,6 +9238,56 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-4-1797354000000",
+      "title": "L’ESS, c’est aussi de l’industrie : la Demi-Lune investit 4 millions d’euros dans le tri de piles",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/less-cest-aussi-de-lindustrie-la-demi-lune-investit-4-millions-deuros-dans-le-tri-de-piles/",
+      "image": null,
+      "date": "2026-12-15",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale"
+      ],
+      "summary": "Un temps menacée de fermeture par la préfecture, l’association la Demi-Lune a choisi d'investir 4 millions d'euros dans un centre de tri de piles de 5 000 tonnes par an, le plus grand de l’Hexagone. Elle montre qu'une association peut porter un véritable projet industriel. À cond…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-5-1797321300000",
+      "title": "Et si l’on instaurait trois règles d’or : budgétaire, sociale et fiscale ?",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/budget-2027-et-si-lon-instaurait-trois-regles-dor-budgetaire-sociale-et-fiscale/",
+      "image": null,
+      "date": "2026-12-15",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Au moment où se décide l’avenir de l’Agence nationale du sport, celui de l’ADEME, de l’Agence BIO et des agences de l’eau, sommées de contribuer au redressement des comptes publics, je me pose une question : que cherche-t-on exactement à préserver lorsque l’on fait des économies …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "revolution-energetique-rss-9-1797325758000",
       "title": "Un village entier privé d’électricité à cause… d’un castor !",
       "source": "Révolution Énergétique",
@@ -9254,6 +9714,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-6-1797235200000",
+      "title": "Face aux difficultés urgentes de l’ESS, les dispositifs d’accompagnement se coordonnent",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/face-aux-difficultes-urgentes-de-less-les-dispositifs-daccompagnement-se-coordonnent/",
+      "image": null,
+      "date": "2026-12-14",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Alors que les défaillances d’associations et d’entreprises de l’économie sociale et solidaire se multiplient, les réseaux représentatifs du secteur organisent une réponse collective pour colmater les brèches, accompagner les structures fragilisées et préserver les emplois. Dans l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "revolution-energetique-rss-10-1797260538000",
       "title": "Consommation d’une guirlande LED de Noël : ce que ça coûte vraiment",
       "source": "Révolution Énergétique",
@@ -9459,6 +9945,30 @@
       "summary": "Lundi 7 décembre, un brouillard que les modèles météo n’avaient pas vu venir a fait grimper la consommation française de plus de 7 GW au-dessus […] L’article Comment la France a frôlé le blackout le 7 décembre à cause d’une mauvaise prévision météo est apparu en premier sur Révol…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-50-1797003134000",
+      "title": "fiches ressources pour les observatoires lhabitat et du foncier",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/fiches-ressources-pour-les-observatoires-lhabitat-et-du-foncier",
+      "image": null,
+      "date": "2026-12-11",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "booster-du-reemploi-rss-0-1796976754000",
@@ -9999,6 +10509,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-7-1796976000000",
+      "title": "Gazcoop, bientôt premier fournisseur de gaz coopératif en France",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/gazcoop-bientot-premier-fournisseur-de-gaz-cooperatif-en-france/",
+      "image": null,
+      "date": "2026-12-11",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Confort d’été"
+      ],
+      "summary": "Et si votre fournisseur de gaz appartenait à ses clients plutôt qu'à des multinationales ou à des milliardaires ? C'est le pari de Gazcoop, une société coopérative d'intérêt collectif (SCIC) en cours de lancement. Son ambition : développer un modèle énergétique citoyen, fondé sur…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "revolution-energetique-rss-14-1796970999000",
       "title": "Pompes à chaleur hybrides : pourquoi elles n’ont plus droit aux aides",
       "source": "Révolution Énergétique",
@@ -10046,6 +10581,32 @@
         "Réglementation"
       ],
       "summary": "Les voitures électriques accélèrent leur croissance en France et dans l’UE, en cette fin d’année 2026 marquée par le conflit autour du détroit d’Ormuz. Deux grandes données récentes symbolisent cet essor. Les voitures électriques accélèrent leur croissance en France et dans l’UE,…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "fibois-france-rss-0-1797006007000",
+      "title": "Actualités régionales : les temps forts du mois de novembre",
+      "source": "Fibois France",
+      "sourceId": "fibois-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://fibois-france.fr/actualites-regionales-les-temps-forts-du-mois-de-novembre/",
+      "image": null,
+      "date": "2026-12-11",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Biosourcé",
+        "Filières",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Visite de chantier, webinaires, rencontres avec d'autres professionnels, échange sur les innovations ...Découvrez les temps forts qui ont eu lieu dans votre région ! L’article Actualités régionales : les temps forts du mois de novembre est apparu en premier sur Fibois France. Vis…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -10222,6 +10783,52 @@
       "summary": "Le 6 novembre dernier, des membres de l’Association BBCA et des journalistes ont eu le plaisir de découvrir Seine Parisii, lauréat du Grand Prix BBCA 2026 dans la catégorie Quartier, à Cormeilles-en-Parisis (Val-d’Oise). Labellisé BBCA Standard sur 104 100 m², ce quartier a pris …",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-6-1796860800000",
+      "title": "lancement de la campagne de sensibilisation",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/en/actualites-batiment/actualite/lancement-de-la-campagne-de-sensibilisation",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-7-1796860800000",
+      "title": "lancement de la campagne de sensibilisation",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/lancement-de-la-campagne-de-sensibilisation",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "cequami-rss-2-1796920658000",
@@ -10416,6 +11023,29 @@
       "collectMethod": "rss"
     },
     {
+      "id": "arb-nouvelle-aquitaine-rss-1-1796902622000",
+      "title": "Hegalaldia, une expertise au service du gypaète barbu : quatre histoires, un même enjeu de conservation",
+      "source": "ARB Nouvelle-Aquitaine",
+      "sourceId": "arb-nouvelle-aquitaine",
+      "sourceType": "Agence biodiversité",
+      "region": "Nouvelle-Aquitaine",
+      "url": "https://biodiversite-nouvelle-aquitaine.fr/hegalaldia-une-expertise-au-service-du-gypaete-barbu-quatre-histoires-un-meme-enjeu-de-conservation/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Biodiversité",
+        "Nature",
+        "Données"
+      ],
+      "summary": "Au centre de sauvegarde Hegalaldia (Pyrénées-Atlantiques), le gypaète barbu (Gypaetus barbatus) occupe une place à part. Plus de 20 individus […] The post Hegalaldia, une expertise au service du gypaète barbu : quatre histoires, un même enjeu de conservation appeared first on Age…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "oreo-bretagne-sitemap-7-1796891815000",
       "title": "evolution fragmentation milieux naturels bretagne",
       "source": "OREO Bretagne",
@@ -10533,6 +11163,56 @@
       "collectMethod": "rss"
     },
     {
+      "id": "mediatico-rss-8-1796894640000",
+      "title": "Les nominations dans l’ESS",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/les-nominations-dans-less/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Eau"
+      ],
+      "summary": "Marielle Thuau — Le Mouvement associatif Le Mouvement associatif renouvelle son bureau autour de son nouveau président, Tarek Daher. Parmi les nouvelles responsabilités attribuées figure celle de Marielle Thuau, présidente de Citoyens & Justice, élue vice-présidente en charge des…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "mediatico-rss-9-1796889600000",
+      "title": "Présidentielle 2027 : comment les dirigeants de l’ESS peuvent anticiper l’incertitude",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://mediatico.fr/presidentielle-2027-comment-les-dirigeants-de-less-peuvent-anticiper-lincertitude/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Économie du bâtiment"
+      ],
+      "summary": "Trésoreries fragilisées, financements publics incertains, besoins sociaux croissants : les dirigeants de l’économie sociale et solidaire doivent apprendre à piloter leurs structures dans un environnement de plus en plus imprévisible. À HEC Paris, l’Accélérateur ESS les accompagne…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "revolution-energetique-rss-15-1796915470000",
       "title": "Les contrats solaires de la discorde vont-ils être résiliés ?",
       "source": "Révolution Énergétique",
@@ -10632,6 +11312,30 @@
       "summary": "L’Observatoire de l’Immobilier Durable (OID) lance la première édition du Prix Biodiversité & Solutions fondées sur la Nature – Immobilier, à travers son programme Biodiversity Impulsion Group (BIG). Ouvert aux […] L’article Prix Biodiversité & Solutions fondées sur la Nature – I…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "promotelec-sitemap-52-1796823359000",
+      "title": "heures pleines heures creuses les changements au 1er decembre 2026",
+      "source": "Promotelec",
+      "sourceId": "promotelec",
+      "sourceType": "Association / label",
+      "region": "National",
+      "url": "https://www.promotelec.com/actualite/heures-pleines-heures-creuses-les-changements-au-1er-decembre-2026/",
+      "image": null,
+      "date": "2026-12-09",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Électricité",
+        "Logement",
+        "Rénovation",
+        "Réemploi"
+      ],
+      "summary": "Publication détectée dans le sitemap de Promotelec. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ordre-des-architectes-cnoa-rss-3-1796805416000",
@@ -11074,6 +11778,30 @@
         "Habitat"
       ],
       "summary": "L’article Matières premières stratégiques : les préconisations du CESE pour limiter les dépendances est apparu en premier sur AUAT. L’article Matières premières stratégiques : les préconisations du CESE pour limiter les dépendances est apparu en premier sur AUAT . Matières premiè…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "arb-nouvelle-aquitaine-rss-2-1796717099000",
+      "title": "Écologie et agriculture : retour sur les journées de la SFE² à Poitiers",
+      "source": "ARB Nouvelle-Aquitaine",
+      "sourceId": "arb-nouvelle-aquitaine",
+      "sourceType": "Agence biodiversité",
+      "region": "Nouvelle-Aquitaine",
+      "url": "https://biodiversite-nouvelle-aquitaine.fr/ecologie-et-agriculture-retour-sur-les-journees-de-la-sfe%c2%b2-a-poitiers/",
+      "image": null,
+      "date": "2026-12-08",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Biodiversité",
+        "Nature",
+        "Données",
+        "Confort d’été"
+      ],
+      "summary": "Dans le cadre du Tour de France 2026 des Groupes de de la Société Française d’Ecologie et d’Evolution (SFE2), le […] The post Écologie et agriculture : retour sur les journées de la SFE² à Poitiers appeared first on Agence Régionale de la Biodiversité. Dans le cadre du Tour de Fr…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -11903,29 +12631,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-362-1796342400000",
-      "title": "alerte fraude sur le doeth attention aux faux courriers de lurssaf",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/alerte-fraude-sur-le-doeth-attention-aux-faux-courriers-de-lurssaf",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "capeb-rss-2-1796381435000",
       "title": "Échec de la CMP sur le projet de loi logement : des avancées à rapidement préserver mais une relance de la rénovation à réellement engager !",
       "source": "CAPEB",
@@ -12018,6 +12723,54 @@
         "Habitat"
       ],
       "summary": "L’article Réduire la place de la voiture en ville : vingt-cinq ans de perdus sur la base d’un malentendu est apparu en premier sur AUAT. L’article Réduire la place de la voiture en ville : vingt-cinq ans de perdus sur la base d&rsquo;un malentendu est apparu en premier sur AUAT .…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "arb-nouvelle-aquitaine-rss-3-1796394990000",
+      "title": "Justice environnementale : les magistrats se forment aux enjeux de l’eau et la biodiversité",
+      "source": "ARB Nouvelle-Aquitaine",
+      "sourceId": "arb-nouvelle-aquitaine",
+      "sourceType": "Agence biodiversité",
+      "region": "Nouvelle-Aquitaine",
+      "url": "https://biodiversite-nouvelle-aquitaine.fr/justice-environnementale-les-magistrats-se-forment-aux-enjeux-de-leau-et-la-biodiversite/",
+      "image": null,
+      "date": "2026-12-04",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Biodiversité",
+        "Nature",
+        "Données",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Le 26 novembre 2026, l’ARB Nouvelle-Aquitaine a co-animé (avec TEO Pays de la Loire, l’EPTB Vienne et l’Université de Poitiers) […] The post Justice environnementale : les magistrats se forment aux enjeux de l’eau et la biodiversité appeared first on Agence Régionale de la Biodiv…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "arb-nouvelle-aquitaine-rss-4-1796390663000",
+      "title": "Jardinons notre territoire : les communes de la Vienne à l’honneur",
+      "source": "ARB Nouvelle-Aquitaine",
+      "sourceId": "arb-nouvelle-aquitaine",
+      "sourceType": "Agence biodiversité",
+      "region": "Nouvelle-Aquitaine",
+      "url": "https://biodiversite-nouvelle-aquitaine.fr/jardinons-notre-territoire-les-communes-de-la-vienne-a-lhonneur/",
+      "image": null,
+      "date": "2026-12-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Biodiversité",
+        "Nature",
+        "Données"
+      ],
+      "summary": "Le 30 novembre 2026, une centaine de représentants de communes de la Vienne se sont retrouvés à Pouillé pour la […] The post Jardinons notre territoire : les communes de la Vienne à l’honneur appeared first on Agence Régionale de la Biodiversité. Le 30 novembre 2026, une centaine…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -12197,6 +12950,78 @@
       "summary": "À quelques jours d’intervalle, RTE, l’opérateur de transport d’électricité sur l’Hexagone, et l’association négaWatt viennent d’actualiser leurs scénarios énergétiques à l’horizon 2050. Dans les deux cas, il faut saluer la qualité de ce travail prospectif qui tombe à point nommé …",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-42-1796294720000",
+      "title": "webinaire 9 novembre 2026 10h 11h30 demarrer et structurer observatoire friches en 6",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-9-novembre-2026-10h-11h30-demarrer-et-structurer-observatoire-friches-en-6",
+      "image": null,
+      "date": "2026-12-03",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-47-1796294643000",
+      "title": "webinaire national des observatoires lhabitat et du foncier ohf mardi 1er decembre 14h",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-national-des-observatoires-lhabitat-et-du-foncier-ohf-mardi-1er-decembre-14h",
+      "image": null,
+      "date": "2026-12-03",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-49-1796288361000",
+      "title": "replay du webinaire 01 decembre 2026 des observatoires lhabitat et du foncier",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-01-decembre-2026-des-observatoires-lhabitat-et-du-foncier",
+      "image": null,
+      "date": "2026-12-03",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ademe-rss-0-1796304738000",
@@ -12578,6 +13403,29 @@
       "collectMethod": "rss"
     },
     {
+      "id": "promotelec-sitemap-1-1796207596000",
+      "title": "ressources des pros",
+      "source": "Promotelec",
+      "sourceId": "promotelec",
+      "sourceType": "Association / label",
+      "region": "National",
+      "url": "https://www.promotelec.com/ressources-des-pros/",
+      "image": null,
+      "date": "2026-12-02",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Électricité",
+        "Logement",
+        "Rénovation"
+      ],
+      "summary": "Publication détectée dans le sitemap de Promotelec. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "ekopolis-sitemap-608-1796202170000",
       "title": "guide referentiel de lurbanisme transitoire accompagner les acteurs operationnels dans",
       "source": "Ekopolis",
@@ -12919,6 +13767,53 @@
         "Habitat"
       ],
       "summary": "L’article Calendrier de l’avent de l’addrn est apparu en premier sur ADDRN - Agence d'urbanisme de Saint-Nazaire. L’article Calendrier de l&rsquo;avent de l&rsquo;addrn est apparu en premier sur ADDRN - Agence d&#039;urbanisme de Saint-Nazaire . Calendrier de l’avent de l’addrn",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "arb-nouvelle-aquitaine-rss-5-1796111289000",
+      "title": "Marraine ta mare !",
+      "source": "ARB Nouvelle-Aquitaine",
+      "sourceId": "arb-nouvelle-aquitaine",
+      "sourceType": "Agence biodiversité",
+      "region": "Nouvelle-Aquitaine",
+      "url": "https://biodiversite-nouvelle-aquitaine.fr/marraine-ta-mare/",
+      "image": null,
+      "date": "2026-12-01",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Biodiversité",
+        "Nature",
+        "Données"
+      ],
+      "summary": "Une campagne inédite à la réserve naturelle du Pinail : marraine ta mare Jusqu’au 10 janvier 2027, vous pouvez parrainer l’une […] The post Marraine ta mare ! appeared first on Agence Régionale de la Biodiversité. Une campagne inédite à la réserve naturelle du Pinail&#160;: marra…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batylab-rss-0-1796137271000",
+      "title": "Appel à Communs « Mobiliser les communs pour la Transition écologique »",
+      "source": "Batylab",
+      "sourceId": "batylab",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Bretagne",
+      "url": "https://www.batylab.bzh/appel-a-communs-mobiliser-les-communs-pour-la-transition-ecologique-2",
+      "image": null,
+      "date": "2026-12-01",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Bâtiment durable",
+        "Bretagne",
+        "REX",
+        "Réglementation"
+      ],
+      "summary": "Découvrez l'Appel à Communs, une initiative qui encourage le développement de ressources ouvertes et collaboratives pour accélérer la transition écologique et favoriser l'innovation au service des territoires. L’article Appel à Communs « Mobiliser les communs pour la Transition é…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -14093,6 +14988,29 @@
       "collectMethod": "rss"
     },
     {
+      "id": "arb-nouvelle-aquitaine-rss-6-1795598866000",
+      "title": "L’appel à projets Mission Nature 2027 est ouvert !",
+      "source": "ARB Nouvelle-Aquitaine",
+      "sourceId": "arb-nouvelle-aquitaine",
+      "sourceType": "Agence biodiversité",
+      "region": "Nouvelle-Aquitaine",
+      "url": "https://biodiversite-nouvelle-aquitaine.fr/lappel-a-projets-mission-nature-2027-est-ouvert/",
+      "image": null,
+      "date": "2026-11-25",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Biodiversité",
+        "Nature",
+        "Données"
+      ],
+      "summary": "Mission Nature, c’est l’offre de jeux lancé par FDJ UNITED, en partenariat avec l’Office français de la biodiversité (OFB), qui […] The post L’appel à projets Mission Nature 2027 est ouvert ! appeared first on Agence Régionale de la Biodiversité. Mission Nature, c&#8217;est l&#82…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "adulm-lille-metropole-rss-4-1795601714000",
       "title": "Convention avec ENEDIS",
       "source": "ADULM Lille Métropole",
@@ -14591,6 +15509,29 @@
       "collectMethod": "rss"
     },
     {
+      "id": "arb-nouvelle-aquitaine-rss-7-1795440827000",
+      "title": "Cap Biodiversité : un parcours innovant est lancé pour les entreprises du Niortais",
+      "source": "ARB Nouvelle-Aquitaine",
+      "sourceId": "arb-nouvelle-aquitaine",
+      "sourceType": "Agence biodiversité",
+      "region": "Nouvelle-Aquitaine",
+      "url": "https://biodiversite-nouvelle-aquitaine.fr/cap-biodiversite-un-parcours-innovant-est-lance-pour-les-entreprises-du-niortais/",
+      "image": null,
+      "date": "2026-11-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Biodiversité",
+        "Nature",
+        "Données"
+      ],
+      "summary": "Le 17 novembre 2026, la journée de lancement de Cap Biodiversité a réuni des dirigeantes et dirigeants d’entreprises de l’agglomération […] The post Cap Biodiversité : un parcours innovant est lancé pour les entreprises du Niortais appeared first on Agence Régionale de la Biodive…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "adulm-lille-metropole-rss-5-1795430211000",
       "title": "Atelier sur la ressource en eau potable en Pévèle Carembault",
       "source": "ADULM Lille Métropole",
@@ -14767,6 +15708,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-48-1795167990000",
+      "title": "publication des espaces urbanises issues locs ge",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/publication-des-espaces-urbanises-issues-locs-ge",
+      "image": null,
+      "date": "2026-11-20",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "capeb-rss-8-1795187224000",
       "title": "COP31 : les entreprises artisanales du bâtiment, actrices incontournables de la transition climatique",
       "source": "CAPEB",
@@ -14791,6 +15756,29 @@
       "summary": "De la décarbonation des logements à la transformation de leurs propres pratiques, les artisans prennent leur part dans la lutte contre le changement climatique. De la décarbonation des logements à la transformation de leurs propres pratiques, les artisans prennent leur part dans …",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "promotelec-sitemap-51-1795186949000",
+      "title": "un partenariat de confiance pour eclairer les franccais sur lelectrification des usages",
+      "source": "Promotelec",
+      "sourceId": "promotelec",
+      "sourceType": "Association / label",
+      "region": "National",
+      "url": "https://www.promotelec.com/actualite/un-partenariat-de-confiance-pour-eclairer-les-franccais-sur-lelectrification-des-usages/",
+      "image": null,
+      "date": "2026-11-20",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Électricité",
+        "Logement",
+        "Rénovation"
+      ],
+      "summary": "Publication détectée dans le sitemap de Promotelec. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ordre-des-architectes-cnoa-rss-9-1795163250000",
@@ -14838,6 +15826,30 @@
       "summary": "Publication détectée dans le sitemap de Cité de l’architecture et du patrimoine. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "arb-nouvelle-aquitaine-rss-8-1795187073000",
+      "title": "De nouvelles ressources à découvrir sur les espèces exotiques envahissantes",
+      "source": "ARB Nouvelle-Aquitaine",
+      "sourceId": "arb-nouvelle-aquitaine",
+      "sourceType": "Agence biodiversité",
+      "region": "Nouvelle-Aquitaine",
+      "url": "https://biodiversite-nouvelle-aquitaine.fr/de-nouvelles-ressources-a-decouvrir-sur-les-especes-exotiques-envahissantes/",
+      "image": null,
+      "date": "2026-11-20",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Biodiversité",
+        "Nature",
+        "Données",
+        "Eau"
+      ],
+      "summary": "Dans le cadre de la déclinaison de la Stratégie Régionale relative aux Espèces Exotiques Envahissantes (SREEE) en Nouvelle-Aquitaine, deux nouveaux […] The post De nouvelles ressources à découvrir sur les espèces exotiques envahissantes appeared first on Agence Régionale de la Bi…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "audiar-rennes-rss-4-1795183761000",
@@ -14985,6 +15997,56 @@
         "Confort d’été"
       ],
       "summary": "La première centrale nucléaire du Bangladesh a été connectée au réseau électrique ce 17 novembre. Deux autres pays construisent actuellement leurs premières centrales nucléaires. La première centrale nucléaire du Bangladesh a été connectée au réseau électrique ce 17 novembre. Deu…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "arb-nouvelle-aquitaine-rss-9-1795083549000",
+      "title": "La synthèse des Rencontres de l’Observatoire Régional de la Biodiversité et de l’Eau est disponible !",
+      "source": "ARB Nouvelle-Aquitaine",
+      "sourceId": "arb-nouvelle-aquitaine",
+      "sourceType": "Agence biodiversité",
+      "region": "Nouvelle-Aquitaine",
+      "url": "https://biodiversite-nouvelle-aquitaine.fr/la-synthese-des-rencontres-de-lobservatoire-regional-de-la-biodiversite-et-de-leau-est-disponible/",
+      "image": null,
+      "date": "2026-11-19",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Biodiversité",
+        "Nature",
+        "Données",
+        "Eau"
+      ],
+      "summary": "Pour la première fois, le 12 octobre dernier, à Angoulême, l’ARB NA a réuni les réseaux Biodiversité et Eau liés […] The post La synthèse des Rencontres de l’Observatoire Régional de la Biodiversité et de l’Eau est disponible ! appeared first on Agence Régionale de la Biodiversit…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batylab-rss-1-1795085230000",
+      "title": "AMI – Recherche de gisements destinés au réemploi",
+      "source": "Batylab",
+      "sourceId": "batylab",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Bretagne",
+      "url": "https://www.batylab.bzh/ami-recherche-de-gisements-destines-au-reemploi",
+      "image": null,
+      "date": "2026-11-19",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Bâtiment durable",
+        "Bretagne",
+        "REX",
+        "Réglementation",
+        "Réemploi",
+        "Bâtiment"
+      ],
+      "summary": "Dans le cadre du projet EPERCODE, le CSTB poursuit ses travaux sur la durabilité des performances des produits de construction en vue de leur réemploi, et lance la deuxième phase de son AMI. La phase de candidatures est ouverte jusqu’au 13/01/2027. L’article AMI – Recherche de gi…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -15531,7 +16593,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-233-1794787200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-259-1794787200000",
       "title": "158 btpcom recteur btp77",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -15826,7 +16888,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-173-1794528000000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-199-1794528000000",
       "title": "parlement senat frederic carre appelle sursaut",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -15991,6 +17053,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "batylab-rss-2-1794491927000",
+      "title": "Trophées du Bâtiment Passif 2027 : les candidatures sont ouvertes !",
+      "source": "Batylab",
+      "sourceId": "batylab",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Bretagne",
+      "url": "https://www.batylab.bzh/trophees-du-batiment-passif-2027-les-candidatures-sont-ouvertes",
+      "image": null,
+      "date": "2026-11-12",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Bâtiment durable",
+        "Bretagne",
+        "REX",
+        "Bâtiment"
+      ],
+      "summary": "Rendez-vous désormais incontournable du secteur, les Trophées du Bâtiment Passif reviennent pour une nouvelle édition ! Les candidatures sont ouvertes jusqu'au 23 novembre 2026 à minuit. L’article Trophées du Bâtiment Passif 2027 : les candidatures sont ouvertes ! est apparu en p…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "audiar-rennes-rss-5-1794487544000",
       "title": "Olivier Dehaese invité de TVR pour présenter les missions de l’Audiar",
       "source": "AUDIAR Rennes",
@@ -16037,6 +17123,53 @@
         "Énergie"
       ],
       "summary": "Trois ans après la publication de ses premières recommandations, la Taskforce on Nature-related Financial Disclosures (TNFD) franchit une nouvelle étape dans la structuration du reporting biodiversité. En septembre et octobre […] L’article Reporting Biodiversité : la TNFD actuali…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-46-1794323711000",
+      "title": "replay du webinaire 09 novembre 2026 demarrer et structurer observatoire friches en 6",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-09-novembre-2026-demarrer-et-structurer-observatoire-friches-en-6",
+      "image": null,
+      "date": "2026-11-10",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "bellastock-rss-0-1794319851000",
+      "title": "Sans titre",
+      "source": "Bellastock",
+      "sourceId": "bellastock",
+      "sourceType": "Centre ressources",
+      "region": "National",
+      "url": "https://www.bellastock.com/61759-2/",
+      "image": null,
+      "date": "2026-11-10",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Réemploi",
+        "Urbanisme transitoire",
+        "Matériaux"
+      ],
+      "summary": "The post appeared first on Bellastock. The post appeared first on Bellastock .",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -16164,6 +17297,30 @@
         "Biosourcé"
       ],
       "summary": "Publication détectée dans le sitemap de Bois.com. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-45-1794215211000",
+      "title": "artificialisation des sols replay du webinaire decouvrez les premieres donnees du 3",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-replay-du-webinaire-decouvrez-les-premieres-donnees-du-3",
+      "image": null,
+      "date": "2026-11-09",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -16580,7 +17737,99 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-13-1793750400000",
+      "title": "prevenir et guerir les difficultes des entreprises",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/en/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-14-1793750400000",
+      "title": "prevenir et guerir les difficultes des entreprises",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "ffb-federation-francaise-du-batiment-sitemap-22-1793750400000",
+      "title": "budget 2027",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/en/actualites-batiment/presse/budget-2027",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-23-1793750400000",
+      "title": "budget 2027",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/presse/budget-2027",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-43-1793750400000",
       "title": "avancees ffb 2026",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -16603,7 +17852,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-70-1793750400000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-91-1793750400000",
       "title": "ffb 2026 2027 combats en cours",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17081,6 +18330,58 @@
       "collectMethod": "rss"
     },
     {
+      "id": "batylab-rss-3-1793368334000",
+      "title": "Appel à projets pour sécuriser les pratiques de réemploi dans le bâtiment",
+      "source": "Batylab",
+      "sourceId": "batylab",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Bretagne",
+      "url": "https://www.batylab.bzh/appel-a-projets-pour-securiser-les-pratiques-de-reemploi-dans-le-batiment",
+      "image": null,
+      "date": "2026-10-30",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Bâtiment durable",
+        "Bretagne",
+        "REX",
+        "Réglementation",
+        "Réemploi",
+        "Bâtiment"
+      ],
+      "summary": "Dans le cadre du projet AMBRE, l’Agence Qualité Construction (AQC) lance le 26 octobre 2026 un appel à projets national pour soutenir la rédaction de référentiels techniques dédiés au réemploi de familles de produits et équipements contribuant à la performance énergétique des bât…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "fibois-france-rss-1-1793372664000",
+      "title": "Actualités régionales : les temps forts du mois d’octobre",
+      "source": "Fibois France",
+      "sourceId": "fibois-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://fibois-france.fr/actualites-regionales-les-temps-forts-du-mois-doctobre/",
+      "image": null,
+      "date": "2026-10-30",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Biosourcé",
+        "Filières",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Visite de chantier, webinaires, rencontres avec d'autres professionnels, échange sur les innovations ...Découvrez les temps forts qui ont eu lieu dans votre région ! L’article Actualités régionales : les temps forts du mois d’octobre est apparu en premier sur Fibois France. Visit…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "inc-institut-national-de-la-consommation-rss-1-1793314800000",
       "title": "Expulsion : trêve hivernale du 1er novembre 2026 au 31 mars 2027",
       "source": "INC — Institut National de la Consommation",
@@ -17351,6 +18652,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "fibois-france-rss-2-1793011567000",
+      "title": "Appel d’offres : analyser la gouvernance de la filière forêt-bois à La Réunion",
+      "source": "Fibois France",
+      "sourceId": "fibois-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://fibois-france.fr/appel-doffres-analyser-la-gouvernance-de-la-filiere-foret-bois-a-la-reunion/",
+      "image": null,
+      "date": "2026-10-26",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Biosourcé",
+        "Filières",
+        "Réglementation"
+      ],
+      "summary": "Dans le cadre du projet GIROFLÉE, FIBOIS France recherche un prestataire pour cartographier les acteurs de la filière et identifier les leviers d’action mobilisables. Réponses attendues avant le 27 novembre 2026. L’article Appel d’offres : analyser la gouvernance de la filière fo…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "inc-institut-national-de-la-consommation-rss-2-1792969200000",
       "title": "Le vêtement commandé à distance ne vous convient pas. Vous exercez votre droit de rétractation",
       "source": "INC — Institut National de la Consommation",
@@ -17377,7 +18703,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-134-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-154-1792713600000",
       "title": "legislatives prios 1 2",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17400,7 +18726,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-135-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-155-1792713600000",
       "title": "legislatives prios 3 4",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17423,7 +18749,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-136-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-156-1792713600000",
       "title": "legislatives prios 5 6",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17446,7 +18772,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-137-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-157-1792713600000",
       "title": "legislatives prios 7 8",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17469,7 +18795,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-138-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-158-1792713600000",
       "title": "legislatives prios 9 10",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17492,7 +18818,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-139-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-159-1792713600000",
       "title": "legislatives prios 11 12",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17515,7 +18841,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-140-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-160-1792713600000",
       "title": "legislatives prios 13 14",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17538,7 +18864,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-141-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-161-1792713600000",
       "title": "legislatives prios 15 16",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17977,6 +19303,30 @@
       "summary": "Dès octobre 2026, de nouvelles entreprises seront soumises aux règles s’appliquant à la gestion des consommations et de la performance énergétiques. Pour permettre aux acteurs de la filière de mieux […] L’article Audit énergétique & système de management de l’énergie (SMÉ) : comm…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-44-1792153092000",
+      "title": "replay du webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces",
+      "image": null,
+      "date": "2026-10-16",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "atmo-france-sitemap-40-1792149522000",
@@ -19039,6 +20389,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "fibois-france-rss-3-1791206074000",
+      "title": "Prix National de la Construction Bois 2026 : les lauréats dévoilés !",
+      "source": "Fibois France",
+      "sourceId": "fibois-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://fibois-france.fr/prix-national-de-la-construction-bois-2026-les-laureats-devoiles/",
+      "image": null,
+      "date": "2026-10-05",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Biosourcé",
+        "Filières",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Prix National de la Construction Bois 2026 : retour sur la remise des prix à BATIMAT, la conférence de Philippe Madec et Arnaud Vandendriesche, et découverte des lauréats. L’article Prix National de la Construction Bois 2026 : les lauréats dévoilés ! est apparu en premier sur Fib…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "base-inies-rss-3-1790944080000",
       "title": "Nouvelles données fin de vie des emballages : la version actualisée est disponible !",
       "source": "Base INIES",
@@ -19188,6 +20564,56 @@
       "summary": "Vous souhaitez intégrer les enjeux de santé dans vos projets d’aménagement, d’urbanisme ou de planification ? La région Grand est, en partenariat avec l’ARS et l’Union Européenne dans le cadre […] L'article AMI – Territoires pilotes – Urbanisme favorable à la santé – AMO spéciali…",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "fibois-france-rss-4-1790864604000",
+      "title": "Actualités régionales : les temps forts du mois de septembre",
+      "source": "Fibois France",
+      "sourceId": "fibois-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://fibois-france.fr/actualites-regionales-les-temps-forts-du-mois-de-septembre/",
+      "image": null,
+      "date": "2026-10-01",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Biosourcé",
+        "Filières",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Visite de chantier, webinaires, rencontres avec d'autres professionnels, échange sur les innovations ...Découvrez les temps forts qui ont eu lieu dans votre région ! L’article Actualités régionales : les temps forts du mois de septembre est apparu en premier sur Fibois France. Vi…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-43-1790770265000",
+      "title": "artificialisation des sols decouvrez les premieres donnees du 3 millesime jeudi 5",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-decouvrez-les-premieres-donnees-du-3-millesime-jeudi-5",
+      "image": null,
+      "date": "2026-09-30",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "capeb-rss-20-1790726400000",
@@ -19637,6 +21063,31 @@
       "collectMethod": "rss"
     },
     {
+      "id": "batylab-rss-4-1790341863000",
+      "title": "Réseau Bâtiment Durable : enquête auprès des acteurs du bâtiment",
+      "source": "Batylab",
+      "sourceId": "batylab",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Bretagne",
+      "url": "https://www.batylab.bzh/enquete-ademe-accompagnement-professionnels-du-batiment-reseau-batiment-durable",
+      "image": null,
+      "date": "2026-09-25",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Bâtiment durable",
+        "Bretagne",
+        "REX",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "L’ADEME conduit actuellement une évaluation de son soutien aux centres de ressources régionaux du Réseau Bâtiment Durable, structures dont Batylab fait partie. L’article Réseau Bâtiment Durable : enquête auprès des acteurs du bâtiment est apparu en premier sur Batylab. L’ADEME co…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "observatoire-de-la-qualite-de-l-air-interieur-oqai-rss-4-1790251946000",
       "title": "CNL2 Pollution air intérieur impacts sanitaires et économiques",
       "source": "Observatoire de la Qualité de l’Air Intérieur — OQAI",
@@ -19800,6 +21251,84 @@
         "Habitat"
       ],
       "summary": "L’article SCoT Aix-Marseille-Provence : Synthèse technique est apparu en premier sur Aupa. L’article SCoT Aix-Marseille-Provence : Synthèse technique est apparu en premier sur Aupa . SCoT Aix-Marseille-Provence : Synthèse technique",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batylab-rss-5-1790250705000",
+      "title": "Appel à candidatures « Build (Back) Better : de la prévention à la reconstruction »",
+      "source": "Batylab",
+      "sourceId": "batylab",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Bretagne",
+      "url": "https://www.batylab.bzh/appel-candidatures-prevention-reconstruction-durable",
+      "image": null,
+      "date": "2026-09-24",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Bâtiment durable",
+        "Bretagne",
+        "REX",
+        "Réglementation",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Crédit Agricole Assurances et Crédit Agricole Transitions & Énergies lancent le challenge d’innovation Innov&Act « Build (Back) Better », dédié à la prévention des risques climatiques et à la reconstruction durable des logements. Destiné aux startups et entreprises innovantes, le…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batylab-rss-6-1790245968000",
+      "title": "MOOC – Déconstruction sélective",
+      "source": "Batylab",
+      "sourceId": "batylab",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Bretagne",
+      "url": "https://www.batylab.bzh/mooc-deconstrution-selective",
+      "image": null,
+      "date": "2026-09-24",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Bâtiment durable",
+        "Bretagne",
+        "REX",
+        "Réglementation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "Le projet CIRC-BOOST, financé par le programme Horizon Europe pour une durée de quatre ans, vise à développer et expérimenter des solutions d’économie circulaire dans le secteur du bâtiment et de la construction. Déployé à travers cinq projets pilotes en Europe, il s’appuie notam…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batylab-rss-7-1790234052000",
+      "title": "Auto-Réhabilitation Accompagnée (ARA) – Publication de l’étude Breizh’Réno Partage",
+      "source": "Batylab",
+      "sourceId": "batylab",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Bretagne",
+      "url": "https://www.batylab.bzh/auto-rehabilitation-accompagnee-publication-etude-breizhreno-partage",
+      "image": null,
+      "date": "2026-09-24",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Bâtiment durable",
+        "Bretagne",
+        "REX",
+        "Réglementation",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "Lancé à la suite d’une étude de l’ADEME publiée en 2023, le projet Breizh’Réno Partage vise à expérimenter l’Auto-Réhabilitation Accompagnée (ARA) à l’échelle nationale. Porté par Batylab, avec ABE Courtage et Maître Anne-Hélène Bochereau, il s’inscrit dans l’Appel À Expérimenter…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -20069,6 +21598,54 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "ordeco-occitanie-sitemap-0-1790121600000",
+      "title": "etudes ordeco economie circulaire",
+      "source": "ORDECO Occitanie",
+      "sourceId": "ordeco-occitanie",
+      "sourceType": "Observatoire déchets",
+      "region": "Occitanie",
+      "url": "https://www.ordeco.org/etudes-ordeco-economie-circulaire",
+      "image": null,
+      "date": "2026-09-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Déchets",
+        "Économie circulaire",
+        "BTP"
+      ],
+      "summary": "Publication détectée dans le sitemap de ORDECO Occitanie. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "batylab-rss-8-1790174363000",
+      "title": "Questionnaire Filière Paille en Bretagne",
+      "source": "Batylab",
+      "sourceId": "batylab",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Bretagne",
+      "url": "https://www.batylab.bzh/questionnaire-filiere-paille-en-bretagne",
+      "image": null,
+      "date": "2026-09-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Bâtiment durable",
+        "Bretagne",
+        "REX",
+        "Biosourcé",
+        "Bâtiment"
+      ],
+      "summary": "Dans le cadre de l’Observatoire des Matériaux Biosourcés dans le Bâtiment en Bretagne, la Cellule Économique de Bretagne vous invite à répondre à ce questionnaire, qui vise à actualiser les données de la filière Paille en Bretagne pour l’année 2025. L’article Questionnaire Filièr…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "reseau-des-cerc-rss-3-1789996095000",
       "title": "CERC 2030 : Les bons repères économiques pour décider dans les territoires",
       "source": "Réseau des CERC",
@@ -20118,7 +21695,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-79-1789603200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-99-1789603200000",
       "title": "gouvernement frederic carre rencontre vincent jeanbrun",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -20162,6 +21739,31 @@
       "summary": "Publication détectée dans le sitemap de Atmo France. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "batylab-rss-9-1789646684000",
+      "title": "Appel à participations : Nuits de l’Orientation",
+      "source": "Batylab",
+      "sourceId": "batylab",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Bretagne",
+      "url": "https://www.batylab.bzh/appel-a-participations-nuits-de-lorientation",
+      "image": null,
+      "date": "2026-09-17",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Bâtiment durable",
+        "Bretagne",
+        "REX",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Dans le cadre de l’organisation des prochaines Nuits de l’Orientation, nous cherchons des professionnels passionnés et inspirants pour venir partager leur parcours, leur quotidien et leur vision de leur métier, aux nombreux visiteurs qui se questionnent (jeunes en quête d’orienta…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "bois-com-sitemap-77-1789635180000",
@@ -20257,6 +21859,32 @@
         "Santé"
       ],
       "summary": "Publication détectée dans le sitemap de Atmo France. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "promotelec-sitemap-50-1789381014000",
+      "title": "accelerer lelectrification pour decarboner les logements collectifs",
+      "source": "Promotelec",
+      "sourceId": "promotelec",
+      "sourceType": "Association / label",
+      "region": "National",
+      "url": "https://www.promotelec.com/actualite/accelerer-lelectrification-pour-decarboner-les-logements-collectifs/",
+      "image": null,
+      "date": "2026-09-14",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Électricité",
+        "Logement",
+        "Rénovation",
+        "Réglementation",
+        "Carbone",
+        "Bâtiment"
+      ],
+      "summary": "Publication détectée dans le sitemap de Promotelec. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -20427,6 +22055,32 @@
         "Données"
       ],
       "summary": "les premiers mois de l’année 2026 ont... L’article Climat en Nouvelle-Aquitaine : 2026, une année qui illustre déjà les défis de l’adaptation est apparu en premier sur AREC Nouvelle-Aquitaine. les premiers mois de l’année 2026 ont... L’article Climat en Nouvelle-Aquitaine : 2026,…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "fibois-france-rss-5-1788860034000",
+      "title": "L’appel à projets Bois Français & Design 2026 vous donne rendez-vous à la Paris Design Week",
+      "source": "Fibois France",
+      "sourceId": "fibois-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://fibois-france.fr/lappel-a-projets-bois-francais-design-2026-vous-donne-rendez-vous-a-la-paris-design-week/",
+      "image": null,
+      "date": "2026-09-08",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Biosourcé",
+        "Filières",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Du 10 au 19 septembre 2026, le réseau Fibois France donne rendez-vous au public dans la cour de la Bibliothèque historique de la Ville de Paris (BHVP) pour découvrir l'exposition Bois Français & Design 2026, temps fort de la Paris Design Week consacré à la création en bois frança…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -20715,7 +22369,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-323-1788220800000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-349-1788220800000",
       "title": "actu simple 31",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -21275,6 +22929,29 @@
       "collectMethod": "wordpress_api"
     },
     {
+      "id": "promotelec-sitemap-49-1786029552000",
+      "title": "le rapport dactivite 2025 de promotelec est en ligne",
+      "source": "Promotelec",
+      "sourceId": "promotelec",
+      "sourceType": "Association / label",
+      "region": "National",
+      "url": "https://www.promotelec.com/actualite/le-rapport-dactivite-2025-de-promotelec-est-en-ligne/",
+      "image": null,
+      "date": "2026-08-06",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Électricité",
+        "Logement",
+        "Rénovation"
+      ],
+      "summary": "Publication détectée dans le sitemap de Promotelec. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "bois-com-sitemap-75-1786031110000",
       "title": "labri de piscine en bois un choix qui allie beaute et performance",
       "source": "Bois.com",
@@ -21651,6 +23328,31 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "bellastock-rss-1-1785339156000",
+      "title": "Le Festival des cannes à Marseille",
+      "source": "Bellastock",
+      "sourceId": "bellastock",
+      "sourceType": "Centre ressources",
+      "region": "National",
+      "url": "https://www.bellastock.com/festival-des-cannes-ville-ephemere/",
+      "image": null,
+      "date": "2026-07-29",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Réemploi",
+        "Urbanisme transitoire",
+        "Matériaux",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "La ville éphémère en canne de Provence et en tuile de réemploi de la Biennale Beaux Détours. The post Le Festival des cannes à Marseille appeared first on Bellastock. La ville éphémère en canne de Provence et en tuile de réemploi de la Biennale Beaux Détours. The post Le Festival…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "ekopolis-sitemap-16-1785316546000",
       "title": "site jagis pour la qualite de lair en ile de france",
       "source": "Ekopolis",
@@ -21882,6 +23584,30 @@
       "summary": "Le Rapport de l&rsquo;Observatoire de la Qualité de la Construction confirme la première place de la couverture en petits éléments dans les maisons individuelles, tandis que la sinistralité des équipements sanitaires poursuit sa progression inquiétante. Maisons individuelles : qu…",
       "premiumSummary": "",
       "collectMethod": "wordpress_api"
+    },
+    {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-41-1785237848000",
+      "title": "webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces naturels",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces-naturels",
+      "image": null,
+      "date": "2026-07-28",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "capeb-rss-29-1785222916000",
@@ -22441,6 +24167,29 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "promotelec-sitemap-48-1784554386000",
+      "title": "hausse des prix du carburant quelles solutions electriques pour faire baisser le budget",
+      "source": "Promotelec",
+      "sourceId": "promotelec",
+      "sourceType": "Association / label",
+      "region": "National",
+      "url": "https://www.promotelec.com/actualite/hausse-des-prix-du-carburant-quelles-solutions-electriques-pour-faire-baisser-le-budget/",
+      "image": null,
+      "date": "2026-07-20",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Électricité",
+        "Logement",
+        "Rénovation"
+      ],
+      "summary": "Publication détectée dans le sitemap de Promotelec. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "observatoire-de-la-qualite-de-l-air-interieur-oqai-rss-5-1784299963000",
       "title": "CNL2 Ventilation",
       "source": "Observatoire de la Qualité de l’Air Intérieur — OQAI",
@@ -22704,6 +24453,31 @@
       "summary": "Publication détectée dans le sitemap de CEREMA. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "fibois-france-rss-6-1784112260000",
+      "title": "Fondation France Bois Forêt pour notre Patrimoine",
+      "source": "Fibois France",
+      "sourceId": "fibois-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://fibois-france.fr/fondation-france-bois-foret-pour-notre-patrimoine/",
+      "image": null,
+      "date": "2026-07-15",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Biosourcé",
+        "Filières",
+        "Réglementation"
+      ],
+      "summary": "Depuis l’incendie de la Cathédrale Notre-Dame de Paris en 2019, la fondation France Bois Forêt pour notre Patrimoine soutient les volontaires qui sauvent les trésors de nos régions. L’article Fondation France Bois Forêt pour notre Patrimoine est apparu en premier sur Fibois Franc…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "alliance-hqe-gbc-rss-7-1783967331000",
@@ -23275,6 +25049,30 @@
       "collectMethod": "rss"
     },
     {
+      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-40-1782884876000",
+      "title": "parution des donnees consommation despaces naturels agricoles et forestiers 2011 2025",
+      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
+      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
+      "sourceType": "Observatoire",
+      "region": "National",
+      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/parution-des-donnees-consommation-despaces-naturels-agricoles-et-forestiers-2011-2025",
+      "image": null,
+      "date": "2026-07-01",
+      "access": "official",
+      "official": true,
+      "highImpact": false,
+      "impactScore": 90,
+      "tags": [
+        "ZAN",
+        "Artificialisation",
+        "Foncier",
+        "Urbanisme"
+      ],
+      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "ademe-rss-5-1782924567000",
       "title": "Juillet 2026",
       "source": "ADEME",
@@ -23369,6 +25167,32 @@
       "summary": "Publication détectée dans le sitemap de ORCAE Auvergne-Rhône-Alpes. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "fibois-france-rss-7-1782911061000",
+      "title": "Actualités régionales : les temps forts du mois de Juin",
+      "source": "Fibois France",
+      "sourceId": "fibois-france",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://fibois-france.fr/actualites-regionales-les-temps-forts-du-mois-de-juin/",
+      "image": null,
+      "date": "2026-07-01",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Biosourcé",
+        "Filières",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Visite de chantier, webinaires, rencontres avec d'autres professionnels, échange sur les innovations ...Découvrez les temps forts qui ont eu lieu dans votre région ! L’article Actualités régionales : les temps forts du mois de Juin est apparu en premier sur Fibois France. Visite …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "archistorm-rss-4-1782895114000",
