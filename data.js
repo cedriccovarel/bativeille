@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-24T17:08:02.393Z",
+  "generatedAt": "2026-12-25T00:00:59.083Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,84 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "le-commerce-du-bois-sitemap-0-1798156839000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-25",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1798156839000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-25",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1798156839000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-25",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "batiweb-rss-0-1798102200000",
       "title": "DPE : le coefficient de l'électricité abaissé à 1,7 au 1er janvier 2027",
       "source": "Batiweb",
@@ -2540,7 +2618,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1798109100000",
+      "id": "lenergeek-rss-0-1798148999000",
+      "title": "Électricité aux États-Unis : pourquoi l’enchère de capacité de PJM n’a pas atteint son objectif",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/24/etats-unis-pjm-enchere-capacite-2029-2030-prix-plafond/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/b0e38e8e-pylone-electrique-etats-unis-marche-capacite-1600x1066-1.jpg",
+      "date": "2026-12-24",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Le gestionnaire américain PJM a publié le 22 décembre les résultats de son enchère de capacité pour 2029-2030. Malgré un prix au plafond autorisé, les engagements obtenus restent inférieurs au critère prévisionnel de fiabilité. Une difficulté économique qui ne signifie pas que de…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1798109100000",
       "title": "Au Danemark, les aides pour sortir du gaz ont précédé la taxe carbone",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2566,7 +2668,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1798098600000",
+      "id": "lenergeek-rss-2-1798098600000",
       "title": "Le sous-marin Swiftsure est démantelé. Que va devenir la cuve du réacteur ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2590,7 +2692,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1798096801000",
+      "id": "lenergeek-rss-3-1798096801000",
       "title": "C’est officiel, l’UE change les normes : dès février, les appareils mobiles devront inclure une fonction pour allonger leur durée de vie",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2616,7 +2718,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1798095790000",
+      "id": "lenergeek-rss-4-1798095790000",
       "title": "Isolation des murs : pourquoi la prime CEE varie pour 100 m² de façade",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2640,7 +2742,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1798095062000",
+      "id": "lenergeek-rss-5-1798095062000",
       "title": "Sûreté nucléaire : des concours réservés aux personnels de l’ASNR jusqu’en 2030",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2665,7 +2767,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1798095025000",
+      "id": "lenergeek-rss-6-1798095025000",
       "title": "« J’ai mis de l’alu derrière mes 7 radiateurs pendant tout l’hiver » : sa facture de gaz révèle ce que cette astuce vaut réellement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2689,7 +2791,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1798095000000",
+      "id": "lenergeek-rss-7-1798095000000",
       "title": "Voitures électriques : 86 % de problèmes en plus aux États-Unis, mais moins de pannes en Allemagne",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2714,7 +2816,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1798094400000",
+      "id": "lenergeek-rss-8-1798094400000",
       "title": "Voiture électrique : comment la Leapmotor B03 recharge-t-elle deux batteries différentes en 21 minutes ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2739,7 +2841,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1798093235000",
+      "id": "lenergeek-rss-9-1798093235000",
       "title": "En Finlande, on réchauffe les maisons sans radiateur avec un objet du quotidien que tout le monde possède",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2764,7 +2866,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1798093080000",
+      "id": "lenergeek-rss-10-1798093080000",
       "title": "Climat : les scientifiques découvrent une source de réchauffement que leurs calculs négligeaient",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2789,7 +2891,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1798092000000",
+      "id": "lenergeek-rss-11-1798092000000",
       "title": "Nucléaire : EDF prépare déjà le combustible de ses réacteurs pour après 2040",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2813,7 +2915,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1798091341000",
+      "id": "lenergeek-rss-12-1798091341000",
       "title": "Nucléaire : EDF et Orano signent plus de 10 milliards d’euros de contrats, mais pour quelles échéances ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2838,7 +2940,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1798091213000",
+      "id": "lenergeek-rss-13-1798091213000",
       "title": "Éolien en mer : pourquoi l’Atlantique français mise autant sur le flottant d’ici à 2050",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2862,7 +2964,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1798088134000",
+      "id": "lenergeek-rss-14-1798088134000",
       "title": "Électricité industrielle : le prix de référence du carbone fixé à 76,84 euros pour 2026",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2888,7 +2990,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1798076946000",
+      "id": "lenergeek-rss-15-1798076946000",
       "title": "Hydrogène : Bruxelles propose de repousser les exigences sur l’électricité renouvelable",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2910,84 +3012,6 @@ window.BATIVEILLE_DATA = {
       "summary": "La Commission européenne a soumis à consultation deux projets de règlements sur l’hydrogène le 22 décembre 2026. Certaines exigences seraient repoussées de deux à cinq ans et le nucléaire serait pris en compte sous conditions. L’article Hydrogène : Bruxelles propose de repousser …",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1798132059000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-24",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1798132059000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-24",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1798132059000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-24",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "cycle-up-rss-0-1798023496000",
@@ -3141,13 +3165,13 @@ window.BATIVEILLE_DATA = {
     },
     {
       "id": "batiweb-rss-1-1798066800000",
-      "title": "Junya Ishigami : l’architecte japonais qui dessine l’invisible",
+      "title": "Ma Yansong : l’architecte chinois qui reconnecte la ville à la nature",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/junya-ishigami-architecte-japonais-dessine-invisible-47537",
-      "image": "https://img.batiweb.com/repo-images/article/47537/Junya_Ishigami_une%20.jpg",
+      "url": "https://www.batiweb.com/actualites/architecture/ma-yansong-architecte-chinois-reconnecte-ville-nature-47377",
+      "image": "https://img.batiweb.com/repo-images/article/47377/Ma_Yansong_une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
@@ -3159,42 +3183,43 @@ window.BATIVEILLE_DATA = {
         "Marché",
         "Eau"
       ],
-      "summary": "Passé par SANAA, Junya Ishigami pousse la légèreté jusqu’à l’extrême : forêts de poteaux, toitures de plusieurs dizaines de mètres sans appui, maisons creusées dans le sol. Parcours, projets clés et idées d’un architecte exposé en 2018 à la Fondation Cartier. Passé par SANAA, Jun…",
+      "summary": "Des tours qui se tordent, un opéra qui semble sculpté par le vent, un musée en forme de vaisseau à Los Angeles : Ma Yansong, fondateur de MAD Architects, veut réconcilier la ville moderne et le paysage. Parcours, idées et projets, dont l’immeuble UNIC à Paris. Des tours qui se to…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
       "id": "batiweb-rss-2-1798066800000",
-      "title": "Toyo Ito : l’architecte japonais de l’immatériel et de la fluidité",
+      "title": "Appel d’offres public : comment préparer une réponse gagnante en 2027 ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/toyo-ito-architecte-japonais-immateriel-fluidite-47507",
-      "image": "https://img.batiweb.com/repo-images/article/47507/Toyo_Ito_une.jpg",
+      "url": "https://www.batiweb.com/actualites/vie-des-societes/repondre-appel-offres-public-guide-strategie-46965",
+      "image": "https://img.batiweb.com/repo-images/article/46965/reponse-appeloffres-une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
       "highImpact": false,
-      "impactScore": 72,
+      "impactScore": 80,
       "tags": [
         "Construction",
         "Produits",
-        "Marché"
+        "Marché",
+        "Économie du bâtiment"
       ],
-      "summary": "De la médiathèque de Sendai aux abris collectifs construits après le tsunami de 2011, Toyo Ito a passé cinquante ans à alléger l’architecture. Biographie, œuvres et idées du lauréat du prix Pritzker 2013, maître à penser de SANAA. De la médiathèque de Sendai aux abris collectifs …",
+      "summary": "Marchés de travaux sans mise en concurrence jusqu’à 140 000 euros, critère environnemental obligatoire, prix seul banni : les règles de la commande publique ont changé. Seuils, lecture du DCE, mémoire technique, prix, pièces administratives et erreurs à éviter : le guide pour rép…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
       "id": "batiweb-rss-3-1798066800000",
-      "title": "Kengo Kuma : l’architecte japonais qui fait disparaître les bâtiments dans la nature",
+      "title": "Menuiserie : aluminium, PVC ou bois, quel matériau choisir en 2027 ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/kengo-kuma-architecte-japonais-batiments-nature-47436",
-      "image": "https://img.batiweb.com/repo-images/article/47436/Kengo_Kuma_une.jpg",
+      "url": "https://www.batiweb.com/actualites/renovation-energetique/menuiserie-aluminium-pvc-bois-comparatif-47012",
+      "image": "https://img.batiweb.com/repo-images/article/47012/menuiserie-choixmateriau-une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
@@ -3205,15 +3230,41 @@ window.BATIVEILLE_DATA = {
         "Produits",
         "Marché",
         "Réglementation",
-        "Biosourcé",
-        "Bâtiment"
+        "Carbone",
+        "Biosourcé"
       ],
-      "summary": "Bois, bambou, pierre, papier : Kengo Kuma veut des bâtiments qui s’effacent derrière leurs matériaux. Le Japonais est aussi très présent en France, de Besançon à Marseille et à la gare Saint-Denis Pleyel. Biographie et œuvres majeures. Bois, bambou, pierre, papier : Kengo Kuma ve…",
+      "summary": "Le PVC équipe six fenêtres sur dix, l’aluminium s’impose sur les grandes baies et le bois regagne du terrain grâce à son faible bilan carbone. Isolation, prix, entretien, aides 2027 : le comparatif pour choisir ses menuiseries en connaissance de cause. Le PVC équipe six fenêtres …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
       "id": "batiweb-rss-4-1798066800000",
+      "title": "Quelles normes respecter pour construire une maison en 2027 ?",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/legislation/normes-construction-maison-47056",
+      "image": "https://img.batiweb.com/repo-images/article/47056/Quelles_sont_les_normes_%C3%A0_respecter_pour_la_construction_dune_maison_en_2025_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation",
+        "RE2020",
+        "Carbone"
+      ],
+      "summary": "RE2020 et son palier carbone de 2028, étude de sol étendue à 55 % du territoire, permis de construire, attestations et assurances : les règles qui s’imposent à une maison neuve en 2027, chiffres officiels à l’appui. RE2020 et son palier carbone de 2028, étude de sol étendue à 55 …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-5-1798066800000",
       "title": "Quel climatiseur consomme le moins ? Le comparatif 2027",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -3238,61 +3289,14 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-5-1798066800000",
-      "title": "Doublage collé : isoler ses murs par l’intérieur, mode d’emploi 2027",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/isoler-des-murs-par-l-interieur-avec-un-doublage-colle-40800",
-      "image": "https://img.batiweb.com/repo-images/article/40800/isolation.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation"
-      ],
-      "summary": "Complexe isolant et plaque de plâtre collés en une seule opération, le doublage collé reste la solution la plus rapide pour isoler un mur par l’intérieur. Le NF DTU 25.42, révisé en 2026, admet désormais des isolants plus épais. Supports, épaisseurs, pose, limites et aides : ce q…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "batiweb-rss-6-1798066800000",
-      "title": "Tour Triangle à Paris : la tour de 180 mètres qui relance le débat sur la hauteur",
+      "title": "Accessibilité PMR : quelles obligations pour les bâtiments neufs et rénovés en 2027 ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/tour-triangle-a-paris-une-prouesse-architecturale-entre-innovation-et-polemique-46107",
-      "image": "https://img.batiweb.com/repo-images/article/46107/tourtriangle-une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché"
-      ],
-      "summary": "Sa structure est achevée depuis avril 2026 : la Tour Triangle domine désormais la Porte de Versailles du haut de ses 180 mètres. Livraison annoncée au premier semestre 2027, programme, chiffres clés et polémiques : ce qu’il faut savoir sur le gratte-ciel le plus discuté de Paris.…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-7-1798066800000",
-      "title": "Menuiserie : aluminium, PVC ou bois, quel matériau choisir en 2027 ?",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/renovation-energetique/menuiserie-aluminium-pvc-bois-comparatif-47012",
-      "image": "https://img.batiweb.com/repo-images/article/47012/menuiserie-choixmateriau-une.jpg",
+      "url": "https://www.batiweb.com/actualites/legislation/accessibilite-pmr-obligations-batiments-neufs-renoves-47053",
+      "image": "https://img.batiweb.com/repo-images/article/47053/Accessibilit%C3%A9_PMR_quelles_obligations_pour_les_b%C3%A2timents_neufs_et_r%C3%A9nov%C3%A9s_une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
@@ -3303,10 +3307,34 @@ window.BATIVEILLE_DATA = {
         "Produits",
         "Marché",
         "Réglementation",
-        "Carbone",
-        "Biosourcé"
+        "Confort d’été",
+        "Bâtiment"
       ],
-      "summary": "Le PVC équipe six fenêtres sur dix, l’aluminium s’impose sur les grandes baies et le bois regagne du terrain grâce à son faible bilan carbone. Isolation, prix, entretien, aides 2027 : le comparatif pour choisir ses menuiseries en connaissance de cause. Le PVC équipe six fenêtres …",
+      "summary": "Logements, établissements recevant du public, locaux professionnels : chaque type de bâtiment obéit à ses propres règles d’accessibilité, et celles des lieux de travail ont été entièrement refondues en 2026. Construction neuve, travaux, attestation, sanctions : le point sur ce qu…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-7-1798066800000",
+      "title": "Alejandro Aravena : l’architecte chilien qui construit la ville avec ses habitants",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/alejandro-aravena-architecte-chilien-logement-social-participatif-47511",
+      "image": "https://img.batiweb.com/repo-images/article/47511/aravena_alejandro_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Bâtiment"
+      ],
+      "summary": "Construire la moitié d’une maison et laisser les familles terminer le reste : l’idée d’Alejandro Aravena et de son agence Elemental a changé la façon de penser le logement social. Parcours, méthode et projets du lauréat du prix Pritzker 2016. Construire la moitié d’une maison et …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -3337,80 +3365,6 @@ window.BATIVEILLE_DATA = {
     },
     {
       "id": "batiweb-rss-9-1798066800000",
-      "title": "WC PMR en entreprise : réglementation, dimensions et obligations",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/wc-pmr-pour-les-entreprises-quelle-est-la-reglementation-40474",
-      "image": "https://img.batiweb.com/repo-images/article/40474/WC.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation"
-      ],
-      "summary": "Lieux de travail et établissements recevant du public doivent disposer de sanitaires utilisables en autonomie par une personne en fauteuil roulant. Qui est concerné, combien de WC adaptés prévoir et quelles cotes respecter : le point sur la réglementation, texte par texte. Lieux …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-10-1798066800000",
-      "title": "ERP de 5e catégorie : réglementation 2027, seuils et obligations",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/erp-5e-categorie-reglementation-40522",
-      "image": "https://img.batiweb.com/repo-images/article/40522/erp.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation"
-      ],
-      "summary": "Commerce, restaurant, cabinet, agence ou salle de sport : la plupart des petits établissements qui reçoivent du public sont des ERP de 5e catégorie. Le régime est allégé, mais il impose des règles précises en matière d’incendie, d’évacuation, de vérifications et d’accessibilité. …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-11-1798066800000",
-      "title": "Accessibilité PMR : quelles obligations pour les bâtiments neufs et rénovés en 2027 ?",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/accessibilite-pmr-obligations-batiments-neufs-renoves-47053",
-      "image": "https://img.batiweb.com/repo-images/article/47053/Accessibilit%C3%A9_PMR_quelles_obligations_pour_les_b%C3%A2timents_neufs_et_r%C3%A9nov%C3%A9s_une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation",
-        "Confort d’été",
-        "Bâtiment"
-      ],
-      "summary": "Logements, établissements recevant du public, locaux professionnels : chaque type de bâtiment obéit à ses propres règles d’accessibilité, et celles des lieux de travail ont été entièrement refondues en 2026. Construction neuve, travaux, attestation, sanctions : le point sur ce qu…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-12-1798066800000",
       "title": "Isolation des sols sous chape : isolants, épaisseur et règles à respecter en 2027",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -3434,7 +3388,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-13-1798066800000",
+      "id": "batiweb-rss-10-1798066800000",
       "title": "Prime d’ancienneté dans le BTP : existe-t-elle et quels droits donne l’ancienneté ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -3457,7 +3411,54 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-14-1798066800000",
+      "id": "batiweb-rss-11-1798066800000",
+      "title": "Tour Triangle à Paris : la tour de 180 mètres qui relance le débat sur la hauteur",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/tour-triangle-a-paris-une-prouesse-architecturale-entre-innovation-et-polemique-46107",
+      "image": "https://img.batiweb.com/repo-images/article/46107/tourtriangle-une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché"
+      ],
+      "summary": "Sa structure est achevée depuis avril 2026 : la Tour Triangle domine désormais la Porte de Versailles du haut de ses 180 mètres. Livraison annoncée au premier semestre 2027, programme, chiffres clés et polémiques : ce qu’il faut savoir sur le gratte-ciel le plus discuté de Paris.…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-12-1798066800000",
+      "title": "ERP de 5e catégorie : réglementation 2027, seuils et obligations",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/legislation/erp-5e-categorie-reglementation-40522",
+      "image": "https://img.batiweb.com/repo-images/article/40522/erp.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation"
+      ],
+      "summary": "Commerce, restaurant, cabinet, agence ou salle de sport : la plupart des petits établissements qui reçoivent du public sont des ERP de 5e catégorie. Le régime est allégé, mais il impose des règles précises en matière d’incendie, d’évacuation, de vérifications et d’accessibilité. …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-13-1798066800000",
       "title": "Maison en pierre : quelle isolation choisir sans abîmer les murs ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -3480,51 +3481,75 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-15-1798066800000",
-      "title": "Alejandro Aravena : l’architecte chilien qui construit la ville avec ses habitants",
+      "id": "batiweb-rss-14-1798066800000",
+      "title": "WC PMR en entreprise : réglementation, dimensions et obligations",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/alejandro-aravena-architecte-chilien-logement-social-participatif-47511",
-      "image": "https://img.batiweb.com/repo-images/article/47511/aravena_alejandro_une.jpg",
+      "url": "https://www.batiweb.com/actualites/legislation/wc-pmr-pour-les-entreprises-quelle-est-la-reglementation-40474",
+      "image": "https://img.batiweb.com/repo-images/article/40474/WC.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
-      "highImpact": false,
+      "highImpact": true,
       "impactScore": 80,
       "tags": [
         "Construction",
         "Produits",
         "Marché",
-        "Bâtiment"
+        "Réglementation"
       ],
-      "summary": "Construire la moitié d’une maison et laisser les familles terminer le reste : l’idée d’Alejandro Aravena et de son agence Elemental a changé la façon de penser le logement social. Parcours, méthode et projets du lauréat du prix Pritzker 2016. Construire la moitié d’une maison et …",
+      "summary": "Lieux de travail et établissements recevant du public doivent disposer de sanitaires utilisables en autonomie par une personne en fauteuil roulant. Qui est concerné, combien de WC adaptés prévoir et quelles cotes respecter : le point sur la réglementation, texte par texte. Lieux …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-16-1798066800000",
-      "title": "Bjarke Ingels : l’architecte danois qui transforme les contraintes en projets",
+      "id": "batiweb-rss-15-1798066800000",
+      "title": "Kengo Kuma : l’architecte japonais qui fait disparaître les bâtiments dans la nature",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/bjarke-ingels-architecte-danois-urbanisme-durable-architecture-innovante-47364",
-      "image": "https://img.batiweb.com/repo-images/article/47364/Bjarke_Ingels_une.jpg",
+      "url": "https://www.batiweb.com/actualites/architecture/kengo-kuma-architecte-japonais-batiments-nature-47436",
+      "image": "https://img.batiweb.com/repo-images/article/47436/Kengo_Kuma_une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
       "highImpact": true,
-      "impactScore": 88,
+      "impactScore": 96,
       "tags": [
         "Construction",
         "Produits",
         "Marché",
         "Réglementation",
-        "Eau"
+        "Biosourcé",
+        "Bâtiment"
       ],
-      "summary": "Une centrale à déchets coiffée d’une piste de ski, un immeuble en forme de huit, une pyramide tordue à Manhattan : Bjarke Ingels a fait de BIG l’une des agences les plus médiatisées au monde. Parcours, méthode et projets clés, dont les Galeries Lafayette des Champs-Élysées et la …",
+      "summary": "Bois, bambou, pierre, papier : Kengo Kuma veut des bâtiments qui s’effacent derrière leurs matériaux. Le Japonais est aussi très présent en France, de Besançon à Marseille et à la gare Saint-Denis Pleyel. Biographie et œuvres majeures. Bois, bambou, pierre, papier : Kengo Kuma ve…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-16-1798066800000",
+      "title": "Toyo Ito : l’architecte japonais de l’immatériel et de la fluidité",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/toyo-ito-architecte-japonais-immateriel-fluidite-47507",
+      "image": "https://img.batiweb.com/repo-images/article/47507/Toyo_Ito_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché"
+      ],
+      "summary": "De la médiathèque de Sendai aux abris collectifs construits après le tsunami de 2011, Toyo Ito a passé cinquante ans à alléger l’architecture. Biographie, œuvres et idées du lauréat du prix Pritzker 2013, maître à penser de SANAA. De la médiathèque de Sendai aux abris collectifs …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -3556,51 +3581,50 @@ window.BATIVEILLE_DATA = {
     },
     {
       "id": "batiweb-rss-18-1798066800000",
-      "title": "Appel d’offres public : comment préparer une réponse gagnante en 2027 ?",
+      "title": "Bjarke Ingels : l’architecte danois qui transforme les contraintes en projets",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-des-societes/repondre-appel-offres-public-guide-strategie-46965",
-      "image": "https://img.batiweb.com/repo-images/article/46965/reponse-appeloffres-une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Économie du bâtiment"
-      ],
-      "summary": "Marchés de travaux sans mise en concurrence jusqu’à 140 000 euros, critère environnemental obligatoire, prix seul banni : les règles de la commande publique ont changé. Seuils, lecture du DCE, mémoire technique, prix, pièces administratives et erreurs à éviter : le guide pour rép…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-19-1798066800000",
-      "title": "Quelles normes respecter pour construire une maison en 2027 ?",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/normes-construction-maison-47056",
-      "image": "https://img.batiweb.com/repo-images/article/47056/Quelles_sont_les_normes_%C3%A0_respecter_pour_la_construction_dune_maison_en_2025_une.jpg",
+      "url": "https://www.batiweb.com/actualites/architecture/bjarke-ingels-architecte-danois-urbanisme-durable-architecture-innovante-47364",
+      "image": "https://img.batiweb.com/repo-images/article/47364/Bjarke_Ingels_une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
       "highImpact": true,
-      "impactScore": 96,
+      "impactScore": 88,
       "tags": [
         "Construction",
         "Produits",
         "Marché",
         "Réglementation",
-        "RE2020",
-        "Carbone"
+        "Eau"
       ],
-      "summary": "RE2020 et son palier carbone de 2028, étude de sol étendue à 55 % du territoire, permis de construire, attestations et assurances : les règles qui s’imposent à une maison neuve en 2027, chiffres officiels à l’appui. RE2020 et son palier carbone de 2028, étude de sol étendue à 55 …",
+      "summary": "Une centrale à déchets coiffée d’une piste de ski, un immeuble en forme de huit, une pyramide tordue à Manhattan : Bjarke Ingels a fait de BIG l’une des agences les plus médiatisées au monde. Parcours, méthode et projets clés, dont les Galeries Lafayette des Champs-Élysées et la …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-19-1798066800000",
+      "title": "Doublage collé : isoler ses murs par l’intérieur, mode d’emploi 2027",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/isoler-des-murs-par-l-interieur-avec-un-doublage-colle-40800",
+      "image": "https://img.batiweb.com/repo-images/article/40800/isolation.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation"
+      ],
+      "summary": "Complexe isolant et plaque de plâtre collés en une seule opération, le doublage collé reste la solution la plus rapide pour isoler un mur par l’intérieur. Le NF DTU 25.42, révisé en 2026, admet désormais des isolants plus épais. Supports, épaisseurs, pose, limites et aides : ce q…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4159,7 +4183,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1798037424000",
+      "id": "lenergeek-rss-16-1798037424000",
       "title": "Électricité : les renouvelables dépassent les 50 % en Europe, le solaire en tête",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4183,7 +4207,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1798030255000",
+      "id": "lenergeek-rss-17-1798030255000",
       "title": "Électricité renouvelable : pourquoi EDF Obligation d’Achat va diversifier ses ventes à terme en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4209,7 +4233,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1798027200000",
+      "id": "lenergeek-rss-18-1798027200000",
       "title": "La planète pourrait battre son record de chaleur alors qu’El Niño sera en train de faiblir",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4234,7 +4258,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1798020000000",
+      "id": "lenergeek-rss-19-1798020000000",
       "title": "Gaz naturel : pourquoi le détroit d’Ormuz restera incontournable malgré les nouveaux oléoducs",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4259,7 +4283,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1798019390000",
+      "id": "lenergeek-rss-20-1798019390000",
       "title": "Biométhane : quels projets restent éligibles à l’appel d’offres du 28 décembre ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4283,7 +4307,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1798017000000",
+      "id": "lenergeek-rss-21-1798017000000",
       "title": "Pourquoi la NASA doit éteindre des appareils à bord de l’ISS pour éviter qu’elle ne surchauffe",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4309,7 +4333,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1798015532000",
+      "id": "lenergeek-rss-22-1798015532000",
       "title": "Quand un choc énergétique se propage à toute l’économie : Le Grand Effondrement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4334,7 +4358,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1798012445000",
+      "id": "lenergeek-rss-23-1798012445000",
       "title": "LGV Bordeaux-Toulouse : pourquoi la CRE encadre le budget des travaux de Teréga",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4356,30 +4380,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "La Commission de régulation de l’énergie a publié le 22 décembre 2026 sa décision sur le budget cible des travaux imposés au réseau de gaz de Teréga par la future ligne à grande vitesse Bordeaux-Toulouse. Le montant reste confidentiel, mais la répartition des responsabilités est …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1798010400000",
-      "title": "À chaque fois que vous refusez un appel, vous confirmez que votre numéro est bien actif, et voici ce qui se passe",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/23/a-chaque-fois-que-vous-refusez-un-appel-vous-confirmez-que-votre-numero-est-bien-actif-et-voici-ce-qui-se-passe/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/A-chaque-fois-que-vous-refusez-un-appel-vous-confirmez-que-votre-numero-est-bien-actif-et-voici-ce-qui-se-passe.webp",
-      "date": "2026-12-23",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "Raccrocher au nez d'un spammeur ne vous protège pas : ça confirme que votre ligne est active. Une professeure en IA révèle le vrai réflexe à adopter pour faire taire ces appels définitivement. L’article À chaque fois que vous refusez un appel, vous confirmez que votre numéro est …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
