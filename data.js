@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-26T16:07:14.407Z",
+  "generatedAt": "2026-12-26T23:29:17.589Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2162,7 +2162,7 @@ window.BATIVEILLE_DATA = {
   "articles": [
     {
       "id": "mediatico-rss-0-1798272000000",
-      "title": "Les nominations dans l’ESS – 26 décembre 2026",
+      "title": "Nominations au 26 décembre 2026",
       "source": "Mediatico",
       "sourceId": "mediatico",
       "sourceType": "Presse professionnelle",
@@ -2315,7 +2315,33 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1798271818000",
+      "id": "lenergeek-rss-0-1798307375000",
+      "title": "Irlande : pourquoi Statkraft veut vendre 343 MW de renouvelables tout en continuant à les exploiter",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/26/statkraft-irlande-cession-renouvelables-343-mw-bedrock/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/b193771c-parc-eolien-mount-lucas-offaly-irlande-1600x1066-1.jpg",
+      "date": "2026-12-26",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation",
+        "Économie du bâtiment"
+      ],
+      "summary": "Statkraft a annoncé le 22 décembre 2026 un accord pour céder cinq projets éoliens, solaires et de stockage en Irlande. La valeur de l’opération dépasse 3,6 milliards de couronnes norvégiennes, dépenses d’investissement futures comprises. Le groupe prévoit néanmoins de rester aux …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1798271818000",
       "title": "Compteurs d’électricité et de gaz : de nouveaux contrôles encadrés dès le 27 décembre",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2341,7 +2367,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1798268605000",
+      "id": "lenergeek-rss-2-1798268605000",
       "title": "Prime CEE pour une VMC simple flux : que signifie la lettre B sur le devis ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2365,7 +2391,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1798267843000",
+      "id": "lenergeek-rss-3-1798267843000",
       "title": "Vous mettez de l’acide citrique dans vos WC ? Ce que ce geste du plombier révèle sur votre temps perdu",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2390,7 +2416,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1798266053000",
+      "id": "lenergeek-rss-4-1798266053000",
       "title": "WhatsApp instaure une nouvelle protection pour ses 3 milliards d’utilisateurs contre un piratage encore inexistant",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2414,7 +2440,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1798264236000",
+      "id": "lenergeek-rss-5-1798264236000",
       "title": "Électricité : comment l’Italie couvre ses besoins de capacité pour 2028 avec une enchère de 44 GW",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2439,7 +2465,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1798301218000",
+      "id": "le-commerce-du-bois-sitemap-0-1798327745000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2465,7 +2491,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1798301218000",
+      "id": "le-commerce-du-bois-sitemap-1-1798327745000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2491,7 +2517,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1798301218000",
+      "id": "le-commerce-du-bois-sitemap-2-1798327745000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2694,7 +2720,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1798221009000",
+      "id": "lenergeek-rss-6-1798221009000",
       "title": "Solaire en Allemagne : 2,23 GW attribués, à une valeur de soutien moyenne de 44,80 euros le MWh",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2718,7 +2744,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1798195944000",
+      "id": "lenergeek-rss-7-1798195944000",
       "title": "Efficacité énergétique : Dametis reprend les actifs de Metron et 23 salariés",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2742,7 +2768,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1798192354000",
+      "id": "lenergeek-rss-8-1798192354000",
       "title": "Géothermie : l’entreprise marseillaise Enogia signe un contrat de plus de 10 millions d’euros au Japon",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2766,7 +2792,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1798181417000",
+      "id": "lenergeek-rss-9-1798181417000",
       "title": "L’Ukraine cible la ligne vitale des exportations russes avec plusieurs attaques : l’état-major dévoile des précisions",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2790,7 +2816,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1798179655000",
+      "id": "lenergeek-rss-10-1798179655000",
       "title": "Une mosaïque vieille de 2 300 ans mise au jour sous le gymnase royal où Alexandre le Grand s’exerçait avec Aristote",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2815,7 +2841,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1798179600000",
+      "id": "lenergeek-rss-11-1798179600000",
       "title": "Mauvaise nouvelle pour les 35 millions de foyers avec Linky : Enedis peut maintenant collecter vos données sans votre consentement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2839,7 +2865,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1798159912000",
+      "id": "lenergeek-rss-12-1798159912000",
       "title": "Camions à hydrogène : Bruxelles autorise Toyota à rejoindre Daimler Truck et Volvo chez cellcentric",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2864,7 +2890,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1798158584000",
+      "id": "lenergeek-rss-13-1798158584000",
       "title": "Amendes.gouv.fr suspendu : un rappel des risques numériques pour la recharge électrique",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3314,7 +3340,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1798148999000",
+      "id": "lenergeek-rss-14-1798148999000",
       "title": "Électricité aux États-Unis : pourquoi l’enchère de capacité de PJM n’a pas atteint son objectif",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3338,7 +3364,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1798109100000",
+      "id": "lenergeek-rss-15-1798109100000",
       "title": "Au Danemark, les aides pour sortir du gaz ont précédé la taxe carbone",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3364,7 +3390,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1798098600000",
+      "id": "lenergeek-rss-16-1798098600000",
       "title": "Le sous-marin Swiftsure est démantelé. Que va devenir la cuve du réacteur ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3388,7 +3414,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1798096801000",
+      "id": "lenergeek-rss-17-1798096801000",
       "title": "C’est officiel, l’UE change les normes : dès février, les appareils mobiles devront inclure une fonction pour allonger leur durée de vie",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3414,7 +3440,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1798095790000",
+      "id": "lenergeek-rss-18-1798095790000",
       "title": "Isolation des murs : pourquoi la prime CEE varie pour 100 m² de façade",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3438,7 +3464,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1798095062000",
+      "id": "lenergeek-rss-19-1798095062000",
       "title": "Sûreté nucléaire : des concours réservés aux personnels de l’ASNR jusqu’en 2030",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3463,7 +3489,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1798095025000",
+      "id": "lenergeek-rss-20-1798095025000",
       "title": "« J’ai mis de l’alu derrière mes 7 radiateurs pendant tout l’hiver » : sa facture de gaz révèle ce que cette astuce vaut réellement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3487,7 +3513,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1798095000000",
+      "id": "lenergeek-rss-21-1798095000000",
       "title": "Voitures électriques : 86 % de problèmes en plus aux États-Unis, mais moins de pannes en Allemagne",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3512,7 +3538,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1798094400000",
+      "id": "lenergeek-rss-22-1798094400000",
       "title": "Voiture électrique : comment la Leapmotor B03 recharge-t-elle deux batteries différentes en 21 minutes ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3537,7 +3563,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1798093235000",
+      "id": "lenergeek-rss-23-1798093235000",
       "title": "En Finlande, on réchauffe les maisons sans radiateur avec un objet du quotidien que tout le monde possède",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3558,31 +3584,6 @@ window.BATIVEILLE_DATA = {
         "Réglementation"
       ],
       "summary": "En Finlande, on chauffe sa pièce avec... des bougies. Cinq ou six flammes suffiraient à égaler un radiateur électrique. L'astuce fascine, mais attention aux précautions avant de tenter l'expérience chez vous. L’article En Finlande, on réchauffe les maisons sans radiateur avec un …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1798093080000",
-      "title": "Climat : les scientifiques découvrent une source de réchauffement que leurs calculs négligeaient",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/24/climat-nuages-tropicaux-bilan-energetique-rechauffement/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/cef9e7bc-nuages-rayonnement-mer-philippines-1600x1066-1.jpg",
-      "date": "2026-12-24",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Biosourcé"
-      ],
-      "summary": "Chaque degré de réchauffement pourrait entraîner une absorption supplémentaire d'énergie solaire équivalente à 0,11 watt par mètre carré de surface terrestre, du seul fait d'une modification des horaires de formation des nuages tropicaux. Un mécanisme que les méthodes habituelles…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -6376,7 +6377,7 @@ window.BATIVEILLE_DATA = {
     },
     {
       "id": "mediatico-rss-2-1797667200000",
-      "title": "Les nominations dans l’ESS – 19 décembre 2026",
+      "title": "Nomination au 19 décembre 2026",
       "source": "Mediatico",
       "sourceId": "mediatico",
       "sourceType": "Presse professionnelle",
