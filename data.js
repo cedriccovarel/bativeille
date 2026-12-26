@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-25T23:48:17.270Z",
+  "generatedAt": "2026-12-26T05:11:04.808Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,109 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "enerzine-rss-0-1798258200000",
+      "title": "Pirelli remporte le prix Innovation Green pour Tyre-to-Tyre",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/pirelli-remporte-le-prix-innovation-green-pour-tyre-to-tyre/202781-2026-12",
+      "image": null,
+      "date": "2026-12-26",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Eau"
+      ],
+      "summary": "Pirelli a remporté le prix Innovation Green des Automobile Awards 2026 pour Tyre-to-Tyre, un projet européen coordonné par le manufacturier avec Pyrum, BASF et Synthos. Son objectif est de produire de nouveaux pneumatiques à partir de matières premières issues de pneumatiques en …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1798261844000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-26",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1798261844000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-26",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1798261844000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-26",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "novethic-rss-0-1798178100000",
       "title": "Cinq films à voir pendant les vacances",
       "source": "Novethic",
@@ -2238,7 +2341,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1798180200000",
+      "id": "enerzine-rss-1-1798180200000",
       "title": "Un laser tout-fibre femtoseconde allie spectre large et bruit ultra-faible",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2262,7 +2365,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1798179000000",
+      "id": "enerzine-rss-2-1798179000000",
       "title": "Un cadre de modélisation transforme les vibrations du quotidien en énergie et en informations",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2287,7 +2390,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1798175400000",
+      "id": "enerzine-rss-3-1798175400000",
       "title": "Découverte d’excitons inter-couches accordables par torsion dans des semi-conducteurs anisotropes d’épaisseur atomique",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2312,7 +2415,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1798171800000",
+      "id": "enerzine-rss-4-1798171800000",
       "title": "Des structures conçues génèrent des contraintes de traction internes sous compression externe sans modifier la réponse externe",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2531,84 +2634,6 @@ window.BATIVEILLE_DATA = {
       "summary": "L’arrêt préventif du télépaiement des contraventions rappelle une dépendance commune aux services publics et aux infrastructures de mobilité : le bon fonctionnement des chaînes numériques de paiement. L’article Amendes.gouv.fr suspendu : un rappel des risques numériques pour la r…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1798242484000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-25",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1798242484000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-25",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1798242484000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-25",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "batiweb-rss-0-1798153200000",
@@ -2960,7 +2985,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1798093800000",
+      "id": "enerzine-rss-5-1798093800000",
       "title": "La distorsion locale du réseau, clé de voûte des alliages qui s’autoréparent",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2986,7 +3011,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1798092600000",
+      "id": "enerzine-rss-6-1798092600000",
       "title": "Un apprentissage automatique améliore la mesure des gaz en cas de chevauchement spectral",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3011,7 +3036,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1798089000000",
+      "id": "enerzine-rss-7-1798089000000",
       "title": "Une percée ouvre de nouvelles possibilités pour des batteries à base d’eau plus sûres",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3036,7 +3061,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1798085400000",
+      "id": "enerzine-rss-8-1798085400000",
       "title": "Le premier instrument d’imagerie à rayons X sur une autre planète dévoile sa première image depuis son lancement",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3454,6 +3479,156 @@ window.BATIVEILLE_DATA = {
         "ENR"
       ],
       "summary": "La Commission européenne a soumis à consultation deux projets de règlements sur l’hydrogène le 22 décembre 2026. Certaines exigences seraient repoussées de deux à cinq ans et le nucléaire serait pris en compte sous conditions. L’article Hydrogène : Bruxelles propose de repousser …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "cycle-up-rss-0-1798023496000",
+      "title": "Cycle Up élargit ses missions à toute l’économie circulaire du bâtiment",
+      "source": "Cycle Up",
+      "sourceId": "cycle-up",
+      "sourceType": "Plateforme / données",
+      "region": "National",
+      "url": "https://cycle-up.fr/notre-univers-du-reemploi/actualites-cycle-up/cycle-up-economie-circulaire-batiment/",
+      "image": null,
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Réemploi",
+        "Économie circulaire",
+        "Matériaux",
+        "Réglementation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "Après huit ans consacrés au réemploi, Cycle Up élargit ses missions à toute l'économie circulaire du bâtiment, et à toutes les échelles. Après huit ans consacrés au réemploi, Cycle Up élargit ses missions à toute l'économie circulaire du bâtiment, et à toutes les échelles. Cycle …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "cycle-up-rss-1-1798023493000",
+      "title": "AMO ou BET économie circulaire : qui fait quoi dans un projet",
+      "source": "Cycle Up",
+      "sourceId": "cycle-up",
+      "sourceType": "Plateforme / données",
+      "region": "National",
+      "url": "https://cycle-up.fr/notre-univers-du-reemploi/bonnes-pratiques/amo-bet-economie-circulaire-qui-fait-quoi/",
+      "image": null,
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Réemploi",
+        "Économie circulaire",
+        "Matériaux",
+        "Économie du bâtiment"
+      ],
+      "summary": "AMO aux côtés du maître d'ouvrage ou BET dans l'équipe de maîtrise d'œuvre : les deux missions, leur moment et comment choisir. AMO aux côtés du maître d'ouvrage ou BET dans l'équipe de maîtrise d'œuvre : les deux missions, leur moment et comment choisir. AMO ou BET économie circ…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "cycle-up-rss-2-1798023490000",
+      "title": "Rue Dareau à Paris : du bureau au logement avec 20 % de réemploi",
+      "source": "Cycle Up",
+      "sourceId": "cycle-up",
+      "sourceType": "Plateforme / données",
+      "region": "National",
+      "url": "https://cycle-up.fr/notre-univers-du-reemploi/projets/rex-dareau-transformation-bureaux-logements-reemploi/",
+      "image": null,
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Réemploi",
+        "Économie circulaire",
+        "Matériaux",
+        "Réglementation",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "Transformer des bureaux en logements avec 20 % de réemploi en masse : retour d'expérience sur l'opération de Gecina rue Dareau. Transformer des bureaux en logements avec 20 % de réemploi en masse : retour d'expérience sur l'opération de Gecina rue Dareau. Rue Dareau à Paris : du …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "cycle-up-rss-3-1798023487000",
+      "title": "Axa Lafayette à Lyon : 55 solutions de réemploi dans une réhabilitation de bureaux",
+      "source": "Cycle Up",
+      "sourceId": "cycle-up",
+      "sourceType": "Plateforme / données",
+      "region": "National",
+      "url": "https://cycle-up.fr/notre-univers-du-reemploi/projets/rex-axa-lafayette-lyon-reemploi-bureaux/",
+      "image": null,
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Réemploi",
+        "Économie circulaire",
+        "Matériaux",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Réemploi sur site, hors site et rapporté : retour d'expérience sur la réhabilitation de 14 800 m² de bureaux pour AXA à Lyon. Réemploi sur site, hors site et rapporté : retour d'expérience sur la réhabilitation de 14 800 m² de bureaux pour AXA à Lyon. Axa Lafayette à Lyon : 55 so…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "cycle-up-rss-4-1798023484000",
+      "title": "Capital 8 : quatre ans de réemploi, du diagnostic à la remise en œuvre",
+      "source": "Cycle Up",
+      "sourceId": "cycle-up",
+      "sourceType": "Plateforme / données",
+      "region": "National",
+      "url": "https://cycle-up.fr/notre-univers-du-reemploi/projets/rex-capital-8-reemploi-diagnostic-chantier/",
+      "image": null,
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Réemploi",
+        "Économie circulaire",
+        "Matériaux",
+        "Réglementation"
+      ],
+      "summary": "Quatre ans d'accompagnement sur Capital 8 à Paris : diagnostic anticipé, 26 solutions étudiées, curage organisé et réemploi rapporté. Quatre ans d'accompagnement sur Capital 8 à Paris : diagnostic anticipé, 26 solutions étudiées, curage organisé et réemploi rapporté. Capital 8 : …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "cycle-up-rss-5-1798023480000",
+      "title": "Equilis à Issy-les-Moulineaux : 304 tonnes de matériaux réemployés dans un immeuble de bureaux",
+      "source": "Cycle Up",
+      "sourceId": "cycle-up",
+      "sourceType": "Plateforme / données",
+      "region": "National",
+      "url": "https://cycle-up.fr/notre-univers-du-reemploi/projets/rex-equilis-reemploi-immeuble-bureaux/",
+      "image": null,
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Réemploi",
+        "Économie circulaire",
+        "Matériaux",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Faux planchers, sanitaires et bâtis reconditionnés : retour d'expérience sur le réemploi dans la réhabilitation de l'immeuble Equilis. Faux planchers, sanitaires et bâtis reconditionnés : retour d'expérience sur le réemploi dans la réhabilitation de l'immeuble Equilis. Equilis à …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4302,7 +4477,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-8-1798007400000",
+      "id": "enerzine-rss-9-1798007400000",
       "title": "Tokyo : les fuites de gaz naturel, première source cachée de méthane urbain",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -4324,32 +4499,6 @@ window.BATIVEILLE_DATA = {
         "Carbone"
       ],
       "summary": "Le dioxyde de carbone (CO₂) a été la figure emblématique du changement climatique, mais un autre coupable pourrait passer juste sous les radars. Le méthane est un puissant gaz à effet de serre dont le potentiel de réchauffement global est environ 84 fois supérieur à celui du CO₂ …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1798006200000",
-      "title": "Déchets de biogaz : des scientifiques développent un acide humique artificiel enrichi en azote",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/dechets-de-biogaz-des-scientifiques-developpent-un-acide-humique-artificiel-enrichi-en-azote/202656-2026-12",
-      "image": null,
-      "date": "2026-12-23",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Réglementation",
-        "RE2020"
-      ],
-      "summary": "La production de biogaz est largement reconnue comme un moyen durable de produire de l’énergie renouvelable à partir de déchets agricoles. Cependant, ce processus laisse derrière lui d’énormes quantités de résidus organiques humides appelés digestat de biogaz. Ces résidus contien…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5700,32 +5849,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-0-1797856915000",
-      "title": "Loi de Finances 2027 : le plan “Relance Logement” en détails",
-      "source": "Verre & Protections Magazine",
-      "sourceId": "verre-protections-magazine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.verreetprotections.com/loi-de-finances-2027-le-plan-relance-logement-en-details/",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Menuiseries",
-        "Façades",
-        "Vitrage",
-        "Protection solaire",
-        "Réglementation"
-      ],
-      "summary": "Le 23 janvier dernier, le premier ministre et le ministre de la Ville et du Logement avaient lancé le plan “Relance Logement”, avec un cap : 400 000 logements construits par an, deux millions d’ici 2030. Dans la continuité des... L’article Loi de Finances 2027 : le plan “Relance …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "novethic-rss-4-1797857100000",
       "title": "Aux Etats-Unis, les investisseurs responsables organisent la résistance au backlash",
       "source": "Novethic",
@@ -6123,27 +6246,28 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-1-1797722613000",
-      "title": "“ Lumière et Chaleur pour Kharkiv à Noël ” : rejoignez les 45 entreprises qui ont déjà doté l’opération des Menuisiers Français pour l’Ukraine",
-      "source": "Verre & Protections Magazine",
-      "sourceId": "verre-protections-magazine",
+      "id": "mediatico-rss-1-1797667200000",
+      "title": "Les nominations dans l’ESS – 19 décembre 2026",
+      "source": "Mediatico",
+      "sourceId": "mediatico",
       "sourceType": "Presse professionnelle",
       "region": "National",
-      "url": "https://www.verreetprotections.com/lumiere-et-chaleur-pour-kharkiv-a-noel-rejoignez-les-45-entreprises-qui-ont-deja-dote-loperation-des-menuisiers-francais-pour-lukraine/",
+      "url": "https://mediatico.fr/les-nominations-dans-less-19-decembre-2026/",
       "image": null,
       "date": "2026-12-19",
       "access": "Accès gratuit partiel",
       "official": false,
-      "highImpact": false,
-      "impactScore": 88,
+      "highImpact": true,
+      "impactScore": 96,
       "tags": [
         "Presse professionnelle",
-        "Menuiseries",
-        "Façades",
-        "Vitrage",
-        "Protection solaire"
+        "RSE",
+        "Transition écologique",
+        "Économie sociale",
+        "Réglementation",
+        "Économie du bâtiment"
       ],
-      "summary": "DERNIÈRE LIGNE DROITE POUR L'EXPÉDITION DE VOS STATIONS ÉLÉCTRIQUES ! Il est encore temps de rejoindre les 45 entreprises* qui, à date du 19 décembre, ont déjà offert des stations électriques : Akena, Alu Glass, Atulam, Axalys, Bugal, Cetih, Coveris,... L’article “ Lumière et Cha…",
+      "summary": "Prises de fonction, élections, changements de direction… Retrouvez ici les dernières nominations qui font bouger les organisations de l’économie sociale et solidaire, partout en France. Éric Balmier prend la direction générale de la Fédération Léo Lagrange Éric Balmier assure la …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -8115,32 +8239,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-2-1797514947000",
-      "title": "Menuiserie extérieure : le Groupe Burgermeister place ses sociétés opérationnelles en sauvegarde et restructure sa dette dans le cadre d’un redressement judiciaire de sa holding",
-      "source": "Verre & Protections Magazine",
-      "sourceId": "verre-protections-magazine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.verreetprotections.com/menuiserie-exterieure-le-groupe-burgermeister-place-ses-societes-operationnelles-en-sauvegarde-et-restructure-sa-dette-dans-le-cadre-dun-redressement-judiciaire-de-sa-holding/",
-      "image": null,
-      "date": "2026-12-17",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Menuiseries",
-        "Façades",
-        "Vitrage",
-        "Protection solaire",
-        "Confort d’été"
-      ],
-      "summary": "Le Tribunal de commerce de Dijon a ouvert le 15 décembre les procédures sollicitées par le Groupe Burgermeister, industriel français de la menuiserie extérieure : une procédure de sauvegarde pour ses sociétés opérationnelles, qui ne sont pas en cessation des... L’article Menuiser…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "novethic-rss-8-1797505906000",
       "title": "Dominique de Villepin : \"Le capitalisme européen doit être humaniste\"",
       "source": "Novethic",
@@ -8193,7 +8291,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "mediatico-rss-1-1797494400000",
+      "id": "mediatico-rss-2-1797494400000",
       "title": "Noël : l’ESS veut sa part du marché des cadeaux",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -8817,32 +8915,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-3-1797436365000",
-      "title": "Compensation des coûts indirects du carbone : la filière verrière salue “une avancée majeure”",
-      "source": "Verre & Protections Magazine",
-      "sourceId": "verre-protections-magazine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.verreetprotections.com/compensation-des-couts-indirects-du-carbone-la-filiere-verriere-salue-une-avancee-majeure/",
-      "image": null,
-      "date": "2026-12-16",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Menuiseries",
-        "Façades",
-        "Vitrage",
-        "Protection solaire",
-        "Réglementation"
-      ],
-      "summary": "L’industrie française du verre plat pourrait bénéficier, dès 2027, de l’extension du dispositif de compensation des coûts indirects du carbone. Attendue depuis la décision de la Commission européenne de décembre 2025, cette mesure constitue un levier stratégique pour la compétiti…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "techniques-de-lingenieur-actualites-sitemap-21-1797436490000",
       "title": "wp home",
       "source": "Techniques de l’Ingénieur Actualités",
@@ -8868,7 +8940,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "mediatico-rss-2-1797408000000",
+      "id": "mediatico-rss-3-1797408000000",
       "title": "Appels à projets : le coût caché que personne n’a encore compté",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -8893,7 +8965,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "mediatico-rss-3-1797408000000",
+      "id": "mediatico-rss-4-1797408000000",
       "title": "Très bonnes fêtes, et rendez-vous en 2027 !",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -9361,31 +9433,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-4-1797333572000",
-      "title": "Riou Glass engage une procédure de sauvegarde pour préparer son avenir",
-      "source": "Verre & Protections Magazine",
-      "sourceId": "verre-protections-magazine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.verreetprotections.com/riou-glass-engage-une-procedure-de-sauvegarde-pour-preparer-son-avenir/",
-      "image": null,
-      "date": "2026-12-15",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Menuiseries",
-        "Façades",
-        "Vitrage",
-        "Protection solaire"
-      ],
-      "summary": "Afin d'anticiper des difficultés et de préserver sa capacité d’action, le groupe Riou Glass a déposé une demande d’ouverture de procédures de sauvegarde auprès du tribunal de commerce de Rouen. Par jugement du 8 décembre 2026, le tribunal a ouvert... L’article Riou Glass engage u…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "filiere-3e-rss-0-1797329716000",
       "title": "Heiwa lance sa première pompe à chaleur au R290, fabriquée en Europe",
       "source": "Filière 3e",
@@ -9438,7 +9485,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "mediatico-rss-4-1797354000000",
+      "id": "mediatico-rss-5-1797354000000",
       "title": "L’ESS, c’est aussi de l’industrie : la Demi-Lune investit 4 millions d’euros dans le tri de piles",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -9462,7 +9509,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "mediatico-rss-5-1797321300000",
+      "id": "mediatico-rss-6-1797321300000",
       "title": "Et si l’on instaurait trois règles d’or : budgétaire, sociale et fiscale ?",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -9888,33 +9935,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-5-1797247052000",
-      "title": "Philippe Savajols élu président de CESAME",
-      "source": "Verre & Protections Magazine",
-      "sourceId": "verre-protections-magazine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.verreetprotections.com/philippe-savajols-elu-president-de-cesame/",
-      "image": null,
-      "date": "2026-12-14",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Menuiseries",
-        "Façades",
-        "Vitrage",
-        "Protection solaire",
-        "Eau"
-      ],
-      "summary": "Philippe Savajols, président du groupe Isospace-Majorelle, a été élu à la présidence de la chambre syndicale le 25 novembre dernier par le nouveau conseil d’administration. Il succède ainsi à Gilles Camatte. CESAME regroupe 165 entreprises de métallerie-serrurerie, représentant 1…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "mediatico-rss-6-1797235200000",
+      "id": "mediatico-rss-7-1797235200000",
       "title": "Face aux difficultés urgentes de l’ESS, les dispositifs d’accompagnement se coordonnent",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -10017,58 +10038,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "verre-protections-magazine-rss-6-1797170999000",
-      "title": "Les Nocturnes du Square : concevoir aujourd’hui des bâtiments capables d’affronter le climat de 2050",
-      "source": "Verre & Protections Magazine",
-      "sourceId": "verre-protections-magazine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.verreetprotections.com/les-nocturnes-du-square-concevoir-aujourdhui-des-batiments-capables-daffronter-le-climat-de-2050/",
-      "image": null,
-      "date": "2026-12-13",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Menuiseries",
-        "Façades",
-        "Vitrage",
-        "Protection solaire",
-        "Réglementation"
-      ],
-      "summary": "Comment adapter le patrimoine bâti aux bouleversements climatiques sans renoncer aux objectifs de décarbonation ? Comment faire évoluer les modes constructifs, les matériaux et les usages pour garantir durablement le confort des occupants ? Autant de questions qui ont alimenté, l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "verre-protections-magazine-rss-7-1797148999000",
-      "title": "Lancement de Roto Connect en 2027 pour reconquérir le négoce",
-      "source": "Verre & Protections Magazine",
-      "sourceId": "verre-protections-magazine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.verreetprotections.com/lancement-de-roto-connect-en-2027-pour-reconquerir-le-negoce/",
-      "image": null,
-      "date": "2026-12-13",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Menuiseries",
-        "Façades",
-        "Vitrage",
-        "Protection solaire",
-        "Eau"
-      ],
-      "summary": "Avec 87 artisans déjà intégrés à son réseau Roto Plus et un objectif de 300 partenaires à l’horizon 2028, Roto France, division Fenêtres de Toit (DST), accélère sa stratégie de développement commercial. ________________________________________ Cet article est paru dans notre édit…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "revolution-energetique-rss-14-1797145698000",
       "title": "Voici l’emplacement des 8 nouveaux réacteurs nucléaires EPR2 annoncés par Macron",
       "source": "Révolution Énergétique",
@@ -10091,32 +10060,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "Le Conseil de politique nucléaire, présidé par le président de la République, vient d’annoncer une nouvelle phase de construction de réacteurs nucléaires, qui porte à […] L’article Voici l’emplacement des 8 nouveaux réacteurs nucléaires EPR2 annoncés par Macron est apparu en prem…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "verre-protections-magazine-rss-8-1797062351000",
-      "title": "Veteco 2026 : le marché espagnol attire les industriels européens",
-      "source": "Verre & Protections Magazine",
-      "sourceId": "verre-protections-magazine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.verreetprotections.com/veteco-2026-le-marche-espagnol-attire-les-industriels-europeens/",
-      "image": null,
-      "date": "2026-12-12",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Menuiseries",
-        "Façades",
-        "Vitrage",
-        "Protection solaire",
-        "Économie du bâtiment"
-      ],
-      "summary": "Du 10 au 13 novembre dernier, le salon Veteco a réuni à Madrid les professionnels de la fenêtre, de la façade et de la protection solaire. Parmi les tendances observées cette année : les menuiseries minimalistes, les solutions hybrides aluminium-PVC,... L’article Veteco 2026 : le…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -10709,33 +10652,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "verre-protections-magazine-rss-9-1797000654000",
-      "title": "Enquête : vitrines sous pression, repenser leur protection",
-      "source": "Verre & Protections Magazine",
-      "sourceId": "verre-protections-magazine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.verreetprotections.com/enquete-vitrines-sous-pression-repenser-leur-protection/",
-      "image": null,
-      "date": "2026-12-11",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Menuiseries",
-        "Façades",
-        "Vitrage",
-        "Protection solaire",
-        "Eau"
-      ],
-      "summary": "Les récentes dégradations de vitrines commerciales soulèvent la question de leur niveau de protection. Choix du vitrage, résistance des menuiseries, exigences normatives et assurantielles : les professionnels de la filière livrent leur analyse et leurs préconisations pour mieux s…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "mediatico-rss-7-1796976000000",
+      "id": "mediatico-rss-8-1796976000000",
       "title": "Gazcoop, bientôt premier fournisseur de gaz coopératif en France",
       "source": "Mediatico",
       "sourceId": "mediatico",
@@ -11339,31 +11256,6 @@ window.BATIVEILLE_DATA = {
         "Habitat"
       ],
       "summary": "Révéler les chemins ruraux, réactiver le maillage oublié - le projet ARTPENTER Marion Vandaele jeu, 10 Déc 2026 - 16:00 Révéler les chemins ruraux, réactiver le maillage oublié - le projet ARTPENTER Marion Vandaele jeu, 10 Déc 2026 - 16:00 Révéler les chemins ruraux, réactiver le…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "mediatico-rss-8-1796894640000",
-      "title": "Les nominations dans l’ESS",
-      "source": "Mediatico",
-      "sourceId": "mediatico",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://mediatico.fr/les-nominations-dans-less/",
-      "image": null,
-      "date": "2026-12-10",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "RSE",
-        "Transition écologique",
-        "Économie sociale",
-        "Eau"
-      ],
-      "summary": "Marielle Thuau — Le Mouvement associatif Le Mouvement associatif renouvelle son bureau autour de son nouveau président, Tarek Daher. Parmi les nouvelles responsabilités attribuées figure celle de Marielle Thuau, présidente de Citoyens & Justice, élue vice-présidente en charge des…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
