@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-27T11:40:40.071Z",
+  "generatedAt": "2026-12-27T19:31:05.957Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,58 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "batirama-rss-0-1798391751000",
+      "title": "Etex investit 36 millions d’euros dans une usine de plaques de plâtre au Pérou",
+      "source": "Batirama",
+      "sourceId": "batirama",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.batirama.com/article/etex-investit-36-millions-deuros-dans-une-usine-de-plaques-de-platre-au-perou",
+      "image": "https://www.batirama.com/medias/article/48941/etex-investit-36-millions-deuros-dans-une-usine-de-plaques-d-svwx6psy.webp",
+      "date": "2026-12-27",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bâtiment",
+        "BTP",
+        "Artisanat",
+        "Technique",
+        "Économie du bâtiment"
+      ],
+      "summary": "Etex a inauguré une nouvelle installation de production de plaques de plâtre à Huachipa, près de Lima, au Pérou. Représentant un investissement de 36 millions d’euros, le site permet au fabricant de plus que doubler sa capacité de production nationale. Le groupe entend également …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batirama-rss-1-1798391001000",
+      "title": "La construction paille avant le congrès de Nantes",
+      "source": "Batirama",
+      "sourceId": "batirama",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.batirama.com/article/la-construction-paille-avant-le-congres-de-nantes",
+      "image": "https://www.batirama.com/medias/article/48938/la-construction-paille-avant-le-congres-de-nantes-bjjroj4a.webp",
+      "date": "2026-12-27",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bâtiment",
+        "BTP",
+        "Artisanat",
+        "Technique",
+        "Réglementation"
+      ],
+      "summary": "Du 3 au 6 février 2027, l'ENSA de Nantes accueille le 3e Congrès de la construction paille, organisé par le Réseau Français de la Construction Paille (RFCP), une semaine avant le Forum International Bois Construction (du 10 au 12 février 2027, au Grand Palais à Paris). Botte de 2…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "vert-rss-0-1798351200000",
       "title": "Vert grandit et vous présente ses nouvelles plumes",
       "source": "Vert",
@@ -2289,7 +2341,106 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1798361484000",
+      "id": "lenergeek-rss-0-1798390361000",
+      "title": "Transition énergétique : 70 millions d’euros de plus pour les démonstrateurs de l’ADEME",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/27/ademe-france-2030-demonstrateurs-70-millions-decembre-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/5496a40f-floatgen-eolien-flottant-demonstrateur-ademe-1600x1066-1.jpg",
+      "date": "2026-12-27",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Un avenant paru le 27 décembre 2026 complète le financement en fonds propres du dispositif Démonstrateurs et ouvre la possibilité d’accompagner des projets innovants hors infrastructures. Les crédits de paiement seront versés progressivement. L’article Transition énergétique : 70…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1798379479000",
+      "title": "Géothermie à Montrouge : l’État cherche un opérateur pour le terrain de la future centrale",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/27/montrouge-geothermie-appel-operateur-terrain-etat-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/a3fa38d6-rue-maurice-arnoux-montrouge-archives-1600x1066-1.jpg",
+      "date": "2026-12-27",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau"
+      ],
+      "summary": "À Montrouge, l’État a lancé le 22 décembre 2026 un appel à manifestation d’intérêt pour mettre un terrain public à disposition du futur opérateur d’une centrale géothermique. Les candidatures sont ouvertes jusqu’au 21 janvier 2027, une nouvelle étape pour un projet de réseau de c…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1798372296000",
+      "title": "Camions et engins électriques : le programme E-TRANS prolongé jusqu’en 2030",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/27/e-trans-camions-engins-electriques-prolongation-2030/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/d79555d3-camion-electrique-renault-e-tech-avranches-2023-1600x1066-1.jpg",
+      "date": "2026-12-27",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation"
+      ],
+      "summary": "Un arrêté publié le 27 décembre 2026 prolonge le programme E-TRANS de deux ans. Il fixe des objectifs pour les poids lourds, les engins agricoles et ceux du BTP, en incluant leurs solutions de recharge. L’article Camions et engins électriques : le programme E-TRANS prolongé jusqu…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-3-1798364980000",
+      "title": "Nucléaire : l’État revoit le plafond de calcul des provisions pour démantèlement et déchets",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/27/nucleaire-plafond-taux-actualisation-provisions-demantelement-decembre-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/31e6d60c-centrale-nucleaire-cruas-rhone-archive-1600x1066-1.jpg",
+      "date": "2026-12-27",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation"
+      ],
+      "summary": "Un arrêté publié le 27 décembre 2026 autorise une majoration du plafond du taux d’actualisation des charges nucléaires, dans la limite de 0,75 point. Ce changement comptable pourrait peser sur les provisions des exploitants, sans modifier leurs obligations de financement. L’artic…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-4-1798361484000",
       "title": "Solaire en Guyane : pourquoi l’État fixe la rémunération de trois projets autour de 10 %",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2315,7 +2466,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1798356024000",
+      "id": "lenergeek-rss-5-1798356024000",
       "title": "En 1922, un paquebot transportant 5,5 tonnes d’or sombre dans le brouillard au large de la Bretagne, dix ans plus tard des plongeurs italiens tentent de récupérer les lingots à 128 mètres de profondeur",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2340,7 +2491,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1798355089000",
+      "id": "lenergeek-rss-6-1798355089000",
       "title": "Chauffage collectif : quelle prime CEE pour équilibrer les radiateurs d’un immeuble ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2366,7 +2517,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1798354239000",
+      "id": "lenergeek-rss-7-1798354239000",
       "title": "Mur noirci au-dessus du radiateur, repeindre tout de suite est une grosse erreur qui vous coûtera cher",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2392,7 +2543,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1798352413000",
+      "id": "lenergeek-rss-8-1798352413000",
       "title": "En 1968, un sous-marin sombre à 1 500 mètres de profondeur avec le repas de l’équipage : après dix mois, les sandwichs restent presque intacts",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2417,7 +2568,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1798346883000",
+      "id": "lenergeek-rss-9-1798346883000",
       "title": "Nucléaire : que signifie l’anomalie de niveau 1 déclarée à Gravelines ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2443,7 +2594,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1798371628000",
+      "id": "le-commerce-du-bois-sitemap-0-1798399842000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2469,7 +2620,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1798371628000",
+      "id": "le-commerce-du-bois-sitemap-1-1798399842000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2495,7 +2646,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1798371628000",
+      "id": "le-commerce-du-bois-sitemap-2-1798399842000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2675,7 +2826,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1798307375000",
+      "id": "lenergeek-rss-10-1798307375000",
       "title": "Irlande : pourquoi Statkraft veut vendre 343 MW de renouvelables tout en continuant à les exploiter",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2701,7 +2852,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1798271818000",
+      "id": "lenergeek-rss-11-1798271818000",
       "title": "Compteurs d’électricité et de gaz : de nouveaux contrôles encadrés dès le 27 décembre",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2727,7 +2878,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1798268605000",
+      "id": "lenergeek-rss-12-1798268605000",
       "title": "Prime CEE pour une VMC simple flux : que signifie la lettre B sur le devis ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2751,7 +2902,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1798267843000",
+      "id": "lenergeek-rss-13-1798267843000",
       "title": "Vous mettez de l’acide citrique dans vos WC ? Ce que ce geste du plombier révèle sur votre temps perdu",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2776,7 +2927,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1798266053000",
+      "id": "lenergeek-rss-14-1798266053000",
       "title": "WhatsApp instaure une nouvelle protection pour ses 3 milliards d’utilisateurs contre un piratage encore inexistant",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2800,7 +2951,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1798264236000",
+      "id": "lenergeek-rss-15-1798264236000",
       "title": "Électricité : comment l’Italie couvre ses besoins de capacité pour 2028 avec une enchère de 44 GW",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3002,7 +3153,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1798221009000",
+      "id": "lenergeek-rss-16-1798221009000",
       "title": "Solaire en Allemagne : 2,23 GW attribués, à une valeur de soutien moyenne de 44,80 euros le MWh",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3026,7 +3177,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1798195944000",
+      "id": "lenergeek-rss-17-1798195944000",
       "title": "Efficacité énergétique : Dametis reprend les actifs de Metron et 23 salariés",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3050,7 +3201,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1798192354000",
+      "id": "lenergeek-rss-18-1798192354000",
       "title": "Géothermie : l’entreprise marseillaise Enogia signe un contrat de plus de 10 millions d’euros au Japon",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3074,7 +3225,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1798181417000",
+      "id": "lenergeek-rss-19-1798181417000",
       "title": "L’Ukraine cible la ligne vitale des exportations russes avec plusieurs attaques : l’état-major dévoile des précisions",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3098,7 +3249,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1798179655000",
+      "id": "lenergeek-rss-20-1798179655000",
       "title": "Une mosaïque vieille de 2 300 ans mise au jour sous le gymnase royal où Alexandre le Grand s’exerçait avec Aristote",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3123,7 +3274,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1798179600000",
+      "id": "lenergeek-rss-21-1798179600000",
       "title": "Mauvaise nouvelle pour les 35 millions de foyers avec Linky : Enedis peut maintenant collecter vos données sans votre consentement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3147,7 +3298,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1798159912000",
+      "id": "lenergeek-rss-22-1798159912000",
       "title": "Camions à hydrogène : Bruxelles autorise Toyota à rejoindre Daimler Truck et Volvo chez cellcentric",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3172,7 +3323,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1798158584000",
+      "id": "lenergeek-rss-23-1798158584000",
       "title": "Amendes.gouv.fr suspendu : un rappel des risques numériques pour la recharge électrique",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3542,106 +3693,6 @@ window.BATIVEILLE_DATA = {
         "Réseaux"
       ],
       "summary": "La Chine continue de marquer son empreinte dans tous les secteurs relatifs à l’énergie. En plus des énergies renouvelables, du nucléaire et du transport d’électricité, […] L’article Cette immense turbine chinoise doit accélérer le recours au stockage d’énergie par air comprimé es…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-20-1798148999000",
-      "title": "Électricité aux États-Unis : pourquoi l’enchère de capacité de PJM n’a pas atteint son objectif",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/24/etats-unis-pjm-enchere-capacite-2029-2030-prix-plafond/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/b0e38e8e-pylone-electrique-etats-unis-marche-capacite-1600x1066-1.jpg",
-      "date": "2026-12-24",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "Le gestionnaire américain PJM a publié le 22 décembre les résultats de son enchère de capacité pour 2029-2030. Malgré un prix au plafond autorisé, les engagements obtenus restent inférieurs au critère prévisionnel de fiabilité. Une difficulté économique qui ne signifie pas que de…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-21-1798109100000",
-      "title": "Au Danemark, les aides pour sortir du gaz ont précédé la taxe carbone",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/24/danemark-chaleur/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/9bd3c482-danemark-chaleur-1600x1066-1.jpg",
-      "date": "2026-12-24",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "Carbone"
-      ],
-      "summary": "Pour expliquer comment le Danemark peut taxer davantage le CO₂ sans faire fuir ses usines, Lars Aagaard insiste sur l’ordre des opérations. Une entreprise peut toucher une aide pour se passer du gaz bien avant de payer plus cher pour le brûler. L’article Au Danemark, les aides po…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1798098600000",
-      "title": "Le sous-marin Swiftsure est démantelé. Que va devenir la cuve du réacteur ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/24/swiftsure-cuve-reacteur-dechets-nucleaires/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/c30ff955-rosyth-chantier-vue-aerienne-1600x1066-1.jpg",
-      "date": "2026-12-24",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "À Rosyth, en Écosse, les équipes de Babcock ont démonté jusqu’au compartiment nucléaire de l’ancien sous-marin britannique. La cuve en acier, elle, doit quitter la cale au début de 2027. Elle figure parmi les déchets radioactifs de moyenne activité. L’article Le sous-marin Swifts…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1798096801000",
-      "title": "C’est officiel, l’UE change les normes : dès février, les appareils mobiles devront inclure une fonction pour allonger leur durée de vie",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/24/cest-officiel-lue-change-les-normes-des-fevrier-les-appareils-mobiles-devront-inclure-une-fonction-pour-allonger-leur-duree-de-vie/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Cest-officiel-lUE-change-les-normes-des-fevrier-les-appareils-mobiles-devront-inclure-une-fonction-pour-allonger-leu.webp",
-      "date": "2026-12-24",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "RE2020"
-      ],
-      "summary": "Votre iPhone colle encore à la vie en 2026 ? Bruxelles vient de trancher : pas d'obligation de batterie amovible pour les smartphones, contrairement aux PC. Les vraies règles cachées derrière cette exception risquent de vous surprendre. L’article C’est officiel, l’UE change les n…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4885,6 +4936,30 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "capeb-rss-0-1797936056000",
+      "title": "BUDGET 2027 : DES AVANCÉES, MAIS TOUJOURS PAS DE RÉPONSE À LA HAUTEUR DE LA CRISE DE L’ARTISANAT DU BÂTIMENT",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/budget-2027-des-avancees-mais-toujours-pas-de-reponse-a-la-hauteur-de-la-crise-de-l-artisanat-du-batiment",
+      "image": "https://www.capeb.fr/www/capeb/media/image/24wsk-080.jpg",
+      "date": "2026-12-22",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "La CAPEB salue l’adoption définitive du budget 2027. Dans un contexte économique et politique incertain, l’adoption d’un budget est une étape importante : elle permet au pays de disposer d’un cadre budgétaire et donne aux entreprises une visibilité indispensable pour poursuivre l…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "envirobat-occitanie-rss-0-1797935334000",
       "title": "Webinaire | Adapt Bâti Confort : premiers enseignements des diagnostics en Occitanie",
       "source": "Envirobat Occitanie",
@@ -5091,7 +5166,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-0-1797954051000",
+      "id": "batirama-rss-2-1797954051000",
       "title": "Porte d'entrée en aluminium : comment choisir le modèle adapté à son projet ?",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -5116,7 +5191,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-1-1797934786000",
+      "id": "batirama-rss-3-1797934786000",
       "title": "Geberit tire la chasse aux 6 litres : place aux WC nouvelle génération !",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -5142,7 +5217,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-2-1797933546000",
+      "id": "batirama-rss-4-1797933546000",
       "title": "Bouygues Immobilier remet la pierre de taille au cœur de la construction bas carbone",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -5689,36 +5764,13 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-279-1797811200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-305-1797811200000",
       "title": "accompagnement urssaf 1",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
       "sourceType": "Fédération professionnelle",
       "region": "National",
       "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/accompagnement-urssaf-1",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-398-1797811200000",
-      "title": "arret maladie absences injustifiees",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/arret-maladie-absences-injustifiees",
       "image": null,
       "date": "2026-12-21",
       "access": "open",
@@ -5833,7 +5885,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-3-1797857460000",
+      "id": "batirama-rss-5-1797857460000",
       "title": "Comment adapter notre pays au changement climatique, mode d'emploi",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -5859,7 +5911,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-4-1797856288000",
+      "id": "batirama-rss-6-1797856288000",
       "title": "Technip Energies France condamnée après le suicide d’un salarié, relaxée dans deux autres affaires",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -5885,7 +5937,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-5-1797852022000",
+      "id": "batirama-rss-7-1797852022000",
       "title": "Micro-entreprise dans le bâtiment : la fourniture des matériaux change vos seuils",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -7208,7 +7260,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-6-1797610687000",
+      "id": "batirama-rss-8-1797610687000",
       "title": "EPR2 : 14 réacteurs pourraient nécessiter près de 13 millions de tonnes de granulats",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -7233,7 +7285,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-7-1797604240000",
+      "id": "batirama-rss-9-1797604240000",
       "title": "Rénovation énergétique : 34 % des professionnels contrôlés épinglés, jusqu’à la prison ferme !",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -7259,7 +7311,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-8-1797591695000",
+      "id": "batirama-rss-10-1797591695000",
       "title": "Retour vers 1995 : pour la FFB, le bâtiment fait un bond de 30 ans en arrière",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -8250,7 +8302,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-9-1797516485000",
+      "id": "batirama-rss-11-1797516485000",
       "title": "Válvulas ARCO tient son premier Forum international à Valence",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -8276,7 +8328,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-10-1797515875000",
+      "id": "batirama-rss-12-1797515875000",
       "title": "Des travaux de gros œuvre complexes pour la transformation d’un bâtiment parisien",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -8301,7 +8353,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-11-1797508453000",
+      "id": "batirama-rss-13-1797508453000",
       "title": "“Sans artisans, tout fout le camp !” : la CAPEB dégaine dix articles pour sauver les petites entreprises",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -8327,7 +8379,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-12-1797496225000",
+      "id": "batirama-rss-14-1797496225000",
       "title": "Rénovation clé en main : comment simplifier son projet de travaux ?",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -8559,27 +8611,28 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-391-1797379200000",
-      "title": "apprentis mise a jour des salaires au 1er decembre 2026",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
+      "id": "capeb-rss-4-1797417779000",
+      "title": "« Laissez-nous travailler » : la CAPEB poursuit son combat pour l'artisanat du bâtiment",
+      "source": "CAPEB",
+      "sourceId": "capeb",
       "sourceType": "Fédération professionnelle",
       "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/apprentis-mise-a-jour-des-salaires-au-1er-decembre-2026",
-      "image": null,
+      "url": "https://www.capeb.fr/actualites/-laissez-nous-travailler-la-capeb-poursuit-son-combat-pour-lartisanat-du-batiment",
+      "image": "https://www.capeb.fr/www/capeb/media/national/1.png",
       "date": "2026-12-16",
       "access": "open",
       "official": false,
       "highImpact": false,
-      "impactScore": 72,
+      "impactScore": 80,
       "tags": [
-        "Conjoncture",
+        "Artisanat",
+        "Rénovation",
         "Économie du bâtiment",
-        "Entreprises"
+        "Bâtiment"
       ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "summary": "Face aux difficultés persistantes du secteur, la CAPEB poursuit sa mobilisation pour défendre les entreprises artisanales du bâtiment. À travers sa campagne « Laissez-nous travailler », elle porte des propositions concrètes pour relancer l'activité, faciliter l'accès aux marchés …",
       "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
+      "collectMethod": "rss"
     },
     {
       "id": "alliance-hqe-gbc-rss-0-1797432797000",
@@ -8979,7 +9032,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-13-1797442347000",
+      "id": "batirama-rss-15-1797442347000",
       "title": "Le grand chantier du Forum International Bois Construction",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -9005,7 +9058,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-14-1797439635000",
+      "id": "batirama-rss-16-1797439635000",
       "title": "Nexity prévoit de supprimer 475 postes face à la crise persistante du logement neuf",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -9179,6 +9232,31 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "En 2026, la production solaire dans l’Union européenne pourrait atteindre « un volume record de 416 TWh d’électricité, couvrant plus de 15 % de la consommation électrique de l’UE et multipliant presque par trois sa part depuis 2020 », selon le dernier rapport annuel de SolarPower…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "capeb-rss-1-1797353837000",
+      "title": "« Laissez-nous travailler ! Sans artisans, tout fout le camp ! » 45 000 emplois perdus en trois ans : la CAPEB met sur la table une proposition de loi « clés en main\" pour relancer l'activité de l'artisanat du bâtiment",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/-laissez-nous-travailler-sans-artisans-tout-fout-le-camp-45-000-emplois-perdus-en-trois-ans-la-capeb-met-10-articles-de-loi-sur-la-table-pour-relancer-lactivite-de-lartisanat-du-batiment",
+      "image": "https://www.capeb.fr/www/capeb/media/national/gif-conf-presse-annonce-proposition-legislative-capeb.png",
+      "date": "2026-12-15",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Un an après la mobilisation nationale « Y en a marre », les artisans du bâtiment attendent toujours des réponses. Pire, les décisions publiques successives continuent de fragiliser leurs entreprises : instabilité des aides à la rénovation, fiscalité défavorable, complexité admini…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -9448,7 +9526,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-15-1797349881000",
+      "id": "batirama-rss-17-1797349881000",
       "title": "EnerGaïa 2026 : cinq innovations pour accélérer la transition énergétique",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -9474,7 +9552,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-16-1797347699000",
+      "id": "batirama-rss-18-1797347699000",
       "title": "Piscine enterrée : quelles démarches administratives avant les travaux ?",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -9499,7 +9577,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-17-1797327182000",
+      "id": "batirama-rss-19-1797327182000",
       "title": "Reconversion plombier en 2026 : est-ce une bonne idée ? Pénurie, salaire et formation en chiffres",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -9525,7 +9603,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-18-1797325658000",
+      "id": "batirama-rss-20-1797325658000",
       "title": "Saint-Gobain vend Optimera dans quatre pays d'Europe du Nord pour 728 millions d'euros",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -9854,32 +9932,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-2-1797242676000",
-      "title": "11 tendances pour comprendre l’évolution des déplacements des habitants de la Loire-Atlantique – Les synthèses de l’Auran #105",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/syntheses/11-tendances-pour-comprendre-levolution-des-deplacements-des-habitants-de-la-loire-atlantique-les-syntheses-de-lauran-105/",
-      "image": null,
-      "date": "2026-12-14",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Confort d’été"
-      ],
-      "summary": "Digitalisation de la société, inflation et augmentation des inégalités sociales, essor du télétravail … la société est confrontée à des évolutions majeures qui influent fortement sur les pratiques de mobilité. Entre septembre 2024 et mars 2025, une grande enquête a été réalisée a…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "auat-toulouse-rss-4-1797235587000",
       "title": "L’Insee alerte sur l’augmentation très préoccupante du sans-abrisme",
       "source": "AUAT Toulouse",
@@ -10001,7 +10053,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-19-1797274280000",
+      "id": "batirama-rss-21-1797274280000",
       "title": "CEE, pompes à chaleur, … tous les changements de ce mois de décembre 2026",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -10027,7 +10079,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-20-1797273647000",
+      "id": "batirama-rss-22-1797273647000",
       "title": "Recruter un alternant dans le BTP : démarches, formation et aides financières en 2027",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -10052,7 +10104,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-21-1797263609000",
+      "id": "batirama-rss-23-1797263609000",
       "title": "Des pavés de caractère, le savoir-faire de la carrière de Vianne",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -10077,7 +10129,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-22-1797248931000",
+      "id": "batirama-rss-24-1797248931000",
       "title": "EnerGaïa 2026 : record de rendement pour les panneaux photovoltaïques",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -10846,7 +10898,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-23-1797011569000",
+      "id": "batirama-rss-25-1797011569000",
       "title": "Le Château de Pommard redevient français : 10 millions d’euros pour tourner la page américaine",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -10872,7 +10924,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-24-1797005313000",
+      "id": "batirama-rss-26-1797005313000",
       "title": "Au Forum EnerGaïa, ABB défend une approche globale du photovoltaïque, de la production au pilotage de l’énergie",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -10898,7 +10950,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-25-1796982509000",
+      "id": "batirama-rss-27-1796982509000",
       "title": "Steel Shed réorganise sa direction pour accompagner sa croissance",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -11224,6 +11276,52 @@ window.BATIVEILLE_DATA = {
       "summary": "Le 6 novembre dernier, des membres de l’Association BBCA et des journalistes ont eu le plaisir de découvrir Seine Parisii, lauréat du Grand Prix BBCA 2026 dans la catégorie Quartier, à Cormeilles-en-Parisis (Val-d’Oise). Labellisé BBCA Standard sur 104 100 m², ce quartier a pris …",
       "premiumSummary": "",
       "collectMethod": "rss"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-6-1796860800000",
+      "title": "lancement de la campagne de sensibilisation",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/en/actualites-batiment/actualite/lancement-de-la-campagne-de-sensibilisation",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-7-1796860800000",
+      "title": "lancement de la campagne de sensibilisation",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/lancement-de-la-campagne-de-sensibilisation",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
     },
     {
       "id": "cequami-rss-2-1796920658000",
@@ -11759,32 +11857,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-3-1796821564000",
-      "title": "Sans titre",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/tableau-de-bord-emc2/",
-      "image": null,
-      "date": "2026-12-09",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Confort d’été"
-      ],
-      "summary": "Comment se déplacent les habitants de Loire-Atlantique ? Combien de déplacements font-ils chaque jour, avec quels modes, pour quels motifs, sur quelles distances ? Entre septembre 2024 et mars 2025, une enquête sur les déplacements quotidiens (lundi-vendredi) des habitants de 5 a…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "auat-toulouse-rss-10-1796812862000",
       "title": "Nature en ville : des clés pour passer de l’intention à l’action",
       "source": "AUAT Toulouse",
@@ -11878,7 +11950,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-26-1796848629000",
+      "id": "batirama-rss-28-1796848629000",
       "title": "MaPrimeRénov’ : le budget 2027 amputé de 30 %, les maisons individuelles sacrifiées",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -11904,7 +11976,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-27-1796847039000",
+      "id": "batirama-rss-29-1796847039000",
       "title": "Valorisation des déchets du bâtiment : des filières en marche",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -11929,7 +12001,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-28-1796840043000",
+      "id": "batirama-rss-30-1796840043000",
       "title": "EnerGaïa 2026 : les fabricants français proposent des solutions originales",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -11955,7 +12027,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-29-1796828038000",
+      "id": "batirama-rss-31-1796828038000",
       "title": "Trophées du Granulé 2026 : huit collectivités récompensées pour leur chauffage au bois",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -11981,7 +12053,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-30-1796825282000",
+      "id": "batirama-rss-32-1796825282000",
       "title": "Pourquoi faire appel à un spécialiste comme Aäsgard pour choisir et installer son poêle à bois ?",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -12321,7 +12393,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-31-1796758996000",
+      "id": "batirama-rss-33-1796758996000",
       "title": "Est-ce que le DPE sert encore à quelque chose ?",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -12347,7 +12419,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-32-1796738428000",
+      "id": "batirama-rss-34-1796738428000",
       "title": "À Montpellier, 17 voussoirs en BFUP pour une passerelle préfabriquée hors norme",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -12774,7 +12846,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-33-1796652132000",
+      "id": "batirama-rss-35-1796652132000",
       "title": "Photovoltaïque : le feuilleton rebondit",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -12800,7 +12872,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-34-1796644552000",
+      "id": "batirama-rss-36-1796644552000",
       "title": "Pompe à chaleur : elle “fume” et perd de l’eau… mais ce n’est pas une panne !",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -12826,7 +12898,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-35-1796642674000",
+      "id": "batirama-rss-37-1796642674000",
       "title": "Acoustique et luminosité naturelle dans les salles de tennis : les erreurs de conception à éviter",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -12852,7 +12924,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-36-1796637141000",
+      "id": "batirama-rss-38-1796637141000",
       "title": "Outillage pneumatique et alimentation en air comprimé : gagner en sécurité et en productivité sur les chantiers",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -12877,7 +12949,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-37-1796636001000",
+      "id": "batirama-rss-39-1796636001000",
       "title": "Façade qui travaille : comment les matériaux se dilatent et se rétractent chaque jour",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -12903,7 +12975,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-38-1796632348000",
+      "id": "batirama-rss-40-1796632348000",
       "title": "Suivi de chantier : comment piloter la rentabilité de chaque chantier ?",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -13027,27 +13099,29 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-362-1796342400000",
-      "title": "alerte fraude sur le doeth attention aux faux courriers de lurssaf",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
+      "id": "capeb-rss-2-1796381435000",
+      "title": "Échec de la CMP sur le projet de loi logement : des avancées à rapidement préserver mais une relance de la rénovation à réellement engager !",
+      "source": "CAPEB",
+      "sourceId": "capeb",
       "sourceType": "Fédération professionnelle",
       "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/alerte-fraude-sur-le-doeth-attention-aux-faux-courriers-de-lurssaf",
-      "image": null,
+      "url": "https://www.capeb.fr/actualites/echec-de-la-cmp-sur-le-projet-de-loi-logement-des-avancees-a-rapidement-preserver-mais-une-relance-de-la-renovation-a-reellement-engager",
+      "image": "https://www.capeb.fr/www/capeb/media/national/cp-echec-cmp.png",
       "date": "2026-12-04",
       "access": "open",
       "official": false,
-      "highImpact": false,
-      "impactScore": 72,
+      "highImpact": true,
+      "impactScore": 88,
       "tags": [
-        "Conjoncture",
+        "Artisanat",
+        "Rénovation",
         "Économie du bâtiment",
-        "Entreprises"
+        "Réglementation",
+        "Bâtiment"
       ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "summary": "Paris, 3 décembre 2026 – La CAPEB regrette l’échec de la commission mixte paritaire (CMP) sur le projet de loi visant la relance et la décentralisation du logement et appelle à préserver les avancées obtenues. Si ce texte ne répond pas à la hauteur des besoins de relance des trav…",
       "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
+      "collectMethod": "rss"
     },
     {
       "id": "fncaue-rss-0-1796388291000",
@@ -13217,7 +13291,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-39-1796405818000",
+      "id": "batirama-rss-41-1796405818000",
       "title": "Joël Pirotte prend la présidence du SNPU et place l’isolation polyuréthane face à trois défis",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -13242,7 +13316,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-40-1796399093000",
+      "id": "batirama-rss-42-1796399093000",
       "title": "Marseille : des trombes d’eau s’abattent dans les classes, le plafond du lycée Thiers s’effondre",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -13268,7 +13342,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-41-1796370070000",
+      "id": "batirama-rss-43-1796370070000",
       "title": "La préfabrication en atelier fait évoluer les méthodes de construction bois",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -13513,33 +13587,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "auran-rss-4-1796277600000",
-      "title": "Un diagnostic de l’éco-construction territorial, vers une feuille de route partagée",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/autre-publication/un-diagnostic-de-leco-construction-territorial-vers-une-feuille-de-route-partagee/",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Carbone"
-      ],
-      "summary": "Afin de répondre à l’urgence de repenser notre manière de construire la ville, nous avons le plaisir de vous présenter le « Diagnostic de l’éco-construction » produit par l’AURAN, en partenariat avec Nantes Métropole et les filières du territoire. Dans un contexte où l’épuisement…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "auran-rss-5-1796277600000",
+      "id": "auran-rss-2-1796277600000",
       "title": "Un diagnostic de l’éco-construction territorial, vers une feuille de route partagée",
       "source": "AURAN",
       "sourceId": "auran",
@@ -13565,7 +13613,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-42-1796313313000",
+      "id": "batirama-rss-44-1796313313000",
       "title": "DTU 60.11 - Règles de calcul des installations de plomberie sanitaire et évacuation eaux pluviales",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -13591,7 +13639,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-43-1796312312000",
+      "id": "batirama-rss-45-1796312312000",
       "title": "DTU 33.2 - Tolérances dimensionnelles du gros-œuvre recevant des façades rideaux",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -13617,7 +13665,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-44-1796298833000",
+      "id": "batirama-rss-46-1796298833000",
       "title": "Nouveau traitement du bois et peinture anti-taches en aérosol Cecil Professionnel",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -13643,7 +13691,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-45-1796296851000",
+      "id": "batirama-rss-47-1796296851000",
       "title": "Autodesk University 2026 : Autodesk mise sur des IA capables d'agir à chaque étape des projets",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -13668,7 +13716,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-46-1796288782000",
+      "id": "batirama-rss-48-1796288782000",
       "title": "Adaptation des logements à la perte d’autonomie : quelles solutions pour les portes intérieures ?",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -13822,6 +13870,30 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "capeb-rss-3-1796233003000",
+      "title": "TVA à 5,5 % dans le logement neuf locatif : les sénateurs privilégient les promoteurs et les bailleurs privés aux ménages et aux artisans du bâtiment !",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/tva-a-5-5-dans-le-logement-neuf-locatif-les-senateurs-privilegient-les-promoteurs-et-les-bailleurs-prives-aux-menages-et-aux-artisans-du-batiment",
+      "image": "https://www.capeb.fr/www/capeb/media/senat-et-tva-renovation.png",
+      "date": "2026-12-02",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "Paris, le 2 décembre 2026 – La CAPEB s’étonne du vote des sénateurs en faveur de l'abaissement à 5,5 % de la TVA sur l'investissement locatif neuf, cette mesure constituant un avantage fiscal accordé aux bailleurs privés et aux acteurs de la promotion immobilière alors que les mé…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "promotelec-sitemap-1-1796207596000",
       "title": "ressources des pros",
       "source": "Promotelec",
@@ -13968,7 +14040,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batirama-rss-47-1796227786000",
+      "id": "batirama-rss-49-1796227786000",
       "title": "Nouveau contrat de bail d’habitation : ce qui change depuis le 1er octobre 2026",
       "source": "Batirama",
       "sourceId": "batirama",
@@ -13990,31 +14062,6 @@ window.BATIVEILLE_DATA = {
         "Réglementation"
       ],
       "summary": "Clause en cas d’impayés, coordonnées téléphoniques et règles d’occupation du logement : depuis le 1er octobre 2026, le contrat type de location a évolué. Le décret n° 2026-596 du 6 juillet 2026 actualise les modèles de bail utilisés pour les logements loués à titre de résidence p…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batirama-rss-48-1796226669000",
-      "title": "Assurance et catastrophe naturelle : comment être indemnisé après une inondation ?",
-      "source": "Batirama",
-      "sourceId": "batirama",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.batirama.com/article/assurance-et-catastrophe-naturelle-comment-etre-indemnise-apres-une-inondation",
-      "image": "https://www.batirama.com/medias/article/48720/119106-assurance-et-catastrophe-naturelle-comment-etre-indem-ohlkyhxu.webp",
-      "date": "2026-12-02",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Bâtiment",
-        "BTP",
-        "Artisanat",
-        "Technique"
-      ],
-      "summary": "Après une inondation, quelles démarches effectuer pour être indemnisé ? Garantie Cat Nat, déclaration du sinistre, expertise, franchise et recours : découvrez les droits des assurés. Après une inondation, quelles démarches effectuer pour être indemnisé ? Garantie Cat Nat, déclara…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -14331,32 +14378,6 @@ window.BATIVEILLE_DATA = {
         "Confort d’été"
       ],
       "summary": "Cette journée a été l’occasion de clôturer la série d’évènements franco-allemands autour de la construction circulaire.Le nouveau siège du Crédit Agricole à Strasbourg qui a dépassé ses objectifs de réemploi […] L'article Replay – Réemploi du second œuvre a été publié sur Envirob…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batirama-rss-49-1796123642000",
-      "title": "Incinérateur de Vitry : le projet à 15 milliards d'euros porté par Dalkia et Eiffage sous pression",
-      "source": "Batirama",
-      "sourceId": "batirama",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.batirama.com/article/incinerateur-vitry-thermo-sur-seine-reseau-chaleur-paris",
-      "image": "https://www.batirama.com/medias/article/48773/incinerateur-de-vitry-le-projet-a-15-milliards-deuros-porte--7cmtbua2.webp",
-      "date": "2026-12-01",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bâtiment",
-        "BTP",
-        "Artisanat",
-        "Technique",
-        "Réglementation"
-      ],
-      "summary": "Le projet Thermo-sur-Seine, qui prévoit la construction d'une nouvelle usine d'incinération à Vitry-sur-Seine (Val-de-Marne) pour alimenter le réseau de chaleur parisien, est loin de faire l'unanimité. Face aux inquiétudes sanitaires comme aux oppositions locales, le Conseil de P…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -14913,6 +14934,29 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "capeb-rss-5-1795698424000",
+      "title": "Faites le point sur les compétences de votre équipe grâce à ARTICompétences !",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/faites-le-point-sur-les-competences-de-votre-equipe-grace-a-articompetences",
+      "image": "https://www.capeb.fr/www/capeb/media/logoarticompetence-rvb.jpg",
+      "date": "2026-11-26",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment"
+      ],
+      "summary": "Faites le point sur les compétences de votre équipe grâce à ARTICompétences !",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "cstb-sitemap-67-1795704667000",
       "title": "rapport activite 2025 cstb",
       "source": "CSTB",
@@ -15007,7 +15051,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "auran-rss-6-1795698679000",
+      "id": "auran-rss-3-1795698679000",
       "title": "Lancement de l’enquête loyers annuelle dans le cadre de l’observatoire local des loyers (OLL) à partir du 28 novembre 2026",
       "source": "AURAN",
       "sourceId": "auran",
@@ -15330,6 +15374,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "wordpress_api"
     },
     {
+      "id": "capeb-rss-6-1795619236000",
+      "title": "Movember - Santé des hommes : les bons réflexes à adopter à tout âge",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/movember-sante-des-hommes-les-bons-reflexes-a-adopter-a-tout-age",
+      "image": "https://www.capeb.fr/www/capeb/media/capeb-movember.jpg",
+      "date": "2026-11-25",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "À l’occasion de Movember, la CAPEB, l’Observatoire Santé PRO BTP et l’IRIS-ST invitent les hommes du bâtiment à prendre soin de leur santé. Faire régulièrement le point, être attentif aux changements inhabituels et connaître ses antécédents familiaux permettent de mieux cibler la…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "inc-institut-national-de-la-consommation-rss-0-1795647600000",
       "title": "Cadeaux de Noël : gérer les erreurs du Père Noël",
       "source": "INC — Institut National de la Consommation",
@@ -15432,39 +15501,13 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-7-1795601757000",
+      "id": "auran-rss-4-1795601757000",
       "title": "Étude sur les data centers de la métropole Nantaise",
       "source": "AURAN",
       "sourceId": "auran",
       "sourceType": "Agence urbanisme / observatoire",
       "region": "Pays de la Loire",
       "url": "https://www.auran.org/etude-sur-les-data-centers-de-la-metropole-nantaise/",
-      "image": null,
-      "date": "2026-11-25",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Les dernières années ont été marquées par une accélération sans précédent du déploiement de data centers, en France comme à l’international, portée à la fois par la croissance continue des usages numériques traditionnels (hébergement de données, services cloud, vidéo à la demande…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "auran-rss-8-1795600595000",
-      "title": "Étude sur les data centers de la métropole Nantaise",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/autre-publication/etude-sur-les-data-centers-de-la-metropole-nantaise/",
       "image": null,
       "date": "2026-11-25",
       "access": "open",
@@ -15709,6 +15752,29 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "capeb-rss-7-1795515588000",
+      "title": "Salon des maires 2026 : la CAPEB réaffirme son soutien aux collectivités et valorise sur le Salon l’engagement commun des artisans et des élus locaux au service des territoires",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/salon-des-maires-2026-la-capeb-reaffirme-son-soutien-aux-collectivites-et-valorise-sur-le-salon-l-engagement-commun-des-artisans-et-des-elus-locaux-au-service-des-territoires",
+      "image": "https://www.capeb.fr/www/capeb/media/national/salon-maires-2026.jpeg",
+      "date": "2026-11-24",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment"
+      ],
+      "summary": "Salon des maires 2026 : la CAPEB réaffirme son soutien aux collectivités et valorise sur le Salon l’engagement commun des artisans et des élus locaux au service des territoires",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "cstb-sitemap-52-1795535799000",
       "title": "nouvelle direction sante ambiances mobilites",
       "source": "CSTB",
@@ -15807,7 +15873,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-9-1795521995000",
+      "id": "auran-rss-5-1795521995000",
       "title": "Séminaire logement de la CCEG : la diversification de l’offre au coeur des échanges",
       "source": "AURAN",
       "sourceId": "auran",
@@ -16203,6 +16269,32 @@ window.BATIVEILLE_DATA = {
       "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "capeb-rss-8-1795187224000",
+      "title": "COP31 : les entreprises artisanales du bâtiment, actrices incontournables de la transition climatique",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/cop31-les-entreprises-artisanales-du-batiment-actrices-incontournables-de-la-transition-climatique",
+      "image": "https://www.capeb.fr/www/capeb/media/capture-decran-2026-11-20-160600.png",
+      "date": "2026-11-20",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Réglementation",
+        "Carbone",
+        "Bâtiment"
+      ],
+      "summary": "De la décarbonation des logements à la transformation de leurs propres pratiques, les artisans prennent leur part dans la lutte contre le changement climatique. De la décarbonation des logements à la transformation de leurs propres pratiques, les artisans prennent leur part dans …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "promotelec-sitemap-51-1795186949000",
@@ -16669,6 +16761,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "capeb-rss-9-1795021720000",
+      "title": "PROJET DE LOI RELANCE LOGEMENT : PAS DE RELANCE POSSIBLE SANS LES ARTISANS DU BÂTIMENT",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/projet-de-loi-relance-logement-pas-de-relance-possible-sans-les-artisans-du-batiment",
+      "image": "https://www.capeb.fr/www/capeb/media/1200x675px-laissez-nous-travailler.png",
+      "date": "2026-11-18",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "La CAPEB appelle les parlementaires à donner aux artisans les moyens de construire et de rénover La CAPEB appelle les parlementaires à donner aux artisans les moyens de construire et de rénover PROJET DE LOI RELANCE LOGEMENT : PAS DE RELANCE POSSIBLE SANS LES ARTISANS DU BÂTIMENT",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "atmo-france-sitemap-545-1795025806000",
       "title": "qualite de lair interieur atmo hauts de france dit ouvrez la",
       "source": "Atmo France",
@@ -16964,7 +17081,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-233-1794787200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-259-1794787200000",
       "title": "158 btpcom recteur btp77",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17006,6 +17123,32 @@ window.BATIVEILLE_DATA = {
         "Certification"
       ],
       "summary": "The post Trophée QUALITEL Jeunes Talents Architecture 2026 : découvrez les lauréats appeared first on Association Qualitel. The post Trophée QUALITEL Jeunes Talents Architecture 2026&#160;: découvrez les lauréats appeared first on Association Qualitel . Trophée QUALITEL Jeunes Ta…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "auran-rss-6-1794817949000",
+      "title": "Conférence inaugurale d’Alix Levain : l’habitabilité terrestre au prisme de l’expérience vécue et des inégalités sociales",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/conference-inaugurale-dalix-levain-lhabitabilite-terrestre-au-prisme-de-lexperience-vecue-et-des-inegalites-sociales/",
+      "image": null,
+      "date": "2026-11-16",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Confort d’été",
+        "Biosourcé"
+      ],
+      "summary": "Le 15 octobre dernier s’est tenue la conférence inaugurale d’Alix Levain, troisième résidente de la Chaire Habiter au prisme des limites planétaires, portée par l’Agence d’Urbanisme de la Région Nantaise, l’entreprise Sce Keran, l’Institut d’études avancées de Nantes et l’Ecole n…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -17208,7 +17351,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-173-1794528000000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-199-1794528000000",
       "title": "parlement senat frederic carre appelle sursaut",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17766,6 +17909,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "capeb-rss-10-1793976765000",
+      "title": "Carto Silice : l’OPPBTP publie la mise à jour du rapport de la campagne de mesures des poussières de silice cristalline alvéolaire lors d’opérations du BTP",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/carto-silice-l-oppbtp-publie-la-mise-a-jour-du-rapport-de-la-campagne-de-mesures-des-poussieres-de-silice-cristalline-alveolaire-lors-d-operations-du-btp",
+      "image": null,
+      "date": "2026-11-06",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Réemploi",
+        "Bâtiment"
+      ],
+      "summary": "Mobilisés depuis de nombreuses années sur la prévention du risque lié à la silice cristalline alvéolaire, l'OPPBTP et les organisations professionnelles nationales du secteur du bâtiment et des travaux publics ont conduit plusieurs travaux. Mobilisés depuis de nombreuses années s…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "atmo-france-sitemap-61-1793973491000",
       "title": "gestion des cookies",
       "source": "Atmo France",
@@ -17960,6 +18128,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "capeb-rss-11-1793888715000",
+      "title": "« LAISSEZ-NOUS TRAVAILLER ! » : la CAPEB réitère sa demande d’être reçue au plus haut niveau",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/-laissez-nous-travailler-la-capeb-reitere-sa-demande-d-etre-recue-au-plus-haut-niveau",
+      "image": "https://www.capeb.fr/www/capeb/media/national/laissez-nous-travailler-capeb.png",
+      "date": "2026-11-05",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "Paris, le 5 novembre 2026 - La pétition nationale lancée par la CAPEB pour donner aux artisans du bâtiment le moyen de faire entendre leur désarroi dans un contexte de crise qui perdure, a franchi le cap des 12 000 signatures. Un résultat d’une ampleur inédite qui témoigne de l'é…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "qualitel-cerqual-rss-3-1793854353000",
       "title": "Nos offres d’emploi",
       "source": "Qualitel / Cerqual",
@@ -18007,7 +18200,99 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-13-1793750400000",
+      "title": "prevenir et guerir les difficultes des entreprises",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/en/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-14-1793750400000",
+      "title": "prevenir et guerir les difficultes des entreprises",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "ffb-federation-francaise-du-batiment-sitemap-22-1793750400000",
+      "title": "budget 2027",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/en/actualites-batiment/presse/budget-2027",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-23-1793750400000",
+      "title": "budget 2027",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/presse/budget-2027",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-43-1793750400000",
       "title": "avancees ffb 2026",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18030,7 +18315,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-70-1793750400000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-91-1793750400000",
       "title": "ffb 2026 2027 combats en cours",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18096,6 +18381,32 @@ window.BATIVEILLE_DATA = {
         "Métropole de Lyon"
       ],
       "summary": "a[data-mtli~=\"mtli_filesize2,52MB\"]:after {content:\" (2,52 MB)\"}Acoucité tiendra un stand sur les risques auditifs avec Louis (notre mannequin auditeur) à l’évènement consacré au monde sonore à Bron. Vous pourrez nous retrouver les vendredi 20 et samedi 21 novembre 2026 à la médi…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "auran-rss-7-1793778790000",
+      "title": "Observatoire de la tranquillité publique du CISPD de Nantes Métropole",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/observatoire-de-la-tranquillite-publique-du-cispd-de-nantes-metropole/",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "La tranquillité publique constitue un enjeu majeur des politiques publiques. Pour éclairer les dynamiques territoriales sur ce sujet sensible, l’Auran a été sollicitée afin d’organiser le déploiement de l’observatoire de la tranquillité publique de la métropole nantaise, adossé a…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -18458,6 +18769,30 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "capeb-rss-12-1793367541000",
+      "title": "Salon International du Patrimoine Culturel 2026 Patrimoine bâti : avec « Nous artisans », la CAPEB met à l’honneur les experts incontournables de la restauration",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/salon-international-du-patrimoine-culturel-2026-patrimoine-bati-avec-nous-artisans-la-capeb-met-a-l-honneur-les-experts-incontournables-de-la-restauration",
+      "image": "https://www.capeb.fr/www/capeb/media/national/cp-patrimoine-capeb-2026-salon.png",
+      "date": "2026-10-30",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "À l’occasion du Salon International du Patrimoine Culturel, la CAPEB met en lumière l’expertise des artisans du bâtiment et leur rôle essentiel dans la restauration du patrimoine, aux côtés des architectes et des collectivités locales. À l’occasion du Salon International du Patri…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "batylab-rss-3-1793368334000",
       "title": "Appel à projets pour sécuriser les pratiques de réemploi dans le bâtiment",
       "source": "Batylab",
@@ -18536,6 +18871,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "auran-rss-8-1793269274000",
+      "title": "Les lignes régénératives : Quelles synergies territoriales ? Quelles vocations pour ces fonciers ?",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/les-lignes-regeneratives-quelles-synergies-territoriales-quelles-vocations-pour-ces-fonciers/",
+      "image": null,
+      "date": "2026-10-29",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Eau"
+      ],
+      "summary": "3 000 000 d’hectares. C’est la surface totale en France des emprises en proximité direct des lignes haute et très haute tension. Comment faire de ces fonciers une opportunité de projet pour les territoires ? Ce Carnet de l’Auran retrace le travail partenarial de l’Auran avec le g…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "aurbse-rouen-seine-eure-rss-4-1793284732000",
       "title": "Comprendre les vulnérabilités du territoire pour accompagner son adaptation",
       "source": "AURBSE Rouen Seine-Eure",
@@ -18605,6 +18965,31 @@ window.BATIVEILLE_DATA = {
         "Rénovation énergétique"
       ],
       "summary": "Dans la continuité du plan d’électrification des usages et de la récente création de la fiche IND-UT-141 « Chaudière industrielle électrique », le Gouvernement étend cette logique au monde agricole. Les serres maraîchères et horticoles sont désormais concernées. Dans la continuit…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "capeb-rss-13-1793108184000",
+      "title": "Artisanat du bâtiment : l’activité recule encore, le mouvement « Laissez-nous travailler » s’amplifie",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/artisanat-du-batiment-l-activite-recule-encore-le-mouvement-laissez-nous-travailler-s-amplifie",
+      "image": "https://www.capeb.fr/www/capeb/media/national/visuel-cp-conjoncture-3.png",
+      "date": "2026-10-27",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Paris, le 27 octobre 2026 - Trésoreries fragilisées, marges en baisse, emplois détruits : derrière les premiers signes d’amélioration, la conjoncture du 3ème trimestre démontre que la crise perdure. Avec sa pétition « Laissez-nous travailler ! », la CAPEB porte la colère d’artisa…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -18781,7 +19166,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-134-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-154-1792713600000",
       "title": "legislatives prios 1 2",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18804,7 +19189,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-135-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-155-1792713600000",
       "title": "legislatives prios 3 4",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18827,7 +19212,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-136-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-156-1792713600000",
       "title": "legislatives prios 5 6",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18850,7 +19235,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-137-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-157-1792713600000",
       "title": "legislatives prios 7 8",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18873,7 +19258,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-138-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-158-1792713600000",
       "title": "legislatives prios 9 10",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18896,7 +19281,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-139-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-159-1792713600000",
       "title": "legislatives prios 11 12",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18919,7 +19304,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-140-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-160-1792713600000",
       "title": "legislatives prios 13 14",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18942,7 +19327,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-141-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-161-1792713600000",
       "title": "legislatives prios 15 16",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18963,6 +19348,30 @@ window.BATIVEILLE_DATA = {
       "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "capeb-rss-15-1792747875000",
+      "title": "Maçons-Carreleurs : Nouvelles règles de l'art pour les terrasses extérieures collées",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/macons-carreleurs-nouvelles-regles-de-lart-pour-les-terrasses-exterieures-collees",
+      "image": null,
+      "date": "2026-10-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "Les Règles professionnelles pour la mise en œuvre des terrasses extérieures collées constituent une avancée technique majeure pour la sécurisation de nos chantiers. Les Règles professionnelles pour la mise en œuvre des terrasses extérieures collées constituent une avancée techniq…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "acoucite-rss-2-1792749531000",
@@ -19111,6 +19520,30 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "capeb-rss-14-1792576675000",
+      "title": "REP Bâtiment : Les conclusions du Conseil d’État confortent les positions communes de la CAPEB et des associations de collectivités locales",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/rep-batiment-les-conclusions-du-conseil-d-etat-confortent-les-positions-communes-de-la-capeb-et-des-associations-de-collectivites-locales",
+      "image": "https://www.capeb.fr/www/capeb/media/national/20261021-rep-pmcb.png",
+      "date": "2026-10-21",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "La CAPEB et les associations de collectivités locales appellent le Gouvernement à tirer toutes les conséquences des conclusions du Conseil d’État pour bâtir une REP PMCB soutenable financièrement, garantissant la reprise sans frais des petits volumes de déchets des artisans, un m…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "orcae-auvergne-rhone-alpes-sitemap-48-1792563634000",
       "title": "ressource en eau",
       "source": "ORCAE Auvergne-Rhône-Alpes",
@@ -19183,6 +19616,32 @@ window.BATIVEILLE_DATA = {
         "Énergie"
       ],
       "summary": "L’accès libre à des projections climatiques de référence constitue un levier essentiel pour accompagner l’adaptation des territoires et du parc immobilier face au changement climatique. L’évaluation prospective des risques climatiques […] L’article Les données climatiques publiqu…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "auran-rss-9-1792472520000",
+      "title": "Cycle de webinaires sur le logement social : fondamentaux et leviers locaux de production",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/cycle-de-webinaires-sur-le-logement-social-fondamentaux-et-leviers-locaux-de-production/",
+      "image": null,
+      "date": "2026-10-20",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Réglementation",
+        "Énergie"
+      ],
+      "summary": "La Direction Départementale des Territoires et de la Mer (DDTM) et ses partenaires (USH, EPFLA, intercommunalités, …) ont proposé sous l’égide du Préfet de Loire-Atlantique une série de 5 webinaires de 30 mn sur les leviers locaux de production d’une offre de logements sociaux. E…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -19650,6 +20109,32 @@ window.BATIVEILLE_DATA = {
         "Bâtiment"
       ],
       "summary": "Les configurateurs occupent aujourd’hui une place croissante dans le secteur de la construction. Ils permettent […] L’article Webinaire INIES : une journée dédiée aux configurateurs le 10 novembre 2026 est apparu en premier sur Inies. Les configurateurs occupent aujourd&#8217;hui…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "capeb-rss-16-1791797285000",
+      "title": "Semaine nationale des métiers du BTP : la CAPEB et son réseau font découvrir les métiers artisanaux au cœur des transformations du bâtiment",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/semaine-nationale-des-metiers-du-btp-la-capeb-et-son-reseau-font-decouvrir-les-metiers-artisanaux-au-coeur-des-transformations-du-batiment",
+      "image": "https://www.capeb.fr/www/capeb/media/national/semaine-du-btp-visuel.png",
+      "date": "2026-10-12",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Réglementation",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "Du 12 au 16 octobre 2026, la CAPEB, France Travail et leurs partenaires organisent la 6e édition de la Semaine nationale des métiers du BTP. La CAPEB nationale et son réseau de 93 CAPEB départementales s’associent à cette mobilisation pour faire découvrir les métiers de l’artisan…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -20295,6 +20780,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "capeb-rss-17-1791207805000",
+      "title": "PLF 2027 : La CAPEB déplore un budget qui ne permettra pas de relancer l’activité des entreprises artisanales du bâtiment",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/plf-2027-la-capeb-deplore-un-budget-qui-ne-permettra-pas-de-relancer-l-activite-des-entreprises-artisanales-du-batiment",
+      "image": "https://www.capeb.fr/www/capeb/media/national/1.png",
+      "date": "2026-10-05",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Rénovation, budgets Outre-mer, apprentissage, transmission, la CAPEB réagit au projet de loi de finances pour 2027. Jean-Christophe Repon, président de la CAPEB : « Nous mesurons les fortes contraintes qui pèsent sur nos finances publiques, mais ce budget doit aussi répondre à l’…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "ademe-rss-2-1791202866000",
       "title": "Octobre 2026",
       "source": "ADEME",
@@ -20390,6 +20900,57 @@ window.BATIVEILLE_DATA = {
         "Confort d’été"
       ],
       "summary": "Les données fin de vie des emballages ont été mises à jour et sont désormais […] L’article Nouvelles données fin de vie des emballages : la version actualisée est disponible ! est apparu en premier sur Inies. Les données fin de vie des emballages ont été mises à jour et sont déso…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "capeb-rss-18-1790946921000",
+      "title": "BATIMAT 2026 : quatre jours forts pour la CAPEB, entre 80 ans d’histoire et mobilisation pour l’avenir",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/batimat-2026-quatre-jours-forts-pour-la-capeb-entre-80-ans-d-histoire-et-mobilisation-pour-l-avenir",
+      "image": "https://www.capeb.fr/www/capeb/media/national/whatsapp-image-2026-09-30-at-10.01.56.jpeg",
+      "date": "2026-10-02",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Eau",
+        "Confort d’été",
+        "Bâtiment"
+      ],
+      "summary": "Pendant quatre jours, BATIMAT a été le point de rencontre de tout un secteur. Pour la CAPEB, cette édition 2026 avait une résonance particulière : à l’occasion de ses 80 ans, le réseau s’est retrouvé à Paris pour célébrer son histoire, échanger sur l’avenir et porter d’une même v…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "capeb-rss-19-1790924738000",
+      "title": "La CAPEB et les artisans du bâtiment s’engagent pour octobre rose",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/la-capeb-et-les-artisans-du-batiment-s-engagent-pour-octobre-rose",
+      "image": "https://www.capeb.fr/www/capeb/media/whatsapp-image-2026-10-01-at-11.47.44.jpeg",
+      "date": "2026-10-02",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "Tout au long du mois d’octobre, la CAPEB se mobilise pour sensibiliser son réseau à la prévention et à la santé des femmes. Une mobilisation qui s’inscrit dans le prolongement des actions menées à BATIMAT et qui associe sensibilisation, activité physique et échanges autour de la …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -20516,6 +21077,31 @@ window.BATIVEILLE_DATA = {
       "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "capeb-rss-20-1790726400000",
+      "title": "LA CAPEB DÉVOILE SA NOUVELLE IDENTITÉ",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/la-capeb-devoile-sa-nouvelle-identite",
+      "image": "https://www.capeb.fr/www/capeb/media/capeb-sign-bleu-graphite.jpg",
+      "date": "2026-09-30",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "À l’occasion de ses 80 ans, la CAPEB fait évoluer son identité visuelle. Construite avec son réseau, cette nouvelle identité s’inscrit dans la continuité de son histoire et affirme clairement ce que la CAPEB représente et défend : les petites entreprises artisanales du bâtiment, …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "meteo-france-rss-7-1790791455000",
@@ -20666,6 +21252,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "capeb-rss-21-1790640000000",
+      "title": "« LAISSEZ-NOUS TRAVAILLER ! » : la CAPEB lance une mobilisation nationale pour relancer l’activité",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/laissez-nous-travailler-la-capeb-lance-une-mobilisation-nationale-pour-relancer-l-activite",
+      "image": "https://www.capeb.fr/www/capeb/media/1200x675px-laissez-nous-travailler.png",
+      "date": "2026-09-29",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "Ce mardi 29 septembre 2026, plus de 3 000 artisans venus de toute la France se réunissent à BATIMAT pour faire entendre une même alerte : après quatre années de baisse d’activité, les entreprises artisanales du bâtiment ne peuvent plus continuer à absorber les crises et les hauss…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "meteo-france-rss-9-1790680525000",
       "title": "Changement climatique : quel impact sur les vagues de chaleur ?",
       "source": "Météo-France",
@@ -20713,6 +21324,29 @@ window.BATIVEILLE_DATA = {
       "summary": "Publication détectée dans le sitemap de Atmo France. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "capeb-rss-22-1790614800000",
+      "title": "Election Présidentielle 2027 : la CAPEB dévoile son manifeste et ses 12 priorités pour porter la voix des 500 000 entreprises artisanales",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/election-presidentielle-2027-la-capeb-devoile-son-manifeste-et-ses-12-priorites-pour-porter-la-voix-des-500-000-entreprises-artisanales",
+      "image": "https://www.capeb.fr/www/capeb/media/capture-decran-2026-09-25-175741.png",
+      "date": "2026-09-28",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment"
+      ],
+      "summary": "Election Présidentielle 2027 : la CAPEB dévoile son manifeste et ses 12 priorités pour porter la voix des 500 000 entreprises artisanales",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "arec-nouvelle-aquitaine-rss-3-1790581360000",
@@ -20864,6 +21498,30 @@ window.BATIVEILLE_DATA = {
         "Bâtiment"
       ],
       "summary": "Vous recherchez un appartement et avez contacté plusieurs agences. Vous avez signé un mandat de recherche sans exclusivité avec l’une d’entre elles. Celle-ci vous fait visiter un appartement. Continuant les recherches, vous tombez par hasard sur le même appartement proposé par un…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "capeb-rss-23-1790352105000",
+      "title": "BATIMAT 2026 : la CAPEB porte la voix des artisans au cœur des grands enjeux du bâtiment dans un contexte inédit",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/batimat-2026-la-capeb-porte-la-voix-des-artisans-au-coeur-des-grands-enjeux-du-batiment-dans-un-contexte-inedit",
+      "image": "https://www.capeb.fr/www/capeb/media/national/capeb-batimat-1-.png",
+      "date": "2026-09-25",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "À l’ouverture de BATIMAT, grand rendez-vous incontournable du secteur du bâtiment, plus de 3 000 artisans venus de toute la France se retrouveront à Paris pour les 80 ans de la CAPEB. À l’ouverture de BATIMAT, grand rendez-vous incontournable du secteur du bâtiment, plus de 3 000…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -21476,7 +22134,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-79-1789603200000",
+      "id": "capeb-rss-24-1789735832000",
+      "title": "REP PMCB : La CAPEB réaffirme ses principes et maintient le cap",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/rep-pmcb-la-capeb-reaffirme-ses-principes-et-maintient-le-cap",
+      "image": "https://www.capeb.fr/www/capeb/media/national/rep-pmcb-2026-sept-capeb.png",
+      "date": "2026-09-18",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "Paris, le 18 septembre 2026 – À la suite des conclusions rendues par le Conseil d’État sur la refondation de la filière de responsabilité élargie du producteur pour les produits et matériaux de construction du secteur du bâtiment (REP PMCB), la CAPEB réaffirme avec détermination …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-99-1789603200000",
       "title": "gouvernement frederic carre rencontre vincent jeanbrun",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -22053,6 +22735,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "capeb-rss-25-1788449793000",
+      "title": "Bâtiment : face à une reprise toujours introuvable, la CAPEB appelle à un véritable sursaut pour les entreprises artisanales",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/batiment-face-a-une-reprise-toujours-introuvable-la-capeb-appelle-a-un-veritable-sursaut-pour-les-entreprises-artisanales",
+      "image": "https://www.capeb.fr/www/capeb/media/national/whatsapp-image-2026-09-02-at-11.22.09-1-.jpeg",
+      "date": "2026-09-03",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Énergie",
+        "Bâtiment"
+      ],
+      "summary": "Paris, le 2 septembre 2026 – La reprise de l’activité se fait toujours attendre dans l’artisanat du bâtiment. Au deuxième trimestre 2026, l’activité recule de 1,5 % sur un an, enregistrant ainsi un 13e trimestre consécutif de baisse. Paris, le 2 septembre 2026 – La reprise de l’a…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "cstb-sitemap-61-1788446713000",
       "title": "renforcer securite eau potable",
       "source": "CSTB",
@@ -22125,7 +22832,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-323-1788220800000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-349-1788220800000",
       "title": "actu simple 31",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -22269,6 +22976,30 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "capeb-rss-26-1787921559000",
+      "title": "La CAPEB s’associe à Costructor pour accompagner les entreprises artisanales du bâtiment dans le cadre de la réforme de la Facturation Electronique",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/la-capeb-s-associe-a-costructor-pour-accompagner-les-entreprises-artisanales-du-batiment-dans-le-cadre-de-la-reforme-de-la-facturation-electronique",
+      "image": "https://www.capeb.fr/www/capeb/media/national/costructor-x-capeb.jpg",
+      "date": "2026-08-28",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "La CAPEB annonce la mise en place d’un partenariat avec Costructor afin de proposer aux entreprises artisanales du bâtiment une solution simple et performante pour gérer leurs devis, factures et chantiers. Ce partenariat s’inscrit dans la volonté de la CAPEB d’accompagner les art…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "cerema-sitemap-836-1787897621000",
       "title": "aout 2026 decouvrez lettre information du cerema",
       "source": "CEREMA",
@@ -22407,6 +23138,31 @@ window.BATIVEILLE_DATA = {
       "summary": "Publication détectée dans le sitemap de OREO Bretagne. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "capeb-rss-27-1787669803000",
+      "title": "80 ans de la CAPEB : on continue la préparation !",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/80-ans-de-la-capeb-on-continue-la-preparation",
+      "image": null,
+      "date": "2026-08-25",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "RE2020",
+        "Bâtiment"
+      ],
+      "summary": "Le 29 septembre prochain sera une grande fête pour tous les artisans du bâtiment et plus particulièrement pour tous les adhérents de la CAPEB qui célèbrera alors ses 80 ans ! Le 29 septembre prochain sera une grande fête pour tous les artisans du bâtiment et plus particulièrement…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "oreo-bretagne-sitemap-81-1787660509000",
@@ -22557,6 +23313,32 @@ window.BATIVEILLE_DATA = {
       "summary": "Publication détectée dans le sitemap de Bois.com. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "capeb-rss-28-1786961525000",
+      "title": "RELANCE : Journées Portes Ouvertes « Very Wood Métiers # Si vous cherchez du bouleau, y’en a dans les bois » 2026",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/relance-journees-portes-ouvertes-very-wood-metiers-si-vous-cherchez-du-bouleau-y-en-a-dans-les-bois-2026",
+      "image": "https://www.capeb.fr/www/capeb/media/vwm-2026-banniere-600x300.jpg",
+      "date": "2026-08-17",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Réglementation",
+        "Eau",
+        "Biosourcé"
+      ],
+      "summary": "Ensemble, mobilisons-nous pour valoriser les métiers de l’artisanat du bâtiment et attirer de nouveaux talents ! Ensemble, mobilisons-nous pour valoriser les métiers de l’artisanat du bâtiment et attirer de nouveaux talents ! RELANCE : Journées Portes Ouvertes « Very Wood Métiers…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "inc-institut-national-de-la-consommation-rss-9-1786658400000",
@@ -23291,6 +24073,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "capeb-rss-29-1785222916000",
+      "title": "Incendies : les dispositifs de soutien mobilisés pour les entreprises du bâtiment",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/incendies-les-dispositifs-de-soutien-mobilises-pour-les-entreprises-du-batiment",
+      "image": "https://www.capeb.fr/www/capeb/media/national/visuel-incendie.jpg",
+      "date": "2026-07-28",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Confort d’été",
+        "Réemploi",
+        "Bâtiment"
+      ],
+      "summary": "Face aux incendies qui touchent notamment la Gironde, les Landes et le Var, de nombreuses entreprises artisanales du bâtiment voient leur activité fortement perturbée, voire interrompue. Afin d'accompagner les professionnels concernés, plusieurs dispositifs de soutien ont été act…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "apur-sitemap-16-1785245666000",
       "title": "etude potentiel vegetalisation toitures terrasses paris",
       "source": "APUR",
@@ -23650,6 +24458,30 @@ window.BATIVEILLE_DATA = {
         "Confort d’été"
       ],
       "summary": "Cette journée, organisée par Remise et en partenariat avec entre autre, Envirobat Grand Est, s’est déroulée en deux temps : une matinée réservée aux adhérents, puis un forum ouvert à […] L'article Replay – Table-ronde du forum réemploi : 1 an du Pacte a été publié sur Envirobat G…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "capeb-rss-30-1784559761000",
+      "title": "CAPEB, IRIS-ST, CNATP et OPPBTP unissent leurs forces pour faire des TPE la priorité de la prévention dans le bâtiment",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/capeb-iris-st-cnatp-et-oppbtp-unissent-leurs-forces-pour-faire-des-tpe-la-priorite-de-la-prevention-dans-le-batiment",
+      "image": "https://www.capeb.fr/www/capeb/media/national/presse-renovation-energetique-1-.png",
+      "date": "2026-07-20",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "À l’occasion des Rencontres des Métiers du Bâtiment organisées par la CAPEB à Marseille, la CAPEB, la CNATP, l’IRIS-ST et l’OPPBTP ont signé une nouvelle convention de partenariat visant à renforcer l’accompagnement des très petites entreprises du bâtiment et des travaux publics …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -24488,6 +25320,53 @@ window.BATIVEILLE_DATA = {
         "Bâtiment"
       ],
       "summary": "Territorialiser le réemploi : le Booster publie ses premières fiches territoires Le réemploi dans le bâtiment n’a plus besoin de prouver son intérêt environnemental. Les démonstrateurs existent, les retours d’expérience se multiplient, et la valeur environnementale du réemploi es…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "capeb-rss-31-1783346687000",
+      "title": "Rénovation énergétique : la CAPEB et Crédit Agricole Personal Finance & Mobility s’allient pour lever le frein du financement des travaux",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/renovation-energetique-la-capeb-et-credit-agricole-personal-finance-mobility-s-allient-pour-lever-le-frein-du-financement-des-travaux",
+      "image": "https://www.capeb.fr/www/capeb/media/national/sofinco.png",
+      "date": "2026-07-06",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment",
+        "Bâtiment"
+      ],
+      "summary": "Paris, le 6 juillet 2026 — Alors que certains projets de rénovation énergétique restent bloqués faute de solution de financement immédiate, la Confédération de l’artisanat et des petites entreprises du bâtiment (CAPEB) et Crédit Agricole Personal Finance & Mobility, via sa marque…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "capeb-rss-32-1783328095000",
+      "title": "80 ans : l'anniversaire de notre collectif se prépare",
+      "source": "CAPEB",
+      "sourceId": "capeb",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.capeb.fr/actualites/80-ans-lanniversaire-de-notre-collectif-se-prepare",
+      "image": "https://www.capeb.fr/www/capeb/media/national/80-ans.jpg",
+      "date": "2026-07-06",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Artisanat",
+        "Rénovation",
+        "Économie du bâtiment"
+      ],
+      "summary": "Nos 80 ans d'histoire collective ont vocation à vivre toute l'année 2026, au-delà de la seule soirée anniversaire que nous préparons pour le 29 septembre prochain aux Folies Gruss. Nos 80 ans d'histoire collective ont vocation à vivre toute l'année 2026, au-delà de la seule soiré…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
