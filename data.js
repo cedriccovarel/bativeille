@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-26T23:29:17.589Z",
+  "generatedAt": "2026-12-27T04:58:14.970Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,110 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "enerzine-rss-0-1798344600000",
+      "title": "Réseaux souterrains : Eiffage devrait prendre une participation d’au moins 95 % dans Baas Verkley",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/reseaux-souterrains-eiffage-devrait-prendre-une-participation-dau-moins-95-dans-baas-verkley/202790-2026-12",
+      "image": null,
+      "date": "2026-12-27",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Eau",
+        "Confort d’été"
+      ],
+      "summary": "Le 18 décembre 2026, Eiffage a annoncé, via sa filiale néerlandaise Eiffage Energiesystemen, une prise de participation d’au moins 95 % dans Baas Verkley, société basée à Capelle aan den IJssel. L’opération, qui reste soumise à l’approbation des autorités de la concurrence, doit …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1798347471000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-27",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1798347471000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-27",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1798347471000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-27",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "mediatico-rss-0-1798272000000",
       "title": "Nominations au 26 décembre 2026",
       "source": "Mediatico",
@@ -2238,7 +2342,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1798265400000",
+      "id": "enerzine-rss-1-1798265400000",
       "title": "La BEI prête 195 millions d’euros pour renforcer le réseau de Stockholm",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2264,7 +2368,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1798261800000",
+      "id": "enerzine-rss-2-1798261800000",
       "title": "Gestion déchets : Chimirec accélère la décarbonation de sa flotte avec Oleo100",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2290,7 +2394,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1798258200000",
+      "id": "enerzine-rss-3-1798258200000",
       "title": "Pirelli remporte le prix Innovation Green pour Tyre-to-Tyre",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2465,84 +2569,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1798327745000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-26",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1798327745000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-26",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1798327745000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-26",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "novethic-rss-0-1798178100000",
       "title": "Cinq films à voir pendant les vacances",
       "source": "Novethic",
@@ -2620,7 +2646,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1798180200000",
+      "id": "enerzine-rss-4-1798180200000",
       "title": "Un laser tout-fibre femtoseconde allie spectre large et bruit ultra-faible",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2644,7 +2670,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1798179000000",
+      "id": "enerzine-rss-5-1798179000000",
       "title": "Un cadre de modélisation transforme les vibrations du quotidien en énergie et en informations",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2669,7 +2695,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1798175400000",
+      "id": "enerzine-rss-6-1798175400000",
       "title": "Découverte d’excitons inter-couches accordables par torsion dans des semi-conducteurs anisotropes d’épaisseur atomique",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2694,7 +2720,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1798171800000",
+      "id": "enerzine-rss-7-1798171800000",
       "title": "Des structures conçues génèrent des contraintes de traction internes sous compression externe sans modifier la réponse externe",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3264,7 +3290,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1798093800000",
+      "id": "enerzine-rss-8-1798093800000",
       "title": "La distorsion locale du réseau, clé de voûte des alliages qui s’autoréparent",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3290,7 +3316,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-8-1798092600000",
+      "id": "enerzine-rss-9-1798092600000",
       "title": "Un apprentissage automatique améliore la mesure des gaz en cas de chevauchement spectral",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3311,31 +3337,6 @@ window.BATIVEILLE_DATA = {
         "Réglementation"
       ],
       "summary": "Une équipe de recherche dirigée par le professeur LI Xiangxian, des Instituts des sciences physiques de Hefei de l’Académie chinoise des sciences, a développé un cadre d’apprentissage automatique destiné à améliorer la précision des mesures de gaz lorsque les spectres d’absorptio…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1798089000000",
-      "title": "Une percée ouvre de nouvelles possibilités pour des batteries à base d’eau plus sûres",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/une-percee-ouvre-de-nouvelles-possibilites-pour-des-batteries-a-base-deau-plus-sures/202420-2026-12",
-      "image": null,
-      "date": "2026-12-24",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "Une nouvelle chimie développée par une équipe dirigée par l’UCL pourrait accroître la capacité énergétique des batteries aqueuses (à base d’eau) – un pas en avant vers une alternative plus sûre et plus durable aux batteries lithium-ion. Le stockage d’énergie à grande échelle, ou …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -16336,28 +16337,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "cite-de-l-architecture-et-du-patrimoine-sitemap-9-1795185840000",
-      "title": "jean marie duthilleul",
-      "source": "Cité de l’architecture et du patrimoine",
-      "sourceId": "cite-de-l-architecture-et-du-patrimoine",
-      "sourceType": "Institution culturelle",
-      "region": "National",
-      "url": "https://www.citedelarchitecture.fr/fr/publication/jean-marie-duthilleul",
-      "image": null,
-      "date": "2026-11-20",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 74,
-      "tags": [
-        "Architecture",
-        "Patrimoine"
-      ],
-      "summary": "Publication détectée dans le sitemap de Cité de l’architecture et du patrimoine. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "arb-nouvelle-aquitaine-rss-8-1795187073000",
       "title": "De nouvelles ressources à découvrir sur les espèces exotiques envahissantes",
       "source": "ARB Nouvelle-Aquitaine",
@@ -22471,28 +22450,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Du 10 au 19 septembre 2026, le réseau Fibois France donne rendez-vous au public dans la cour de la Bibliothèque historique de la Ville de Paris (BHVP) pour découvrir l'exposition Bois Français & Design 2026, temps fort de la Paris Design Week consacré à la création en bois frança…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "cite-de-l-architecture-et-du-patrimoine-sitemap-190-1788787260000",
-      "title": "ressources pedagogiques",
-      "source": "Cité de l’architecture et du patrimoine",
-      "sourceId": "cite-de-l-architecture-et-du-patrimoine",
-      "sourceType": "Institution culturelle",
-      "region": "National",
-      "url": "https://www.citedelarchitecture.fr/fr/article/ressources-pedagogiques",
-      "image": null,
-      "date": "2026-09-07",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 74,
-      "tags": [
-        "Architecture",
-        "Patrimoine"
-      ],
-      "summary": "Publication détectée dans le sitemap de Cité de l’architecture et du patrimoine. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "oreo-bretagne-sitemap-2-1788788073000",
