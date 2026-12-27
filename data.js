@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-27T19:31:05.957Z",
+  "generatedAt": "2026-12-27T23:35:51.097Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2341,7 +2341,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1798390361000",
+      "id": "lenergeek-rss-0-1798394005000",
+      "title": "Énergies renouvelables : un sénateur veut privilégier les projets des collectivités",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/27/energies-renouvelables-aides-collectivites-senat/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/b2d4a795-malaunay-ecole-panneaux-solaires-1600x1066-1.jpg",
+      "date": "2026-12-27",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Dans une question écrite publiée le 24 décembre 2026, le sénateur Pascal Coste demande à connaître la répartition des soutiens publics aux énergies renouvelables. Il souhaite notamment privilégier les projets qui renforcent l’autonomie énergétique des territoires. L’article Énerg…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1798390361000",
       "title": "Transition énergétique : 70 millions d’euros de plus pour les démonstrateurs de l’ADEME",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2365,7 +2389,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1798379479000",
+      "id": "lenergeek-rss-2-1798379479000",
       "title": "Géothermie à Montrouge : l’État cherche un opérateur pour le terrain de la future centrale",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2390,7 +2414,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1798372296000",
+      "id": "lenergeek-rss-3-1798372296000",
       "title": "Camions et engins électriques : le programme E-TRANS prolongé jusqu’en 2030",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2415,7 +2439,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1798364980000",
+      "id": "lenergeek-rss-4-1798364980000",
       "title": "Nucléaire : l’État revoit le plafond de calcul des provisions pour démantèlement et déchets",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2440,7 +2464,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1798361484000",
+      "id": "lenergeek-rss-5-1798361484000",
       "title": "Solaire en Guyane : pourquoi l’État fixe la rémunération de trois projets autour de 10 %",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2466,7 +2490,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1798356024000",
+      "id": "lenergeek-rss-6-1798356024000",
       "title": "En 1922, un paquebot transportant 5,5 tonnes d’or sombre dans le brouillard au large de la Bretagne, dix ans plus tard des plongeurs italiens tentent de récupérer les lingots à 128 mètres de profondeur",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2491,7 +2515,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1798355089000",
+      "id": "lenergeek-rss-7-1798355089000",
       "title": "Chauffage collectif : quelle prime CEE pour équilibrer les radiateurs d’un immeuble ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2517,7 +2541,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1798354239000",
+      "id": "lenergeek-rss-8-1798354239000",
       "title": "Mur noirci au-dessus du radiateur, repeindre tout de suite est une grosse erreur qui vous coûtera cher",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2543,7 +2567,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1798352413000",
+      "id": "lenergeek-rss-9-1798352413000",
       "title": "En 1968, un sous-marin sombre à 1 500 mètres de profondeur avec le repas de l’équipage : après dix mois, les sandwichs restent presque intacts",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2568,7 +2592,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1798346883000",
+      "id": "lenergeek-rss-10-1798346883000",
       "title": "Nucléaire : que signifie l’anomalie de niveau 1 déclarée à Gravelines ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2594,7 +2618,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1798399842000",
+      "id": "le-commerce-du-bois-sitemap-0-1798414537000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2620,7 +2644,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1798399842000",
+      "id": "le-commerce-du-bois-sitemap-1-1798414537000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2646,7 +2670,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1798399842000",
+      "id": "le-commerce-du-bois-sitemap-2-1798414537000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2826,7 +2850,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1798307375000",
+      "id": "lenergeek-rss-11-1798307375000",
       "title": "Irlande : pourquoi Statkraft veut vendre 343 MW de renouvelables tout en continuant à les exploiter",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2852,7 +2876,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1798271818000",
+      "id": "lenergeek-rss-12-1798271818000",
       "title": "Compteurs d’électricité et de gaz : de nouveaux contrôles encadrés dès le 27 décembre",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2878,7 +2902,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1798268605000",
+      "id": "lenergeek-rss-13-1798268605000",
       "title": "Prime CEE pour une VMC simple flux : que signifie la lettre B sur le devis ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2902,7 +2926,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1798267843000",
+      "id": "lenergeek-rss-14-1798267843000",
       "title": "Vous mettez de l’acide citrique dans vos WC ? Ce que ce geste du plombier révèle sur votre temps perdu",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2927,7 +2951,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1798266053000",
+      "id": "lenergeek-rss-15-1798266053000",
       "title": "WhatsApp instaure une nouvelle protection pour ses 3 milliards d’utilisateurs contre un piratage encore inexistant",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2951,7 +2975,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1798264236000",
+      "id": "lenergeek-rss-16-1798264236000",
       "title": "Électricité : comment l’Italie couvre ses besoins de capacité pour 2028 avec une enchère de 44 GW",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3153,7 +3177,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1798221009000",
+      "id": "lenergeek-rss-17-1798221009000",
       "title": "Solaire en Allemagne : 2,23 GW attribués, à une valeur de soutien moyenne de 44,80 euros le MWh",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3177,7 +3201,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1798195944000",
+      "id": "lenergeek-rss-18-1798195944000",
       "title": "Efficacité énergétique : Dametis reprend les actifs de Metron et 23 salariés",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3201,7 +3225,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1798192354000",
+      "id": "lenergeek-rss-19-1798192354000",
       "title": "Géothermie : l’entreprise marseillaise Enogia signe un contrat de plus de 10 millions d’euros au Japon",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3225,7 +3249,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1798181417000",
+      "id": "lenergeek-rss-20-1798181417000",
       "title": "L’Ukraine cible la ligne vitale des exportations russes avec plusieurs attaques : l’état-major dévoile des précisions",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3249,7 +3273,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1798179655000",
+      "id": "lenergeek-rss-21-1798179655000",
       "title": "Une mosaïque vieille de 2 300 ans mise au jour sous le gymnase royal où Alexandre le Grand s’exerçait avec Aristote",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3274,7 +3298,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1798179600000",
+      "id": "lenergeek-rss-22-1798179600000",
       "title": "Mauvaise nouvelle pour les 35 millions de foyers avec Linky : Enedis peut maintenant collecter vos données sans votre consentement",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3298,7 +3322,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1798159912000",
+      "id": "lenergeek-rss-23-1798159912000",
       "title": "Camions à hydrogène : Bruxelles autorise Toyota à rejoindre Daimler Truck et Volvo chez cellcentric",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3319,31 +3343,6 @@ window.BATIVEILLE_DATA = {
         "Économie du bâtiment"
       ],
       "summary": "La Commission européenne a donné son accord sans condition, le 21 décembre 2026, à l’entrée de Toyota au capital du spécialiste allemand des piles à combustible. Le marché des systèmes destinés aux poids lourds se situe encore, selon Bruxelles, au stade des prototypes en Europe. …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1798158584000",
-      "title": "Amendes.gouv.fr suspendu : un rappel des risques numériques pour la recharge électrique",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/25/amendes-gouv-fr-cybersecurite-paiement-recharge-electrique-resilience/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/71b0626c-poste-electrique-pembroke-royaume-uni-1600x1066-1.jpg",
-      "date": "2026-12-25",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation"
-      ],
-      "summary": "L’arrêt préventif du télépaiement des contraventions rappelle une dépendance commune aux services publics et aux infrastructures de mobilité : le bon fonctionnement des chaînes numériques de paiement. L’article Amendes.gouv.fr suspendu : un rappel des risques numériques pour la r…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
