@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:41:48.637Z",
+  "generatedAt": "2026-12-29T06:30:27.495Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,261 @@
   ],
   "articles": [
     {
+      "id": "novethic-rss-0-1798524000000",
+      "title": "En 2026, les dix plus grandes catastrophes climatiques ont coûté 136 milliards de dollars",
+      "source": "Novethic",
+      "sourceId": "novethic",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.novethic.fr/environnement/climat/2026-dix-grandes-catastrophes-climatiques-coute-136-milliardsdollars",
+      "image": null,
+      "date": "2026-12-29",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "RSE",
+        "ESG",
+        "Finance durable",
+        "Climat",
+        "Eau"
+      ],
+      "summary": "Tous les ans, le climat bat de nouveaux records. Record de température en Europe, record de température des eaux de surface des océans… mais aussi, record en termes de coût des catastrophes climatiques dans le monde. Les dix événements climatiques les plus coûteux de l’année au n…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-0-1798524600000",
+      "title": "Un bouclier thermique pour les panneaux solaires ?",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/un-bouclier-thermique-pour-les-panneaux-solaires/203023-2026-12",
+      "image": null,
+      "date": "2026-12-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Les panneaux solaires sont conçus pour absorber la majeure partie de la lumière incidente. Seule une partie de la lumière absorbée est convertie en électricité ; le reste excite des vibrations dans le réseau cristallin, autrement dit il est converti en chaleur. Un bouclier thermi…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-1-1798521000000",
+      "title": "L’IA aide les chimistes à concevoir la prochaine génération d’enzymes artificielles",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/lia-aide-les-chimistes-a-concevoir-la-prochaine-generation-denzymes-artificielles/203021-2026-12",
+      "image": null,
+      "date": "2026-12-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Réemploi"
+      ],
+      "summary": "Des chercheurs en chimie ont développé une nouvelle méthode pour identifier et comprendre des catalyseurs artificiels très efficaces imitant les enzymes – à l’aide de puissantes « cages moléculaires » qui imitent le comportement des enzymes naturelles. Ces structures moléculaires…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-2-1798517400000",
+      "title": "Des fils minuscules pourraient rendre les puces informatiques plus efficaces",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/des-fils-minuscules-pourraient-rendre-les-puces-informatiques-plus-efficaces/203062-2026-12",
+      "image": null,
+      "date": "2026-12-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR"
+      ],
+      "summary": "Une puce informatique dépasse rarement la taille d’un timbre-poste, mais elle peut contenir 100 kilomètres de fil de cuivre à l’intérieur, reliant ses milliards de transistors et autres composants. Les plus petits de ces fils sont d’une finesse presque inconcevable, plus de mille…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-0-1798522200000",
+      "title": "Pour fabriquer les batteries solides de ses voitures électriques, Toyota a besoin d’un pétrolier",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/29/batteries-solides-toyota-idemitsu-raffinage-petrole/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/050afd4d-batteries-solides-toyota-idemitsu-raffinage-petrol-1600x1066-1.jpg",
+      "date": "2026-12-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "La voiture électrique est censée permettre de se débarrasser du pétrole. Ce qui n’empêche visiblement pas les pétroliers de lui trouver un certain nombre de qualités. Au Japon, c’est même l’un d’entre eux, Idemitsu, qui prépare la production industrielle d’un matériau indispensab…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1798519800000",
+      "title": "Gaz naturel liquéfié : le surcoût mondial a quadruplé en six mois",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/29/gnl-surcout-mondial-gaz-stockage-europe-hiver/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/5468b324-methanier-lena-river-rotterdam-1600x1066-1.jpg",
+      "date": "2026-12-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation",
+        "Économie du bâtiment"
+      ],
+      "summary": "Alors que les cours du pétrole commencent à refluer, le marché du gaz naturel liquéfié reste sous tension. En décembre 2026, les importateurs de GNL auraient payé 19 milliards de dollars supplémentaires, quatre fois plus qu’en juin. Pour l’Europe, qui aborde l’hiver avec des rése…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1798512532000",
+      "title": "Granulés de bois : EO2 renoue avec les bénéfices, mais son projet d’usine n’aboutit pas",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/29/eo2-granules-bois-resultats-semestriels-projet-usine-2026/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/daba6f94-granules-bois-pellets-illustration-archive-1600x1066-1.jpg",
+      "date": "2026-12-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Le fabricant français de granulés de bois EO2 a annoncé, le 28 décembre 2026, une hausse de 30,7 % de son chiffre d’affaires semestriel et un retour aux bénéfices. Un projet de nouvelle unité de production n’a toutefois pas abouti. L’article Granulés de bois : EO2 renoue avec les…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1798525802000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1798525802000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1798525802000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "actu-environnement-rss-0-1798452598000",
       "title": "Hydroliennes : le soutien au projet de ferme pilote NH1 en consultation",
       "source": "Actu-Environnement",
@@ -2283,7 +2538,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-0-1798464949000",
+      "id": "novethic-rss-1-1798464949000",
       "title": "\"Les motivations de ressources sont secondaires\" : ce que Donald Trump cherche vraiment à Cuba",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -2309,7 +2564,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-1-1798436700000",
+      "id": "novethic-rss-2-1798436700000",
       "title": "Travailler quand sa vie part en fumée - 2026 vue par la rédaction",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -2360,58 +2615,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "greenunivers-rss-0-1798472639000",
-      "title": "L’utilisation d’EnR dans l’UE toujours en deçà des objectifs",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/lutilisation-denr-dans-lue-toujours-en-deca-des-objectifs-442721/",
-      "image": null,
-      "date": "2026-12-28",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Énergie"
-      ],
-      "summary": "Au troisième trimestre de 2026, les centrales EnR ont produit 50,7% de toute l’électricité générée dans l’UE, une hausse de L’article L’utilisation d’EnR dans l’UE toujours en deçà des objectifs est apparu en premier sur GreenUnivers. Au troisième trimestre de 2026, les centrales…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-1-1798467751000",
-      "title": "Les prix restent en baisse mais de nouvelles incertitudes se profilent [Marchés]",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/les-prix-restent-en-baisse-mais-de-nouvelles-incertitudes-arrivent-marches-442715/",
-      "image": null,
-      "date": "2026-12-28",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Économie du bâtiment",
-        "Énergie"
-      ],
-      "summary": "Les marchés de l’énergie européens demeurent calmes en cette fin d’année, notamment grâce à des températures plus douces et à la reprise des arrivées de gaz naturel liquéfié. A tel point que les L’article Les prix restent en baisse mais de nouvelles incertitudes se profilent [Mar…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-0-1798439400000",
+      "id": "enerzine-rss-3-1798439400000",
       "title": "Lacs glaciaires dangereux : Cambridge réclame une surveillance de type « barrage »",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2436,7 +2640,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1798438200000",
+      "id": "enerzine-rss-4-1798438200000",
       "title": "Trous noirs primordiaux : et si on les traquait depuis l’intérieur des étoiles ?",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2460,7 +2664,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1798434600000",
+      "id": "enerzine-rss-5-1798434600000",
       "title": "Un métalens double couche pour des dispositifs optiques enfin pratiques",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2485,7 +2689,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1798431000000",
+      "id": "enerzine-rss-6-1798431000000",
       "title": "Alliages de titane : des « ondes compositionnelles 3D » imprimées redessinent le design des matériaux",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2510,7 +2714,31 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1798480776000",
+      "id": "lenergeek-rss-3-1798502092000",
+      "title": "Électricité et gaz : ce que les factures devront indiquer dès le 1er janvier 2027",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/29/factures-electricite-gaz-nouvelles-mentions-janvier-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/8c30d237-couple-calcul-documents-budget-menage-1600x1066-1.jpg",
+      "date": "2026-12-28",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "À partir du 1er janvier, les fournisseurs devront rendre les tarifs plus lisibles et faire figurer un lien vers le comparateur public des offres. La mesure concerne la présentation des factures, pas une baisse du prix de l’énergie. L’article Électricité et gaz : ce que les factur…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-4-1798480776000",
       "title": "Éolien terrestre : l’Australie-Occidentale concentre sept des treize grands chantiers du pays",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2536,7 +2764,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1798466700000",
+      "id": "lenergeek-rss-5-1798466700000",
       "title": "Comment les vagues font tourner des serveurs d’IA en mer",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2561,7 +2789,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1798465881000",
+      "id": "lenergeek-rss-6-1798465881000",
       "title": "Charbon : fermer les mines ne suffira pas à faire disparaître leurs émissions de méthane",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2586,7 +2814,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1798449900000",
+      "id": "lenergeek-rss-7-1798449900000",
       "title": "Alpine A390 : cette pièce qui transforme l’électricité peut provoquer un incendie",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2611,7 +2839,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1798442452000",
+      "id": "lenergeek-rss-8-1798442452000",
       "title": "80 % des penne et spaghetti contaminés au cadmium : quelles marques de pâtes peut-on consommer sans danger",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2635,7 +2863,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1798441334000",
+      "id": "lenergeek-rss-9-1798441334000",
       "title": "Prime CEE pour les fenêtres : peut-on garder le cadre en bois ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2661,7 +2889,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1798440616000",
+      "id": "lenergeek-rss-10-1798440616000",
       "title": "Amende record si vous faites un mauvais tri, découvrez la liste des objets à ne surtout pas jeter dans votre poubelle",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2686,7 +2914,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1798438833000",
+      "id": "lenergeek-rss-11-1798438833000",
       "title": "Mettre du ciment dans des boîtes à œufs en carton, à quoi sert cette méthode au quotidien ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2712,7 +2940,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1798437190000",
+      "id": "lenergeek-rss-12-1798437190000",
       "title": "Solaire flottant : des panneaux sur l’eau pourraient-ils priver les villages de terrains à bâtir ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2737,7 +2965,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1798437000000",
+      "id": "lenergeek-rss-13-1798437000000",
       "title": "Gaz : combien coûtera réellement votre chauffage en janvier 2027 ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2762,7 +2990,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1798436400000",
+      "id": "lenergeek-rss-14-1798436400000",
       "title": "DPE 2027 : votre loyer pourrait augmenter sans que votre facture d’électricité baisse",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2788,7 +3016,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1798433400000",
+      "id": "lenergeek-rss-15-1798433400000",
       "title": "Voiture électrique : l’Europe prépare le jour où votre batterie alimentera le réseau",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2814,7 +3042,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1798424014000",
+      "id": "lenergeek-rss-16-1798424014000",
       "title": "Compteur Linky : comment lire la puissance en VA et la consommation en kWh ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2836,84 +3064,6 @@
       "summary": "Le compteur Linky affiche des valeurs en VA, en kVA et en kWh. Elles ne mesurent pas la même chose. Voici comment s’en servir pour comprendre une facture et éviter de faire fonctionner trop d’appareils simultanément. L’article Compteur Linky : comment lire la puissance en VA et l…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1798490483000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-28",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1798490483000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-28",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1798490483000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-28",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "le-journal-du-grand-paris-rss-0-1798448033000",
@@ -3118,7 +3268,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1798351800000",
+      "id": "enerzine-rss-7-1798351800000",
       "title": "Le projet SITEBOT pour des robots coordonnés pour la construction",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3144,7 +3294,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1798348200000",
+      "id": "enerzine-rss-8-1798348200000",
       "title": "Antarctique : environ 500 ans entre pics de température et de CO₂",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3170,7 +3320,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1798344600000",
+      "id": "enerzine-rss-9-1798344600000",
       "title": "Réseaux souterrains : Eiffage devrait prendre une participation d’au moins 95 % dans Baas Verkley",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3196,7 +3346,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1798394005000",
+      "id": "lenergeek-rss-17-1798394005000",
       "title": "Énergies renouvelables : un sénateur veut privilégier les projets des collectivités",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3220,7 +3370,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1798390361000",
+      "id": "lenergeek-rss-18-1798390361000",
       "title": "Transition énergétique : 70 millions d’euros de plus pour les démonstrateurs de l’ADEME",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3244,7 +3394,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1798379479000",
+      "id": "lenergeek-rss-19-1798379479000",
       "title": "Géothermie à Montrouge : l’État cherche un opérateur pour le terrain de la future centrale",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3269,7 +3419,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1798372296000",
+      "id": "lenergeek-rss-20-1798372296000",
       "title": "Camions et engins électriques : le programme E-TRANS prolongé jusqu’en 2030",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3294,7 +3444,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1798364980000",
+      "id": "lenergeek-rss-21-1798364980000",
       "title": "Nucléaire : l’État revoit le plafond de calcul des provisions pour démantèlement et déchets",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3319,7 +3469,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1798361484000",
+      "id": "lenergeek-rss-22-1798361484000",
       "title": "Solaire en Guyane : pourquoi l’État fixe la rémunération de trois projets autour de 10 %",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3345,7 +3495,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1798356024000",
+      "id": "lenergeek-rss-23-1798356024000",
       "title": "En 1922, un paquebot transportant 5,5 tonnes d’or sombre dans le brouillard au large de la Bretagne, dix ans plus tard des plongeurs italiens tentent de récupérer les lingots à 128 mètres de profondeur",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3366,109 +3516,6 @@
         "Réglementation"
       ],
       "summary": "Deux couples, trois continents, un demi-siècle de silence rompu par cinq lingots d'or revendus sur eBay. L'affaire du Prince de Conty refait surface, et le procès promet quelques révélations croustillantes. L’article En 1922, un paquebot transportant 5,5 tonnes d’or sombre dans l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-20-1798355089000",
-      "title": "Chauffage collectif : quelle prime CEE pour équilibrer les radiateurs d’un immeuble ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/27/prime-cee-equilibrage-chauffage/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Robinet-metallique-sur-un-radiateur-ancien-en-fonte.-%E2%80%94-Yuanzheng-Xiang-Unsplash.jpg",
-      "date": "2026-12-27",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau",
-        "Confort d’été"
-      ],
-      "summary": "Une copropriété peut demander une prime CEE pour équilibrer son chauffage à eau chaude. Après réglage, l’écart entre appartements doit rester inférieur à 2 °C. L’article Chauffage collectif : quelle prime CEE pour équilibrer les radiateurs d’un immeuble ? est apparu en premier su…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-21-1798354239000",
-      "title": "Mur noirci au-dessus du radiateur, repeindre tout de suite est une grosse erreur qui vous coûtera cher",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/27/mur-noirci-au-dessus-du-radiateur-repeindre-tout-de-suite-est-une-grosse-erreur-qui-vous-coutera-cher/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Mur-noirci-au-dessus-du-radiateur-repeindre-tout-de-suite-est-une-grosse-erreur-qui-vous-coutera-cher.webp",
-      "date": "2026-12-27",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau",
-        "Économie du bâtiment"
-      ],
-      "summary": "Une auréole noire au-dessus du radiateur, et le réflexe du pinceau qui ne règle rien. Trois causes bien différentes se cachent derrière, dont une peut présenter un vrai danger pour votre santé. L’article Mur noirci au-dessus du radiateur, repeindre tout de suite est une grosse er…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1798352413000",
-      "title": "En 1968, un sous-marin sombre à 1 500 mètres de profondeur avec le repas de l’équipage : après dix mois, les sandwichs restent presque intacts",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/27/en-1968-un-sous-marin-sombre-a-1-500-metres-de-profondeur-avec-le-repas-de-lequipage-apres-dix-mois-les-sandwichs-restent-presque-intacts/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/En-1968-un-sous-marin-sombre-a-1-500-metres-de-profondeur-avec-le-repas-de-lequipage-apres-dix-mois-les-sandwichs-res.webp",
-      "date": "2026-12-27",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation"
-      ],
-      "summary": "Des sandwichs à la mortadelle intacts après dix mois par 1 540 mètres de fond : une anomalie qui a révolutionné la science. Pourquoi la pression des abysses défie-t-elle les lois de la pourriture ? L’article En 1968, un sous-marin sombre à 1 500 mètres de profondeur avec le repas…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1798346883000",
-      "title": "Nucléaire : que signifie l’anomalie de niveau 1 déclarée à Gravelines ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/27/gravelines-anomalie-niveau-1-ines-decembre-2026/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/dbd5ff91-gravelines-centrale-vue-littoral-archive-2017-1600x1066-1.jpg",
-      "date": "2026-12-27",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "EDF a signalé le 21 décembre 2026 à l’Autorité de sûreté nucléaire et de radioprotection un événement classé au niveau 1. L’exploitant ne relève aucune conséquence sur les installations, le personnel ni l’environnement, mais les actions correctives se poursuivent. L’article Nuclé…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -3550,84 +3597,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1798265400000",
-      "title": "La BEI prête 195 millions d’euros pour renforcer le réseau de Stockholm",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/la-bei-prete-195-millions-deuros-pour-renforcer-le-reseau-de-stockholm/202787-2026-12",
-      "image": null,
-      "date": "2026-12-26",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Eau",
-        "Économie du bâtiment"
-      ],
-      "summary": "La Banque européenne d’investissement (BEI) accorde un prêt de 195 millions d’euros à Ellevio pour remplacer le poste de transformation de Beckomberga, à Stockholm, et ajouter 550 mégawatts de capacité. L’installation, dont l’achèvement est prévu en 2033, doit répondre à la deman…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-8-1798261800000",
-      "title": "Gestion déchets : Chimirec accélère la décarbonation de sa flotte avec Oleo100",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/gestion-dechets-chimirec-accelere-la-decarbonation-de-sa-flotte-avec-oleo100/202784-2026-12",
-      "image": null,
-      "date": "2026-12-26",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Réglementation",
-        "Carbone"
-      ],
-      "summary": "Le Groupe Chimirec, spécialiste de la collecte et du traitement des déchets, utilise désormais Oleo100 sur sept de ses sites en France et ambitionne de porter la part du biocarburant à 18 % de sa consommation globale de carburant d’ici 2032. Le groupe, qui compte près de 1 800 co…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1798258200000",
-      "title": "Pirelli remporte le prix Innovation Green pour Tyre-to-Tyre",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/pirelli-remporte-le-prix-innovation-green-pour-tyre-to-tyre/202781-2026-12",
-      "image": null,
-      "date": "2026-12-26",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Eau"
-      ],
-      "summary": "Pirelli a remporté le prix Innovation Green des Automobile Awards 2026 pour Tyre-to-Tyre, un projet européen coordonné par le manufacturier avec Pyrum, BASF et Synthos. Son objectif est de produire de nouveaux pneumatiques à partir de matières premières issues de pneumatiques en …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "novethic-rss-2-1798178100000",
+      "id": "novethic-rss-3-1798178100000",
       "title": "Cinq films à voir pendant les vacances",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -3801,7 +3771,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-3-1798091100000",
+      "id": "novethic-rss-4-1798091100000",
       "title": "L'année 2026 en cinq photos marquantes",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -3847,110 +3817,6 @@
         "Politiques publiques"
       ],
       "summary": "Défaite de famille. À mesure que le vote pour le Rassemblement national progresse, vous avez plus de risques de retrouver un ou une de ses électeur·ices dans votre famille ou parmi vos proches. Vert vous donne cinq astuces pour apprendre à dialoguer sans s’engueuler… et peut-être…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-2-1798126548000",
-      "title": "Comment l’industriel chinois JA Solar s’adapte aux nouveaux critères des appels d’offres français",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/comment-lindustriel-chinois-ja-solar-sadapte-aux-nouveaux-criteres-des-appels-doffres-francais-442682/",
-      "image": null,
-      "date": "2026-12-24",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Eau",
-        "Énergie"
-      ],
-      "summary": "Le fabricant chinois de panneaux solaires JA Solar s’organise pour répondre aux nouveaux critères d’origine européenne à tendance protectionniste introduits dans les appels d’offres français soutenant financièrement les centrales solaires. Ces exigences issues du Net zero industr…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-3-1798115353000",
-      "title": "Des financements privés pour les réseaux électriques français ? [Dossier]",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/des-financements-prives-pour-les-reseaux-electriques-francais-dossier-442475/",
-      "image": null,
-      "date": "2026-12-24",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Carbone"
-      ],
-      "summary": "Si le PIB était en forte croissance, le budget public à l’équilibre et la décarbonation de l’économie bien avancée, la question ne se poserait pas. Tel n’est pas le cas en France. Or la modernisation des réseaux publics de transport et distribution d’électricité, leur adaptation …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-4-1798099200000",
-      "title": "Les documents de la semaine",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/les-documents-de-la-semaine-381215/",
-      "image": null,
-      "date": "2026-12-24",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "La sélection des documents parus cette semaine utiles aux acteurs de la transition énergétique. A retrouver tous les vendredis. Les nouveaux documents sont ajoutés à ceux rendus publics auparavant : textes réglementaires clés définitifs ou en consultation, documents de régulation…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-5-1798097400000",
-      "title": "L’agenda de la transition énergétique",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/lagenda-de-la-transition-energetique-288-442278/",
-      "image": null,
-      "date": "2026-12-24",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Réemploi"
-      ],
-      "summary": "Chaque semaine, GreenUnivers sélectionne les principaux événements professionnels de la transition énergétique. Des rendez-vous qui ont lieu en France et ailleurs dans les secteurs des énergies renouvelables, de l’hydrogène, de la rénovation ou encore de la mobilité électrique. J…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4545,7 +4411,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-4-1798004700000",
+      "id": "novethic-rss-5-1798004700000",
       "title": "IA, climat, utopies... : cinq livres pour réinventer notre avenir",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -4591,106 +4457,6 @@
         "Réemploi"
       ],
       "summary": "Les fêtes de fin d’année représentent parfois des moments de frictions lorsqu’on a des sensibilités écologiques distinctes de ses proches. Heureusement, les lecteur·ices de Vert ont plus d’un tour dans leur sac pour dépasser l’appréhension de ces retrouvailles. Vos témoignages. L…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-6-1798043366000",
-      "title": "Les derniers arbitrages budgétaires renforcent les craintes pour l’éolien en mer",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/les-derniers-arbitrages-budgetaires-renforcent-les-craintes-pour-leolien-en-mer-442569/",
-      "image": null,
-      "date": "2026-12-23",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Énergie"
-      ],
-      "summary": "Le budget 2027 a survécu aux multiples motions de censure mais son parcours n’est pas terminé et ses effets sur le monde de l’énergie non plus. En vue de la présidentielle, le gouvernement demande via une circulaire à ses ministres de L’article Les derniers arbitrages budgétaires…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-7-1798043068000",
-      "title": "Hydrolien : une avancée importante pour Flowatt",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/hydrolien-une-avancee-importante-pour-flowatt-442595/",
-      "image": null,
-      "date": "2026-12-23",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie"
-      ],
-      "summary": "Saisie par le gouvernement français en octobre, la Commission européenne a validé l’aide d’Etat nécessaire L’article Hydrolien : une avancée importante pour Flowatt est apparu en premier sur GreenUnivers. Saisie par le gouvernement français en octobre, la Commission européenne a …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-8-1798042916000",
-      "title": "Contrats solaires « S6-S10 » : les pouvoirs publics anticipent la décision du Conseil constitutionnel",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/contrats-solaires-s6-s10-les-pouvoirs-publics-anticipent-sur-la-decision-du-conseil-constitutionnel-442585/",
-      "image": null,
-      "date": "2026-12-23",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "Les dispositions relatives aux contrats photovoltaïques antérieurs à 2011 dans la loi de Finances pour 2027 font l’objet de recours au Conseil constitutionnel mais la Direction générale de l’énergie et du climat (DGEC) a déjà demandé à certains exploitants de centrales subvention…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "greenunivers-rss-9-1798040549000",
-      "title": "Reden déclenche son plan de suppression d’emplois",
-      "source": "GreenUnivers",
-      "sourceId": "greenunivers",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.greenunivers.com/2026/12/reden-declenche-son-plan-de-suppression-demplois-442542/",
-      "image": null,
-      "date": "2026-12-23",
-      "access": "Accès mixte",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "ENR",
-        "Financement",
-        "Marché énergie",
-        "Réglementation"
-      ],
-      "summary": "Exclusif – Les réductions d’effectifs continuent et même s’accélèrent dans l’électricité renouvelable tricolore. Au tour de Reden d’engager un « plan de réorganisation », selon nos informations. Lequel vise à supprimer une soixantaine de postes et doit aboutir à un plan de sauveg…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5527,7 +5293,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "novethic-rss-5-1797918300000",
+      "id": "novethic-rss-6-1797918300000",
       "title": "2026 : 10 chiffres pour comprendre l'économie française au-delà du PIB",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -5949,52 +5715,6 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-279-1797811200000",
-      "title": "accompagnement urssaf 1",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/accompagnement-urssaf-1",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-398-1797811200000",
-      "title": "arret maladie absences injustifiees",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/arret-maladie-absences-injustifiees",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "cequami-rss-0-1797870954000",
       "title": "Espace Acoustique",
       "source": "Céquami",
@@ -6248,7 +5968,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-6-1797857100000",
+      "id": "novethic-rss-7-1797857100000",
       "title": "Aux Etats-Unis, les investisseurs responsables organisent la résistance au backlash",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -6274,7 +5994,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-7-1797832800000",
+      "id": "novethic-rss-8-1797832800000",
       "title": "2026 dans le rétro : L’Union européenne, à la recherche de la souveraineté perdue",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -7110,31 +6830,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novabuild-rss-0-1797578100000",
-      "title": "Le concours d'innovation Spécifik en Vendée dévoile ses lauréats !",
-      "source": "Novabuild",
-      "sourceId": "novabuild",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Pays de la Loire",
-      "url": "https://www.novabuild.fr/le-concours-dinnovation-specifik-en-vendee-devoile-ses-laureats/",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Bâtiment durable",
-        "Innovation",
-        "Régional",
-        "Confort d’été",
-        "Réemploi"
-      ],
-      "summary": "Novabuild a été partenaire de cette édition et félicite chaleureusement les deux candidats des catégories : \"Produire et construire durablement\" et \"Transition écologique et énergétique\". Depuis 2020, SPECIFIK dynamise l’innovation sur le territoire vendéen. Créé par le Centre de…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "envirobat-occitanie-rss-1-1797606408000",
       "title": "Retour sur | Journée régionale eau en santé à Narbonne",
       "source": "Envirobat Occitanie",
@@ -7693,7 +7388,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novethic-rss-8-1797598800000",
+      "id": "novethic-rss-9-1797598800000",
       "title": "\"Refonder la RSE\" : les propositions se multiplient après le backlash",
       "source": "Novethic",
       "sourceId": "novethic",
@@ -7715,32 +7410,6 @@
         "RE2020"
       ],
       "summary": "\"Il nous faut sortir de la torpeur et réinventer conceptuellement la responsabilité sociale des entreprises (RSE)\". C'est l'appel que lançait Patrick d'Humières, porte-parole du think tank Fair corporate coalition, lors d'un colloque organisé le 15 décembre au Collège de France, …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "novethic-rss-9-1797572700000",
-      "title": "90% de recrutements en moins : les énergies renouvelables en chute libre",
-      "source": "Novethic",
-      "sourceId": "novethic",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.novethic.fr/environnement/transition-energetique/90-de-recrutements-en-moins-les-energies-renouvelables-en-chute-libre",
-      "image": null,
-      "date": "2026-12-18",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "RSE",
-        "ESG",
-        "Finance durable",
-        "Climat",
-        "Réglementation"
-      ],
-      "summary": "Le secteur des énergies renouvelables n’a plus le vent en poupe. En quatre ans, il accuse une baisse des recrutements de 90%, selon le Panorama des métiers réalisé le 7 décembre par Emploi-Environnement à partir des offres publiées sur le site ces dix dernières années. \"Les aterm…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -8337,31 +8006,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "arb-nouvelle-aquitaine-rss-0-1797495363000",
-      "title": "Présentation publique du cahier thématique « La biodiversité à l’épreuve de climat en Nouvelle-Aquitaine » d’AcclimaTerra",
-      "source": "ARB Nouvelle-Aquitaine",
-      "sourceId": "arb-nouvelle-aquitaine",
-      "sourceType": "Agence biodiversité",
-      "region": "Nouvelle-Aquitaine",
-      "url": "https://biodiversite-nouvelle-aquitaine.fr/presentation-publique-du-cahier-thematique-la-biodiversite-a-lepreuve-de-climat-en-nouvelle-aquitaine-dacclimaterra/",
-      "image": null,
-      "date": "2026-12-17",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Biodiversité",
-        "Nature",
-        "Données",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Le 16 décembre 2026, à l’Hôtel de Région à Bordeaux, AcclimaTerra a présenté son cahier thématique n° 5, « La […] The post Présentation publique du cahier thématique « La biodiversité à l’épreuve de climat en Nouvelle-Aquitaine » d’AcclimaTerra appeared first on Agence Régionale …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "adulm-lille-metropole-rss-0-1797504208000",
       "title": "Ateliers fonciers du PLUi en Pévèle Carembault",
       "source": "ADULM Lille Métropole",
@@ -8665,29 +8309,6 @@
         "Urbanisme"
       ],
       "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-391-1797379200000",
-      "title": "apprentis mise a jour des salaires au 1er decembre 2026",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/apprentis-mise-a-jour-des-salaires-au-1er-decembre-2026",
-      "image": null,
-      "date": "2026-12-16",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -9388,32 +9009,6 @@
       "summary": "Publication détectée dans le sitemap de ORCAE Auvergne-Rhône-Alpes. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "novabuild-rss-1-1797325200000",
-      "title": "La construction en terre crue reconnue au Patrimoine culturel immatériel de France !",
-      "source": "Novabuild",
-      "sourceId": "novabuild",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Pays de la Loire",
-      "url": "https://www.novabuild.fr/la-construction-en-terre-crue-reconnue-au-patrimoine-culturel-immateriel-de-france/",
-      "image": null,
-      "date": "2026-12-15",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Bâtiment durable",
-        "Innovation",
-        "Régional",
-        "Confort d’été",
-        "Biosourcé",
-        "Bâtiment"
-      ],
-      "summary": "Le 14 avril 2026, l'inscription des \"savoir-faire de la construction en terre crue en France\" a été validé par le Comité national du patrimoine culturel immatériel. Le 3 décembre, une délégation de la communauté de la construction en terre crue a reçu ce label au Ministère de la …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
     },
     {
       "id": "auat-toulouse-rss-2-1797323088000",
@@ -10660,32 +10255,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novabuild-rss-2-1796987766000",
-      "title": "MAESTRO : Acte 2 de la massification de la rénovation avec 2000 logements sociaux",
-      "source": "Novabuild",
-      "sourceId": "novabuild",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Pays de la Loire",
-      "url": "https://www.novabuild.fr/maestro-acte-2-de-la-massification-de-la-renovation-avec-2000-logements-sociaux/",
-      "image": null,
-      "date": "2026-12-11",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Bâtiment durable",
-        "Innovation",
-        "Régional",
-        "Réglementation",
-        "Économie du bâtiment",
-        "Rénovation"
-      ],
-      "summary": "Porté par l’USH des Pays de la Loire et 11 bailleurs sociaux, MAESTRO ouvre un nouvel acte de la massification de la rénovation énergétique. Dans la continuité d’EnergieSprong, ce programme fédère les besoins autour de près de 2 000 logements et 100 millions d’euros d’investissem…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "arec-occitanie-rss-5-1796988346000",
       "title": "A EnerGaïa 2026, l'AREC et la Région Occitanie ont présenté la boîte à outils de la Région Occitanie pour faire émerger les projets d'énergie renouvelable",
       "source": "AREC Occitanie",
@@ -11551,29 +11120,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "arb-nouvelle-aquitaine-rss-1-1796902622000",
-      "title": "Hegalaldia, une expertise au service du gypaète barbu : quatre histoires, un même enjeu de conservation",
-      "source": "ARB Nouvelle-Aquitaine",
-      "sourceId": "arb-nouvelle-aquitaine",
-      "sourceType": "Agence biodiversité",
-      "region": "Nouvelle-Aquitaine",
-      "url": "https://biodiversite-nouvelle-aquitaine.fr/hegalaldia-une-expertise-au-service-du-gypaete-barbu-quatre-histoires-un-meme-enjeu-de-conservation/",
-      "image": null,
-      "date": "2026-12-10",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Biodiversité",
-        "Nature",
-        "Données"
-      ],
-      "summary": "Au centre de sauvegarde Hegalaldia (Pyrénées-Atlantiques), le gypaète barbu (Gypaetus barbatus) occupe une place à part. Plus de 20 individus […] The post Hegalaldia, une expertise au service du gypaète barbu : quatre histoires, un même enjeu de conservation appeared first on Age…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "oreo-bretagne-sitemap-7-1796891815000",
       "title": "evolution fragmentation milieux naturels bretagne",
       "source": "OREO Bretagne",
@@ -12212,31 +11758,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novabuild-rss-3-1796714100000",
-      "title": "Participez à la dynamique régionale pour la robustesse de nos territoires et la prise en compte des usagers",
-      "source": "Novabuild",
-      "sourceId": "novabuild",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Pays de la Loire",
-      "url": "https://www.novabuild.fr/pour-la-robustesse-de-nos-territoires-prenons-en-compte-ses-usagers/",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Bâtiment durable",
-        "Innovation",
-        "Régional",
-        "Rénovation",
-        "Bâtiment"
-      ],
-      "summary": "Urgence climatique, transition énergétique, raréfaction des ressources, vieillissement de la population, cohésion sociale, etc. L'adaptation de nos bâtiments et villes ne passera pas uniquement par des solutions techniques ou technologiques. La prise en compte des habitants et de…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "auat-toulouse-rss-13-1796718788000",
       "title": "Catastrophes naturelles : la proposition de loi Barusseau fixe un principe de réparation résiliente",
       "source": "AUAT Toulouse",
@@ -12281,30 +11802,6 @@
         "Habitat"
       ],
       "summary": "L’article Matières premières stratégiques : les préconisations du CESE pour limiter les dépendances est apparu en premier sur AUAT. L’article Matières premières stratégiques : les préconisations du CESE pour limiter les dépendances est apparu en premier sur AUAT . Matières premiè…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "arb-nouvelle-aquitaine-rss-2-1796717099000",
-      "title": "Écologie et agriculture : retour sur les journées de la SFE² à Poitiers",
-      "source": "ARB Nouvelle-Aquitaine",
-      "sourceId": "arb-nouvelle-aquitaine",
-      "sourceType": "Agence biodiversité",
-      "region": "Nouvelle-Aquitaine",
-      "url": "https://biodiversite-nouvelle-aquitaine.fr/ecologie-et-agriculture-retour-sur-les-journees-de-la-sfe%c2%b2-a-poitiers/",
-      "image": null,
-      "date": "2026-12-08",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Biodiversité",
-        "Nature",
-        "Données",
-        "Confort d’été"
-      ],
-      "summary": "Dans le cadre du Tour de France 2026 des Groupes de de la Société Française d’Ecologie et d’Evolution (SFE2), le […] The post Écologie et agriculture : retour sur les journées de la SFE² à Poitiers appeared first on Agence Régionale de la Biodiversité. Dans le cadre du Tour de Fr…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -13134,29 +12631,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-362-1796342400000",
-      "title": "alerte fraude sur le doeth attention aux faux courriers de lurssaf",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/alerte-fraude-sur-le-doeth-attention-aux-faux-courriers-de-lurssaf",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "capeb-rss-2-1796381435000",
       "title": "Échec de la CMP sur le projet de loi logement : des avancées à rapidement préserver mais une relance de la rénovation à réellement engager !",
       "source": "CAPEB",
@@ -13230,29 +12704,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novabuild-rss-4-1796393430000",
-      "title": "Appel à projets Mission Nature : financer la restauration des écosystèmes",
-      "source": "Novabuild",
-      "sourceId": "novabuild",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Pays de la Loire",
-      "url": "https://www.novabuild.fr/60012-2/",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Bâtiment durable",
-        "Innovation",
-        "Régional"
-      ],
-      "summary": "Ouvert jusqu'au 29 janvier 2027, l'Appel à projets Mission Nature vise à financer des projets concrets et ambitieux en matière de restauration des écosytèmes. Cette année marque la cinquième édition du dispositif. Fruit d’un partenariat entre l’Office français de la biodiversité …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "auat-toulouse-rss-19-1796371209000",
       "title": "Réduire la place de la voiture en ville : vingt-cinq ans de perdus sur la base d’un malentendu",
       "source": "AUAT Toulouse",
@@ -13272,54 +12723,6 @@
         "Habitat"
       ],
       "summary": "L’article Réduire la place de la voiture en ville : vingt-cinq ans de perdus sur la base d’un malentendu est apparu en premier sur AUAT. L’article Réduire la place de la voiture en ville : vingt-cinq ans de perdus sur la base d&rsquo;un malentendu est apparu en premier sur AUAT .…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "arb-nouvelle-aquitaine-rss-3-1796394990000",
-      "title": "Justice environnementale : les magistrats se forment aux enjeux de l’eau et la biodiversité",
-      "source": "ARB Nouvelle-Aquitaine",
-      "sourceId": "arb-nouvelle-aquitaine",
-      "sourceType": "Agence biodiversité",
-      "region": "Nouvelle-Aquitaine",
-      "url": "https://biodiversite-nouvelle-aquitaine.fr/justice-environnementale-les-magistrats-se-forment-aux-enjeux-de-leau-et-la-biodiversite/",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Biodiversité",
-        "Nature",
-        "Données",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Le 26 novembre 2026, l’ARB Nouvelle-Aquitaine a co-animé (avec TEO Pays de la Loire, l’EPTB Vienne et l’Université de Poitiers) […] The post Justice environnementale : les magistrats se forment aux enjeux de l’eau et la biodiversité appeared first on Agence Régionale de la Biodiv…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "arb-nouvelle-aquitaine-rss-4-1796390663000",
-      "title": "Jardinons notre territoire : les communes de la Vienne à l’honneur",
-      "source": "ARB Nouvelle-Aquitaine",
-      "sourceId": "arb-nouvelle-aquitaine",
-      "sourceType": "Agence biodiversité",
-      "region": "Nouvelle-Aquitaine",
-      "url": "https://biodiversite-nouvelle-aquitaine.fr/jardinons-notre-territoire-les-communes-de-la-vienne-a-lhonneur/",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Biodiversité",
-        "Nature",
-        "Données"
-      ],
-      "summary": "Le 30 novembre 2026, une centaine de représentants de communes de la Vienne se sont retrouvés à Pouillé pour la […] The post Jardinons notre territoire : les communes de la Vienne à l’honneur appeared first on Agence Régionale de la Biodiversité. Le 30 novembre 2026, une centaine…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -14023,30 +13426,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novabuild-rss-5-1796210366000",
-      "title": "L’Ordre des architectes Pays de la Loire s’engage dans la promotion du Manifeste pour la réhabilitation",
-      "source": "Novabuild",
-      "sourceId": "novabuild",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Pays de la Loire",
-      "url": "https://www.novabuild.fr/lordre-des-architectes-pays-de-la-loire-sengage-dans-la-promotion-du-manifeste-pour-la-rehabilitation/",
-      "image": null,
-      "date": "2026-12-02",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Bâtiment durable",
-        "Innovation",
-        "Régional",
-        "Réglementation"
-      ],
-      "summary": "Face aux urgences écologiques, sociales et sociétales, la réhabilitation du patrimoine bâti et urbain ne peut plus être une option : c’est une nécessité impérieuse. Détruire pour reconstruire est un non- sens écologique et patrimonial. Il est temps de changer nos pratiques et d’a…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "adulm-lille-metropole-rss-3-1796209763000",
       "title": "Rencontre URBA8 – Région Hauts-de-France",
       "source": "ADULM Lille Métropole",
@@ -14244,30 +13623,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "novabuild-rss-6-1796104920000",
-      "title": "Soutenons BATIMUSIC en 2027 pour Bâtir en musique !",
-      "source": "Novabuild",
-      "sourceId": "novabuild",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Pays de la Loire",
-      "url": "https://www.novabuild.fr/soutenons-batimusic-en-2027-pour-batir-en-musique/",
-      "image": null,
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Bâtiment durable",
-        "Innovation",
-        "Régional",
-        "RE2020"
-      ],
-      "summary": "Le 7 octobre 2026, plus de 200 ont participé au premier événement de BATIMUSIC au STEREOLUX de Nantes. BATIMUSIC, c'est un concept imaginé par l'association \"BATIR EN MUSIQUE\" qui a pour but le développement et la promotion de projets associatifs culturels, notamment par l'organi…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "addrn-rss-1-1796112845000",
       "title": "Calendrier de l’avent de l’addrn",
       "source": "ADDRN",
@@ -14287,29 +13642,6 @@
         "Habitat"
       ],
       "summary": "L’article Calendrier de l’avent de l’addrn est apparu en premier sur ADDRN - Agence d'urbanisme de Saint-Nazaire. L’article Calendrier de l&rsquo;avent de l&rsquo;addrn est apparu en premier sur ADDRN - Agence d&#039;urbanisme de Saint-Nazaire . Calendrier de l’avent de l’addrn",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "arb-nouvelle-aquitaine-rss-5-1796111289000",
-      "title": "Marraine ta mare !",
-      "source": "ARB Nouvelle-Aquitaine",
-      "sourceId": "arb-nouvelle-aquitaine",
-      "sourceType": "Agence biodiversité",
-      "region": "Nouvelle-Aquitaine",
-      "url": "https://biodiversite-nouvelle-aquitaine.fr/marraine-ta-mare/",
-      "image": null,
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Biodiversité",
-        "Nature",
-        "Données"
-      ],
-      "summary": "Une campagne inédite à la réserve naturelle du Pinail : marraine ta mare Jusqu’au 10 janvier 2027, vous pouvez parrainer l’une […] The post Marraine ta mare ! appeared first on Agence Régionale de la Biodiversité. Une campagne inédite à la réserve naturelle du Pinail&#160;: marra…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -14782,31 +14114,6 @@
         "Bâtiment"
       ],
       "summary": "Le 27 novembre 2026 s’est tenu le webinaire de présentation du projet « Un chantier pour demain », porté par l’Alliance HQE-GBC en partenariat avec la Mission Risques Naturels (MRN) et avec le soutien de l’ADEME. Ce webinaire, marquant le lancement officiel du projet, a permis d’…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "novabuild-rss-7-1795792206000",
-      "title": "Bénéfriches : Un outil pour calculer les impacts socio-économiques de votre projet d'aménagement",
-      "source": "Novabuild",
-      "sourceId": "novabuild",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Pays de la Loire",
-      "url": "https://www.novabuild.fr/benefriches-un-outil-pour-calculer-les-impacts-socio-economiques-de-votre-projet-damenagement/",
-      "image": null,
-      "date": "2026-11-27",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Bâtiment durable",
-        "Innovation",
-        "Régional",
-        "Eau",
-        "Confort d’été"
-      ],
-      "summary": "Un outil qui s'inscrit pleinement dans les visions portés par Novabuild et une réponse concrète aux enjeux A²BCS Ce service numérique mis à disposition gratuitement permet d'évaluer et de valoriser les bénéfices de la reconversion de friches. Sobriété foncière, revalorisation éco…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -15405,6 +14712,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "inc-institut-national-de-la-consommation-rss-0-1795647600000",
+      "title": "Cadeaux de Noël : gérer les erreurs du Père Noël",
+      "source": "INC — Institut National de la Consommation",
+      "sourceId": "inc-institut-national-de-la-consommation",
+      "sourceType": "Institution / information consommateur",
+      "region": "National",
+      "url": "https://www.inc-conso.fr/content/cadeaux-de-noel-gerer-les-erreurs-du-pere-noel",
+      "image": "https://www.inc-conso.fr/sites/default/files/achat-internet-noel-800.png",
+      "date": "2026-11-25",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Consommation",
+        "Qualité",
+        "Produits",
+        "Réglementation",
+        "RE2020",
+        "Eau"
+      ],
+      "summary": "Cette année, Noël ne s’est pas déroulé comme prévu ! Vous avez offert une voiture télécommandée qui ne fonctionne pas, vous avez reçu un roman en double exemplaire, le vêtement offert est trop petit. Pire, certains de vos cadeaux commandés sur Internet ne sont jamais arrivés sous…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "cequami-rss-7-1795595689000",
       "title": "Quel référent choisir pour mon projet NF Habitat – NF Habitat HQE ?",
       "source": "Céquami",
@@ -15455,32 +14788,6 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "novabuild-rss-8-1795593600000",
-      "title": "La réhabilitation biosourcée de la Maison du Département à Angers",
-      "source": "Novabuild",
-      "sourceId": "novabuild",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Pays de la Loire",
-      "url": "https://www.novabuild.fr/la-rehabilitation-biosourcee-de-la-maison-du-departement-a-angers/",
-      "image": null,
-      "date": "2026-11-25",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Bâtiment durable",
-        "Innovation",
-        "Régional",
-        "Réglementation",
-        "Confort d’été",
-        "Biosourcé"
-      ],
-      "summary": "Ce projet a été présenté dans le cadre des Universités de rentrée du Collectif Biosourcé Pays de la Loire organisées par Novabuild le 2 octobre 2026. En savoir plus © Scheubel + Genty Architectes - Paul Hamelin La Maison du Département du Maine et Loire est située dans un quartie…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "auran-rss-4-1795601757000",
       "title": "Étude sur les data centers de la métropole Nantaise",
       "source": "AURAN",
@@ -15503,29 +14810,6 @@
         "Eau"
       ],
       "summary": "Les dernières années ont été marquées par une accélération sans précédent du déploiement de data centers, en France comme à l’international, portée à la fois par la croissance continue des usages numériques traditionnels (hébergement de données, services cloud, vidéo à la demande…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "arb-nouvelle-aquitaine-rss-6-1795598866000",
-      "title": "L’appel à projets Mission Nature 2027 est ouvert !",
-      "source": "ARB Nouvelle-Aquitaine",
-      "sourceId": "arb-nouvelle-aquitaine",
-      "sourceType": "Agence biodiversité",
-      "region": "Nouvelle-Aquitaine",
-      "url": "https://biodiversite-nouvelle-aquitaine.fr/lappel-a-projets-mission-nature-2027-est-ouvert/",
-      "image": null,
-      "date": "2026-11-25",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Biodiversité",
-        "Nature",
-        "Données"
-      ],
-      "summary": "Mission Nature, c’est l’offre de jeux lancé par FDJ UNITED, en partenariat avec l’Office français de la biodiversité (OFB), qui […] The post L’appel à projets Mission Nature 2027 est ouvert ! appeared first on Agence Régionale de la Biodiversité. Mission Nature, c&#8217;est l&#82…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -16028,29 +15312,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "arb-nouvelle-aquitaine-rss-7-1795440827000",
-      "title": "Cap Biodiversité : un parcours innovant est lancé pour les entreprises du Niortais",
-      "source": "ARB Nouvelle-Aquitaine",
-      "sourceId": "arb-nouvelle-aquitaine",
-      "sourceType": "Agence biodiversité",
-      "region": "Nouvelle-Aquitaine",
-      "url": "https://biodiversite-nouvelle-aquitaine.fr/cap-biodiversite-un-parcours-innovant-est-lance-pour-les-entreprises-du-niortais/",
-      "image": null,
-      "date": "2026-11-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Biodiversité",
-        "Nature",
-        "Données"
-      ],
-      "summary": "Le 17 novembre 2026, la journée de lancement de Cap Biodiversité a réuni des dirigeantes et dirigeants d’entreprises de l’agglomération […] The post Cap Biodiversité : un parcours innovant est lancé pour les entreprises du Niortais appeared first on Agence Régionale de la Biodive…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "adulm-lille-metropole-rss-5-1795430211000",
       "title": "Atelier sur la ressource en eau potable en Pévèle Carembault",
       "source": "ADULM Lille Métropole",
@@ -16347,30 +15608,6 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "arb-nouvelle-aquitaine-rss-8-1795187073000",
-      "title": "De nouvelles ressources à découvrir sur les espèces exotiques envahissantes",
-      "source": "ARB Nouvelle-Aquitaine",
-      "sourceId": "arb-nouvelle-aquitaine",
-      "sourceType": "Agence biodiversité",
-      "region": "Nouvelle-Aquitaine",
-      "url": "https://biodiversite-nouvelle-aquitaine.fr/de-nouvelles-ressources-a-decouvrir-sur-les-especes-exotiques-envahissantes/",
-      "image": null,
-      "date": "2026-11-20",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Biodiversité",
-        "Nature",
-        "Données",
-        "Eau"
-      ],
-      "summary": "Dans le cadre de la déclinaison de la Stratégie Régionale relative aux Espèces Exotiques Envahissantes (SREEE) en Nouvelle-Aquitaine, deux nouveaux […] The post De nouvelles ressources à découvrir sur les espèces exotiques envahissantes appeared first on Agence Régionale de la Bi…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "audiar-rennes-rss-4-1795183761000",
       "title": "L’Audiar a coanimé un atelier d’écriture",
       "source": "AUDIAR Rennes",
@@ -16516,56 +15753,6 @@
         "Confort d’été"
       ],
       "summary": "La première centrale nucléaire du Bangladesh a été connectée au réseau électrique ce 17 novembre. Deux autres pays construisent actuellement leurs premières centrales nucléaires. La première centrale nucléaire du Bangladesh a été connectée au réseau électrique ce 17 novembre. Deu…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "novabuild-rss-9-1795072200000",
-      "title": "OSETEAM, un projet industriel résilient",
-      "source": "Novabuild",
-      "sourceId": "novabuild",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Pays de la Loire",
-      "url": "https://www.novabuild.fr/oseteam-un-projet-industriel-resilient/",
-      "image": null,
-      "date": "2026-11-19",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Bâtiment durable",
-        "Innovation",
-        "Régional",
-        "RE2020",
-        "Eau",
-        "Bâtiment"
-      ],
-      "summary": "Ce projet a fait l'objet d'une visite de chantier organisée le 4 juin 2026. En savoir plus et retrouver toutes les ressources de la visite. crédit photo USAJ Bâtiment L'entreprise OSETEAM, experte dans les domaines de la conception mécanique, de la réalisation en chaudronnerie, d…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "arb-nouvelle-aquitaine-rss-9-1795083549000",
-      "title": "La synthèse des Rencontres de l’Observatoire Régional de la Biodiversité et de l’Eau est disponible !",
-      "source": "ARB Nouvelle-Aquitaine",
-      "sourceId": "arb-nouvelle-aquitaine",
-      "sourceType": "Agence biodiversité",
-      "region": "Nouvelle-Aquitaine",
-      "url": "https://biodiversite-nouvelle-aquitaine.fr/la-synthese-des-rencontres-de-lobservatoire-regional-de-la-biodiversite-et-de-leau-est-disponible/",
-      "image": null,
-      "date": "2026-11-19",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Biodiversité",
-        "Nature",
-        "Données",
-        "Eau"
-      ],
-      "summary": "Pour la première fois, le 12 octobre dernier, à Angoulême, l’ARB NA a réuni les réseaux Biodiversité et Eau liés […] The post La synthèse des Rencontres de l’Observatoire Régional de la Biodiversité et de l’Eau est disponible ! appeared first on Agence Régionale de la Biodiversit…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -17061,29 +16248,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-233-1794787200000",
-      "title": "158 btpcom recteur btp77",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/158-btpcom-recteur-btp77",
-      "image": null,
-      "date": "2026-11-16",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "qualitel-cerqual-rss-2-1794840217000",
       "title": "Trophée QUALITEL Jeunes Talents Architecture 2026 : découvrez les lauréats",
       "source": "Qualitel / Cerqual",
@@ -17331,29 +16495,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-173-1794528000000",
-      "title": "parlement senat frederic carre appelle sursaut",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/parlement-senat-frederic-carre-appelle-sursaut",
-      "image": null,
-      "date": "2026-11-13",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "ekopolis-sitemap-603-1794573765000",
       "title": "guide atlas du foncier invisible manuel de mise en situations pour faire la ville sur la",
       "source": "Ekopolis",
@@ -17592,29 +16733,6 @@
       "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "bellastock-rss-0-1794319851000",
-      "title": "Sans titre",
-      "source": "Bellastock",
-      "sourceId": "bellastock",
-      "sourceType": "Centre ressources",
-      "region": "National",
-      "url": "https://www.bellastock.com/61759-2/",
-      "image": null,
-      "date": "2026-11-10",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Réemploi",
-        "Urbanisme transitoire",
-        "Matériaux"
-      ],
-      "summary": "The post appeared first on Bellastock. The post appeared first on Bellastock .",
-      "premiumSummary": "",
-      "collectMethod": "rss"
     },
     {
       "id": "adeus-strasbourg-rss-3-1794303836000",
@@ -18180,52 +17298,6 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-22-1793750400000",
-      "title": "avancees ffb 2026",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/avancees-ffb-2026",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-70-1793750400000",
-      "title": "ffb 2026 2027 combats en cours",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/ffb-2026-2027-combats-en-cours",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "fncaue-rss-2-1793803600000",
       "title": "Lancement de la deuxième édition du palmarès réHAB XXe",
       "source": "FNCAUE",
@@ -18733,6 +17805,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "inc-institut-national-de-la-consommation-rss-1-1793314800000",
+      "title": "Expulsion : trêve hivernale du 1er novembre 2026 au 31 mars 2027",
+      "source": "INC — Institut National de la Consommation",
+      "sourceId": "inc-institut-national-de-la-consommation",
+      "sourceType": "Institution / information consommateur",
+      "region": "National",
+      "url": "https://www.inc-conso.fr/content/expulsion-treve-hivernale-du-1er-novembre-2026-au-31-mars-2027",
+      "image": "https://www.inc-conso.fr/sites/default/files/expulsions-800.png",
+      "date": "2026-10-29",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Consommation",
+        "Qualité",
+        "Produits",
+        "Réglementation",
+        "RE2020",
+        "Eau"
+      ],
+      "summary": "La trêve hivernale débutera le dimanche 1er novembre 2026. Elle s'achèvera le mercredi 31 mars 2027 (article L. 412-6 du code des procédures civiles d'exécution). Au cours de cette période de trêve hivernale de cinq mois, sauf exception, aucune expulsion ne peut être mise à exécu…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "auran-rss-8-1793269274000",
       "title": "Les lignes régénératives : Quelles synergies territoriales ? Quelles vocations pour ces fonciers ?",
       "source": "AURAN",
@@ -19002,188 +18100,30 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-134-1792713600000",
-      "title": "legislatives prios 1 2",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
+      "id": "inc-institut-national-de-la-consommation-rss-2-1792969200000",
+      "title": "Le vêtement commandé à distance ne vous convient pas. Vous exercez votre droit de rétractation",
+      "source": "INC — Institut National de la Consommation",
+      "sourceId": "inc-institut-national-de-la-consommation",
+      "sourceType": "Institution / information consommateur",
       "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/legislatives-prios-1-2",
+      "url": "https://www.inc-conso.fr/content/le-vetement-commande-distance-ne-vous-convient-pas-vous-exercez-votre-droit-de-retractation",
       "image": null,
-      "date": "2026-10-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
+      "date": "2026-10-25",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
       "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
+        "Consommation",
+        "Qualité",
+        "Produits",
+        "Réglementation",
+        "RE2020",
+        "Confort d’été"
       ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "summary": "Vous avez commandé un vêtement sur Internet ou au moyen d'un bon de commande que vous avez renvoyé. A la réception, vous vous apercevez qu’il est trop petit. Vous avez un délai de quatorze jours à compter du lendemain de la réception du colis pour exercer votre droit de rétractat…",
       "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-135-1792713600000",
-      "title": "legislatives prios 3 4",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/legislatives-prios-3-4",
-      "image": null,
-      "date": "2026-10-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-136-1792713600000",
-      "title": "legislatives prios 5 6",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/legislatives-prios-5-6",
-      "image": null,
-      "date": "2026-10-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-137-1792713600000",
-      "title": "legislatives prios 7 8",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/legislatives-prios-7-8",
-      "image": null,
-      "date": "2026-10-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-138-1792713600000",
-      "title": "legislatives prios 9 10",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/legislatives-prios-9-10",
-      "image": null,
-      "date": "2026-10-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-139-1792713600000",
-      "title": "legislatives prios 11 12",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/legislatives-prios-11-12",
-      "image": null,
-      "date": "2026-10-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-140-1792713600000",
-      "title": "legislatives prios 13 14",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/legislatives-prios-13-14",
-      "image": null,
-      "date": "2026-10-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-141-1792713600000",
-      "title": "legislatives prios 15 16",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/legislatives-prios-15-16",
-      "image": null,
-      "date": "2026-10-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
+      "collectMethod": "rss"
     },
     {
       "id": "capeb-rss-15-1792747875000",
@@ -19795,6 +18735,32 @@
         "Données météo"
       ],
       "summary": "Votre avis sur le bulletin nous intéresse BANNIER THEO Mer 14/10/2026 - 06:48 1700 480 60 90 0 https://framaforms.org/bulletin-securite-montagne-1789572494 Votre avis sur le bulletin nous intéresse BANNIER THEO Mer 14/10/2026 - 06:48 1700 480 60 90 0 https://framaforms.org/bullet…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "inc-institut-national-de-la-consommation-rss-3-1792015200000",
+      "title": "Calculez l'augmentation de votre loyer",
+      "source": "INC — Institut National de la Consommation",
+      "sourceId": "inc-institut-national-de-la-consommation",
+      "sourceType": "Institution / information consommateur",
+      "region": "National",
+      "url": "https://www.inc-conso.fr/content/calculez-laugmentation-de-votre-loyer-0",
+      "image": "https://www.inc-conso.fr/sites/default/files/simulateur-augmentation-loyers-252-2021.png",
+      "date": "2026-10-14",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Consommation",
+        "Qualité",
+        "Produits",
+        "Réglementation",
+        "RE2020",
+        "Eau"
+      ],
+      "summary": "Lorsque le contrat prévoit la révision du loyer, celle-ci intervient chaque année à la date convenue entre les parties ou, à défaut, au terme de chaque année du contrat. Le montant varie en fonction de la variation annuelle de l'indice de référence des loyers (IRL) publié par l'I…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -21208,6 +20174,110 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "inc-institut-national-de-la-consommation-rss-4-1790460000000",
+      "title": "Vous souhaitez obtenir des précisions sur une offre de prêt immobilier",
+      "source": "INC — Institut National de la Consommation",
+      "sourceId": "inc-institut-national-de-la-consommation",
+      "sourceType": "Institution / information consommateur",
+      "region": "National",
+      "url": "https://www.inc-conso.fr/content/vous-souhaitez-obtenir-des-precisions-sur-une-offre-de-pret-immobilier",
+      "image": null,
+      "date": "2026-09-26",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Consommation",
+        "Qualité",
+        "Produits",
+        "Réglementation",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "L’offre d’un prêt immobilier doit être claire et exhaustive. Elle doit notamment indiquer son coût total, le taux annuel effectif global (TAEG), le montant de la mensualité, éventuellement les modalités d’indexation, le coût des garanties et assurances exigées. Pour les prêts à t…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "inc-institut-national-de-la-consommation-rss-5-1790460000000",
+      "title": "Vous résiliez le contrat de réservation d’un appartement vendu sur plan",
+      "source": "INC — Institut National de la Consommation",
+      "sourceId": "inc-institut-national-de-la-consommation",
+      "sourceType": "Institution / information consommateur",
+      "region": "National",
+      "url": "https://www.inc-conso.fr/content/vous-resiliez-le-contrat-de-reservation-dun-appartement-vendu-sur-plan",
+      "image": null,
+      "date": "2026-09-26",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Consommation",
+        "Qualité",
+        "Produits",
+        "Réglementation",
+        "RE2020",
+        "Confort d’été"
+      ],
+      "summary": "Vous achetez un appar­tement sur plan. A la réception du projet de contrat définitif envoyé par le notaire, vous constatez que des modifications techniques ont été apportées avant la livraison du bien. Vous pouvez obtenir l’annulation du contrat et la restitution du dépôt de gara…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "inc-institut-national-de-la-consommation-rss-6-1790460000000",
+      "title": "Vous vous rétractez dans le délai de dix jours après la signature d’un compromis de vente",
+      "source": "INC — Institut National de la Consommation",
+      "sourceId": "inc-institut-national-de-la-consommation",
+      "sourceType": "Institution / information consommateur",
+      "region": "National",
+      "url": "https://www.inc-conso.fr/content/vous-vous-retractez-dans-le-delai-de-dix-jours-apres-la-signature-dun-compromis-de-vente",
+      "image": null,
+      "date": "2026-09-26",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Consommation",
+        "Qualité",
+        "Produits",
+        "Réglementation",
+        "RE2020",
+        "Bâtiment"
+      ],
+      "summary": "Vous avez signé un compromis de vente pour l’achat d’une maison. À la réflexion, celle-ci ne correspond plus à vos attentes. Par exemple, elle est trop éloignée de l’école de vos enfants. Écrivez au vendeur pour résilier votre contrat par lettre recommandée avec avis de réception…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "inc-institut-national-de-la-consommation-rss-7-1790460000000",
+      "title": "Vous refusez de verser les honoraires que vous réclame une agence immobilière",
+      "source": "INC — Institut National de la Consommation",
+      "sourceId": "inc-institut-national-de-la-consommation",
+      "sourceType": "Institution / information consommateur",
+      "region": "National",
+      "url": "https://www.inc-conso.fr/content/vous-refusez-de-verser-les-honoraires-que-vous-reclame-une-agence-immobiliere",
+      "image": null,
+      "date": "2026-09-26",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Consommation",
+        "Qualité",
+        "Produits",
+        "Réglementation",
+        "RE2020",
+        "Bâtiment"
+      ],
+      "summary": "Vous recherchez un appartement et avez contacté plusieurs agences. Vous avez signé un mandat de recherche sans exclusivité avec l’une d’entre elles. Celle-ci vous fait visiter un appartement. Continuant les recherches, vous tombez par hasard sur le même appartement proposé par un…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "capeb-rss-23-1790352105000",
       "title": "BATIMAT 2026 : la CAPEB porte la voix des artisans au cœur des grands enjeux du bâtiment dans un contexte inédit",
       "source": "CAPEB",
@@ -21864,29 +20934,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-79-1789603200000",
-      "title": "gouvernement frederic carre rencontre vincent jeanbrun",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/action-syndicale/gouvernement-frederic-carre-rencontre-vincent-jeanbrun",
-      "image": null,
-      "date": "2026-09-17",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "atmo-france-sitemap-535-1789641183000",
       "title": "qualite de lair et climat lomm appelle des politiques coordonnees",
       "source": "Atmo France",
@@ -22538,29 +21585,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-323-1788220800000",
-      "title": "actu simple 31",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/actu-simple-31",
-      "image": null,
-      "date": "2026-09-01",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "oreo-bretagne-sitemap-62-1788253075000",
       "title": "analyse ventes produits et substances phytosanitaire bretagne",
       "source": "OREO Bretagne",
@@ -22920,6 +21944,32 @@
       "collectMethod": "rss"
     },
     {
+      "id": "inc-institut-national-de-la-consommation-rss-8-1787522400000",
+      "title": "Travaux : les démarches à réaliser pour choisir un professionnel du bâtiment",
+      "source": "INC — Institut National de la Consommation",
+      "sourceId": "inc-institut-national-de-la-consommation",
+      "sourceType": "Institution / information consommateur",
+      "region": "National",
+      "url": "https://www.inc-conso.fr/content/travaux-les-demarches-realiser-pour-choisir-un-professionnel-du-batiment",
+      "image": "https://www.inc-conso.fr/sites/default/files/travaux-amenagement-800.png",
+      "date": "2026-08-23",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Consommation",
+        "Qualité",
+        "Produits",
+        "Réglementation",
+        "Confort d’été",
+        "Économie du bâtiment"
+      ],
+      "summary": "Repeindre les murs de son salon, changer une douche, rénover une ancienne ferme, moderniser une salle de bain... Ces travaux nécessitent souvent de faire appel à un professionnel. Une question récurrente se pose : comment choisir un professionnel sérieux, compétent et assuré ? Bi…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "arec-nouvelle-aquitaine-rss-5-1787479634000",
       "title": "3ème Stratégie Nationale Bas Carbone (SNBC 3) : impact sur le transport routier",
       "source": "AREC Nouvelle-Aquitaine",
@@ -23017,6 +22067,32 @@
         "Biosourcé"
       ],
       "summary": "Ensemble, mobilisons-nous pour valoriser les métiers de l’artisanat du bâtiment et attirer de nouveaux talents ! Ensemble, mobilisons-nous pour valoriser les métiers de l’artisanat du bâtiment et attirer de nouveaux talents ! RELANCE : Journées Portes Ouvertes « Very Wood Métiers…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "inc-institut-national-de-la-consommation-rss-9-1786658400000",
+      "title": "Commission d’évaluation et de contrôle de la médiation : nouvelles nominations",
+      "source": "INC — Institut National de la Consommation",
+      "sourceId": "inc-institut-national-de-la-consommation",
+      "sourceType": "Institution / information consommateur",
+      "region": "National",
+      "url": "https://www.inc-conso.fr/content/commission-devaluation-et-de-controle-de-la-mediation-nouvelles-nominations",
+      "image": "https://www.inc-conso.fr/sites/default/files/cmc-nominations-2025-800.png",
+      "date": "2026-08-13",
+      "access": "official",
+      "official": true,
+      "highImpact": true,
+      "impactScore": 100,
+      "tags": [
+        "Consommation",
+        "Qualité",
+        "Produits",
+        "Réglementation",
+        "Eau",
+        "Confort d’été"
+      ],
+      "summary": "La Commission d’évaluation et de contrôle de la médiation de la consommation (CECMC) a été créée par l’ordonnance n° 2015-1033 du 20 août 2015 relative au règlement extrajudiciaire des litiges de consommation. Elle vient de voir sa composition renouvelée. Ses membres ont été nomm…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -23443,31 +22519,6 @@
       "summary": "Publication détectée dans le sitemap de APUR. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "bellastock-rss-1-1785339156000",
-      "title": "Le Festival des cannes à Marseille",
-      "source": "Bellastock",
-      "sourceId": "bellastock",
-      "sourceType": "Centre ressources",
-      "region": "National",
-      "url": "https://www.bellastock.com/festival-des-cannes-ville-ephemere/",
-      "image": null,
-      "date": "2026-07-29",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Réemploi",
-        "Urbanisme transitoire",
-        "Matériaux",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "La ville éphémère en canne de Provence et en tuile de réemploi de la Biennale Beaux Détours. The post Le Festival des cannes à Marseille appeared first on Bellastock. La ville éphémère en canne de Provence et en tuile de réemploi de la Biennale Beaux Détours. The post Le Festival…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
     },
     {
       "id": "ekopolis-sitemap-16-1785316546000",
