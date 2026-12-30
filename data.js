@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2026-12-29T17:48:32.228Z",
+  "generatedAt": "2026-12-30T01:16:36.637Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,84 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "le-commerce-du-bois-sitemap-0-1798593372000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2026-12-30",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1798593372000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2026-12-30",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1798593372000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2026-12-30",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "actu-environnement-rss-0-1798555848000",
       "title": "Réseaux de chaleur et de froid : comment faire mieux avec moins",
       "source": "Actu-Environnement",
@@ -2539,7 +2617,58 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1798557300000",
+      "id": "lenergeek-rss-0-1798574001000",
+      "title": "Audit énergétique : les entreprises devront chiffrer et publier leurs économies d’énergie attendues",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/29/audit-energetique-entreprises-plan-action-economies-energie-arrete-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/80547b89-installation-electrique-technicien-audit-energie-e-1600x1066-1.jpg",
+      "date": "2026-12-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation",
+        "Économie du bâtiment"
+      ],
+      "summary": "Un arrêté publié le 29 décembre précise le contenu des plans d’action des entreprises soumises aux obligations d’audit ou de management de l’énergie. Les plans publiés à compter du 1er janvier devront notamment détailler les investissements, leur rentabilité et les économies atte…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1798566642000",
+      "title": "Hydroélectricité : les contrats de soutien de 2016 disparaissent-ils vraiment en 2027 ?",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/29/hydroelectricite-fin-arrete-soutien-2016-contrats-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/5eda7d39-microcentrale-hydroelectrique-colmar-barrage-b2-1600x1066-1.jpg",
+      "date": "2026-12-29",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation"
+      ],
+      "summary": "Un arrêté publié au Journal officiel le 29 décembre 2026 abroge au 1er janvier 2027 le dispositif de soutien à l’hydroélectricité instauré dix ans plus tôt. Les contrats signés restent valables et deux délais différents s’appliquent aux dossiers déjà déposés. L’article Hydroélect…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1798557300000",
       "title": "CEE : pourquoi le gouvernement veut supprimer l’aide à la voiture électrique d’occasion",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2564,7 +2693,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1798549200000",
+      "id": "lenergeek-rss-3-1798549200000",
       "title": "La Région pourra préfinancer la restauration des milieux naturels autour de l’usine Flying Whales. Et le bilan carbone ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2590,7 +2719,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1798544700000",
+      "id": "lenergeek-rss-4-1798544700000",
       "title": "Pourquoi la future aciérie électrique de Fos-sur-Mer consommera aussi du gaz",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2616,7 +2745,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1798541400000",
+      "id": "lenergeek-rss-5-1798541400000",
       "title": "Daihatsu prépare sa prochaine voiture électrique en développant un moteur hybride",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2640,7 +2769,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1798538290000",
+      "id": "lenergeek-rss-6-1798538290000",
       "title": "CAC 40 : TotalEnergies peut dire merci à Donald Trump pour ses 54 milliards d’euros gagnés en Bourse",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2665,7 +2794,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1798533720000",
+      "id": "lenergeek-rss-7-1798533720000",
       "title": "Voiture électrique : que changent les 110 kW de recharge de la SC01 ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2689,7 +2818,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1798531980000",
+      "id": "lenergeek-rss-8-1798531980000",
       "title": "Bus électriques au Royaume-Uni, Arriva réclame la priorité sur les autres entreprises",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2714,7 +2843,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1798531200000",
+      "id": "lenergeek-rss-9-1798531200000",
       "title": "La canicule de juin 2026 aurait été 2 °C moins chaude en 2003",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2740,7 +2869,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1798531200000",
+      "id": "lenergeek-rss-10-1798531200000",
       "title": "Gaz, la CRE chiffre à 12 euros la hausse moyenne de janvier pour les offres indexées",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2764,7 +2893,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1798528841000",
+      "id": "lenergeek-rss-11-1798528841000",
       "title": "Les méthaniers russes foncent vers les ports de l’UE avant l’interdiction prévue au 1er janvier, indique Bloomberg",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2788,7 +2917,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1798527900000",
+      "id": "lenergeek-rss-12-1798527900000",
       "title": "Fico défend le gaz russe à Moscou, mais combien coûterait son remplacement à la Slovaquie ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2813,7 +2942,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1798527887000",
+      "id": "lenergeek-rss-13-1798527887000",
       "title": "Chauffe-eau thermodynamique : le bonus CEE prolongé jusqu’en 2029, peut-on garder le gaz ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2839,7 +2968,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1798527006000",
+      "id": "lenergeek-rss-14-1798527006000",
       "title": "Des chercheurs chinois pensent que le désert d’Ordos en Mongolie intérieure contient plus de 33 millions de tonnes d’uranium, la Chine construit 11 réacteurs nucléaires supplémentaires",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2864,7 +2993,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1798525250000",
+      "id": "lenergeek-rss-15-1798525250000",
       "title": "L’effet du barrage des Trois Gorges sur la durée du jour est trop faible pour être perçu par les instruments",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2890,7 +3019,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1798524000000",
+      "id": "lenergeek-rss-16-1798524000000",
       "title": "Le guichet du chèque énergie a rouvert. Où trouver les 14 chiffres du PDL ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2915,7 +3044,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1798522200000",
+      "id": "lenergeek-rss-17-1798522200000",
       "title": "Pour fabriquer les batteries solides de ses voitures électriques, Toyota a besoin d’un pétrolier",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2939,7 +3068,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1798519800000",
+      "id": "lenergeek-rss-18-1798519800000",
       "title": "Gaz naturel liquéfié : le surcoût mondial a quadruplé en six mois",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2965,7 +3094,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1798512532000",
+      "id": "lenergeek-rss-19-1798512532000",
       "title": "Granulés de bois : EO2 renoue avec les bénéfices, mais son projet d’usine n’aboutit pas",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2991,85 +3120,33 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1798566497000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
+      "id": "le-journal-du-grand-paris-rss-0-1798569379000",
+      "title": "Les marchés du Grand Paris – La Métropole veut évaluer la vulnérabilité de ses communes aux inondations",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
       "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/les-marches-du-grand-paris-la-metropole-veut-evaluer-la-vulnerabilite-de-ses-communes-aux-inondations/",
       "image": null,
       "date": "2026-12-29",
-      "access": "Gratuit",
+      "access": "Accès gratuit partiel",
       "official": false,
-      "highImpact": true,
+      "highImpact": false,
       "impactScore": 96,
       "tags": [
         "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Eau",
+        "Économie du bâtiment"
       ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "summary": "La métropole du Grand Paris recourt à des bureaux d'études pour évaluer la vulnérabilité de son territoire aux inondations. Quatre études locales par an sont envisagées, avec, à la clé, des plans d'action et de réaménagement post-crue. La métropole du Grand Paris recourt à des bu…",
       "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
+      "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1798566497000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-29",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1798566497000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-29",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-0-1798543578000",
+      "id": "le-journal-du-grand-paris-rss-1-1798543578000",
       "title": "“Les fabriques du Grand Paris” : focus sur les nombreux acteurs qui façonnent le territoire",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -3094,7 +3171,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-1-1798543390000",
+      "id": "le-journal-du-grand-paris-rss-2-1798543390000",
       "title": "Paris double la taxe sur les logements vacants : 20 000 remises sur le marché attendues",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -3120,7 +3197,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-2-1798542797000",
+      "id": "le-journal-du-grand-paris-rss-3-1798542797000",
       "title": "Ouissam Mokaddem succède à Loïc Madeline à la direction générale déléguée de Sogeprom Ile-de-France",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -3493,7 +3570,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1798502092000",
+      "id": "lenergeek-rss-20-1798502092000",
       "title": "Électricité et gaz : ce que les factures devront indiquer dès le 1er janvier 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3517,7 +3594,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1798480776000",
+      "id": "lenergeek-rss-21-1798480776000",
       "title": "Éolien terrestre : l’Australie-Occidentale concentre sept des treize grands chantiers du pays",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3543,7 +3620,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1798466700000",
+      "id": "lenergeek-rss-22-1798466700000",
       "title": "Comment les vagues font tourner des serveurs d’IA en mer",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3568,7 +3645,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1798465881000",
+      "id": "lenergeek-rss-23-1798465881000",
       "title": "Charbon : fermer les mines ne suffira pas à faire disparaître leurs émissions de méthane",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3593,56 +3670,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-22-1798449900000",
-      "title": "Alpine A390 : cette pièce qui transforme l’électricité peut provoquer un incendie",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/28/alpine-a390-onduleur-voiture-electrique-risque-incendie/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/dff740eb-alpine-a390-onduleur-voiture-electrique-risque-inc-1600x1066-1.jpg",
-      "date": "2026-12-28",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Confort d’été"
-      ],
-      "summary": "Lorsqu’une voiture électrique présente un risque d’incendie, les soupçons se portent volontiers sur sa batterie. Sur l’Alpine A390, c’est un autre composant qui inquiète les ingénieurs du groupe Renault. L’onduleur chargé d’alimenter les moteurs arrière pourrait surchauffer. L’ar…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1798442452000",
-      "title": "80 % des penne et spaghetti contaminés au cadmium : quelles marques de pâtes peut-on consommer sans danger",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/28/80-des-penne-et-spaghetti-contamines-au-cadmium-quelles-marques-de-pates-peut-on-consommer-sans-danger/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/80-des-penne-et-spaghetti-contamines-au-cadmium-quelles-marques-de-pates-peut-on-consommer-sans-danger.webp",
-      "date": "2026-12-28",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "Huit penne ou spaghetti sur dix cachent un métal classé cancérogène, et les pâtes complètes Barilla battent tous les records. Votre assiette est-elle concernée ? Les chiffres surprennent. L’article 80 % des penne et spaghetti contaminés au cadmium : quelles marques de pâtes peut-…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-3-1798448033000",
+      "id": "le-journal-du-grand-paris-rss-4-1798448033000",
       "title": "Ambition Paris-Saclay 2035 : la région obtient 30 millions d’euros de l’État et double la mise",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -3668,7 +3696,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-4-1798447347000",
+      "id": "le-journal-du-grand-paris-rss-5-1798447347000",
       "title": "Sous-occupation en Ile-de-France : un quart des ménages « vit au large »",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -3692,7 +3720,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-5-1798446910000",
+      "id": "le-journal-du-grand-paris-rss-6-1798446910000",
       "title": "Ligne J : huit rames supplémentaires pour rétablir l’offre entre Paris et Les Mureaux",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -5953,7 +5981,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-6-1797960673000",
+      "id": "le-journal-du-grand-paris-rss-7-1797960673000",
       "title": "Pascal Brice – La dignité pour boussole",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -5979,7 +6007,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-7-1797934062000",
+      "id": "le-journal-du-grand-paris-rss-8-1797934062000",
       "title": "Les coulisses du Grand Paris",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6171,13 +6199,36 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-305-1797811200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-279-1797811200000",
       "title": "accompagnement urssaf 1",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
       "sourceType": "Fédération professionnelle",
       "region": "National",
       "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/accompagnement-urssaf-1",
+      "image": null,
+      "date": "2026-12-21",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-398-1797811200000",
+      "title": "arret maladie absences injustifiees",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/arret-maladie-absences-injustifiees",
       "image": null,
       "date": "2026-12-21",
       "access": "open",
@@ -6575,7 +6626,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-8-1797852579000",
+      "id": "le-journal-du-grand-paris-rss-9-1797852579000",
       "title": "À Argenteuil, Elior ouvre une cuisine centrale de 30 000 couverts par jour",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -6595,30 +6646,6 @@ window.BATIVEILLE_DATA = {
         "Immobilier"
       ],
       "summary": "Le groupe de restauration collective a inauguré, mercredi 16 décembre, un site de 3 200 m² rue Jean-Pierre-Timbaud à Argenteuil (Val d'Oise). L'équipement doit employer 80 personnes à terme et compte parmi ses fournisseurs un fabricant de yaourts installé dans la commune. Le grou…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-9-1797850835000",
-      "title": "Budget 2027 : les Hauts-de-Seine dénoncent un manquement de l’État à sa parole",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/budget-2027-les-hauts-de-seine-denoncent-un-manquement-de-letat-a-sa-parole/",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier"
-      ],
-      "summary": "Les élus des Hauts-de-Seine ont adopté, vendredi 18 décembre, un vœu interpellant les candidats à la présidentielle sur l’avenir des départements. Les élus des Hauts-de-Seine ont adopté, vendredi 18 décembre, un vœu interpellant les candidats à la présidentielle sur l’avenir des …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -8691,26 +8718,25 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-52-1797432507000",
-      "title": "ressources et outils",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-391-1797379200000",
+      "title": "apprentis mise a jour des salaires au 1er decembre 2026",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
       "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/les-observatoires-lhabitat-et-du-foncier-ohf/ressources-et-outils",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/apprentis-mise-a-jour-des-salaires-au-1er-decembre-2026",
       "image": null,
       "date": "2026-12-16",
-      "access": "official",
-      "official": true,
+      "access": "open",
+      "official": false,
       "highImpact": false,
-      "impactScore": 90,
+      "impactScore": 72,
       "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
       ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -10036,32 +10062,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-2-1797242676000",
-      "title": "11 tendances pour comprendre l’évolution des déplacements des habitants de la Loire-Atlantique – Les synthèses de l’Auran #105",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/syntheses/11-tendances-pour-comprendre-levolution-des-deplacements-des-habitants-de-la-loire-atlantique-les-syntheses-de-lauran-105/",
-      "image": null,
-      "date": "2026-12-14",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Confort d’été"
-      ],
-      "summary": "Digitalisation de la société, inflation et augmentation des inégalités sociales, essor du télétravail … la société est confrontée à des évolutions majeures qui influent fortement sur les pratiques de mobilité. Entre septembre 2024 et mars 2025, une grande enquête a été réalisée a…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "auat-toulouse-rss-4-1797235587000",
       "title": "L’Insee alerte sur l’augmentation très préoccupante du sans-abrisme",
       "source": "AUAT Toulouse",
@@ -10542,30 +10542,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Lundi 7 décembre, un brouillard que les modèles météo n’avaient pas vu venir a fait grimper la consommation française de plus de 7 GW au-dessus […] L’article Comment la France a frôlé le blackout le 7 décembre à cause d’une mauvaise prévision météo est apparu en premier sur Révol…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-50-1797003134000",
-      "title": "fiches ressources pour les observatoires lhabitat et du foncier",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/fiches-ressources-pour-les-observatoires-lhabitat-et-du-foncier",
-      "image": null,
-      "date": "2026-12-11",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "booster-du-reemploi-rss-0-1796976754000",
@@ -11234,50 +11210,178 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-6-1796860800000",
-      "title": "lancement de la campagne de sensibilisation",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
+      "id": "association-bbca-rss-0-1796915905000",
+      "title": "Revue de médias 100% décarbonée – novembre 2026",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
       "region": "National",
-      "url": "https://www.ffbatiment.fr/en/actualites-batiment/actualite/lancement-de-la-campagne-de-sensibilisation",
+      "url": "https://www.batimentbascarbone.org/revue-de-medias-100-decarbonee-novembre-2026/",
       "image": null,
       "date": "2026-12-10",
       "access": "open",
       "official": false,
-      "highImpact": false,
-      "impactScore": 72,
+      "highImpact": true,
+      "impactScore": 80,
       "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation"
       ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "summary": "Il n’y a pas d’extrait, car cette publication est protégée. L’article Revue de médias 100% décarbonée – novembre 2026 est apparu en premier sur Association BBCA. Il n’y a pas d’extrait, car cette publication est protégée. L’article Revue de médias 100% décarbonée &#8211; novembre…",
       "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
+      "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-7-1796860800000",
-      "title": "lancement de la campagne de sensibilisation",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
+      "id": "association-bbca-rss-1-1796903874000",
+      "title": "Replay > webinaire de présentation Immside",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
       "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/lancement-de-la-campagne-de-sensibilisation",
+      "url": "https://www.batimentbascarbone.org/replay-webinaire-de-presentation-immside/",
       "image": null,
       "date": "2026-12-10",
       "access": "open",
       "official": false,
-      "highImpact": false,
-      "impactScore": 72,
+      "highImpact": true,
+      "impactScore": 96,
       "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation",
+        "Eau",
+        "Rénovation"
       ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "summary": "À deux pas de la place des Vosges, un ancien parking en R+7 est devenu un îlot mixte de bureaux et de logements bas carbone. Réalisé par Immobel, Immside a remporté le Grand Prix BBCA 2026 dans la catégorie Rénovation tertiaire. Le 6 novembre, l’équipe projet a présenté aux membr…",
       "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-2-1796902329000",
+      "title": "Replay > webinaire de présentation de l’Observatoire européen de l’immobilier bas carbone BBCA x Hub des prescripteurs bas carbone",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/replay-webinaire-de-presentation-de-lobservatoire-europeen-de-limmobilier-bas-carbone-bbca-x-hub-des-prescripteurs-bas-carbone/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation",
+        "Économie du bâtiment",
+        "Réemploi"
+      ],
+      "summary": "Que pèsent réellement les leviers de décarbonation d’un bâtiment, et à quel coût ? Pour y répondre, la filière a besoin de données nombreuses, qualifiées et comparables. C’est l’ambition du premier observatoire européen de l’immobilier bas carbone, présenté aux membres de l’Assoc…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-3-1796900885000",
+      "title": "3e baromètre de la décarbonation de l’Île-de-France avec BBCA",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/3e-barometre-de-la-decarbonation-de-lile-de-france-avec-bbca/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "Coordonnée par le Journal du Grand Paris, la 3e édition du Baromètre de la décarbonation de l'Île-de-France a été dévoilée le 10 novembre, lors des Assises du Grand Paris. L'Association BBCA fournit l'ensemble des indicateurs du volet immobilier. L’article 3e baromètre de la déca…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-4-1796900152000",
+      "title": "Focus – Ce qu’il faut retenir de la COP31",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/que-retenir-de-la-cop31/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Bâtiment"
+      ],
+      "summary": "En marge des négociations, vingt-quatre pays et l'Union européenne ont adopté l'Antalya Compact for Energy Efficient Buildings, consacré à l'efficacité énergétique des bâtiments. Que prévoit cet accord conclu en marge des négociations officielles ? L’article Focus – Ce qu’il faut…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-5-1796899628000",
+      "title": "COP31 > « Il est essentiel que société civile et entreprises poursuivent, et même renforcent, leurs efforts de décarbonation »",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/cop31-il-est-essentiel-que-societe-civile-et-entreprises-poursuivent-et-meme-renforcent-leurs-efforts-de-decarbonation/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "La COP31 s'est achevée le 22 novembre à Antalya sans décision finale, une première depuis 2000. L'économiste du climat Christian de Perthuis, auteur de Carbone fossile, carbone vivant, livre sa lecture de la conférence et ce qu'elle implique pour l'immobilier. L’article COP31 > «…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-6-1796898649000",
+      "title": "Seine Parisii : d’une ancienne cimenterie à un quartier bas carbone exemplaire au bord de la Seine",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/seine-parisii-dune-ancienne-cimenterie-a-un-quartier-bas-carbone-exemplaire-au-bord-de-la-seine/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation"
+      ],
+      "summary": "Le 6 novembre dernier, des membres de l’Association BBCA et des journalistes ont eu le plaisir de découvrir Seine Parisii, lauréat du Grand Prix BBCA 2026 dans la catégorie Quartier, à Cormeilles-en-Parisis (Val-d’Oise). Labellisé BBCA Standard sur 104 100 m², ce quartier a pris …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
     },
     {
       "id": "cequami-rss-2-1796920658000",
@@ -11809,32 +11913,6 @@ window.BATIVEILLE_DATA = {
         "Foncier"
       ],
       "summary": "Sous le foncier, des sols vivants ! webmaster mer 09/12/2026 - 15:13 Sous le foncier, des sols vivants ! webmaster mer 09/12/2026 - 15:13 Sous le foncier, des sols vivants !",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "auran-rss-3-1796821564000",
-      "title": "Sans titre",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/tableau-de-bord-emc2/",
-      "image": null,
-      "date": "2026-12-09",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Confort d’été"
-      ],
-      "summary": "Comment se déplacent les habitants de Loire-Atlantique ? Combien de déplacements font-ils chaque jour, avec quels modes, pour quels motifs, sur quelles distances ? Entre septembre 2024 et mars 2025, une enquête sur les déplacements quotidiens (lundi-vendredi) des habitants de 5 a…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -13081,6 +13159,29 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-362-1796342400000",
+      "title": "alerte fraude sur le doeth attention aux faux courriers de lurssaf",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/alerte-fraude-sur-le-doeth-attention-aux-faux-courriers-de-lurssaf",
+      "image": null,
+      "date": "2026-12-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "capeb-rss-2-1796381435000",
       "title": "Échec de la CMP sur le projet de loi logement : des avancées à rapidement préserver mais une relance de la rénovation à réellement engager !",
       "source": "CAPEB",
@@ -13425,78 +13526,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-42-1796294720000",
-      "title": "webinaire 9 novembre 2026 10h 11h30 demarrer et structurer observatoire friches en 6",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-9-novembre-2026-10h-11h30-demarrer-et-structurer-observatoire-friches-en-6",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-47-1796294643000",
-      "title": "webinaire national des observatoires lhabitat et du foncier ohf mardi 1er decembre 14h",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-national-des-observatoires-lhabitat-et-du-foncier-ohf-mardi-1er-decembre-14h",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-49-1796288361000",
-      "title": "replay du webinaire 01 decembre 2026 des observatoires lhabitat et du foncier",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-01-decembre-2026-des-observatoires-lhabitat-et-du-foncier",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "ademe-rss-0-1796304738000",
       "title": "Décembre 2026",
       "source": "ADEME",
@@ -13569,33 +13598,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "auran-rss-4-1796277600000",
-      "title": "Un diagnostic de l’éco-construction territorial, vers une feuille de route partagée",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/autre-publication/un-diagnostic-de-leco-construction-territorial-vers-une-feuille-de-route-partagee/",
-      "image": null,
-      "date": "2026-12-03",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Carbone"
-      ],
-      "summary": "Afin de répondre à l’urgence de repenser notre manière de construire la ville, nous avons le plaisir de vous présenter le « Diagnostic de l’éco-construction » produit par l’AURAN, en partenariat avec Nantes Métropole et les filières du territoire. Dans un contexte où l’épuisement…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "auran-rss-5-1796277600000",
+      "id": "auran-rss-2-1796277600000",
       "title": "Un diagnostic de l’éco-construction territorial, vers une feuille de route partagée",
       "source": "AURAN",
       "sourceId": "auran",
@@ -15007,7 +15010,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "auran-rss-6-1795698679000",
+      "id": "auran-rss-3-1795698679000",
       "title": "Lancement de l’enquête loyers annuelle dans le cadre de l’observatoire local des loyers (OLL) à partir du 28 novembre 2026",
       "source": "AURAN",
       "sourceId": "auran",
@@ -15457,39 +15460,13 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-7-1795601757000",
+      "id": "auran-rss-4-1795601757000",
       "title": "Étude sur les data centers de la métropole Nantaise",
       "source": "AURAN",
       "sourceId": "auran",
       "sourceType": "Agence urbanisme / observatoire",
       "region": "Pays de la Loire",
       "url": "https://www.auran.org/etude-sur-les-data-centers-de-la-metropole-nantaise/",
-      "image": null,
-      "date": "2026-11-25",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Les dernières années ont été marquées par une accélération sans précédent du déploiement de data centers, en France comme à l’international, portée à la fois par la croissance continue des usages numériques traditionnels (hébergement de données, services cloud, vidéo à la demande…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "auran-rss-8-1795600595000",
-      "title": "Étude sur les data centers de la métropole Nantaise",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/autre-publication/etude-sur-les-data-centers-de-la-metropole-nantaise/",
       "image": null,
       "date": "2026-11-25",
       "access": "open",
@@ -15855,7 +15832,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-9-1795521995000",
+      "id": "auran-rss-5-1795521995000",
       "title": "Séminaire logement de la CCEG : la diversification de l’offre au coeur des échanges",
       "source": "AURAN",
       "sourceId": "auran",
@@ -16227,30 +16204,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Le salut de l’énergie marémotrice viendra-t-il de Clermont-Ferrand ? Prometteuse, l’énergie des marées peine à se développer, notamment à cause de contraintes techniques très importantes. […] L’article Du pneu aux hydroliennes : Michelin veut fabriquer des pales en caoutchouc est…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-48-1795167990000",
-      "title": "publication des espaces urbanises issues locs ge",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/publication-des-espaces-urbanises-issues-locs-ge",
-      "image": null,
-      "date": "2026-11-20",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "capeb-rss-8-1795187224000",
@@ -17037,7 +16990,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-259-1794787200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-233-1794787200000",
       "title": "158 btpcom recteur btp77",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17079,6 +17032,32 @@ window.BATIVEILLE_DATA = {
         "Certification"
       ],
       "summary": "The post Trophée QUALITEL Jeunes Talents Architecture 2026 : découvrez les lauréats appeared first on Association Qualitel. The post Trophée QUALITEL Jeunes Talents Architecture 2026&#160;: découvrez les lauréats appeared first on Association Qualitel . Trophée QUALITEL Jeunes Ta…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "auran-rss-6-1794817949000",
+      "title": "Conférence inaugurale d’Alix Levain : l’habitabilité terrestre au prisme de l’expérience vécue et des inégalités sociales",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/conference-inaugurale-dalix-levain-lhabitabilite-terrestre-au-prisme-de-lexperience-vecue-et-des-inegalites-sociales/",
+      "image": null,
+      "date": "2026-11-16",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Confort d’été",
+        "Biosourcé"
+      ],
+      "summary": "Le 15 octobre dernier s’est tenue la conférence inaugurale d’Alix Levain, troisième résidente de la Chaire Habiter au prisme des limites planétaires, portée par l’Agence d’Urbanisme de la Région Nantaise, l’entreprise Sce Keran, l’Institut d’études avancées de Nantes et l’Ecole n…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -17281,7 +17260,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-199-1794528000000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-173-1794528000000",
       "title": "parlement senat frederic carre appelle sursaut",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -17520,30 +17499,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-46-1794323711000",
-      "title": "replay du webinaire 09 novembre 2026 demarrer et structurer observatoire friches en 6",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-09-novembre-2026-demarrer-et-structurer-observatoire-friches-en-6",
-      "image": null,
-      "date": "2026-11-10",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "bellastock-rss-0-1794319851000",
       "title": "Sans titre",
       "source": "Bellastock",
@@ -17690,30 +17645,6 @@ window.BATIVEILLE_DATA = {
         "Biosourcé"
       ],
       "summary": "Publication détectée dans le sitemap de Bois.com. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-45-1794215211000",
-      "title": "artificialisation des sols replay du webinaire decouvrez les premieres donnees du 3",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-replay-du-webinaire-decouvrez-les-premieres-donnees-du-3",
-      "image": null,
-      "date": "2026-11-09",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -17986,6 +17917,78 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "association-bbca-rss-7-1793887617000",
+      "title": "CONGRES HLM 2026 : la décarbonation au cœur d’« Habiter 2032 »",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/congres-hlm-2026-la-decarbonation-au-coeur-d-habiter-2032/",
+      "image": null,
+      "date": "2026-11-05",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Du 22 au 24 septembre, Bordeaux a accueilli le 86e Congrès Hlm placé sous la bannière « Habiter 2032. Pour un quinquennat utile ». La décarbonation s’est imposée comme le fil rouge des débats pour les plus de 27 000 visiteurs et professionnels réunis à cette occasion. L’article C…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-8-1793886277000",
+      "title": "Baromètre BIG 2026 – Les investisseurs engagés dans la décarbonation, valeur centrale pour la liquidité des actifs > Le label BBCA progresse encore",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/barometre-big-2026-les-investisseurs-engages-dans-la-decarbonation-valeur-centrale-pour-la-liquidite-des-actifs-le-label-bbca-progresse-encore/",
+      "image": null,
+      "date": "2026-11-05",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation"
+      ],
+      "summary": "Selon la 5e édition du Baromètre bas carbone dans l’immobilier, publiée par BIG (Business Immo Global) lors du Sibca 2026, les investisseurs poursuivent avec ténacité leur engagement en faveur de la décarbonation malgré la crise, afin de préserver la liquidité de leurs actifs. Le…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-9-1793882577000",
+      "title": "Newsletter BBCA #31 – 5 novembre 2026",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/newsletter-bbca-31-5-novembre-2026/",
+      "image": null,
+      "date": "2026-11-05",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 72,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire"
+      ],
+      "summary": "Découvrez la newsletter BBCA n°31 du 5 novembre 2026. L’article Newsletter BBCA #31 – 5 novembre 2026 est apparu en premier sur Association BBCA. Découvrez la newsletter BBCA n°31 du 5 novembre 2026. L’article Newsletter BBCA #31 &#8211; 5 novembre 2026 est apparu en premier sur …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "capeb-rss-11-1793888715000",
       "title": "« LAISSEZ-NOUS TRAVAILLER ! » : la CAPEB réitère sa demande d’être reçue au plus haut niveau",
       "source": "CAPEB",
@@ -18058,99 +18061,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-13-1793750400000",
-      "title": "prevenir et guerir les difficultes des entreprises",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/en/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-14-1793750400000",
-      "title": "prevenir et guerir les difficultes des entreprises",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "ffb-federation-francaise-du-batiment-sitemap-22-1793750400000",
-      "title": "budget 2027",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/en/actualites-batiment/presse/budget-2027",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-23-1793750400000",
-      "title": "budget 2027",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/presse/budget-2027",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-43-1793750400000",
       "title": "avancees ffb 2026",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18173,7 +18084,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-91-1793750400000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-70-1793750400000",
       "title": "ffb 2026 2027 combats en cours",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18239,6 +18150,32 @@ window.BATIVEILLE_DATA = {
         "Métropole de Lyon"
       ],
       "summary": "a[data-mtli~=\"mtli_filesize2,52MB\"]:after {content:\" (2,52 MB)\"}Acoucité tiendra un stand sur les risques auditifs avec Louis (notre mannequin auditeur) à l’évènement consacré au monde sonore à Bron. Vous pourrez nous retrouver les vendredi 20 et samedi 21 novembre 2026 à la médi…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "auran-rss-7-1793778790000",
+      "title": "Observatoire de la tranquillité publique du CISPD de Nantes Métropole",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/observatoire-de-la-tranquillite-publique-du-cispd-de-nantes-metropole/",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "La tranquillité publique constitue un enjeu majeur des politiques publiques. Pour éclairer les dynamiques territoriales sur ce sujet sensible, l’Auran a été sollicitée afin d’organiser le déploiement de l’observatoire de la tranquillité publique de la métropole nantaise, adossé a…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -18703,6 +18640,31 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "auran-rss-8-1793269274000",
+      "title": "Les lignes régénératives : Quelles synergies territoriales ? Quelles vocations pour ces fonciers ?",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/les-lignes-regeneratives-quelles-synergies-territoriales-quelles-vocations-pour-ces-fonciers/",
+      "image": null,
+      "date": "2026-10-29",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Eau"
+      ],
+      "summary": "3 000 000 d’hectares. C’est la surface totale en France des emprises en proximité direct des lignes haute et très haute tension. Comment faire de ces fonciers une opportunité de projet pour les territoires ? Ce Carnet de l’Auran retrace le travail partenarial de l’Auran avec le g…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "aurbse-rouen-seine-eure-rss-4-1793284732000",
       "title": "Comprendre les vulnérabilités du territoire pour accompagner son adaptation",
       "source": "AURBSE Rouen Seine-Eure",
@@ -18949,7 +18911,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-154-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-134-1792713600000",
       "title": "legislatives prios 1 2",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18972,7 +18934,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-155-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-135-1792713600000",
       "title": "legislatives prios 3 4",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -18995,7 +18957,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-156-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-136-1792713600000",
       "title": "legislatives prios 5 6",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -19018,7 +18980,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-157-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-137-1792713600000",
       "title": "legislatives prios 7 8",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -19041,7 +19003,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-158-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-138-1792713600000",
       "title": "legislatives prios 9 10",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -19064,7 +19026,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-159-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-139-1792713600000",
       "title": "legislatives prios 11 12",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -19087,7 +19049,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-160-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-140-1792713600000",
       "title": "legislatives prios 13 14",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -19110,7 +19072,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-161-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-141-1792713600000",
       "title": "legislatives prios 15 16",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -19403,6 +19365,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "auran-rss-9-1792472520000",
+      "title": "Cycle de webinaires sur le logement social : fondamentaux et leviers locaux de production",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/cycle-de-webinaires-sur-le-logement-social-fondamentaux-et-leviers-locaux-de-production/",
+      "image": null,
+      "date": "2026-10-20",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Réglementation",
+        "Énergie"
+      ],
+      "summary": "La Direction Départementale des Territoires et de la Mer (DDTM) et ses partenaires (USH, EPFLA, intercommunalités, …) ont proposé sous l’égide du Préfet de Loire-Atlantique une série de 5 webinaires de 30 mn sur les leviers locaux de production d’une offre de logements sociaux. E…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "oreo-bretagne-sitemap-46-1792490148000",
       "title": "lenergie bretagne qui consomme quoi",
       "source": "OREO Bretagne",
@@ -19523,30 +19511,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Dès octobre 2026, de nouvelles entreprises seront soumises aux règles s’appliquant à la gestion des consommations et de la performance énergétiques. Pour permettre aux acteurs de la filière de mieux […] L’article Audit énergétique & système de management de l’énergie (SMÉ) : comm…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-44-1792153092000",
-      "title": "replay du webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/replay-du-webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces",
-      "image": null,
-      "date": "2026-10-16",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "atmo-france-sitemap-40-1792149522000",
@@ -20812,30 +20776,6 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-43-1790770265000",
-      "title": "artificialisation des sols decouvrez les premieres donnees du 3 millesime jeudi 5",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/artificialisation-des-sols-decouvrez-les-premieres-donnees-du-3-millesime-jeudi-5",
-      "image": null,
-      "date": "2026-09-30",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "capeb-rss-20-1790726400000",
       "title": "LA CAPEB DÉVOILE SA NOUVELLE IDENTITÉ",
       "source": "CAPEB",
@@ -21915,7 +21855,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-99-1789603200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-79-1789603200000",
       "title": "gouvernement frederic carre rencontre vincent jeanbrun",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -22589,7 +22529,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-349-1788220800000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-323-1788220800000",
       "title": "actu simple 31",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -23804,30 +23744,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Le Rapport de l&rsquo;Observatoire de la Qualité de la Construction confirme la première place de la couverture en petits éléments dans les maisons individuelles, tandis que la sinistralité des équipements sanitaires poursuit sa progression inquiétante. Maisons individuelles : qu…",
       "premiumSummary": "",
       "collectMethod": "wordpress_api"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-41-1785237848000",
-      "title": "webinaire 15 octobre 2026 vers suivi plus fin la consommation des espaces naturels",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/webinaire-15-octobre-2026-vers-suivi-plus-fin-la-consommation-des-espaces-naturels",
-      "image": null,
-      "date": "2026-07-28",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "capeb-rss-29-1785222916000",
@@ -25267,30 +25183,6 @@ window.BATIVEILLE_DATA = {
       "summary": "Identifiez les leviers pertinents pour réduire l’empreinte eau de vos projets ! En partenariat avec L’eau : un enjeu encore trop peu intégré dans les choix de conception ! Face aux tensions croissantes sur la ressource, la question de l’eau devient un sujet de plus en plus struct…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "onas-observatoire-national-de-l-artificialisation-des-sols-sitemap-40-1782884876000",
-      "title": "parution des donnees consommation despaces naturels agricoles et forestiers 2011 2025",
-      "source": "ONAS — Observatoire National de l’Artificialisation des Sols",
-      "sourceId": "onas-observatoire-national-de-l-artificialisation-des-sols",
-      "sourceType": "Observatoire",
-      "region": "National",
-      "url": "https://artificialisation.developpement-durable.gouv.fr/actualites/parution-des-donnees-consommation-despaces-naturels-agricoles-et-forestiers-2011-2025",
-      "image": null,
-      "date": "2026-07-01",
-      "access": "official",
-      "official": true,
-      "highImpact": false,
-      "impactScore": 90,
-      "tags": [
-        "ZAN",
-        "Artificialisation",
-        "Foncier",
-        "Urbanisme"
-      ],
-      "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ademe-rss-5-1782924567000",
