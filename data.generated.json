@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:47:15.668Z",
+  "generatedAt": "2027-01-01T01:18:13.752Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,84 @@
   ],
   "articles": [
     {
+      "id": "le-commerce-du-bois-sitemap-0-1798766279000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2027-01-01",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1798766279000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2027-01-01",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1798766279000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2027-01-01",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "actu-environnement-rss-0-1798734611000",
       "title": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
       "source": "Actu-Environnement",
@@ -2302,6 +2380,30 @@
         "Bâtiment"
       ],
       "summary": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ... Le décret qui refonde la fili…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batylab-rss-0-1798758000000",
+      "title": "Meilleurs voeux 2027 !",
+      "source": "Batylab",
+      "sourceId": "batylab",
+      "sourceType": "Centre ressources bâtiment durable",
+      "region": "Bretagne",
+      "url": "https://www.batylab.bzh/meilleurs-voeux-2027",
+      "image": "https://www.batylab.bzh/wp-content/uploads/video-voeux-2027.mp4",
+      "date": "2026-12-31",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Bâtiment durable",
+        "Bretagne",
+        "REX",
+        "Réglementation"
+      ],
+      "summary": "\" L’ensemble des administrateurs et l’équipe de Batylab vous adresse ses meilleurs vœux pour 2025 ! Que cette nouvelle année soit porteuse de réussites, de projets ambitieux et de collaborations fructueuses pour chacun d’entre vous.... \" L’article Meilleurs voeux 2027 ! est appar…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -3122,7 +3224,58 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1798724985000",
+      "id": "lenergeek-rss-0-1798753896000",
+      "title": "Solaire : l’Angleterre investit jusqu’à 25 millions de livres supplémentaires pour son système de santé",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/31/angleterre-nhs-solaire-25-millions-livres-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/81f7a6ca-toiture-photovoltaique-panneaux-solaires-archive-n-1600x1066-1.jpg",
+      "date": "2026-12-31",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau",
+        "Biosourcé"
+      ],
+      "summary": "Le gouvernement britannique annonce de nouveaux moyens pour équiper 75 sites de soins du NHS en panneaux solaires en 2027. Le programme pourrait faire économiser jusqu’à 360 millions de livres sur trente ans, une estimation qui reste très incertaine. L’article Solaire : l’Anglete…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1798739802000",
+      "title": "Hydroélectricité : le budget 2027 modifie le calcul de la redevance des exploitants",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2026/12/31/hydroelectricite-redevance-indexation-report-pertes-budget-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/9400d60e-hydroelectricite-redevance-2027-riviere-illustrati-1600x1066-1.jpg",
+      "date": "2026-12-31",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation"
+      ],
+      "summary": "La loi de finances pour 2027, publiée le 31 décembre 2026, prévoit l’indexation des seuils du barème de la redevance hydroélectrique et permet de reporter les résultats annuels négatifs. Deux mesures qui concernent certains exploitants, et non le tarif de l’électricité des ménage…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1798724985000",
       "title": "Carbone aux frontières : de nouvelles valeurs de référence pour le ciment turc et l’acier égyptien",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3148,7 +3301,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1798721460000",
+      "id": "lenergeek-rss-3-1798721460000",
       "title": "L’énergie bondit de 41 % en Bourse en Europe, mais qui en profite ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3174,7 +3327,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1798719843000",
+      "id": "lenergeek-rss-4-1798719843000",
       "title": "Uranium : le Kazakhstan a multiplié sa production par douze et creuse l’écart avec ses concurrents",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3199,7 +3352,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1798714200000",
+      "id": "lenergeek-rss-5-1798714200000",
       "title": "En novembre, deux barils sur trois exportés par le Golfe sont passés par Ormuz",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3223,7 +3376,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1798706160000",
+      "id": "lenergeek-rss-6-1798706160000",
       "title": "Le Brent gagne 3,7 % entre menaces de frappes en Iran et attaques en Arabie saoudite",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3249,7 +3402,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1798705680000",
+      "id": "lenergeek-rss-7-1798705680000",
       "title": "Face à une menace nucléaire, Washington veut gagner du temps grâce à l’IA",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3273,7 +3426,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1798701600000",
+      "id": "lenergeek-rss-8-1798701600000",
       "title": "Yacyretá a annoncé que le débit du fleuve Paraná a excédé de 113 % la moyenne historique de décembre, avec une diminution progressive attendue",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3297,7 +3450,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1798700799000",
+      "id": "lenergeek-rss-9-1798700799000",
       "title": "Désembouage des radiateurs : pourquoi la prime CEE dépend du chauffage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3323,7 +3476,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1798699834000",
+      "id": "lenergeek-rss-10-1798699834000",
       "title": "En 1972, la Floride a déposé jusqu’à 2 millions de pneus sous l’eau pour fabriquer un récif : 50 ans plus tard, leur retrait est nécessaire",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3348,7 +3501,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1798698300000",
+      "id": "lenergeek-rss-11-1798698300000",
       "title": "La fin anticipée des contrats solaires S06 et S10 se jouera en trois temps en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3372,7 +3525,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1798698006000",
+      "id": "lenergeek-rss-12-1798698006000",
       "title": "Face à la peur des agents IA, l’ANSSI et la DGSE demandent de se préparer à une coupure d’Internet",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3397,7 +3550,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1798697880000",
+      "id": "lenergeek-rss-13-1798697880000",
       "title": "La côte Ouest concentre 61 % de la hausse des stocks de pétrole américains",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3422,7 +3575,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1798696338000",
+      "id": "lenergeek-rss-14-1798696338000",
       "title": "Pompes à chaleur : les règles des primes CEE changent pour les chauffages d’appoint",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3448,7 +3601,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1798696295000",
+      "id": "lenergeek-rss-15-1798696295000",
       "title": "Après la fin de la prime au rétrofit, que financeront les fournisseurs d’énergie ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3473,7 +3626,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1798692300000",
+      "id": "lenergeek-rss-16-1798692300000",
       "title": "Les stocks de gaz français sont à moitié pleins. À quel débit peut-on les vider ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3497,7 +3650,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1798681796000",
+      "id": "lenergeek-rss-17-1798681796000",
       "title": "Éolien : que représentent les 165 MW de commandes annoncées par Nordex en Catalogne ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3519,84 +3672,6 @@
       "summary": "Le fabricant allemand Nordex annonce, le 29 décembre 2026, deux commandes d’éoliennes pour des projets situés en Catalogne. Leur puissance cumulée représente près de 12 % du parc éolien catalan recensé fin 2025, mais les installations ne sont pas encore réalisées. L’article Éolie…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1798739210000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2026-12-31",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1798739210000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2026-12-31",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1798739210000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2026-12-31",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "sdes-donnees-et-etudes-statistiques-rss-0-1798621200000",
@@ -4400,7 +4475,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1798667588000",
+      "id": "lenergeek-rss-18-1798667588000",
       "title": "Cuivre et cobalt en RDC : un crédit de 475 millions de dollars pour relancer Chemaf",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4424,7 +4499,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1798653266000",
+      "id": "lenergeek-rss-19-1798653266000",
       "title": "TotalEnergies : à Oman, 327 MW d’électricité renouvelable pour l’industrie pétrolière",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4449,7 +4524,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1798642969000",
+      "id": "lenergeek-rss-20-1798642969000",
       "title": "Décarbonation : l’hydrogène bas carbone a besoin de grands stockages",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4475,7 +4550,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1798638850000",
+      "id": "lenergeek-rss-21-1798638850000",
       "title": "Carburants marins : ce que changent les deux arrêtés du 23 décembre",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4500,7 +4575,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1798638300000",
+      "id": "lenergeek-rss-22-1798638300000",
       "title": "À Yamal, cinq jours ont séparé deux chargements de GNL russe",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4525,7 +4600,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-21-1798637220000",
+      "id": "lenergeek-rss-23-1798637220000",
       "title": "Pourquoi les centrales nucléaires ukrainiennes produisent moins en pleine panne de courant",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4545,57 +4620,6 @@
         "ENR"
       ],
       "summary": "Mercredi 30 décembre 2026, plus de 420 000 foyers ukrainiens étaient encore privés d’électricité en fin de matinée. Et les centrales nucléaires du pays ont dû réduire leur production après les frappes russes de la nuit. L’article Pourquoi les centrales nucléaires ukrainiennes pro…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1798627976000",
-      "title": "Prix négatifs de l’électricité : les règles transitoires du printemps 2026 concerneront moins de contrats",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/30/prix-negatifs-electricite-complement-remuneration-regles-transitoires-decembre-2026/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/ecca4aeb-eoliennes-lauragais-prix-negatifs-electricite-1600x1066-1.jpg",
-      "date": "2026-12-30",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation"
-      ],
-      "summary": "Un arrêté publié le 30 décembre 2026 réduit le périmètre des règles d’arrêt et de rémunération des installations sous complément de rémunération. Deux dates limites changent, l’une concernant les demandes de contrat, l’autre les appels d’offres. L’article Prix négatifs de l’élect…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1798624701000",
-      "title": "Pourquoi la France a payé son électricité jusqu’à 15 000 euros le mégawattheure",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/30/electricite-france-15000-euros-mwh-prix-rte/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/6fa573b8-fessenheim-pylone-reseau-electrique-europe-entsoe-1600x1066-1.jpg",
-      "date": "2026-12-30",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Eau",
-        "Confort d’été"
-      ],
-      "summary": "En l’espace d’un quart d’heure, la France a eu besoin de 12 % d’électricité de plus pour équilibrer son réseau. La facture, elle, a été multipliée par huit. Le 7 décembre 2026, une demi-heure de mobilisation de la réserve secondaire automatique aurait représenté à elle seule près…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5414,6 +5438,30 @@
     },
     {
       "id": "batiweb-rss-0-1798153200000",
+      "title": "Convention collective du BTP : les droits des ouvriers du bâtiment en 2026",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/legislation/convention-collective-du-btp-quels-sont-les-droits-des-ouvriers-40622",
+      "image": "https://img.batiweb.com/repo-images/article/40622/btp.jpg",
+      "date": "2026-12-24",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Bâtiment"
+      ],
+      "summary": "Coefficients, minima régionaux, Smic, préavis, maladie, congés, déplacements : les droits des ouvriers du bâtiment fin 2026. Coefficients, minima régionaux, Smic, préavis, maladie, congés, déplacements : les droits des ouvriers du bâtiment fin 2026. Convention collective du BTP :…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-1-1798153200000",
       "title": "DTU 32 construction métallique : normes en vigueur et classes d’exécution",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5434,30 +5482,6 @@
         "Bâtiment"
       ],
       "summary": "Deux NF DTU restent en vigueur en construction métallique : le 32.1 (acier, 2020) et le 32.3 (maisons, 2015). Le 32.2 alu est annulé. Deux NF DTU restent en vigueur en construction métallique : le 32.1 (acier, 2020) et le 32.3 (maisons, 2015). Le 32.2 alu est annulé. DTU 32 const…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-1-1798153200000",
-      "title": "Convention collective du BTP : les droits des ouvriers du bâtiment en 2026",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/convention-collective-du-btp-quels-sont-les-droits-des-ouvriers-40622",
-      "image": "https://img.batiweb.com/repo-images/article/40622/btp.jpg",
-      "date": "2026-12-24",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Bâtiment"
-      ],
-      "summary": "Coefficients, minima régionaux, Smic, préavis, maladie, congés, déplacements : les droits des ouvriers du bâtiment fin 2026. Coefficients, minima régionaux, Smic, préavis, maladie, congés, déplacements : les droits des ouvriers du bâtiment fin 2026. Convention collective du BTP :…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5814,32 +5838,150 @@
     },
     {
       "id": "batiweb-rss-4-1798066800000",
-      "title": "Menuiserie : aluminium, PVC ou bois, quel matériau choisir en 2027 ?",
+      "title": "Appel d’offres public : comment préparer une réponse gagnante en 2027 ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/renovation-energetique/menuiserie-aluminium-pvc-bois-comparatif-47012",
-      "image": "https://img.batiweb.com/repo-images/article/47012/menuiserie-choixmateriau-une.jpg",
+      "url": "https://www.batiweb.com/actualites/vie-des-societes/repondre-appel-offres-public-guide-strategie-46965",
+      "image": "https://img.batiweb.com/repo-images/article/46965/reponse-appeloffres-une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
-      "highImpact": true,
-      "impactScore": 96,
+      "highImpact": false,
+      "impactScore": 80,
       "tags": [
         "Construction",
         "Produits",
         "Marché",
-        "Réglementation",
-        "Carbone",
-        "Biosourcé"
+        "Économie du bâtiment"
       ],
-      "summary": "Le PVC équipe six fenêtres sur dix, l’aluminium s’impose sur les grandes baies et le bois regagne du terrain grâce à son faible bilan carbone. Isolation, prix, entretien, aides 2027 : le comparatif pour choisir ses menuiseries en connaissance de cause. Le PVC équipe six fenêtres …",
+      "summary": "Marchés de travaux sans mise en concurrence jusqu’à 140 000 euros, critère environnemental obligatoire, prix seul banni : les règles de la commande publique ont changé. Seuils, lecture du DCE, mémoire technique, prix, pièces administratives et erreurs à éviter : le guide pour rép…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
       "id": "batiweb-rss-5-1798066800000",
+      "title": "Bjarke Ingels : l’architecte danois qui transforme les contraintes en projets",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/bjarke-ingels-architecte-danois-urbanisme-durable-architecture-innovante-47364",
+      "image": "https://img.batiweb.com/repo-images/article/47364/Bjarke_Ingels_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Une centrale à déchets coiffée d’une piste de ski, un immeuble en forme de huit, une pyramide tordue à Manhattan : Bjarke Ingels a fait de BIG l’une des agences les plus médiatisées au monde. Parcours, méthode et projets clés, dont les Galeries Lafayette des Champs-Élysées et la …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-6-1798066800000",
+      "title": "Alejandro Aravena : l’architecte chilien qui construit la ville avec ses habitants",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/alejandro-aravena-architecte-chilien-logement-social-participatif-47511",
+      "image": "https://img.batiweb.com/repo-images/article/47511/aravena_alejandro_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Bâtiment"
+      ],
+      "summary": "Construire la moitié d’une maison et laisser les familles terminer le reste : l’idée d’Alejandro Aravena et de son agence Elemental a changé la façon de penser le logement social. Parcours, méthode et projets du lauréat du prix Pritzker 2016. Construire la moitié d’une maison et …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-7-1798066800000",
+      "title": "Junya Ishigami : l’architecte japonais qui dessine l’invisible",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/junya-ishigami-architecte-japonais-dessine-invisible-47537",
+      "image": "https://img.batiweb.com/repo-images/article/47537/Junya_Ishigami_une%20.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Eau"
+      ],
+      "summary": "Passé par SANAA, Junya Ishigami pousse la légèreté jusqu’à l’extrême : forêts de poteaux, toitures de plusieurs dizaines de mètres sans appui, maisons creusées dans le sol. Parcours, projets clés et idées d’un architecte exposé en 2018 à la Fondation Cartier. Passé par SANAA, Jun…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-8-1798066800000",
+      "title": "Toyo Ito : l’architecte japonais de l’immatériel et de la fluidité",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/toyo-ito-architecte-japonais-immateriel-fluidite-47507",
+      "image": "https://img.batiweb.com/repo-images/article/47507/Toyo_Ito_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché"
+      ],
+      "summary": "De la médiathèque de Sendai aux abris collectifs construits après le tsunami de 2011, Toyo Ito a passé cinquante ans à alléger l’architecture. Biographie, œuvres et idées du lauréat du prix Pritzker 2013, maître à penser de SANAA. De la médiathèque de Sendai aux abris collectifs …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-9-1798066800000",
+      "title": "Jean Nouvel : l’architecte français de la lumière, des paradoxes et des signes",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/jean-nouvel-architecte-francais-lumiere-paradoxes-signes-47626",
+      "image": "https://img.batiweb.com/repo-images/article/47626/Jean_nouvel_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation"
+      ],
+      "summary": "Institut du monde arabe, musée du quai Branly, Louvre Abou Dabi, Philharmonie de Paris : à plus de 80 ans, Jean Nouvel reste l’architecte français le plus connu dans le monde. Biographie, œuvres majeures, méthode et controverses du lauréat du prix Pritzker 2008. Institut du monde…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-10-1798066800000",
       "title": "Quelles normes respecter pour construire une maison en 2027 ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5865,56 +6007,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-6-1798066800000",
-      "title": "Quel climatiseur consomme le moins ? Le comparatif 2027",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/quel-climatiseur-consomme-le-moins-40820",
-      "image": "https://img.batiweb.com/repo-images/article/40820/climatiseur.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Économie du bâtiment",
-        "Énergie"
-      ],
-      "summary": "Mobile, split, réversible : à confort égal, la consommation d’un climatiseur peut varier du simple au triple. Étiquette énergie, SEER, coût annuel, nouvelles règles sur les fluides frigorigènes en 2027 : comment choisir l’appareil le plus sobre. Mobile, split, réversible : à conf…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-7-1798066800000",
-      "title": "Doublage collé : isoler ses murs par l’intérieur, mode d’emploi 2027",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/isoler-des-murs-par-l-interieur-avec-un-doublage-colle-40800",
-      "image": "https://img.batiweb.com/repo-images/article/40800/isolation.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation"
-      ],
-      "summary": "Complexe isolant et plaque de plâtre collés en une seule opération, le doublage collé reste la solution la plus rapide pour isoler un mur par l’intérieur. Le NF DTU 25.42, révisé en 2026, admet désormais des isolants plus épais. Supports, épaisseurs, pose, limites et aides : ce q…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-8-1798066800000",
+      "id": "batiweb-rss-11-1798066800000",
       "title": "Les chiffres clés du bâtiment en 2026",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5939,63 +6032,14 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-9-1798066800000",
-      "title": "Kengo Kuma : l’architecte japonais qui fait disparaître les bâtiments dans la nature",
+      "id": "batiweb-rss-12-1798066800000",
+      "title": "Isolation des sols sous chape : isolants, épaisseur et règles à respecter en 2027",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/kengo-kuma-architecte-japonais-batiments-nature-47436",
-      "image": "https://img.batiweb.com/repo-images/article/47436/Kengo_Kuma_une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation",
-        "Biosourcé",
-        "Bâtiment"
-      ],
-      "summary": "Bois, bambou, pierre, papier : Kengo Kuma veut des bâtiments qui s’effacent derrière leurs matériaux. Le Japonais est aussi très présent en France, de Besançon à Marseille et à la gare Saint-Denis Pleyel. Biographie et œuvres majeures. Bois, bambou, pierre, papier : Kengo Kuma ve…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-10-1798066800000",
-      "title": "Tour Triangle à Paris : la tour de 180 mètres qui relance le débat sur la hauteur",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/tour-triangle-a-paris-une-prouesse-architecturale-entre-innovation-et-polemique-46107",
-      "image": "https://img.batiweb.com/repo-images/article/46107/tourtriangle-une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché"
-      ],
-      "summary": "Sa structure est achevée depuis avril 2026 : la Tour Triangle domine désormais la Porte de Versailles du haut de ses 180 mètres. Livraison annoncée au premier semestre 2027, programme, chiffres clés et polémiques : ce qu’il faut savoir sur le gratte-ciel le plus discuté de Paris.…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-11-1798066800000",
-      "title": "ERP de 5e catégorie : réglementation 2027, seuils et obligations",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/erp-5e-categorie-reglementation-40522",
-      "image": "https://img.batiweb.com/repo-images/article/40522/erp.jpg",
+      "url": "https://www.batiweb.com/actualites/developpement-durable/isolation-des-sols-sous-chape-une-solution-performante-pour-la-re2020-18162",
+      "image": "https://img.batiweb.com/repo-images/article/18162/isolation_des_sols_sous_chape.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
@@ -6007,12 +6051,12 @@
         "Marché",
         "Réglementation"
       ],
-      "summary": "Commerce, restaurant, cabinet, agence ou salle de sport : la plupart des petits établissements qui reçoivent du public sont des ERP de 5e catégorie. Le régime est allégé, mais il impose des règles précises en matière d’incendie, d’évacuation, de vérifications et d’accessibilité. …",
+      "summary": "Posée entre la dalle porteuse et la chape, la sous-couche isolante traite les déperditions par le plancher bas et, selon le produit, les bruits d’impact. Choix de l’isolant, classement mécanique, épaisseur, règles de pose et exigences réglementaires : ce qu’il faut savoir avant d…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-12-1798066800000",
+      "id": "batiweb-rss-13-1798066800000",
       "title": "Maison en pierre : quelle isolation choisir sans abîmer les murs ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -6035,38 +6079,37 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-13-1798066800000",
-      "title": "WC PMR en entreprise : réglementation, dimensions et obligations",
+      "id": "batiweb-rss-14-1798066800000",
+      "title": "Tour Triangle à Paris : la tour de 180 mètres qui relance le débat sur la hauteur",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/wc-pmr-pour-les-entreprises-quelle-est-la-reglementation-40474",
-      "image": "https://img.batiweb.com/repo-images/article/40474/WC.jpg",
+      "url": "https://www.batiweb.com/actualites/architecture/tour-triangle-a-paris-une-prouesse-architecturale-entre-innovation-et-polemique-46107",
+      "image": "https://img.batiweb.com/repo-images/article/46107/tourtriangle-une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
-      "highImpact": true,
-      "impactScore": 80,
+      "highImpact": false,
+      "impactScore": 72,
       "tags": [
         "Construction",
         "Produits",
-        "Marché",
-        "Réglementation"
+        "Marché"
       ],
-      "summary": "Lieux de travail et établissements recevant du public doivent disposer de sanitaires utilisables en autonomie par une personne en fauteuil roulant. Qui est concerné, combien de WC adaptés prévoir et quelles cotes respecter : le point sur la réglementation, texte par texte. Lieux …",
+      "summary": "Sa structure est achevée depuis avril 2026 : la Tour Triangle domine désormais la Porte de Versailles du haut de ses 180 mètres. Livraison annoncée au premier semestre 2027, programme, chiffres clés et polémiques : ce qu’il faut savoir sur le gratte-ciel le plus discuté de Paris.…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-14-1798066800000",
-      "title": "Accessibilité PMR : quelles obligations pour les bâtiments neufs et rénovés en 2027 ?",
+      "id": "batiweb-rss-15-1798066800000",
+      "title": "Anna Heringer : l’architecte allemande qui construit avec la terre, le bambou et les habitants",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/accessibilite-pmr-obligations-batiments-neufs-renoves-47053",
-      "image": "https://img.batiweb.com/repo-images/article/47053/Accessibilit%C3%A9_PMR_quelles_obligations_pour_les_b%C3%A2timents_neufs_et_r%C3%A9nov%C3%A9s_une.jpg",
+      "url": "https://www.batiweb.com/actualites/architecture/anna-heringer-architecte-allemande-architecture-terre-crue-durable-humaniste-47454",
+      "image": "https://img.batiweb.com/repo-images/article/47454/Anna_Heringer_une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
@@ -6077,46 +6120,22 @@
         "Produits",
         "Marché",
         "Réglementation",
-        "Confort d’été",
+        "Biosourcé",
         "Bâtiment"
       ],
-      "summary": "Logements, établissements recevant du public, locaux professionnels : chaque type de bâtiment obéit à ses propres règles d’accessibilité, et celles des lieux de travail ont été entièrement refondues en 2026. Construction neuve, travaux, attestation, sanctions : le point sur ce qu…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-15-1798066800000",
-      "title": "Appel d’offres public : comment préparer une réponse gagnante en 2027 ?",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-des-societes/repondre-appel-offres-public-guide-strategie-46965",
-      "image": "https://img.batiweb.com/repo-images/article/46965/reponse-appeloffres-une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Économie du bâtiment"
-      ],
-      "summary": "Marchés de travaux sans mise en concurrence jusqu’à 140 000 euros, critère environnemental obligatoire, prix seul banni : les règles de la commande publique ont changé. Seuils, lecture du DCE, mémoire technique, prix, pièces administratives et erreurs à éviter : le guide pour rép…",
+      "summary": "Encore étudiante, Anna Heringer construisait au Bangladesh, avec les villageois, une école en terre et en bambou devenue un manifeste. Vingt ans plus tard, l’architecte bavaroise est l’une des figures de la renaissance de la construction en terre crue. Parcours et projets clés. E…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
       "id": "batiweb-rss-16-1798066800000",
-      "title": "Ma Yansong : l’architecte chinois qui reconnecte la ville à la nature",
+      "title": "Toiture végétalisée : prix au m², avantages, inconvénients et obligations",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/ma-yansong-architecte-chinois-reconnecte-ville-nature-47377",
-      "image": "https://img.batiweb.com/repo-images/article/47377/Ma_Yansong_une.jpg",
+      "url": "https://www.batiweb.com/actualites/urbanisme/toiture-vegetalisee-prix-m2-avantages-et-inconvenients-40816",
+      "image": "https://img.batiweb.com/repo-images/article/40816/toiture.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
@@ -6128,65 +6147,19 @@
         "Marché",
         "Eau"
       ],
-      "summary": "Des tours qui se tordent, un opéra qui semble sculpté par le vent, un musée en forme de vaisseau à Los Angeles : Ma Yansong, fondateur de MAD Architects, veut réconcilier la ville moderne et le paysage. Parcours, idées et projets, dont l’immeuble UNIC à Paris. Des tours qui se to…",
+      "summary": "Extensive, semi-intensive ou intensive, une toiture végétalisée retient l’eau de pluie, protège l’étanchéité et accueille la biodiversité, mais elle pèse sur la structure et demande un entretien. Prix au m², règles de pose et obligation qui monte à 50 % des toitures en 2027 : le …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
       "id": "batiweb-rss-17-1798066800000",
-      "title": "Prime d’ancienneté dans le BTP : existe-t-elle et quels droits donne l’ancienneté ?",
+      "title": "Doublage collé : isoler ses murs par l’intérieur, mode d’emploi 2027",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/prime-d-anciennete-dans-le-btp-quand-peut-on-l-obtenir-40654",
-      "image": "https://img.batiweb.com/repo-images/article/40654/prime.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché"
-      ],
-      "summary": "Aucune convention collective du BTP n’impose de prime d’ancienneté. L’ancienneté ouvre pourtant des droits concrets aux ouvriers, ETAM et cadres : jours de congés supplémentaires, indemnité de licenciement, indemnité de départ à la retraite. Le point par statut, avec des exemples…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-18-1798066800000",
-      "title": "Toyo Ito : l’architecte japonais de l’immatériel et de la fluidité",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/toyo-ito-architecte-japonais-immateriel-fluidite-47507",
-      "image": "https://img.batiweb.com/repo-images/article/47507/Toyo_Ito_une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché"
-      ],
-      "summary": "De la médiathèque de Sendai aux abris collectifs construits après le tsunami de 2011, Toyo Ito a passé cinquante ans à alléger l’architecture. Biographie, œuvres et idées du lauréat du prix Pritzker 2013, maître à penser de SANAA. De la médiathèque de Sendai aux abris collectifs …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-19-1798066800000",
-      "title": "Isolation des sols sous chape : isolants, épaisseur et règles à respecter en 2027",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/developpement-durable/isolation-des-sols-sous-chape-une-solution-performante-pour-la-re2020-18162",
-      "image": "https://img.batiweb.com/repo-images/article/18162/isolation_des_sols_sous_chape.jpg",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/isoler-des-murs-par-l-interieur-avec-un-doublage-colle-40800",
+      "image": "https://img.batiweb.com/repo-images/article/40800/isolation.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
@@ -6198,7 +6171,59 @@
         "Marché",
         "Réglementation"
       ],
-      "summary": "Posée entre la dalle porteuse et la chape, la sous-couche isolante traite les déperditions par le plancher bas et, selon le produit, les bruits d’impact. Choix de l’isolant, classement mécanique, épaisseur, règles de pose et exigences réglementaires : ce qu’il faut savoir avant d…",
+      "summary": "Complexe isolant et plaque de plâtre collés en une seule opération, le doublage collé reste la solution la plus rapide pour isoler un mur par l’intérieur. Le NF DTU 25.42, révisé en 2026, admet désormais des isolants plus épais. Supports, épaisseurs, pose, limites et aides : ce q…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-18-1798066800000",
+      "title": "Tuiles solaires : un investissement rentable en 2027 ?",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/developpement-durable/tuiles-solaires-un-investissement-rentable-42009",
+      "image": "https://img.batiweb.com/repo-images/article/42009/tuiles_solaires_fonctionnement_prix.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation",
+        "Eau",
+        "Économie du bâtiment"
+      ],
+      "summary": "Plus discrètes que les panneaux, les tuiles solaires remplacent la couverture et produisent de l’électricité. Mais elles coûtent plus cher, produisent moins au mètre carré et, depuis juin 2026, la prime à l’autoconsommation a disparu. Fonctionnement, prix, aides restantes et calc…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-19-1798066800000",
+      "title": "Kengo Kuma : l’architecte japonais qui fait disparaître les bâtiments dans la nature",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/kengo-kuma-architecte-japonais-batiments-nature-47436",
+      "image": "https://img.batiweb.com/repo-images/article/47436/Kengo_Kuma_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation",
+        "Biosourcé",
+        "Bâtiment"
+      ],
+      "summary": "Bois, bambou, pierre, papier : Kengo Kuma veut des bâtiments qui s’effacent derrière leurs matériaux. Le Japonais est aussi très présent en France, de Besançon à Marseille et à la gare Saint-Denis Pleyel. Biographie et œuvres majeures. Bois, bambou, pierre, papier : Kengo Kuma ve…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7432,36 +7457,13 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-279-1797811200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-305-1797811200000",
       "title": "accompagnement urssaf 1",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
       "sourceType": "Fédération professionnelle",
       "region": "National",
       "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/accompagnement-urssaf-1",
-      "image": null,
-      "date": "2026-12-21",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-398-1797811200000",
-      "title": "arret maladie absences injustifiees",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/arret-maladie-absences-injustifiees",
       "image": null,
       "date": "2026-12-21",
       "access": "open",
@@ -10212,29 +10214,6 @@
         "Urbanisme"
       ],
       "summary": "Publication détectée dans le sitemap de ONAS — Observatoire National de l’Artificialisation des Sols. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-391-1797379200000",
-      "title": "apprentis mise a jour des salaires au 1er decembre 2026",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/apprentis-mise-a-jour-des-salaires-au-1er-decembre-2026",
-      "image": null,
-      "date": "2026-12-16",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
     },
@@ -13287,6 +13266,52 @@
       "collectMethod": "rss"
     },
     {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-6-1796860800000",
+      "title": "lancement de la campagne de sensibilisation",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/en/actualites-batiment/actualite/lancement-de-la-campagne-de-sensibilisation",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-7-1796860800000",
+      "title": "lancement de la campagne de sensibilisation",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/lancement-de-la-campagne-de-sensibilisation",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "cequami-rss-2-1796920658000",
       "title": "CertiRénov Conseil, Vente et Pose en sous-traitance : une nouvelle certification pour servir le marché des travaux d’amélioration énergétique",
       "source": "Céquami",
@@ -15062,29 +15087,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-362-1796342400000",
-      "title": "alerte fraude sur le doeth attention aux faux courriers de lurssaf",
-      "source": "FFB — Fédération Française du Bâtiment",
-      "sourceId": "ffb-federation-francaise-du-batiment",
-      "sourceType": "Fédération professionnelle",
-      "region": "National",
-      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/alerte-fraude-sur-le-doeth-attention-aux-faux-courriers-de-lurssaf",
-      "image": null,
-      "date": "2026-12-04",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Conjoncture",
-        "Économie du bâtiment",
-        "Entreprises"
-      ],
-      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "capeb-rss-2-1796381435000",
       "title": "Échec de la CMP sur le projet de loi logement : des avancées à rapidement préserver mais une relance de la rénovation à réellement engager !",
       "source": "CAPEB",
@@ -16050,52 +16052,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "cstb-sitemap-59-1796125454000",
-      "title": "transition energetique parc tertiaire",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/transition-energetique-parc-tertiaire",
-      "image": null,
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "cstb-sitemap-62-1796125454000",
-      "title": "safe plateforme essais assainissement europe",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/safe-plateforme-essais-assainissement-europe",
-      "image": null,
-      "date": "2026-12-01",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "ordre-des-architectes-cnoa-rss-5-1796117894000",
       "title": "ARCHINORMAND #2 : l’itinérance débute au Pavillon de Caen",
       "source": "Ordre des Architectes — CNOA",
@@ -16191,7 +16147,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batylab-rss-0-1796137271000",
+      "id": "batylab-rss-1-1796137271000",
       "title": "Appel à Communs « Mobiliser les communs pour la Transition écologique »",
       "source": "Batylab",
       "sourceId": "batylab",
@@ -16838,29 +16794,6 @@
       "summary": "Faites le point sur les compétences de votre équipe grâce à ARTICompétences !",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "cstb-sitemap-67-1795704667000",
-      "title": "rapport activite 2025 cstb",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/centre-ressources/toutes-nos-ressources/rapport-activite-2025-cstb",
-      "image": null,
-      "date": "2026-11-26",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "ordre-des-architectes-cnoa-rss-7-1795682749000",
@@ -17658,52 +17591,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "cstb-sitemap-52-1795535799000",
-      "title": "nouvelle direction sante ambiances mobilites",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/nouvelle-direction-sante-ambiances-mobilites",
-      "image": null,
-      "date": "2026-11-24",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "cstb-sitemap-60-1795535799000",
-      "title": "developper reparation durable batiment",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/developper-reparation-durable-batiment",
-      "image": null,
-      "date": "2026-11-24",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "ordre-des-architectes-cnoa-rss-8-1795512864000",
       "title": "Les communes du Calvados accompagnées pour réussir leurs consultations de maîtrise d’œuvre",
       "source": "Ordre des Architectes — CNOA",
@@ -18421,7 +18308,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batylab-rss-1-1795085230000",
+      "id": "batylab-rss-2-1795085230000",
       "title": "AMI – Recherche de gisements destinés au réemploi",
       "source": "Batylab",
       "sourceId": "batylab",
@@ -18860,7 +18747,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-233-1794787200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-259-1794787200000",
       "title": "158 btpcom recteur btp77",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -19130,7 +19017,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-173-1794528000000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-199-1794528000000",
       "title": "parlement senat frederic carre appelle sursaut",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -19295,7 +19182,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batylab-rss-2-1794491927000",
+      "id": "batylab-rss-3-1794491927000",
       "title": "Trophées du Bâtiment Passif 2027 : les candidatures sont ouvertes !",
       "source": "Batylab",
       "sourceId": "batylab",
@@ -19953,7 +19840,99 @@
       "collectMethod": "sitemap_fast"
     },
     {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-13-1793750400000",
+      "title": "prevenir et guerir les difficultes des entreprises",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/en/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-14-1793750400000",
+      "title": "prevenir et guerir les difficultes des entreprises",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/actualite/prevenir-et-guerir-les-difficultes-des-entreprises",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "ffb-federation-francaise-du-batiment-sitemap-22-1793750400000",
+      "title": "budget 2027",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/en/actualites-batiment/presse/budget-2027",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-23-1793750400000",
+      "title": "budget 2027",
+      "source": "FFB — Fédération Française du Bâtiment",
+      "sourceId": "ffb-federation-francaise-du-batiment",
+      "sourceType": "Fédération professionnelle",
+      "region": "National",
+      "url": "https://www.ffbatiment.fr/actualites-batiment/presse/budget-2027",
+      "image": null,
+      "date": "2026-11-04",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Conjoncture",
+        "Économie du bâtiment",
+        "Entreprises"
+      ],
+      "summary": "Publication détectée dans le sitemap de FFB — Fédération Française du Bâtiment. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "ffb-federation-francaise-du-batiment-sitemap-43-1793750400000",
       "title": "avancees ffb 2026",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -19976,7 +19955,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-70-1793750400000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-91-1793750400000",
       "title": "ffb 2026 2027 combats en cours",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -20454,7 +20433,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batylab-rss-3-1793368334000",
+      "id": "batylab-rss-4-1793368334000",
       "title": "Appel à projets pour sécuriser les pratiques de réemploi dans le bâtiment",
       "source": "Batylab",
       "sourceId": "batylab",
@@ -20849,7 +20828,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-134-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-154-1792713600000",
       "title": "legislatives prios 1 2",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -20872,7 +20851,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-135-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-155-1792713600000",
       "title": "legislatives prios 3 4",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -20895,7 +20874,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-136-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-156-1792713600000",
       "title": "legislatives prios 5 6",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -20918,7 +20897,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-137-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-157-1792713600000",
       "title": "legislatives prios 7 8",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -20941,7 +20920,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-138-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-158-1792713600000",
       "title": "legislatives prios 9 10",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -20964,7 +20943,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-139-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-159-1792713600000",
       "title": "legislatives prios 11 12",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -20987,7 +20966,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-140-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-160-1792713600000",
       "title": "legislatives prios 13 14",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -21010,7 +20989,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-141-1792713600000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-161-1792713600000",
       "title": "legislatives prios 15 16",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -23209,7 +23188,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batylab-rss-4-1790341863000",
+      "id": "batylab-rss-5-1790341863000",
       "title": "Réseau Bâtiment Durable : enquête auprès des acteurs du bâtiment",
       "source": "Batylab",
       "sourceId": "batylab",
@@ -23401,7 +23380,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batylab-rss-5-1790250705000",
+      "id": "batylab-rss-6-1790250705000",
       "title": "Appel à candidatures « Build (Back) Better : de la prévention à la reconstruction »",
       "source": "Batylab",
       "sourceId": "batylab",
@@ -23427,7 +23406,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batylab-rss-6-1790245968000",
+      "id": "batylab-rss-7-1790245968000",
       "title": "MOOC – Déconstruction sélective",
       "source": "Batylab",
       "sourceId": "batylab",
@@ -23453,7 +23432,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "batylab-rss-7-1790234052000",
+      "id": "batylab-rss-8-1790234052000",
       "title": "Auto-Réhabilitation Accompagnée (ARA) – Publication de l’étude Breizh’Réno Partage",
       "source": "Batylab",
       "sourceId": "batylab",
@@ -23767,7 +23746,7 @@
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "batylab-rss-8-1790174363000",
+      "id": "batylab-rss-9-1790174363000",
       "title": "Questionnaire Filière Paille en Bretagne",
       "source": "Batylab",
       "sourceId": "batylab",
@@ -23841,7 +23820,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-79-1789603200000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-99-1789603200000",
       "title": "gouvernement frederic carre rencontre vincent jeanbrun",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
@@ -23885,31 +23864,6 @@
       "summary": "Publication détectée dans le sitemap de Atmo France. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
       "premiumSummary": "",
       "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "batylab-rss-9-1789646684000",
-      "title": "Appel à participations : Nuits de l’Orientation",
-      "source": "Batylab",
-      "sourceId": "batylab",
-      "sourceType": "Centre ressources bâtiment durable",
-      "region": "Bretagne",
-      "url": "https://www.batylab.bzh/appel-a-participations-nuits-de-lorientation",
-      "image": null,
-      "date": "2026-09-17",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Bâtiment durable",
-        "Bretagne",
-        "REX",
-        "Réglementation",
-        "Bâtiment"
-      ],
-      "summary": "Dans le cadre de l’organisation des prochaines Nuits de l’Orientation, nous cherchons des professionnels passionnés et inspirants pour venir partager leur parcours, leur quotidien et leur vision de leur métier, aux nombreux visiteurs qui se questionnent (jeunes en quête d’orienta…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
     },
     {
       "id": "bois-com-sitemap-77-1789635180000",
@@ -24443,30 +24397,6 @@
       "collectMethod": "rss"
     },
     {
-      "id": "cstb-sitemap-61-1788446713000",
-      "title": "renforcer securite eau potable",
-      "source": "CSTB",
-      "sourceId": "cstb",
-      "sourceType": "Organisme technique",
-      "region": "National",
-      "url": "https://www.cstb.fr/communiques-de-presse/renforcer-securite-eau-potable",
-      "image": null,
-      "date": "2026-09-03",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Technique",
-        "Innovation",
-        "Construction",
-        "Eau"
-      ],
-      "summary": "Publication détectée dans le sitemap de CSTB. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
       "id": "oreo-bretagne-sitemap-59-1788341283000",
       "title": "cyanobacteries toxines baignade eau douce bretagne",
       "source": "OREO Bretagne",
@@ -24515,7 +24445,7 @@
       "collectMethod": "rss"
     },
     {
-      "id": "ffb-federation-francaise-du-batiment-sitemap-323-1788220800000",
+      "id": "ffb-federation-francaise-du-batiment-sitemap-349-1788220800000",
       "title": "actu simple 31",
       "source": "FFB — Fédération Française du Bâtiment",
       "sourceId": "ffb-federation-francaise-du-batiment",
