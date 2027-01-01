@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2027-01-01T13:29:40.199Z",
+  "generatedAt": "2027-01-01T21:39:57.416Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2187,6 +2187,55 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "batiweb-rss-0-1798821660000",
+      "title": "Normes feu et sols pour stands et salons : ce que doivent savoir les professionnels",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/publi-redactionnels/normes-feu-et-sols-pour-stands-et-salons-ce-que-doivent-savoir-les-professionnels-49802",
+      "image": "https://img.batiweb.com/repo-images/publi/49802/pose-moquette-evenementielle-salon.jpg",
+      "date": "2027-01-01",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation"
+      ],
+      "summary": "Moquette, PVC, dalles : quel classement au feu pour les sols de stands et de salons ? Réglementation ERP, Euroclasses et conditions de pose. Moquette, PVC, dalles : quel classement au feu pour les sols de stands et de salons ? Réglementation ERP, Euroclasses et conditions de pose…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-1-1798815840000",
+      "title": "QBE résiliation décennale artisan : comment rester couvert en 2027",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/legislation/qbe-resiliation-decennale-artisan-comment-rester-couvert-en-2027-49801",
+      "image": "https://img.batiweb.com/repo-images/article/49801/artisan-courrier-resiliation-decennale.jpg",
+      "date": "2027-01-01",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Eau",
+        "Bâtiment"
+      ],
+      "summary": "QBE résilie tout son portefeuille décennale au 1er janvier 2027. Les chantiers ouverts restent garantis, les nouveaux exigent un autre assureur. QBE résilie tout son portefeuille décennale au 1er janvier 2027. Les chantiers ouverts restent garantis, les nouveaux exigent un autre …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "novethic-rss-0-1798808400000",
       "title": "Voici les dix articles les plus lus en 2026 sur Novethic",
       "source": "Novethic",
@@ -2287,7 +2336,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-0-1798788600000",
+      "id": "vert-rss-0-1798810440000",
+      "title": "Incendies, sécheresse, inondations… Retrouvez toutes les conséquences d’El Niño sur notre carte du monde interactive",
+      "source": "Vert",
+      "sourceId": "vert",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://vert.eco/climat/incendies-secheresse-inondations-retrouvez-toutes-les-consequences-del-nino-sur-notre-carte-du-monde-interactive/",
+      "image": "https://r2.vert.eco/2026/12/31142944/image-44626cde-a248-803a-898c-db5a2fc1a850.png",
+      "date": "2027-01-01",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Écologie",
+        "Climat",
+        "Politiques publiques",
+        "Confort d’été"
+      ],
+      "summary": "L’année 2026 a été marquée par les catastrophes climatiques liées à l’anomalie océanique El Niño. Ce phénomène naturel, dont l’épisode actuel est particulièrement virulent, devrait atteindre son pic début 2027. Vert a recensé les principales conséquences d’El Niño à travers le mo…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "vert-rss-1-1798788600000",
       "title": "Surveillance des PFAS, réduction du cadmium et tirs de loups : tout ce qui change au 1er janvier 2027 sur l’écologie",
       "source": "Vert",
       "sourceId": "vert",
@@ -2438,7 +2512,82 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1798797215000",
+      "id": "lenergeek-rss-0-1798808520000",
+      "title": "1er janvier 2027 : hausse de 3,9% du prix du gaz",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2027/01/01/gaz-prix-hausse-janvier-2027-cre/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/14db5bff-prix-du-gaz-janvier-2027-1600x1066-1.jpg",
+      "date": "2027-01-01",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Économie du bâtiment"
+      ],
+      "summary": "À compter du 1er janvier 2027, le prix du gaz augmente de 3,9% en France, entraînant une hausse moyenne de 12 euros par facture. Cette décision de la Commission de régulation de l'énergie s'inscrit dans un contexte de tensions géopolitiques et de fluctuations des marchés internat…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1798807812000",
+      "title": "Cyberattaque chez Suez : pourquoi la protection des services numériques de l’eau est cruciale",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2027/01/01/cyberattaque-chez-suez-pourquoi-la-protection-des-services-numeriques-de-leau-est-cruciale/",
+      "image": null,
+      "date": "2027-01-01",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Eau",
+        "Confort d’été"
+      ],
+      "summary": "Les clients de Suez ont été informés d’un incident touchant certains services en ligne. Selon une notification rapportée par deux médias spécialisés, la CNIL a été avisée ; aucune fuite de données n’est confirmée et la distribution d’eau n’est pas affectée. L’article Cyberattaque…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1798804279000",
+      "title": "Tempête Éric EN DIRECT : 400 000 foyers privés de courant, Enedis mobilise ses renforts",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2027/01/01/tempete-eric-coupures-electricite-enedis-1er-janvier-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2027/01/d9de5327-enedis-travaux-ligne-electrique-archive-2017-1600x1066-1.jpg",
+      "date": "2027-01-01",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "Enedis signale 400 000 foyers privés d’électricité dans un communiqué relayé à 16 h 14, contre 52 000 clients à 11 h. 1 500 techniciens sont mobilisés ; les interventions dépendent des conditions de sécurité. L’article Tempête Éric EN DIRECT : 400 000 foyers privés de courant, En…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-3-1798797215000",
       "title": "Biogaz : la réversion de 90 % des recettes de certaines garanties d’origine validée",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2463,7 +2612,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1798788000000",
+      "id": "lenergeek-rss-4-1798788000000",
       "title": "Glisser une boule d’aluminium dans la machine à laver, pourquoi c’est utile et comment cela améliore votre linge",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2489,7 +2638,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1798787240000",
+      "id": "lenergeek-rss-5-1798787240000",
       "title": "Chaudière à bois et prime CEE : quels chauffages garder dès le 1er février ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2515,7 +2664,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1798786215000",
+      "id": "lenergeek-rss-6-1798786215000",
       "title": "Mettre ces objets dans le lave-vaisselle peut vous faire consommer des milliers de microparticules toxiques à chaque repas",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2541,7 +2690,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1798784436000",
+      "id": "lenergeek-rss-7-1798784436000",
       "title": "Une découverte chinoise pourrait permettre à des personnes de survivre à une contamination nucléaire",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2565,7 +2714,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1798783456000",
+      "id": "lenergeek-rss-8-1798783456000",
       "title": "Fiscalité du nucléaire : un décret encadre le remboursement des trop-perçus",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2590,7 +2739,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1798768453000",
+      "id": "lenergeek-rss-9-1798768453000",
       "title": "Éolien en mer : certains anciens contrats de soutien pourront être adaptés en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2615,7 +2764,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-0-1798810159000",
+      "id": "le-commerce-du-bois-sitemap-0-1798839579000",
       "title": "ressources themis",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2641,7 +2790,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-1-1798810159000",
+      "id": "le-commerce-du-bois-sitemap-1-1798839579000",
       "title": "actualites",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -2667,7 +2816,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "le-commerce-du-bois-sitemap-2-1798810159000",
+      "id": "le-commerce-du-bois-sitemap-2-1798839579000",
       "title": "ressources",
       "source": "Le Commerce du Bois",
       "sourceId": "le-commerce-du-bois",
@@ -3471,7 +3620,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-1-1798696800000",
+      "id": "vert-rss-2-1798696800000",
       "title": "Nouvel an : pourquoi les feux d’artifice épuisent les oiseaux",
       "source": "Vert",
       "sourceId": "vert",
@@ -3678,7 +3827,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1798753896000",
+      "id": "lenergeek-rss-10-1798753896000",
       "title": "Solaire : l’Angleterre investit jusqu’à 25 millions de livres supplémentaires pour son système de santé",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3704,7 +3853,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1798739802000",
+      "id": "lenergeek-rss-11-1798739802000",
       "title": "Hydroélectricité : le budget 2027 modifie le calcul de la redevance des exploitants",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3729,7 +3878,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1798724985000",
+      "id": "lenergeek-rss-12-1798724985000",
       "title": "Carbone aux frontières : de nouvelles valeurs de référence pour le ciment turc et l’acier égyptien",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3755,7 +3904,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1798721460000",
+      "id": "lenergeek-rss-13-1798721460000",
       "title": "L’énergie bondit de 41 % en Bourse en Europe, mais qui en profite ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3781,7 +3930,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1798719843000",
+      "id": "lenergeek-rss-14-1798719843000",
       "title": "Uranium : le Kazakhstan a multiplié sa production par douze et creuse l’écart avec ses concurrents",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3806,7 +3955,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1798714200000",
+      "id": "lenergeek-rss-15-1798714200000",
       "title": "En novembre, deux barils sur trois exportés par le Golfe sont passés par Ormuz",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3830,7 +3979,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1798706160000",
+      "id": "lenergeek-rss-16-1798706160000",
       "title": "Le Brent gagne 3,7 % entre menaces de frappes en Iran et attaques en Arabie saoudite",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3856,7 +4005,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1798705680000",
+      "id": "lenergeek-rss-17-1798705680000",
       "title": "Face à une menace nucléaire, Washington veut gagner du temps grâce à l’IA",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3880,7 +4029,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1798701600000",
+      "id": "lenergeek-rss-18-1798701600000",
       "title": "Yacyretá a annoncé que le débit du fleuve Paraná a excédé de 113 % la moyenne historique de décembre, avec une diminution progressive attendue",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3904,7 +4053,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1798700799000",
+      "id": "lenergeek-rss-19-1798700799000",
       "title": "Désembouage des radiateurs : pourquoi la prime CEE dépend du chauffage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3930,7 +4079,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1798699834000",
+      "id": "lenergeek-rss-20-1798699834000",
       "title": "En 1972, la Floride a déposé jusqu’à 2 millions de pneus sous l’eau pour fabriquer un récif : 50 ans plus tard, leur retrait est nécessaire",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3955,7 +4104,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1798698300000",
+      "id": "lenergeek-rss-21-1798698300000",
       "title": "La fin anticipée des contrats solaires S06 et S10 se jouera en trois temps en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3979,7 +4128,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1798698006000",
+      "id": "lenergeek-rss-22-1798698006000",
       "title": "Face à la peur des agents IA, l’ANSSI et la DGSE demandent de se préparer à une coupure d’Internet",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4004,7 +4153,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1798697880000",
+      "id": "lenergeek-rss-23-1798697880000",
       "title": "La côte Ouest concentre 61 % de la hausse des stocks de pétrole américains",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4025,81 +4174,6 @@ window.BATIVEILLE_DATA = {
         "Confort d’été"
       ],
       "summary": "Les États-Unis ont stocké près de cinq millions de barils de brut supplémentaires en une semaine. Trois millions l’ont été dans l’Ouest américain. De quoi effacer, en sept jours, la baisse enregistrée dans la région depuis fin novembre. L’article La côte Ouest concentre 61 % de l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-21-1798696338000",
-      "title": "Pompes à chaleur : les règles des primes CEE changent pour les chauffages d’appoint",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/31/pompe-chaleur-cee-chauffage-appoint-fevrier-2027/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/c549672b-unite-murale-pompe-chaleur-appoint-cee-1600x1066-1.jpg",
-      "date": "2026-12-31",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation",
-        "Économie du bâtiment"
-      ],
-      "summary": "Un arrêté publié au Journal officiel le 31 décembre 2026 modifie les règles de contrôle de certains travaux de chauffage financés par les certificats d’économies d’énergie. À partir du 1er février 2027, la présence d’un appareil d’appoint sera appréciée selon des conditions préci…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1798696295000",
-      "title": "Après la fin de la prime au rétrofit, que financeront les fournisseurs d’énergie ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/31/prime-retrofit-2027-cee-fournisseurs-energie/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/450bdeaa-retrofit-electrique-2cv-amsterdam-1600x1066-1.jpg",
-      "date": "2026-12-31",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Économie du bâtiment"
-      ],
-      "summary": "Le 1er janvier 2027, l’État supprime la prime au rétrofit. Pour les particuliers qui font électrifier une voiture, les certificats d’économies d’énergie existent déjà. Pour connaître le montant de l’aide en euros, il faudra regarder l’offre du fournisseur. L’article Après la fin …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1798692300000",
-      "title": "Les stocks de gaz français sont à moitié pleins. À quel débit peut-on les vider ?",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/31/stocks-gaz-france-debit-soutirage-hiver/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/a1db8394-terminal-methanier-montoir-de-bretagne-1600x1066-1.jpg",
-      "date": "2026-12-31",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "Les stockages français sont remplis à 50,26 % au 30 décembre. Si le froid s’installe en février, la vitesse à laquelle on pourra en extraire le gaz comptera autant que la quantité encore disponible. Et cette vitesse diminue à mesure que les réserves se vident. L’article Les stock…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4578,7 +4652,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-2-1798625749000",
+      "id": "vert-rss-3-1798625749000",
       "title": "«Une étape porteuse d’espoir» : la majorité des produits issus de la déforestation interdits dans l’Union européenne",
       "source": "Vert",
       "sourceId": "vert",
@@ -4604,7 +4678,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-3-1798619400000",
+      "id": "vert-rss-4-1798619400000",
       "title": "C’est une première en Europe : dans cette commune du Sud de l’Italie, les abeilles ont désormais des droits",
       "source": "Vert",
       "sourceId": "vert",
@@ -4833,7 +4907,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-4-1798524000000",
+      "id": "vert-rss-5-1798524000000",
       "title": "Le grand bêtisier écolo de l’année 2026",
       "source": "Vert",
       "sourceId": "vert",
@@ -4984,27 +5058,28 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-1-1798564545000",
-      "title": "C’était 2026 dans le Grand Paris !",
+      "id": "le-journal-du-grand-paris-rss-1-1798555670000",
+      "title": "Prospective – L’agenda du Grand Paris pour l’année 2027",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
       "sourceType": "Presse professionnelle",
       "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/cetait-2026/",
+      "url": "https://www.lejournaldugrandparis.fr/prospective-lagenda-du-grand-paris-pour-lannee-2027/",
       "image": null,
       "date": "2026-12-29",
       "access": "Accès gratuit partiel",
       "official": false,
       "highImpact": false,
-      "impactScore": 88,
+      "impactScore": 96,
       "tags": [
         "Presse professionnelle",
         "Grand Paris",
         "Urbanisme",
         "Immobilier",
-        "Bâtiment"
+        "Eau",
+        "Énergie"
       ],
-      "summary": "Des adieux d'Anne Hidalgo en janvier au doublement de la taxe sur les logements vacants à Paris en décembre, Le journal du Grand Paris revient sur l'année 2026 en une trentaine articles. Victoire d'Emmanuel Grégoire aux municipales, plan de 2 millions de logements, report des lig…",
+      "summary": "Le RER E doit atteindre Mantes-la-Jolie le 28 février, le CDG express relier la gare de l’Est à Roissy un mois plus tard, puis la ligne 15 Sud et la ligne 18 du Grand Paris express jusqu’à Orly ouvriront à l’automne. Entre-temps, les Français auront élu un nouveau président de la…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5080,6 +5155,31 @@ window.BATIVEILLE_DATA = {
         "Immobilier"
       ],
       "summary": "Directrice du résidentiel francilien du promoteur depuis 2019, Ouissam Mokaddem prendra le 1er janvier 2027 la direction générale déléguée de Sogeprom Ile-de-France. Elle succède à Loïc Madeline, parti à la retraite après quarante ans de carrière. Directrice du résidentiel franci…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-journal-du-grand-paris-rss-5-1798532145000",
+      "title": "Rétrospective : C’était 2026 dans le Grand Paris !",
+      "source": "Le Journal du Grand Paris",
+      "sourceId": "le-journal-du-grand-paris",
+      "sourceType": "Presse professionnelle",
+      "region": "Île-de-France",
+      "url": "https://www.lejournaldugrandparis.fr/cetait-2026/",
+      "image": null,
+      "date": "2026-12-29",
+      "access": "Accès gratuit partiel",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Grand Paris",
+        "Urbanisme",
+        "Immobilier",
+        "Bâtiment"
+      ],
+      "summary": "Des adieux d'Anne Hidalgo en janvier au doublement de la taxe sur les logements vacants à Paris en décembre, Le journal du Grand Paris revient sur l'année 2026 en une trentaine articles. Victoire d'Emmanuel Grégoire aux municipales, plan de 2 millions de logements, report des lig…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5187,7 +5287,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-5-1798467439000",
+      "id": "vert-rss-6-1798467439000",
       "title": "Inondations au Paraguay, coulées de boues au Pérou et chaleur extrême en Bolivie : le phénomène El Niño fait des centaines de morts",
       "source": "Vert",
       "sourceId": "vert",
@@ -5263,7 +5363,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-5-1798448033000",
+      "id": "le-journal-du-grand-paris-rss-6-1798448033000",
       "title": "Ambition Paris-Saclay 2035 : la région obtient 30 millions d’euros de l’État et double la mise",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -5289,7 +5389,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-6-1798447347000",
+      "id": "le-journal-du-grand-paris-rss-7-1798447347000",
       "title": "Sous-occupation en Ile-de-France : un quart des ménages « vit au large »",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -5313,7 +5413,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-7-1798446910000",
+      "id": "le-journal-du-grand-paris-rss-8-1798446910000",
       "title": "Ligne J : huit rames supplémentaires pour rétablir l’offre entre Paris et Les Mureaux",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -5390,7 +5490,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-6-1798351200000",
+      "id": "vert-rss-7-1798351200000",
       "title": "Vert grandit et vous présente ses nouvelles plumes",
       "source": "Vert",
       "sourceId": "vert",
@@ -5466,7 +5566,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-7-1798264800000",
+      "id": "vert-rss-8-1798264800000",
       "title": "Marine Le Pen aime les chats, mais le RN vote pour l’élevage intensif : l’extrême droite est-elle vraiment l’amie des animaux ?",
       "source": "Vert",
       "sourceId": "vert",
@@ -5517,7 +5617,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "vert-rss-8-1798180200000",
+      "id": "vert-rss-9-1798180200000",
       "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
       "source": "Vert",
       "sourceId": "vert",
@@ -5568,7 +5668,30 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-0-1798153200000",
+      "id": "batiweb-rss-2-1798153200000",
+      "title": "Métiers du BTP qui recrutent le plus en 2026 : maçons et électriciens en tête",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/quels-sont-les-20-metiers-du-btp-qui-recrutent-le-plus-42631",
+      "image": "https://img.batiweb.com/repo-images/article/42631/btp-recrutement-emploi.jpg",
+      "date": "2026-12-24",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché"
+      ],
+      "summary": "Maçons, électriciens, plombiers : les 15 métiers du BTP qui recrutent le plus en 2026, d’après l’enquête BMO de France Travail. Maçons, électriciens, plombiers : les 15 métiers du BTP qui recrutent le plus en 2026, d’après l’enquête BMO de France Travail. Métiers du BTP qui recru…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-3-1798153200000",
       "title": "Convention collective du BTP : les droits des ouvriers du bâtiment en 2026",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5592,7 +5715,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-1-1798153200000",
+      "id": "batiweb-rss-4-1798153200000",
       "title": "DTU 32 construction métallique : normes en vigueur et classes d’exécution",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5617,30 +5740,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-2-1798153200000",
-      "title": "Métiers du BTP qui recrutent le plus en 2026 : maçons et électriciens en tête",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/quels-sont-les-20-metiers-du-btp-qui-recrutent-le-plus-42631",
-      "image": "https://img.batiweb.com/repo-images/article/42631/btp-recrutement-emploi.jpg",
-      "date": "2026-12-24",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché"
-      ],
-      "summary": "Maçons, électriciens, plombiers : les 15 métiers du BTP qui recrutent le plus en 2026, d’après l’enquête BMO de France Travail. Maçons, électriciens, plombiers : les 15 métiers du BTP qui recrutent le plus en 2026, d’après l’enquête BMO de France Travail. Métiers du BTP qui recru…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-3-1798102200000",
+      "id": "batiweb-rss-5-1798102200000",
       "title": "DPE : le coefficient de l'électricité abaissé à 1,7 au 1er janvier 2027",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -5661,30 +5761,6 @@ window.BATIVEILLE_DATA = {
         "Énergie"
       ],
       "summary": "Au 1er janvier, le coefficient électrique du DPE passe de 1,9 à 1,7. Un projet d'arrêté prolongerait les aides CEE au solaire thermique. Au 1er janvier, le coefficient électrique du DPE passe de 1,9 à 1,7. Un projet d'arrêté prolongerait les aides CEE au solaire thermique. DPE : …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "vert-rss-9-1798092000000",
-      "title": "Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
-      "source": "Vert",
-      "sourceId": "vert",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://vert.eco/chaleurs-actuelles/comment-convaincre-vos-proches-de-ne-pas-voter-pour-lextreme-droite-notre-guide-ultime-2/",
-      "image": "https://r2.vert.eco/2026/12/18165846/image-43a26cde-a248-8021-96b6-e8afcfcfe767-1024x683.png",
-      "date": "2026-12-24",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Écologie",
-        "Climat",
-        "Politiques publiques"
-      ],
-      "summary": "Défaite de famille. À mesure que le vote pour le Rassemblement national progresse, vous avez plus de risques de retrouver un ou une de ses électeur·ices dans votre famille ou parmi vos proches. Vert vous donne cinq astuces pour apprendre à dialoguer sans s’engueuler… et peut-être…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -5942,63 +6018,14 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-4-1798066800000",
-      "title": "Appel d’offres public : comment préparer une réponse gagnante en 2027 ?",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-des-societes/repondre-appel-offres-public-guide-strategie-46965",
-      "image": "https://img.batiweb.com/repo-images/article/46965/reponse-appeloffres-une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Économie du bâtiment"
-      ],
-      "summary": "Marchés de travaux sans mise en concurrence jusqu’à 140 000 euros, critère environnemental obligatoire, prix seul banni : les règles de la commande publique ont changé. Seuils, lecture du DCE, mémoire technique, prix, pièces administratives et erreurs à éviter : le guide pour rép…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-5-1798066800000",
-      "title": "Bjarke Ingels : l’architecte danois qui transforme les contraintes en projets",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/bjarke-ingels-architecte-danois-urbanisme-durable-architecture-innovante-47364",
-      "image": "https://img.batiweb.com/repo-images/article/47364/Bjarke_Ingels_une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Une centrale à déchets coiffée d’une piste de ski, un immeuble en forme de huit, une pyramide tordue à Manhattan : Bjarke Ingels a fait de BIG l’une des agences les plus médiatisées au monde. Parcours, méthode et projets clés, dont les Galeries Lafayette des Champs-Élysées et la …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
       "id": "batiweb-rss-6-1798066800000",
-      "title": "Alejandro Aravena : l’architecte chilien qui construit la ville avec ses habitants",
+      "title": "Francis Kéré : l’architecte de la terre crue, de la communauté et de la dignité",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/alejandro-aravena-architecte-chilien-logement-social-participatif-47511",
-      "image": "https://img.batiweb.com/repo-images/article/47511/aravena_alejandro_une.jpg",
+      "url": "https://www.batiweb.com/actualites/architecture/francis-kere-architecte-terre-crue-communaute-dignite-47439",
+      "image": "https://img.batiweb.com/repo-images/article/47439/Francis_K%C3%A9r%C3%A9_une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
@@ -6008,206 +6035,14 @@ window.BATIVEILLE_DATA = {
         "Construction",
         "Produits",
         "Marché",
-        "Bâtiment"
+        "Biosourcé"
       ],
-      "summary": "Construire la moitié d’une maison et laisser les familles terminer le reste : l’idée d’Alejandro Aravena et de son agence Elemental a changé la façon de penser le logement social. Parcours, méthode et projets du lauréat du prix Pritzker 2016. Construire la moitié d’une maison et …",
+      "summary": "Né dans un village sans école du Burkina Faso, Francis Kéré a construit sa première école à Gando alors qu’il était encore étudiant à Berlin. Vingt ans plus tard, il est devenu le premier architecte africain lauréat du prix Pritzker. Parcours et projets clés. Né dans un village s…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
       "id": "batiweb-rss-7-1798066800000",
-      "title": "Junya Ishigami : l’architecte japonais qui dessine l’invisible",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/junya-ishigami-architecte-japonais-dessine-invisible-47537",
-      "image": "https://img.batiweb.com/repo-images/article/47537/Junya_Ishigami_une%20.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Eau"
-      ],
-      "summary": "Passé par SANAA, Junya Ishigami pousse la légèreté jusqu’à l’extrême : forêts de poteaux, toitures de plusieurs dizaines de mètres sans appui, maisons creusées dans le sol. Parcours, projets clés et idées d’un architecte exposé en 2018 à la Fondation Cartier. Passé par SANAA, Jun…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-8-1798066800000",
-      "title": "Toyo Ito : l’architecte japonais de l’immatériel et de la fluidité",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/toyo-ito-architecte-japonais-immateriel-fluidite-47507",
-      "image": "https://img.batiweb.com/repo-images/article/47507/Toyo_Ito_une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché"
-      ],
-      "summary": "De la médiathèque de Sendai aux abris collectifs construits après le tsunami de 2011, Toyo Ito a passé cinquante ans à alléger l’architecture. Biographie, œuvres et idées du lauréat du prix Pritzker 2013, maître à penser de SANAA. De la médiathèque de Sendai aux abris collectifs …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-9-1798066800000",
-      "title": "Jean Nouvel : l’architecte français de la lumière, des paradoxes et des signes",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/jean-nouvel-architecte-francais-lumiere-paradoxes-signes-47626",
-      "image": "https://img.batiweb.com/repo-images/article/47626/Jean_nouvel_une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation"
-      ],
-      "summary": "Institut du monde arabe, musée du quai Branly, Louvre Abou Dabi, Philharmonie de Paris : à plus de 80 ans, Jean Nouvel reste l’architecte français le plus connu dans le monde. Biographie, œuvres majeures, méthode et controverses du lauréat du prix Pritzker 2008. Institut du monde…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-10-1798066800000",
-      "title": "Quelles normes respecter pour construire une maison en 2027 ?",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/legislation/normes-construction-maison-47056",
-      "image": "https://img.batiweb.com/repo-images/article/47056/Quelles_sont_les_normes_%C3%A0_respecter_pour_la_construction_dune_maison_en_2025_une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation",
-        "RE2020",
-        "Carbone"
-      ],
-      "summary": "RE2020 et son palier carbone de 2028, étude de sol étendue à 55 % du territoire, permis de construire, attestations et assurances : les règles qui s’imposent à une maison neuve en 2027, chiffres officiels à l’appui. RE2020 et son palier carbone de 2028, étude de sol étendue à 55 …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-11-1798066800000",
-      "title": "Les chiffres clés du bâtiment en 2026",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-des-societes/chiffres-cles-batiment-48226",
-      "image": "https://img.batiweb.com/repo-images/article/48226/chiffresbatiment-2025-une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation",
-        "Bâtiment"
-      ],
-      "summary": "Chiffre d’affaires, entreprises, emploi, construction de logements, prix des matériaux : l’essentiel des données du secteur à fin 2026, d’après la FFB, la CAPEB et le service statistique du ministère, avec les prévisions pour 2027. Chiffre d’affaires, entreprises, emploi, constru…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-12-1798066800000",
-      "title": "Isolation des sols sous chape : isolants, épaisseur et règles à respecter en 2027",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/developpement-durable/isolation-des-sols-sous-chape-une-solution-performante-pour-la-re2020-18162",
-      "image": "https://img.batiweb.com/repo-images/article/18162/isolation_des_sols_sous_chape.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché",
-        "Réglementation"
-      ],
-      "summary": "Posée entre la dalle porteuse et la chape, la sous-couche isolante traite les déperditions par le plancher bas et, selon le produit, les bruits d’impact. Choix de l’isolant, classement mécanique, épaisseur, règles de pose et exigences réglementaires : ce qu’il faut savoir avant d…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-13-1798066800000",
-      "title": "Maison en pierre : quelle isolation choisir sans abîmer les murs ?",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/vie-pratique/maison-en-pierre-quelle-isolation-choisir-42283",
-      "image": "https://img.batiweb.com/repo-images/article/42283/isolation_thermique_maison_pierre.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché"
-      ],
-      "summary": "Isoler une maison en pierre ne s’improvise pas : un mur ancien qui ne peut plus sécher se dégrade vite. Diagnostic de l’humidité, choix entre isolation intérieure ou extérieure, isolants perspirants et aides financières, qui ont fortement évolué fin 2026 : les règles à connaître …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-14-1798066800000",
-      "title": "Tour Triangle à Paris : la tour de 180 mètres qui relance le débat sur la hauteur",
-      "source": "Batiweb",
-      "sourceId": "batiweb",
-      "sourceType": "Presse spécialisée",
-      "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/tour-triangle-a-paris-une-prouesse-architecturale-entre-innovation-et-polemique-46107",
-      "image": "https://img.batiweb.com/repo-images/article/46107/tourtriangle-une.jpg",
-      "date": "2026-12-23",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 72,
-      "tags": [
-        "Construction",
-        "Produits",
-        "Marché"
-      ],
-      "summary": "Sa structure est achevée depuis avril 2026 : la Tour Triangle domine désormais la Porte de Versailles du haut de ses 180 mètres. Livraison annoncée au premier semestre 2027, programme, chiffres clés et polémiques : ce qu’il faut savoir sur le gratte-ciel le plus discuté de Paris.…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "batiweb-rss-15-1798066800000",
       "title": "Anna Heringer : l’architecte allemande qui construit avec la terre, le bambou et les habitants",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -6233,14 +6068,39 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-16-1798066800000",
-      "title": "Toiture végétalisée : prix au m², avantages, inconvénients et obligations",
+      "id": "batiweb-rss-8-1798066800000",
+      "title": "Bjarke Ingels : l’architecte danois qui transforme les contraintes en projets",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/urbanisme/toiture-vegetalisee-prix-m2-avantages-et-inconvenients-40816",
-      "image": "https://img.batiweb.com/repo-images/article/40816/toiture.jpg",
+      "url": "https://www.batiweb.com/actualites/architecture/bjarke-ingels-architecte-danois-urbanisme-durable-architecture-innovante-47364",
+      "image": "https://img.batiweb.com/repo-images/article/47364/Bjarke_Ingels_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Une centrale à déchets coiffée d’une piste de ski, un immeuble en forme de huit, une pyramide tordue à Manhattan : Bjarke Ingels a fait de BIG l’une des agences les plus médiatisées au monde. Parcours, méthode et projets clés, dont les Galeries Lafayette des Champs-Élysées et la …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-9-1798066800000",
+      "title": "Alejandro Aravena : l’architecte chilien qui construit la ville avec ses habitants",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/alejandro-aravena-architecte-chilien-logement-social-participatif-47511",
+      "image": "https://img.batiweb.com/repo-images/article/47511/aravena_alejandro_une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
@@ -6250,14 +6110,112 @@ window.BATIVEILLE_DATA = {
         "Construction",
         "Produits",
         "Marché",
-        "Eau"
+        "Bâtiment"
       ],
-      "summary": "Extensive, semi-intensive ou intensive, une toiture végétalisée retient l’eau de pluie, protège l’étanchéité et accueille la biodiversité, mais elle pèse sur la structure et demande un entretien. Prix au m², règles de pose et obligation qui monte à 50 % des toitures en 2027 : le …",
+      "summary": "Construire la moitié d’une maison et laisser les familles terminer le reste : l’idée d’Alejandro Aravena et de son agence Elemental a changé la façon de penser le logement social. Parcours, méthode et projets du lauréat du prix Pritzker 2016. Construire la moitié d’une maison et …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-17-1798066800000",
+      "id": "batiweb-rss-10-1798066800000",
+      "title": "Toyo Ito : l’architecte japonais de l’immatériel et de la fluidité",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/toyo-ito-architecte-japonais-immateriel-fluidite-47507",
+      "image": "https://img.batiweb.com/repo-images/article/47507/Toyo_Ito_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché"
+      ],
+      "summary": "De la médiathèque de Sendai aux abris collectifs construits après le tsunami de 2011, Toyo Ito a passé cinquante ans à alléger l’architecture. Biographie, œuvres et idées du lauréat du prix Pritzker 2013, maître à penser de SANAA. De la médiathèque de Sendai aux abris collectifs …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-11-1798066800000",
+      "title": "Kengo Kuma : l’architecte japonais qui fait disparaître les bâtiments dans la nature",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/kengo-kuma-architecte-japonais-batiments-nature-47436",
+      "image": "https://img.batiweb.com/repo-images/article/47436/Kengo_Kuma_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation",
+        "Biosourcé",
+        "Bâtiment"
+      ],
+      "summary": "Bois, bambou, pierre, papier : Kengo Kuma veut des bâtiments qui s’effacent derrière leurs matériaux. Le Japonais est aussi très présent en France, de Besançon à Marseille et à la gare Saint-Denis Pleyel. Biographie et œuvres majeures. Bois, bambou, pierre, papier : Kengo Kuma ve…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-12-1798066800000",
+      "title": "Maison en pierre : quelle isolation choisir sans abîmer les murs ?",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/vie-pratique/maison-en-pierre-quelle-isolation-choisir-42283",
+      "image": "https://img.batiweb.com/repo-images/article/42283/isolation_thermique_maison_pierre.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché"
+      ],
+      "summary": "Isoler une maison en pierre ne s’improvise pas : un mur ancien qui ne peut plus sécher se dégrade vite. Diagnostic de l’humidité, choix entre isolation intérieure ou extérieure, isolants perspirants et aides financières, qui ont fortement évolué fin 2026 : les règles à connaître …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-13-1798066800000",
+      "title": "Quelles normes respecter pour construire une maison en 2027 ?",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/legislation/normes-construction-maison-47056",
+      "image": "https://img.batiweb.com/repo-images/article/47056/Quelles_sont_les_normes_%C3%A0_respecter_pour_la_construction_dune_maison_en_2025_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation",
+        "RE2020",
+        "Carbone"
+      ],
+      "summary": "RE2020 et son palier carbone de 2028, étude de sol étendue à 55 % du territoire, permis de construire, attestations et assurances : les règles qui s’imposent à une maison neuve en 2027, chiffres officiels à l’appui. RE2020 et son palier carbone de 2028, étude de sol étendue à 55 …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-14-1798066800000",
       "title": "Doublage collé : isoler ses murs par l’intérieur, mode d’emploi 2027",
       "source": "Batiweb",
       "sourceId": "batiweb",
@@ -6281,54 +6239,122 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "batiweb-rss-18-1798066800000",
-      "title": "Tuiles solaires : un investissement rentable en 2027 ?",
+      "id": "batiweb-rss-15-1798066800000",
+      "title": "Les chiffres clés du bâtiment en 2026",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/developpement-durable/tuiles-solaires-un-investissement-rentable-42009",
-      "image": "https://img.batiweb.com/repo-images/article/42009/tuiles_solaires_fonctionnement_prix.jpg",
+      "url": "https://www.batiweb.com/actualites/vie-des-societes/chiffres-cles-batiment-48226",
+      "image": "https://img.batiweb.com/repo-images/article/48226/chiffresbatiment-2025-une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
       "highImpact": true,
-      "impactScore": 96,
+      "impactScore": 88,
       "tags": [
         "Construction",
         "Produits",
         "Marché",
         "Réglementation",
-        "Eau",
-        "Économie du bâtiment"
+        "Bâtiment"
       ],
-      "summary": "Plus discrètes que les panneaux, les tuiles solaires remplacent la couverture et produisent de l’électricité. Mais elles coûtent plus cher, produisent moins au mètre carré et, depuis juin 2026, la prime à l’autoconsommation a disparu. Fonctionnement, prix, aides restantes et calc…",
+      "summary": "Chiffre d’affaires, entreprises, emploi, construction de logements, prix des matériaux : l’essentiel des données du secteur à fin 2026, d’après la FFB, la CAPEB et le service statistique du ministère, avec les prévisions pour 2027. Chiffre d’affaires, entreprises, emploi, constru…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-16-1798066800000",
+      "title": "Isolation des sols sous chape : isolants, épaisseur et règles à respecter en 2027",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/developpement-durable/isolation-des-sols-sous-chape-une-solution-performante-pour-la-re2020-18162",
+      "image": "https://img.batiweb.com/repo-images/article/18162/isolation_des_sols_sous_chape.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Réglementation"
+      ],
+      "summary": "Posée entre la dalle porteuse et la chape, la sous-couche isolante traite les déperditions par le plancher bas et, selon le produit, les bruits d’impact. Choix de l’isolant, classement mécanique, épaisseur, règles de pose et exigences réglementaires : ce qu’il faut savoir avant d…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-17-1798066800000",
+      "title": "Tour Triangle à Paris : la tour de 180 mètres qui relance le débat sur la hauteur",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/tour-triangle-a-paris-une-prouesse-architecturale-entre-innovation-et-polemique-46107",
+      "image": "https://img.batiweb.com/repo-images/article/46107/tourtriangle-une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 72,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché"
+      ],
+      "summary": "Sa structure est achevée depuis avril 2026 : la Tour Triangle domine désormais la Porte de Versailles du haut de ses 180 mètres. Livraison annoncée au premier semestre 2027, programme, chiffres clés et polémiques : ce qu’il faut savoir sur le gratte-ciel le plus discuté de Paris.…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "batiweb-rss-18-1798066800000",
+      "title": "SANAA : l’architecture japonaise de la transparence, du flou et de la légèreté",
+      "source": "Batiweb",
+      "sourceId": "batiweb",
+      "sourceType": "Presse spécialisée",
+      "region": "National",
+      "url": "https://www.batiweb.com/actualites/architecture/sanaa-architecture-japonaise-transparence-flou-legerete-47312",
+      "image": "https://img.batiweb.com/repo-images/article/47312/sanaa_architecte_une.jpg",
+      "date": "2026-12-23",
+      "access": "open",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Construction",
+        "Produits",
+        "Marché",
+        "Bâtiment"
+      ],
+      "summary": "Du Louvre-Lens à la Samaritaine, l’agence japonaise SANAA a signé deux des bâtiments les plus commentés de France. Parcours de Kazuyo Sejima et Ryue Nishizawa, lauréats du prix Pritzker 2010, œuvres majeures et principes d’une architecture qui cherche à se faire oublier. Du Louvr…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
       "id": "batiweb-rss-19-1798066800000",
-      "title": "Kengo Kuma : l’architecte japonais qui fait disparaître les bâtiments dans la nature",
+      "title": "Appel d’offres public : comment préparer une réponse gagnante en 2027 ?",
       "source": "Batiweb",
       "sourceId": "batiweb",
       "sourceType": "Presse spécialisée",
       "region": "National",
-      "url": "https://www.batiweb.com/actualites/architecture/kengo-kuma-architecte-japonais-batiments-nature-47436",
-      "image": "https://img.batiweb.com/repo-images/article/47436/Kengo_Kuma_une.jpg",
+      "url": "https://www.batiweb.com/actualites/vie-des-societes/repondre-appel-offres-public-guide-strategie-46965",
+      "image": "https://img.batiweb.com/repo-images/article/46965/reponse-appeloffres-une.jpg",
       "date": "2026-12-23",
       "access": "open",
       "official": false,
-      "highImpact": true,
-      "impactScore": 96,
+      "highImpact": false,
+      "impactScore": 80,
       "tags": [
         "Construction",
         "Produits",
         "Marché",
-        "Réglementation",
-        "Biosourcé",
-        "Bâtiment"
+        "Économie du bâtiment"
       ],
-      "summary": "Bois, bambou, pierre, papier : Kengo Kuma veut des bâtiments qui s’effacent derrière leurs matériaux. Le Japonais est aussi très présent en France, de Besançon à Marseille et à la gare Saint-Denis Pleyel. Biographie et œuvres majeures. Bois, bambou, pierre, papier : Kengo Kuma ve…",
+      "summary": "Marchés de travaux sans mise en concurrence jusqu’à 140 000 euros, critère environnemental obligatoire, prix seul banni : les règles de la commande publique ont changé. Seuils, lecture du DCE, mémoire technique, prix, pièces administratives et erreurs à éviter : le guide pour rép…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -7319,7 +7345,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "le-journal-du-grand-paris-rss-8-1797960673000",
+      "id": "le-journal-du-grand-paris-rss-9-1797960673000",
       "title": "Pascal Brice – La dignité pour boussole",
       "source": "Le Journal du Grand Paris",
       "sourceId": "le-journal-du-grand-paris",
@@ -7341,30 +7367,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "Président de la Fédération des acteurs de la solidarité, l’énarque est passé par la diplomatie et plusieurs cabinets ministériels. Aujourd’hui, loin de tout dogme, il tâche, à son niveau, de contribuer à retisser du lien social. Président de la Fédération des acteurs de la solida…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "le-journal-du-grand-paris-rss-9-1797934062000",
-      "title": "Les coulisses du Grand Paris",
-      "source": "Le Journal du Grand Paris",
-      "sourceId": "le-journal-du-grand-paris",
-      "sourceType": "Presse professionnelle",
-      "region": "Île-de-France",
-      "url": "https://www.lejournaldugrandparis.fr/les-coulisses-du-grand-paris/",
-      "image": null,
-      "date": "2026-12-22",
-      "access": "Accès gratuit partiel",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Grand Paris",
-        "Urbanisme",
-        "Immobilier"
-      ],
-      "summary": "Chaque semaine, retrouvez les coulisses de l’actualité de l’Île-de-France publiées dans notre hebdomadaire, désormais en format 100 % numérique. Chaque semaine, retrouvez les coulisses de l’actualité de l’Île-de-France publiées dans notre hebdomadaire, désormais en format 100 % n…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -13164,180 +13166,6 @@ window.BATIVEILLE_DATA = {
         "Bâtiment"
       ],
       "summary": "Visite de chantier, webinaires, rencontres avec d'autres professionnels, échange sur les innovations ...Découvrez les temps forts qui ont eu lieu dans votre région ! L’article Actualités régionales : les temps forts du mois de novembre est apparu en premier sur Fibois France. Vis…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "association-bbca-rss-0-1796915905000",
-      "title": "Revue de médias 100% décarbonée – novembre 2026",
-      "source": "Association BBCA",
-      "sourceId": "association-bbca",
-      "sourceType": "Certification / label",
-      "region": "National",
-      "url": "https://www.batimentbascarbone.org/revue-de-medias-100-decarbonee-novembre-2026/",
-      "image": null,
-      "date": "2026-12-10",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Carbone",
-        "Bas carbone",
-        "Observatoire",
-        "Réglementation"
-      ],
-      "summary": "Il n’y a pas d’extrait, car cette publication est protégée. L’article Revue de médias 100% décarbonée – novembre 2026 est apparu en premier sur Association BBCA. Il n’y a pas d’extrait, car cette publication est protégée. L’article Revue de médias 100% décarbonée &#8211; novembre…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "association-bbca-rss-1-1796903874000",
-      "title": "Replay > webinaire de présentation Immside",
-      "source": "Association BBCA",
-      "sourceId": "association-bbca",
-      "sourceType": "Certification / label",
-      "region": "National",
-      "url": "https://www.batimentbascarbone.org/replay-webinaire-de-presentation-immside/",
-      "image": null,
-      "date": "2026-12-10",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Carbone",
-        "Bas carbone",
-        "Observatoire",
-        "Réglementation",
-        "Eau",
-        "Rénovation"
-      ],
-      "summary": "À deux pas de la place des Vosges, un ancien parking en R+7 est devenu un îlot mixte de bureaux et de logements bas carbone. Réalisé par Immobel, Immside a remporté le Grand Prix BBCA 2026 dans la catégorie Rénovation tertiaire. Le 6 novembre, l’équipe projet a présenté aux membr…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "association-bbca-rss-2-1796902329000",
-      "title": "Replay > webinaire de présentation de l’Observatoire européen de l’immobilier bas carbone BBCA x Hub des prescripteurs bas carbone",
-      "source": "Association BBCA",
-      "sourceId": "association-bbca",
-      "sourceType": "Certification / label",
-      "region": "National",
-      "url": "https://www.batimentbascarbone.org/replay-webinaire-de-presentation-de-lobservatoire-europeen-de-limmobilier-bas-carbone-bbca-x-hub-des-prescripteurs-bas-carbone/",
-      "image": null,
-      "date": "2026-12-10",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Carbone",
-        "Bas carbone",
-        "Observatoire",
-        "Réglementation",
-        "Économie du bâtiment",
-        "Réemploi"
-      ],
-      "summary": "Que pèsent réellement les leviers de décarbonation d’un bâtiment, et à quel coût ? Pour y répondre, la filière a besoin de données nombreuses, qualifiées et comparables. C’est l’ambition du premier observatoire européen de l’immobilier bas carbone, présenté aux membres de l’Assoc…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "association-bbca-rss-3-1796900885000",
-      "title": "3e baromètre de la décarbonation de l’Île-de-France avec BBCA",
-      "source": "Association BBCA",
-      "sourceId": "association-bbca",
-      "sourceType": "Certification / label",
-      "region": "National",
-      "url": "https://www.batimentbascarbone.org/3e-barometre-de-la-decarbonation-de-lile-de-france-avec-bbca/",
-      "image": null,
-      "date": "2026-12-10",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Carbone",
-        "Bas carbone",
-        "Observatoire",
-        "Réglementation",
-        "Confort d’été"
-      ],
-      "summary": "Coordonnée par le Journal du Grand Paris, la 3e édition du Baromètre de la décarbonation de l'Île-de-France a été dévoilée le 10 novembre, lors des Assises du Grand Paris. L'Association BBCA fournit l'ensemble des indicateurs du volet immobilier. L’article 3e baromètre de la déca…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "association-bbca-rss-4-1796900152000",
-      "title": "Focus – Ce qu’il faut retenir de la COP31",
-      "source": "Association BBCA",
-      "sourceId": "association-bbca",
-      "sourceType": "Certification / label",
-      "region": "National",
-      "url": "https://www.batimentbascarbone.org/que-retenir-de-la-cop31/",
-      "image": null,
-      "date": "2026-12-10",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Carbone",
-        "Bas carbone",
-        "Observatoire",
-        "Bâtiment"
-      ],
-      "summary": "En marge des négociations, vingt-quatre pays et l'Union européenne ont adopté l'Antalya Compact for Energy Efficient Buildings, consacré à l'efficacité énergétique des bâtiments. Que prévoit cet accord conclu en marge des négociations officielles ? L’article Focus – Ce qu’il faut…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "association-bbca-rss-5-1796899628000",
-      "title": "COP31 > « Il est essentiel que société civile et entreprises poursuivent, et même renforcent, leurs efforts de décarbonation »",
-      "source": "Association BBCA",
-      "sourceId": "association-bbca",
-      "sourceType": "Certification / label",
-      "region": "National",
-      "url": "https://www.batimentbascarbone.org/cop31-il-est-essentiel-que-societe-civile-et-entreprises-poursuivent-et-meme-renforcent-leurs-efforts-de-decarbonation/",
-      "image": null,
-      "date": "2026-12-10",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Carbone",
-        "Bas carbone",
-        "Observatoire",
-        "Réglementation",
-        "Confort d’été"
-      ],
-      "summary": "La COP31 s'est achevée le 22 novembre à Antalya sans décision finale, une première depuis 2000. L'économiste du climat Christian de Perthuis, auteur de Carbone fossile, carbone vivant, livre sa lecture de la conférence et ce qu'elle implique pour l'immobilier. L’article COP31 > «…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "association-bbca-rss-6-1796898649000",
-      "title": "Seine Parisii : d’une ancienne cimenterie à un quartier bas carbone exemplaire au bord de la Seine",
-      "source": "Association BBCA",
-      "sourceId": "association-bbca",
-      "sourceType": "Certification / label",
-      "region": "National",
-      "url": "https://www.batimentbascarbone.org/seine-parisii-dune-ancienne-cimenterie-a-un-quartier-bas-carbone-exemplaire-au-bord-de-la-seine/",
-      "image": null,
-      "date": "2026-12-10",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Carbone",
-        "Bas carbone",
-        "Observatoire",
-        "Réglementation"
-      ],
-      "summary": "Le 6 novembre dernier, des membres de l’Association BBCA et des journalistes ont eu le plaisir de découvrir Seine Parisii, lauréat du Grand Prix BBCA 2026 dans la catégorie Quartier, à Cormeilles-en-Parisis (Val-d’Oise). Labellisé BBCA Standard sur 104 100 m², ce quartier a pris …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -19835,78 +19663,6 @@ window.BATIVEILLE_DATA = {
         "Pédagogie"
       ],
       "summary": "Donald Trump avait promis une énergie moins chère en produisant davantage de pétrole et de gaz. Près de deux ans plus tard, les ménages américains paient l’essence et l’électricité plus cher qu’en 2024, et les démocrates ont remporté les élections de mi-mandat. Donald Trump avait…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "association-bbca-rss-7-1793887617000",
-      "title": "CONGRES HLM 2026 : la décarbonation au cœur d’« Habiter 2032 »",
-      "source": "Association BBCA",
-      "sourceId": "association-bbca",
-      "sourceType": "Certification / label",
-      "region": "National",
-      "url": "https://www.batimentbascarbone.org/congres-hlm-2026-la-decarbonation-au-coeur-d-habiter-2032/",
-      "image": null,
-      "date": "2026-11-05",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Carbone",
-        "Bas carbone",
-        "Observatoire",
-        "Réglementation",
-        "Eau"
-      ],
-      "summary": "Du 22 au 24 septembre, Bordeaux a accueilli le 86e Congrès Hlm placé sous la bannière « Habiter 2032. Pour un quinquennat utile ». La décarbonation s’est imposée comme le fil rouge des débats pour les plus de 27 000 visiteurs et professionnels réunis à cette occasion. L’article C…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "association-bbca-rss-8-1793886277000",
-      "title": "Baromètre BIG 2026 – Les investisseurs engagés dans la décarbonation, valeur centrale pour la liquidité des actifs > Le label BBCA progresse encore",
-      "source": "Association BBCA",
-      "sourceId": "association-bbca",
-      "sourceType": "Certification / label",
-      "region": "National",
-      "url": "https://www.batimentbascarbone.org/barometre-big-2026-les-investisseurs-engages-dans-la-decarbonation-valeur-centrale-pour-la-liquidite-des-actifs-le-label-bbca-progresse-encore/",
-      "image": null,
-      "date": "2026-11-05",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 80,
-      "tags": [
-        "Carbone",
-        "Bas carbone",
-        "Observatoire",
-        "Réglementation"
-      ],
-      "summary": "Selon la 5e édition du Baromètre bas carbone dans l’immobilier, publiée par BIG (Business Immo Global) lors du Sibca 2026, les investisseurs poursuivent avec ténacité leur engagement en faveur de la décarbonation malgré la crise, afin de préserver la liquidité de leurs actifs. Le…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "association-bbca-rss-9-1793882577000",
-      "title": "Newsletter BBCA #31 – 5 novembre 2026",
-      "source": "Association BBCA",
-      "sourceId": "association-bbca",
-      "sourceType": "Certification / label",
-      "region": "National",
-      "url": "https://www.batimentbascarbone.org/newsletter-bbca-31-5-novembre-2026/",
-      "image": null,
-      "date": "2026-11-05",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 72,
-      "tags": [
-        "Carbone",
-        "Bas carbone",
-        "Observatoire"
-      ],
-      "summary": "Découvrez la newsletter BBCA n°31 du 5 novembre 2026. L’article Newsletter BBCA #31 – 5 novembre 2026 est apparu en premier sur Association BBCA. Découvrez la newsletter BBCA n°31 du 5 novembre 2026. L’article Newsletter BBCA #31 &#8211; 5 novembre 2026 est apparu en premier sur …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
