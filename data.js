@@ -1,5 +1,5 @@
 window.BATIVEILLE_DATA = {
-  "generatedAt": "2027-01-01T21:39:57.416Z",
+  "generatedAt": "2027-01-02T05:27:56.768Z",
   "since": "2026-07-01",
   "sources": [
     {
@@ -2161,6 +2161,133 @@ window.BATIVEILLE_DATA = {
   ],
   "articles": [
     {
+      "id": "enerzine-rss-0-1798866600000",
+      "title": "Des chercheurs de Bâle modifient durablement la surface du diamant avec un laser",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/des-chercheurs-de-bale-modifient-durablement-la-surface-du-diamant-avec-un-laser/205574-2027-01",
+      "image": null,
+      "date": "2027-01-02",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR"
+      ],
+      "summary": "Une équipe de l’Université de Bâle a modifié de façon permanente la surface de nanostructures de diamant à l’aide de lumière laser. Ce contrôle chimique ajuste l’état électrique des centres colorés, des défauts du cristal dont dépendent des applications en science quantique. Les …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "enerzine-rss-1-1798863000000",
+      "title": "Aux États-Unis, le solaire devrait presque tripler d’ici 2035 malgré un tournant fédéral",
+      "source": "Enerzine",
+      "sourceId": "enerzine",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.enerzine.com/aux-etats-unis-le-solaire-devrait-presque-tripler-dici-2035-malgre-un-tournant-federal/203193-2027-01",
+      "image": null,
+      "date": "2027-01-02",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Innovation",
+        "ENR",
+        "Eau"
+      ],
+      "summary": "La demande d’électricité aux États-Unis repart à la hausse après deux décennies de consommation quasi stable, portée par les centres de données, l’électrification des transports et du chauffage, et la nouvelle industrie. D’après le cabinet d’analyse GlobalData, le photovoltaïque …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-0-1798867652000",
+      "title": "ressources themis",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
+      "image": null,
+      "date": "2027-01-02",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-1-1798867652000",
+      "title": "actualites",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/34/actualites",
+      "image": null,
+      "date": "2027-01-02",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
+      "id": "le-commerce-du-bois-sitemap-2-1798867652000",
+      "title": "ressources",
+      "source": "Le Commerce du Bois",
+      "sourceId": "le-commerce-du-bois",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://www.lecommercedubois.org/p/37/ressources",
+      "image": null,
+      "date": "2027-01-02",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Bois",
+        "Filière bois",
+        "Matériaux",
+        "Réglementation",
+        "Biosourcé"
+      ],
+      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
+      "premiumSummary": "",
+      "collectMethod": "sitemap_fast"
+    },
+    {
       "id": "sdes-donnees-et-etudes-statistiques-rss-0-1798793398000",
       "title": "Le SDES vous informe : la lettre d'information mensuelle - JANVIER 2027",
       "source": "SDES — Données et études statistiques",
@@ -2412,7 +2539,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-0-1798785000000",
+      "id": "enerzine-rss-2-1798785000000",
       "title": "Un neurone en silicium capable d’adapter son comportement au contexte",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2438,7 +2565,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-1-1798783800000",
+      "id": "enerzine-rss-3-1798783800000",
       "title": "Le coût caché de l’exploitation minière des grands fonds marins affecte les moules",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2464,7 +2591,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-2-1798780200000",
+      "id": "enerzine-rss-4-1798780200000",
       "title": "Choc galactique : une découverte remet en question notre compréhension de la structure de la Voie lactée",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2488,7 +2615,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-3-1798776600000",
+      "id": "enerzine-rss-5-1798776600000",
       "title": "L’apprentissage automatique a identifié les meilleures structures pour les métaux d’épaisseur atomique",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -2512,7 +2639,82 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-0-1798808520000",
+      "id": "lenergeek-rss-0-1798840508000",
+      "title": "Carburants d’aviation durables : la France précise comment les fournisseurs devront justifier leurs volumes",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2027/01/01/refueleu-carburants-aviation-durables-tracabilite-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2027/01/f1fb70c8-ravitaillement-carburant-aeroport-marseille-archiv-1600x1066-1.jpg",
+      "date": "2027-01-01",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation"
+      ],
+      "summary": "Depuis le 1er janvier 2027, un arrêté français détaille les documents à remettre aux douanes pour comptabiliser les carburants d’aviation durables. Le quota européen, lui, reste fixé à 2 % jusqu’en 2029. L’article Carburants d’aviation durables : la France précise comment les fou…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-1-1798839478000",
+      "title": "Foxit : comment sécuriser ses outils de signature électronique après une cyberattaque",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2027/01/01/foxit-securite-signature-electronique-entreprises/",
+      "image": "https://lenergeek.com/wp-content/uploads/2026/12/ff27567b-centre-donnees-serveurs-infrastructure-informatiqu-1600x1066-1.jpg",
+      "date": "2027-01-01",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": false,
+      "impactScore": 80,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR"
+      ],
+      "summary": "L’incident informatique annoncé par Foxit rappelle que la sécurité d’un document signé dépend également des services numériques et des applications qui y accèdent. Voici les points de vigilance pour les entreprises. L’article Foxit : comment sécuriser ses outils de signature élec…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-2-1798836692000",
+      "title": "Nucléaire : les installations en construction bénéficient d’un tarif fiscal spécifique",
+      "source": "L’ÉnerGeek",
+      "sourceId": "lenergeek",
+      "sourceType": "Presse professionnelle",
+      "region": "National",
+      "url": "https://lenergeek.com/2027/01/01/nucleaire-taxes-construction-combustible-tarifs-2027/",
+      "image": "https://lenergeek.com/wp-content/uploads/2027/01/c353e0a9-flamanville-construction-centrale-nucleaire-archiv-1600x1066-1.jpg",
+      "date": "2027-01-01",
+      "access": "Gratuit",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Presse professionnelle",
+        "Énergie",
+        "Politiques publiques",
+        "ENR",
+        "Réglementation",
+        "Bâtiment"
+      ],
+      "summary": "Deux arrêtés publiés le 31 décembre 2026 précisent les taxes sur les installations nucléaires de base. La construction fait désormais l’objet d’un barème distinct, applicable depuis le 1er janvier 2026 ; les fabricants de combustible bénéficient d’une nouvelle grille à partir de …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "lenergeek-rss-3-1798808520000",
       "title": "1er janvier 2027 : hausse de 3,9% du prix du gaz",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2537,7 +2739,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-1-1798807812000",
+      "id": "lenergeek-rss-4-1798807812000",
       "title": "Cyberattaque chez Suez : pourquoi la protection des services numériques de l’eau est cruciale",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2563,8 +2765,8 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-2-1798804279000",
-      "title": "Tempête Éric EN DIRECT : 400 000 foyers privés de courant, Enedis mobilise ses renforts",
+      "id": "lenergeek-rss-5-1798804279000",
+      "title": "Tempête Éric EN DIRECT : Enedis confirme 550 000 clients privés d’électricité",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
       "sourceType": "Presse professionnelle",
@@ -2582,12 +2784,12 @@ window.BATIVEILLE_DATA = {
         "Politiques publiques",
         "ENR"
       ],
-      "summary": "Enedis signale 400 000 foyers privés d’électricité dans un communiqué relayé à 16 h 14, contre 52 000 clients à 11 h. 1 500 techniciens sont mobilisés ; les interventions dépendent des conditions de sécurité. L’article Tempête Éric EN DIRECT : 400 000 foyers privés de courant, En…",
+      "summary": "Le bilan Enedis de 19 h confirme 550 000 clients privés de courant, contre 400 000 à 15 h et 52 000 à 11 h. Plus de 1 500 techniciens sont prêts à intervenir. L’article Tempête Éric EN DIRECT : Enedis confirme 550 000 clients privés d’électricité est apparu en premier sur L'EnerG…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-3-1798797215000",
+      "id": "lenergeek-rss-6-1798797215000",
       "title": "Biogaz : la réversion de 90 % des recettes de certaines garanties d’origine validée",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2612,7 +2814,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-4-1798788000000",
+      "id": "lenergeek-rss-7-1798788000000",
       "title": "Glisser une boule d’aluminium dans la machine à laver, pourquoi c’est utile et comment cela améliore votre linge",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2638,7 +2840,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-5-1798787240000",
+      "id": "lenergeek-rss-8-1798787240000",
       "title": "Chaudière à bois et prime CEE : quels chauffages garder dès le 1er février ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2664,7 +2866,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-6-1798786215000",
+      "id": "lenergeek-rss-9-1798786215000",
       "title": "Mettre ces objets dans le lave-vaisselle peut vous faire consommer des milliers de microparticules toxiques à chaque repas",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2690,7 +2892,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-7-1798784436000",
+      "id": "lenergeek-rss-10-1798784436000",
       "title": "Une découverte chinoise pourrait permettre à des personnes de survivre à une contamination nucléaire",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2714,7 +2916,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-8-1798783456000",
+      "id": "lenergeek-rss-11-1798783456000",
       "title": "Fiscalité du nucléaire : un décret encadre le remboursement des trop-perçus",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2739,7 +2941,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-9-1798768453000",
+      "id": "lenergeek-rss-12-1798768453000",
       "title": "Éolien en mer : certains anciens contrats de soutien pourront être adaptés en 2027",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -2762,84 +2964,6 @@ window.BATIVEILLE_DATA = {
       "summary": "La loi de finances pour 2027 permet à certains lauréats d’appels d’offres désignés avant le 1er juillet 2024 de demander une nouvelle indexation de leur contrat de soutien. La possibilité est encadrée par des conditions économiques et un contrôle de la Commission de régulation de…",
       "premiumSummary": "",
       "collectMethod": "rss"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-0-1798839579000",
-      "title": "ressources themis",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/80/ressources-themis",
-      "image": null,
-      "date": "2027-01-01",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-1-1798839579000",
-      "title": "actualites",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/34/actualites",
-      "image": null,
-      "date": "2027-01-01",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
-    },
-    {
-      "id": "le-commerce-du-bois-sitemap-2-1798839579000",
-      "title": "ressources",
-      "source": "Le Commerce du Bois",
-      "sourceId": "le-commerce-du-bois",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.lecommercedubois.org/p/37/ressources",
-      "image": null,
-      "date": "2027-01-01",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Bois",
-        "Filière bois",
-        "Matériaux",
-        "Réglementation",
-        "Biosourcé"
-      ],
-      "summary": "Publication détectée dans le sitemap de Le Commerce du Bois. Date issue de lastmod ; à vérifier sur la page source si nécessaire.",
-      "premiumSummary": "",
-      "collectMethod": "sitemap_fast"
     },
     {
       "id": "actu-environnement-rss-0-1798734611000",
@@ -3724,7 +3848,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-4-1798698600000",
+      "id": "enerzine-rss-6-1798698600000",
       "title": "Mesurer le stress au nanomètre pour des qubits fiables",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3750,7 +3874,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-5-1798697400000",
+      "id": "enerzine-rss-7-1798697400000",
       "title": "La chimie cachée de la poussière du désert qui façonne la pollution de l’air",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3775,7 +3899,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-6-1798693800000",
+      "id": "enerzine-rss-8-1798693800000",
       "title": "Recul des glaciers : les lacs entraînent une perte de masse plus importante",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3801,7 +3925,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "enerzine-rss-7-1798690200000",
+      "id": "enerzine-rss-9-1798690200000",
       "title": "Le séjour hospitalier low-tech d’un professeur du NJIT débouche sur une main robotique high-tech",
       "source": "Enerzine",
       "sourceId": "enerzine",
@@ -3827,7 +3951,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-10-1798753896000",
+      "id": "lenergeek-rss-13-1798753896000",
       "title": "Solaire : l’Angleterre investit jusqu’à 25 millions de livres supplémentaires pour son système de santé",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3853,7 +3977,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-11-1798739802000",
+      "id": "lenergeek-rss-14-1798739802000",
       "title": "Hydroélectricité : le budget 2027 modifie le calcul de la redevance des exploitants",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3878,7 +4002,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-12-1798724985000",
+      "id": "lenergeek-rss-15-1798724985000",
       "title": "Carbone aux frontières : de nouvelles valeurs de référence pour le ciment turc et l’acier égyptien",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3904,7 +4028,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-13-1798721460000",
+      "id": "lenergeek-rss-16-1798721460000",
       "title": "L’énergie bondit de 41 % en Bourse en Europe, mais qui en profite ?",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3930,7 +4054,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-14-1798719843000",
+      "id": "lenergeek-rss-17-1798719843000",
       "title": "Uranium : le Kazakhstan a multiplié sa production par douze et creuse l’écart avec ses concurrents",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3955,7 +4079,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-15-1798714200000",
+      "id": "lenergeek-rss-18-1798714200000",
       "title": "En novembre, deux barils sur trois exportés par le Golfe sont passés par Ormuz",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -3979,7 +4103,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-16-1798706160000",
+      "id": "lenergeek-rss-19-1798706160000",
       "title": "Le Brent gagne 3,7 % entre menaces de frappes en Iran et attaques en Arabie saoudite",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4005,7 +4129,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-17-1798705680000",
+      "id": "lenergeek-rss-20-1798705680000",
       "title": "Face à une menace nucléaire, Washington veut gagner du temps grâce à l’IA",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4029,7 +4153,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-18-1798701600000",
+      "id": "lenergeek-rss-21-1798701600000",
       "title": "Yacyretá a annoncé que le débit du fleuve Paraná a excédé de 113 % la moyenne historique de décembre, avec une diminution progressive attendue",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4053,7 +4177,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-19-1798700799000",
+      "id": "lenergeek-rss-22-1798700799000",
       "title": "Désembouage des radiateurs : pourquoi la prime CEE dépend du chauffage",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4079,7 +4203,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "lenergeek-rss-20-1798699834000",
+      "id": "lenergeek-rss-23-1798699834000",
       "title": "En 1972, la Floride a déposé jusqu’à 2 millions de pneus sous l’eau pour fabriquer un récif : 50 ans plus tard, leur retrait est nécessaire",
       "source": "L’ÉnerGeek",
       "sourceId": "lenergeek",
@@ -4100,80 +4224,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "Plus de 500 000 pneus remontés à la main, 137 millions de dollars prévus jusqu'en 2038... En Floride, un récif artificiel raté des années 1970 vire au casse-tête écologique sans fin. L’article En 1972, la Floride a déposé jusqu’à 2 millions de pneus sous l’eau pour fabriquer un r…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-21-1798698300000",
-      "title": "La fin anticipée des contrats solaires S06 et S10 se jouera en trois temps en 2027",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/31/contrats-solaires-s06-s10-resiliation-calendrier-2027/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/a66362a2-contrats-solaires-s06-s10-resiliation-calendrier-2-1600x1066-1.jpg",
-      "date": "2026-12-31",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR"
-      ],
-      "summary": "Le Conseil constitutionnel a validé le 30 décembre la résiliation anticipée d’anciens contrats d’achat d’électricité solaire. Deux toitures de même puissance pourront perdre leur tarif le même jour et se retrouver dans des situations très différentes. L’activité agricole fait par…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-22-1798698006000",
-      "title": "Face à la peur des agents IA, l’ANSSI et la DGSE demandent de se préparer à une coupure d’Internet",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/31/face-a-la-peur-des-agents-ia-lanssi-et-la-dgse-demandent-de-se-preparer-a-une-coupure-dinternet/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/Face-a-la-peur-des-agents-IA-lANSSI-et-la-DGSE-demandent-de-se-preparer-a-une-coupure-dInternet.webp",
-      "date": "2026-12-31",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Réglementation"
-      ],
-      "summary": "9,8 sur 10 : cette faille a mis treize heures et demie à être exploitée après son correctif. Les autorités avouent ne pas pouvoir y parer, et recommandent déjà de débrancher Internet en urgence. Le scénario qui inquiète l'Anssi. L’article Face à la peur des agents IA, l’ANSSI et …",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "lenergeek-rss-23-1798697880000",
-      "title": "La côte Ouest concentre 61 % de la hausse des stocks de pétrole américains",
-      "source": "L’ÉnerGeek",
-      "sourceId": "lenergeek",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://lenergeek.com/2026/12/31/stocks-petrole-etats-unis-cote-ouest-raffineries/",
-      "image": "https://lenergeek.com/wp-content/uploads/2026/12/b8ab4270-raffinerie-anacortes-stocks-petrole-1600x1066-1.jpg",
-      "date": "2026-12-31",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Politiques publiques",
-        "ENR",
-        "Confort d’été"
-      ],
-      "summary": "Les États-Unis ont stocké près de cinq millions de barils de brut supplémentaires en une semaine. Trois millions l’ont été dans l’Ouest américain. De quoi effacer, en sept jours, la baisse enregistrée dans la région depuis fin novembre. L’article La côte Ouest concentre 61 % de l…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -4775,56 +4825,6 @@ window.BATIVEILLE_DATA = {
         "Réglementation"
       ],
       "summary": "Nouvelle norme pour les bornes de recharge, déplacement des heures creuses dans l’après-midi, prix du gaz et de l’électricité en hausse, lancement de nouveaux parcs […] L’article Énergie : voici les 10 choses qui vont changer en France en 2027 est apparu en premier sur Révolution…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-8-1798640100000",
-      "title": "Rénovation énergétique des copropriétés : le groupe de Patrice Pichet illustre le rôle central du syndic",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/renovation-energetique-des-coproprietes-le-groupe-de-patrice-pichet-illustre-le-role-central-du-syndic/203180-2026-12",
-      "image": null,
-      "date": "2026-12-30",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR",
-        "Réglementation",
-        "RE2020"
-      ],
-      "summary": "Face aux évolutions réglementaires, à la hausse du coût de l’énergie et à la nécessité de préserver la valeur du patrimoine immobilier, la rénovation énergétique constitue un enjeu majeur pour les copropriétés. De la sensibilisation des propriétaires à la réception des travaux, l…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "enerzine-rss-9-1798632000000",
-      "title": "Assemblée nationale défigurée, cadastre siphonné : la France face à une série noire cyber",
-      "source": "Enerzine",
-      "sourceId": "enerzine",
-      "sourceType": "Presse professionnelle",
-      "region": "National",
-      "url": "https://www.enerzine.com/cyberattaque-assemblee-nationale-cadastre-france/203173-2026-12",
-      "image": null,
-      "date": "2026-12-30",
-      "access": "Gratuit",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 80,
-      "tags": [
-        "Presse professionnelle",
-        "Énergie",
-        "Innovation",
-        "ENR"
-      ],
-      "summary": "En pleine nuit, deux sites officiels ont brusquement changé de visage, remplacés par une page signée d’un pseudonyme. Au réveil, les plateformes de l’Assemblée nationale et des élections législatives restaient inaccessibles ou basculées en maintenance. Ce qui ressemblait à un sim…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -11998,6 +11998,32 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "auran-rss-2-1797242676000",
+      "title": "11 tendances pour comprendre l’évolution des déplacements des habitants de la Loire-Atlantique – Les synthèses de l’Auran #105",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/syntheses/11-tendances-pour-comprendre-levolution-des-deplacements-des-habitants-de-la-loire-atlantique-les-syntheses-de-lauran-105/",
+      "image": null,
+      "date": "2026-12-14",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "Digitalisation de la société, inflation et augmentation des inégalités sociales, essor du télétravail … la société est confrontée à des évolutions majeures qui influent fortement sur les pratiques de mobilité. Entre septembre 2024 et mars 2025, une grande enquête a été réalisée a…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "auat-toulouse-rss-4-1797235587000",
       "title": "L’Insee alerte sur l’augmentation très préoccupante du sans-abrisme",
       "source": "AUAT Toulouse",
@@ -13166,6 +13192,180 @@ window.BATIVEILLE_DATA = {
         "Bâtiment"
       ],
       "summary": "Visite de chantier, webinaires, rencontres avec d'autres professionnels, échange sur les innovations ...Découvrez les temps forts qui ont eu lieu dans votre région ! L’article Actualités régionales : les temps forts du mois de novembre est apparu en premier sur Fibois France. Vis…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-0-1796915905000",
+      "title": "Revue de médias 100% décarbonée – novembre 2026",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/revue-de-medias-100-decarbonee-novembre-2026/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation"
+      ],
+      "summary": "Il n’y a pas d’extrait, car cette publication est protégée. L’article Revue de médias 100% décarbonée – novembre 2026 est apparu en premier sur Association BBCA. Il n’y a pas d’extrait, car cette publication est protégée. L’article Revue de médias 100% décarbonée &#8211; novembre…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-1-1796903874000",
+      "title": "Replay > webinaire de présentation Immside",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/replay-webinaire-de-presentation-immside/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation",
+        "Eau",
+        "Rénovation"
+      ],
+      "summary": "À deux pas de la place des Vosges, un ancien parking en R+7 est devenu un îlot mixte de bureaux et de logements bas carbone. Réalisé par Immobel, Immside a remporté le Grand Prix BBCA 2026 dans la catégorie Rénovation tertiaire. Le 6 novembre, l’équipe projet a présenté aux membr…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-2-1796902329000",
+      "title": "Replay > webinaire de présentation de l’Observatoire européen de l’immobilier bas carbone BBCA x Hub des prescripteurs bas carbone",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/replay-webinaire-de-presentation-de-lobservatoire-europeen-de-limmobilier-bas-carbone-bbca-x-hub-des-prescripteurs-bas-carbone/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation",
+        "Économie du bâtiment",
+        "Réemploi"
+      ],
+      "summary": "Que pèsent réellement les leviers de décarbonation d’un bâtiment, et à quel coût ? Pour y répondre, la filière a besoin de données nombreuses, qualifiées et comparables. C’est l’ambition du premier observatoire européen de l’immobilier bas carbone, présenté aux membres de l’Assoc…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-3-1796900885000",
+      "title": "3e baromètre de la décarbonation de l’Île-de-France avec BBCA",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/3e-barometre-de-la-decarbonation-de-lile-de-france-avec-bbca/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "Coordonnée par le Journal du Grand Paris, la 3e édition du Baromètre de la décarbonation de l'Île-de-France a été dévoilée le 10 novembre, lors des Assises du Grand Paris. L'Association BBCA fournit l'ensemble des indicateurs du volet immobilier. L’article 3e baromètre de la déca…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-4-1796900152000",
+      "title": "Focus – Ce qu’il faut retenir de la COP31",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/que-retenir-de-la-cop31/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Bâtiment"
+      ],
+      "summary": "En marge des négociations, vingt-quatre pays et l'Union européenne ont adopté l'Antalya Compact for Energy Efficient Buildings, consacré à l'efficacité énergétique des bâtiments. Que prévoit cet accord conclu en marge des négociations officielles ? L’article Focus – Ce qu’il faut…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-5-1796899628000",
+      "title": "COP31 > « Il est essentiel que société civile et entreprises poursuivent, et même renforcent, leurs efforts de décarbonation »",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/cop31-il-est-essentiel-que-societe-civile-et-entreprises-poursuivent-et-meme-renforcent-leurs-efforts-de-decarbonation/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation",
+        "Confort d’été"
+      ],
+      "summary": "La COP31 s'est achevée le 22 novembre à Antalya sans décision finale, une première depuis 2000. L'économiste du climat Christian de Perthuis, auteur de Carbone fossile, carbone vivant, livre sa lecture de la conférence et ce qu'elle implique pour l'immobilier. L’article COP31 > «…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-6-1796898649000",
+      "title": "Seine Parisii : d’une ancienne cimenterie à un quartier bas carbone exemplaire au bord de la Seine",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/seine-parisii-dune-ancienne-cimenterie-a-un-quartier-bas-carbone-exemplaire-au-bord-de-la-seine/",
+      "image": null,
+      "date": "2026-12-10",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation"
+      ],
+      "summary": "Le 6 novembre dernier, des membres de l’Association BBCA et des journalistes ont eu le plaisir de découvrir Seine Parisii, lauréat du Grand Prix BBCA 2026 dans la catégorie Quartier, à Cormeilles-en-Parisis (Val-d’Oise). Labellisé BBCA Standard sur 104 100 m², ce quartier a pris …",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -15456,7 +15656,33 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "auran-rss-2-1796277600000",
+      "id": "auran-rss-3-1796277600000",
+      "title": "Un diagnostic de l’éco-construction territorial, vers une feuille de route partagée",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/autre-publication/un-diagnostic-de-leco-construction-territorial-vers-une-feuille-de-route-partagee/",
+      "image": null,
+      "date": "2026-12-03",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Réglementation",
+        "Carbone"
+      ],
+      "summary": "Afin de répondre à l’urgence de repenser notre manière de construire la ville, nous avons le plaisir de vous présenter le « Diagnostic de l’éco-construction » produit par l’AURAN, en partenariat avec Nantes Métropole et les filières du territoire. Dans un contexte où l’épuisement…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "auran-rss-4-1796277600000",
       "title": "Un diagnostic de l’éco-construction territorial, vers une feuille de route partagée",
       "source": "AURAN",
       "sourceId": "auran",
@@ -16817,7 +17043,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "sitemap_fast"
     },
     {
-      "id": "auran-rss-3-1795698679000",
+      "id": "auran-rss-5-1795698679000",
       "title": "Lancement de l’enquête loyers annuelle dans le cadre de l’observatoire local des loyers (OLL) à partir du 28 novembre 2026",
       "source": "AURAN",
       "sourceId": "auran",
@@ -17267,13 +17493,39 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-4-1795601757000",
+      "id": "auran-rss-6-1795601757000",
       "title": "Étude sur les data centers de la métropole Nantaise",
       "source": "AURAN",
       "sourceId": "auran",
       "sourceType": "Agence urbanisme / observatoire",
       "region": "Pays de la Loire",
       "url": "https://www.auran.org/etude-sur-les-data-centers-de-la-metropole-nantaise/",
+      "image": null,
+      "date": "2026-11-25",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 96,
+      "tags": [
+        "Nantes",
+        "Urbanisme",
+        "Habitat",
+        "Foncier",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Les dernières années ont été marquées par une accélération sans précédent du déploiement de data centers, en France comme à l’international, portée à la fois par la croissance continue des usages numériques traditionnels (hébergement de données, services cloud, vidéo à la demande…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "auran-rss-7-1795600595000",
+      "title": "Étude sur les data centers de la métropole Nantaise",
+      "source": "AURAN",
+      "sourceId": "auran",
+      "sourceType": "Agence urbanisme / observatoire",
+      "region": "Pays de la Loire",
+      "url": "https://www.auran.org/autre-publication/etude-sur-les-data-centers-de-la-metropole-nantaise/",
       "image": null,
       "date": "2026-11-25",
       "access": "open",
@@ -17639,7 +17891,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-5-1795521995000",
+      "id": "auran-rss-8-1795521995000",
       "title": "Séminaire logement de la CCEG : la diversification de l’offre au coeur des échanges",
       "source": "AURAN",
       "sourceId": "auran",
@@ -18764,7 +19016,7 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
-      "id": "auran-rss-6-1794817949000",
+      "id": "auran-rss-9-1794817949000",
       "title": "Conférence inaugurale d’Alix Levain : l’habitabilité terrestre au prisme de l’expérience vécue et des inégalités sociales",
       "source": "AURAN",
       "sourceId": "auran",
@@ -19667,6 +19919,78 @@ window.BATIVEILLE_DATA = {
       "collectMethod": "rss"
     },
     {
+      "id": "association-bbca-rss-7-1793887617000",
+      "title": "CONGRES HLM 2026 : la décarbonation au cœur d’« Habiter 2032 »",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/congres-hlm-2026-la-decarbonation-au-coeur-d-habiter-2032/",
+      "image": null,
+      "date": "2026-11-05",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 88,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation",
+        "Eau"
+      ],
+      "summary": "Du 22 au 24 septembre, Bordeaux a accueilli le 86e Congrès Hlm placé sous la bannière « Habiter 2032. Pour un quinquennat utile ». La décarbonation s’est imposée comme le fil rouge des débats pour les plus de 27 000 visiteurs et professionnels réunis à cette occasion. L’article C…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-8-1793886277000",
+      "title": "Baromètre BIG 2026 – Les investisseurs engagés dans la décarbonation, valeur centrale pour la liquidité des actifs > Le label BBCA progresse encore",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/barometre-big-2026-les-investisseurs-engages-dans-la-decarbonation-valeur-centrale-pour-la-liquidite-des-actifs-le-label-bbca-progresse-encore/",
+      "image": null,
+      "date": "2026-11-05",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 80,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire",
+        "Réglementation"
+      ],
+      "summary": "Selon la 5e édition du Baromètre bas carbone dans l’immobilier, publiée par BIG (Business Immo Global) lors du Sibca 2026, les investisseurs poursuivent avec ténacité leur engagement en faveur de la décarbonation malgré la crise, afin de préserver la liquidité de leurs actifs. Le…",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
+      "id": "association-bbca-rss-9-1793882577000",
+      "title": "Newsletter BBCA #31 – 5 novembre 2026",
+      "source": "Association BBCA",
+      "sourceId": "association-bbca",
+      "sourceType": "Certification / label",
+      "region": "National",
+      "url": "https://www.batimentbascarbone.org/newsletter-bbca-31-5-novembre-2026/",
+      "image": null,
+      "date": "2026-11-05",
+      "access": "open",
+      "official": false,
+      "highImpact": true,
+      "impactScore": 72,
+      "tags": [
+        "Carbone",
+        "Bas carbone",
+        "Observatoire"
+      ],
+      "summary": "Découvrez la newsletter BBCA n°31 du 5 novembre 2026. L’article Newsletter BBCA #31 – 5 novembre 2026 est apparu en premier sur Association BBCA. Découvrez la newsletter BBCA n°31 du 5 novembre 2026. L’article Newsletter BBCA #31 &#8211; 5 novembre 2026 est apparu en premier sur …",
+      "premiumSummary": "",
+      "collectMethod": "rss"
+    },
+    {
       "id": "capeb-rss-11-1793888715000",
       "title": "« LAISSEZ-NOUS TRAVAILLER ! » : la CAPEB réitère sa demande d’être reçue au plus haut niveau",
       "source": "CAPEB",
@@ -19828,32 +20152,6 @@ window.BATIVEILLE_DATA = {
         "Métropole de Lyon"
       ],
       "summary": "a[data-mtli~=\"mtli_filesize2,52MB\"]:after {content:\" (2,52 MB)\"}Acoucité tiendra un stand sur les risques auditifs avec Louis (notre mannequin auditeur) à l’évènement consacré au monde sonore à Bron. Vous pourrez nous retrouver les vendredi 20 et samedi 21 novembre 2026 à la médi…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "auran-rss-7-1793778790000",
-      "title": "Observatoire de la tranquillité publique du CISPD de Nantes Métropole",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/observatoire-de-la-tranquillite-publique-du-cispd-de-nantes-metropole/",
-      "image": null,
-      "date": "2026-11-04",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Confort d’été"
-      ],
-      "summary": "La tranquillité publique constitue un enjeu majeur des politiques publiques. Pour éclairer les dynamiques territoriales sur ce sujet sensible, l’Auran a été sollicitée afin d’organiser le déploiement de l’observatoire de la tranquillité publique de la métropole nantaise, adossé a…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -20314,31 +20612,6 @@ window.BATIVEILLE_DATA = {
         "Eau"
       ],
       "summary": "La trêve hivernale débutera le dimanche 1er novembre 2026. Elle s'achèvera le mercredi 31 mars 2027 (article L. 412-6 du code des procédures civiles d'exécution). Au cours de cette période de trêve hivernale de cinq mois, sauf exception, aucune expulsion ne peut être mise à exécu…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "auran-rss-8-1793269274000",
-      "title": "Les lignes régénératives : Quelles synergies territoriales ? Quelles vocations pour ces fonciers ?",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/les-lignes-regeneratives-quelles-synergies-territoriales-quelles-vocations-pour-ces-fonciers/",
-      "image": null,
-      "date": "2026-10-29",
-      "access": "open",
-      "official": false,
-      "highImpact": false,
-      "impactScore": 88,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Eau"
-      ],
-      "summary": "3 000 000 d’hectares. C’est la surface totale en France des emprises en proximité direct des lignes haute et très haute tension. Comment faire de ces fonciers une opportunité de projet pour les territoires ? Ce Carnet de l’Auran retrace le travail partenarial de l’Auran avec le g…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
@@ -21085,32 +21358,6 @@ window.BATIVEILLE_DATA = {
         "Énergie"
       ],
       "summary": "L’accès libre à des projections climatiques de référence constitue un levier essentiel pour accompagner l’adaptation des territoires et du parc immobilier face au changement climatique. L’évaluation prospective des risques climatiques […] L’article Les données climatiques publiqu…",
-      "premiumSummary": "",
-      "collectMethod": "rss"
-    },
-    {
-      "id": "auran-rss-9-1792472520000",
-      "title": "Cycle de webinaires sur le logement social : fondamentaux et leviers locaux de production",
-      "source": "AURAN",
-      "sourceId": "auran",
-      "sourceType": "Agence urbanisme / observatoire",
-      "region": "Pays de la Loire",
-      "url": "https://www.auran.org/cycle-de-webinaires-sur-le-logement-social-fondamentaux-et-leviers-locaux-de-production/",
-      "image": null,
-      "date": "2026-10-20",
-      "access": "open",
-      "official": false,
-      "highImpact": true,
-      "impactScore": 96,
-      "tags": [
-        "Nantes",
-        "Urbanisme",
-        "Habitat",
-        "Foncier",
-        "Réglementation",
-        "Énergie"
-      ],
-      "summary": "La Direction Départementale des Territoires et de la Mer (DDTM) et ses partenaires (USH, EPFLA, intercommunalités, …) ont proposé sous l’égide du Préfet de Loire-Atlantique une série de 5 webinaires de 30 mn sur les leviers locaux de production d’une offre de logements sociaux. E…",
       "premiumSummary": "",
       "collectMethod": "rss"
     },
